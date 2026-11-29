@@ -876,8 +876,21 @@ body.locked #lockScreen{
     <button class="btn ghost small" id="btnNkPrint">In bảng</button>
   </div>
   <div class="tblwrap" id="nkWrap"></div>
+  <h3 style="margin-top:1.2rem">Top 15 <span class="muted small" id="nkTopSub"></span></h3>
+  <div class="tblwrap" id="nkTopWrap"></div>
   <h3 style="margin-top:1.2rem">Thống kê điểm kém <span class="muted small" id="nkDkSub"></span></h3>
   <div class="tblwrap" id="nkDkWrap"></div>
+  <div class="card noprint" id="tkCard" style="margin-top:1.2rem" hidden>
+    <h3>Tổng kết tuần <span class="muted small">— chỉ giáo viên chủ nhiệm thấy</span></h3>
+    <p class="muted small">Mỗi tuần 2 tệp PDF trong thư mục Drive riêng "Cập nhật tuần". Phải đăng nhập đúng tài khoản Google đã tạo sổ mới mở được.</p>
+    <div id="tkBangWrap"></div>
+    <h4 style="margin:1rem 0 .4rem">3. Tệp PDF</h4>
+    <div class="toolbar">
+      <button class="btn ghost small" id="btnTkTai">Xem danh sách tệp</button>
+      <button class="btn small" id="btnTkTao">Tạo tệp tuần này ngay</button>
+    </div>
+    <div id="tkWrap"></div>
+  </div>
 </section>
 
 <!-- ================= TỰ QUẢN THU CHI ================= -->
@@ -1947,6 +1960,7 @@ var DB = (function(){
   /* ---------- quản lý mã (chỉ GVCN) ---------- */
   var doiMaDang = false;
   function dsMa(){ return goi({viec:"dsMa"}).then(function(o){ return o.ds || []; }); }
+  function tongKet(viec){ return goi({viec:viec}).then(function(o){ return o.ds || []; }); }
   function doiMa(maCu, maMoi, role, name){
     var laMaMinh = !!maCu && String(maCu).toUpperCase()===String(ma||"").toUpperCase();
     if(laMaMinh) doiMaDang = true;
@@ -2486,6 +2500,7 @@ var DB = (function(){
     dayDi: dayDi,
     dayDiNgay: dayDiNgay,
     dsMa: dsMa,
+    tongKet: tongKet,
     doiMa: doiMa,
     coThayDoiChuaGui: coThayDoiChuaGui,
     keo: keo,
@@ -3998,12 +4013,12 @@ function scopeStudents(){ return sortedStudents().filter(s=>inScope(s.id)); }
 function roleName(){ return S.roleNames[S.ui.role]||role().ten; }
 /* Ẩn tên khi bật chế độ trình chiếu — Sổ tay Phần I ranh giới */
 function nameOf(sid){
-  if(S.ui.present&&!isGVCN()) return maskName(stName(sid));
-  if(S.ui.present) return maskName(stName(sid));
+  if(S.ui.present||S.ui.role==="xem") return maskName(stName(sid));   // mã chỉ xem: luôn ẩn tên
   return stName(sid);
 }
 function maskName(n){
   const p=String(n).trim().split(/\s+/);
+  if(p.length===1&&p[0].indexOf(".")>=0) return p[0];   // máy chủ đã viết tắt sẵn
   /* trình chiếu: viết tắt toàn bộ họ tên, "Nguyễn Văn An" → "N.V.A" */
   return p.filter(Boolean).map(w=>w.charAt(0).toUpperCase()).join(".");
 }
@@ -4027,6 +4042,10 @@ function landDefaultThiDua(){
 }
 function applyRoleUI(){
   const g=isGVCN(), xr=laXemRong();
+  const chiXemAn=S.ui.role==="xem";
+  $("chkPresent").disabled=chiXemAn;
+  $("chkPresent").checked=chiXemAn||!!S.ui.present;
+  if(!g && $("tkCard")){ $("tkCard").hidden=true; $("tkWrap").innerHTML=""; $("tkBangWrap").innerHTML=""; }
   document.querySelectorAll("#tabs button[data-gvcn]").forEach(b=>{
     b.hidden = !(g || (xr && b.dataset.xemrong==="1"));
   });
@@ -5010,7 +5029,151 @@ function nkRenderDiemKem(wv){
   });
   $("nkDkWrap").innerHTML=h+'</tbody></table>';
 }
+/* ---- Top 15: xếp theo tổng điểm; em có điểm trừ trong khoảng đang xem thì loại ra, không xếp ---- */
+function nkRenderTop(wv){
+  const from=wv?weekStart(Number(wv)):S.week1, to=wv?addDays(from,6):todayStr();
+  const hs=diemHS(from,to);
+  const arr=Object.keys(hs).map(k=>hs[k]).filter(r=>!(r.tru>0)&&!(r.truTho>0)&&r.tong>0)
+    .sort((a,b)=>b.tong-a.tong||nameOf(a.sid).localeCompare(nameOf(b.sid),"vi"));
+  const moc=arr.length>15?arr[14].tong:-Infinity;     // bằng điểm em thứ 15 thì cùng được vào
+  const top=arr.filter(r=>r.tong>=moc);
+  $("nkTopSub").textContent="— "+(wv?"Tuần "+wv:"tất cả tuần")+" · không xếp em có điểm trừ · bằng điểm thì cùng hạng";
+  if(!top.length){ $("nkTopWrap").innerHTML='<p class="muted small">Chưa có em nào đủ điều kiện.</p>'; return; }
+  let hang=0, truoc=null;
+  let h='<table><thead><tr><th class="num">Hạng</th><th>Học sinh</th><th class="num">Tổ</th><th class="num">Tổng điểm</th></tr></thead><tbody>';
+  top.forEach((r,i)=>{
+    const k=r2(r.tong); if(k!==truoc){ hang=i+1; truoc=k; }
+    h+='<tr><td class="num">'+hang+'</td><td>'+esc(nameOf(r.sid))+'</td><td class="num">'+esc(r.to)+'</td><td class="num pos">'+sgn(r.tong)+'</td></tr>';
+  });
+  $("nkTopWrap").innerHTML=h+'</tbody></table>';
+}
+/* ---- Tổng kết tuần (chỉ GVCN): liên kết tới tệp PDF do máy chủ tạo ---- */
+/* ---- Tổng kết tuần hiện ngay trong khung (chỉ GVCN). Tính từ dữ liệu đang có trong sổ, tự đổi khi sổ đổi. ---- */
+function tkViPham(w){
+  const em={};
+  S.records.forEach(r=>{
+    if(r.status!=="hl"||weekOf(r.date)!==w) return;
+    const o=codeObj(r.code);
+    if(!o||(Number(o.nhom)!==1&&Number(o.nhom)!==2)) return;
+    (em[r.sid]=em[r.sid]||[]).push({d:r.date,t:o.name,code:r.code,truong:Number(o.nhom)===2});   // Nhóm 2: nhà trường ghi nhận
+  });
+  return Object.keys(em).map(sid=>({sid:sid,to:String(stTo(sid)||""),loi:em[sid].sort((a,b)=>a.d.localeCompare(b.d))}))
+    .sort((a,b)=>(a.to||"99").localeCompare(b.to||"99")||nameOf(a.sid).localeCompare(nameOf(b.sid),"vi"));
+}
+/* Hạng tạm tính để chia lịch trực: số lượt ghi nhận tốt trừ số lượt lỗi trong tuần. */
+function tkHangTo(w){
+  const m={};
+  activeStudents().forEach(x=>{ const t=String(x.to||""); if(/^\d+$/.test(t)) m[t]=m[t]||{to:t,diem:0}; });
+  S.records.forEach(r=>{
+    if(r.status!=="hl"||weekOf(r.date)!==w) return;
+    const o=codeObj(r.code), t=String(stTo(r.sid)||"");
+    if(!o||!m[t]) return;
+    const n=Number(o.nhom);
+    if(n===3) m[t].diem++; else if(n===1||n===2) m[t].diem--;
+  });
+  return Object.keys(m).map(k=>m[k]).sort((a,b)=>a.diem-b.diem||Number(a.to)-Number(b.to));
+}
+/* Trực từ thứ Ba đến thứ Hai tuần kế tiếp: tổ chót 2 ngày liền, 4 tổ kế mỗi tổ 1 ngày.
+   Lau bảng: mỗi buổi 2 em, mỗi em vi phạm 1 lượt, không xếp thứ Bảy, không trùng ngày tổ mình trực.
+   Không đủ 2 em cho mọi ngày thì lấp từ dòng dưới cùng lên (thứ Hai → Sáu → Năm → Tư → Ba).
+   Nhiều em hơn số chỗ thì em ở tổ hạng thấp hơn (rồi em nhiều lượt hơn) được xếp trước, số còn lại ghi "chưa xếp". */
+const TK_EM_MOI_BUOI=2;
+function tkXepLau(ds,ngay){
+  const o=ngay.filter(n=>!n.bay).reverse();          // thứ tự ưu tiên: từ dưới lên
+  const nho={};
+  /* điểm so sánh: trước hết xếp được nhiều em nhất, sau đó lấp ngày ưu tiên trước */
+  const hon=(a,b)=>{ for(let k=0;k<a.length;k++){ if(a[k]!==b[k]) return a[k]>b[k]; } return false; };
+  function tim(i,dem){
+    if(i===ds.length) return {v:[0].concat(o.map(()=>0)),chon:[]};
+    const khoa=i+":"+dem.join("");
+    if(nho[khoa]) return nho[khoa];
+    let tot=null;
+    o.forEach((n,j)=>{
+      if(dem[j]>=TK_EM_MOI_BUOI||(ds[i].to&&n.to===ds[i].to)) return;
+      const d2=dem.slice(); d2[j]++;
+      const r=tim(i+1,d2), v=r.v.slice(); v[0]++; v[j+1]++;
+      if(!tot||hon(v,tot.v)) tot={v:v,chon:[j].concat(r.chon)};
+    });
+    const r=tim(i+1,dem);                              // bỏ qua em này
+    if(!tot||hon(r.v,tot.v)) tot={v:r.v,chon:[-1].concat(r.chon)};
+    return (nho[khoa]=tot);
+  }
+  const kq=tim(0,o.map(()=>0)), du=[];
+  kq.chon.forEach((j,i)=>{ if(j<0) du.push(ds[i].sid); else o[j].lau.push(ds[i].sid); });
+  return du;
+}
+/* Em chưa có chỗ thì CHUYỂN SANG TUẦN SAU và được xếp trước. Tính nối tiếp từ tuần TK_TU_TUAN (tuần bắt đầu áp dụng),
+   không dồn lượt của các tuần trước đó. Một em mỗi tuần lau tối đa 1 lần; còn nợ lượt nữa thì chuyển tiếp. */
+const TK_TU_TUAN=12;
+function tkMotTuan(w,no){
+  const hang=tkHangTo(w), mon=weekStart(w);
+  const ngay=[["Thứ Ba",8,0],["Thứ Tư",9,0],["Thứ Năm",10,1],["Thứ Sáu",11,2],["Thứ Bảy",12,3],["Thứ Hai",14,4]]
+    .map(x=>({thu:x[0],d:addDays(mon,x[1]),to:hang[x[2]]?hang[x[2]].to:"",lau:[],bay:x[0]==="Thứ Bảy"}));
+  const bac=to=>{ const i=hang.findIndex(x=>x.to===to); return i<0?99:i; };
+  const moi=tkViPham(w).sort((a,b)=>bac(a.to)-bac(b.to)||b.loi.length-a.loi.length)
+    .map(e=>({sid:e.sid,tu:w}));
+  const ds=[], cho=[], co={};
+  no.concat(moi).forEach(x=>{                       // lượt nợ cũ đứng trước
+    if(co[x.sid]) cho.push(x); else { co[x.sid]=x; ds.push({sid:x.sid,to:String(stTo(x.sid)||"")}); }
+  });
+  const du=tkXepLau(ds,ngay);
+  const conNo=du.map(sid=>co[sid]).concat(cho);
+  const chuyenDen=[];
+  ngay.forEach(n=>n.lau.forEach(sid=>{ if(co[sid].tu<w) chuyenDen.push(co[sid]); }));
+  return {hang:hang,ngay:ngay,du:conNo,chuyenDen:chuyenDen};
+}
+function tkPhanCong(w){
+  let no=[];
+  for(let i=TK_TU_TUAN;i<w;i++) no=tkMotTuan(i,no).du;
+  return tkMotTuan(w,no);
+}
+function tkBang(w){
+  const vp=tkViPham(w), pc=tkPhanCong(w);
+  const luot=vp.reduce((n,e)=>n+e.loi.length,0);
+  let h='<h4 style="margin:.9rem 0 .4rem">1. Danh sách vi phạm tuần '+w+' <span class="muted small">— '+luot+' lượt, '+vp.length+' em · riêng GVCN</span></h4>'+
+    '<div class="tblwrap"><table><thead><tr><th class="num">Tổ</th><th>Họ tên</th><th class="wide">Lỗi (ngày)</th></tr></thead><tbody>';
+  if(!vp.length) h+='<tr><td colspan="3" class="muted">Không có lượt vi phạm còn hiệu lực.</td></tr>';
+  vp.forEach(e=>{
+    /* Cùng quy ước các bảng khác trong sổ: lỗi Nhóm 2 tô đỏ cả tên học sinh, nội dung và mã. */
+    const truong=e.loi.some(x=>x.truong);
+    h+='<tr><td class="num">'+esc(e.to||"Chưa xếp")+'</td><td'+(truong?' class="neg"':"")+'>'+esc(nameOf(e.sid))+'</td><td class="small">'+
+      e.loi.map(x=>'<div'+(x.truong?' class="neg"':"")+'>'+esc(x.code)+" — "+esc(x.t)+" ("+fmtD(x.d).slice(0,5)+")</div>").join("")+'</td></tr>';
+  });
+  h+='</tbody></table></div><p class="small" style="margin:.3rem 0 0"><span class="neg">Chữ đỏ</span>: lỗi Nhóm 2, nhà trường ghi nhận. Chữ thường: lỗi Nhóm 1, lớp tự ghi nhận.</p>'+
+    '<h4 style="margin:.9rem 0 .4rem">2. Phân công từ '+fmtD(pc.ngay[0].d).slice(0,5)+' đến '+fmtD(pc.ngay[5].d).slice(0,5)+'</h4>'+
+    '<div class="tblwrap"><table><thead><tr><th class="nw">Ngày</th><th class="nw">Tổ trực</th><th class="wide">Hỗ trợ trực nhật</th></tr></thead><tbody>';
+  pc.ngay.forEach(n=>{
+    h+='<tr><td class="nw">'+n.thu+" "+fmtD(n.d).slice(0,5)+'</td><td class="nw">'+(n.to?"Tổ "+esc(n.to):"—")+'</td><td>'+
+      (n.lau.length?n.lau.map(sid=>esc(nameOf(sid))).join(", "):(n.bay?'<span class="muted">Không xếp</span>':"—"))+'</td></tr>';
+  });
+  h+='</tbody></table></div>'+
+    (pc.chuyenDen.length?'<p class="small">Được xếp tuần này do chuyển từ tuần trước: '+pc.chuyenDen.map(x=>esc(nameOf(x.sid))+" (tuần "+x.tu+")").join(", ")+'</p>':"")+
+    (pc.du.length?'<p class="small"><b>Chuyển lượt hỗ trợ trực nhật sang tuần sau:</b> '+pc.du.map(x=>esc(nameOf(x.sid))+" (tuần "+x.tu+")").join(", ")+'</p>':"")+
+    '<p class="muted small">Hạng tổ tạm tính từ thấp đến cao (lượt tốt trừ lượt lỗi tuần '+w+'), không phải điểm thi đua chính thức: '+
+    pc.hang.map(x=>"Tổ "+esc(x.to)+" ("+x.diem+")").join(" · ")+'</p>';
+  $("tkBangWrap").innerHTML=h;
+}
+function tkVe(ds){
+  if(!ds.length){ $("tkWrap").innerHTML='<p class="muted small">Chưa có tệp nào.</p>'; return; }
+  $("tkWrap").innerHTML='<table><thead><tr><th class="nw">Tạo lúc</th><th class="num">Tuần</th><th class="wide">Tệp</th></tr></thead><tbody>'+
+    ds.map(x=>'<tr><td class="nw">'+esc(x.luc)+'</td><td class="num">'+esc(x.tuan)+'</td><td>'+
+      (x.tep||[]).filter(t=>/^https:\/\/(drive|docs)\.google\.com\//.test(t.url)).map(t=>
+        '<div><a href="'+esc(t.url)+'" target="_blank" rel="noopener">'+esc(t.ten)+'</a></div>').join("")+
+      (x.thieuLich?'<div class="muted small">Chưa có bảng phân công lao động trong sổ nên không tạo tệp phân công.</div>':"")+
+      '</td></tr>').join("")+'</tbody></table>';
+}
+function tkGoi(viec){
+  if(!isGVCN()||!DB.chung()) return;
+  const nut=[$("btnTkTai"),$("btnTkTao")];
+  nut.forEach(b=>b.disabled=true);
+  $("tkWrap").innerHTML='<p class="muted small">Đang làm, xin chờ…</p>';
+  DB.tongKet(viec).then(tkVe,e=>{
+    $("tkWrap").innerHTML='<p class="muted small">Chưa làm được: '+esc((e&&e.message)||"máy chủ chưa có phần này (cần dán Code.gs mới và triển khai bản mới)")+'</p>';
+  }).then(()=>nut.forEach(b=>b.disabled=false));
+}
 function renderNhatKy(){
+  $("tkCard").hidden=!(isGVCN()&&DB.chung());
+  if($("tkCard").hidden) $("tkWrap").innerHTML="";
   $("nkHdClass").textContent=S.className;
   $("btnNkNew").hidden=!canNhapNhatKy();
   const sel=$("nkWeek");
@@ -5053,6 +5216,8 @@ function renderNhatKy(){
   });
   $("nkWrap").innerHTML=h+"</tbody></table>";
   nkRenderDiemKem(wv);
+  nkRenderTop(wv);
+  if(!$("tkCard").hidden) tkBang(Number(wv)||Math.max(1,weekOf(todayStr()))); else $("tkBangWrap").innerHTML="";
   const note=$("nkNote");
   if(soTrung){
     note.className="note bad noprint";
@@ -9235,6 +9400,8 @@ on("dPrDel","click",()=>{ if(!confirm("Xóa mục biểu dương này?")) return
 
 /* --- Nhật ký ngày --- */
 on("nkWeek","change",renderNhatKy);
+on("btnTkTai","click",()=>tkGoi("tongKetDS"));
+on("btnTkTao","click",()=>tkGoi("tongKetTao"));
 on("btnNkNew","click",()=>openNk(null));
 $("nkWrap").addEventListener("click",e=>{ const b=e.target.closest("[data-opennk]"); if(b) openNk(b.dataset.opennk); });
 on("btnNkPrint","click",()=>printSub("nhatky",null,"Nhat ky ngay "+S.className));
