@@ -1295,7 +1295,7 @@ async function gvChangePass(){
   const np = prompt('Nhập mật khẩu mới (từ 4 ký tự):'); if(np===null) return;
   if(np.length<4){ toast('Mật khẩu mới phải từ 4 ký tự.'); return; }
   if(prompt('Nhập lại mật khẩu mới:')!==np){ toast('Hai lần nhập không khớp.'); return; }
-  try{ await adminCall({action:'adminChangePass',newPass:np}); T.pass=np; sessionStorage.setItem('cp_pass',np); toast('Đã đổi mật khẩu.'); }
+  try{ await adminCall({action:'adminChangePass',newPass:np}); T.pass=np; sessionStorage.setItem('cp_pass',np); try{ if(localStorage.getItem('hsdh_cd_pass')) localStorage.setItem('hsdh_cd_pass',np); }catch(e){} toast('Đã đổi mật khẩu.'); }
   catch(e){ toast(e.message,6000); }
 }
 async function adminCall(payload){
@@ -1674,6 +1674,13 @@ function route(){
   closeModal();
   if(location.hash==='#gv'){ viewGV(); }
   else { $('#lnkRole').textContent='Dành cho giáo viên'; $('#lnkRole').href='#gv'; viewInfo(); }
+}
+/* Mở từ mục "Chấm điểm tự động" trong hồ sơ trên máy đã nhớ mật khẩu (đuôi #gv-ho-so, hồ sơ cùng địa chỉ nên đọc
+   được localStorage "hsdh_cd_pass"): vào thẳng trang giáo viên. Đuôi được đổi ngay thành #gv; mở bằng liên kết thường
+   (#gv hoặc không đuôi) vẫn phải đăng nhập. */
+if(location.hash==='#gv-ho-so'){
+  history.replaceState(null,'','#gv');
+  try{ const p=localStorage.getItem('hsdh_cd_pass'); if(p){ T.pass=p; sessionStorage.setItem('cp_pass',p); } }catch(e){}
 }
 window.addEventListener('hashchange',route);
 route();

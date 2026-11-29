@@ -389,12 +389,37 @@
       " Mở bằng liên kết thường (Liên kết lưu trữ, dán vào trình duyệt) luôn phải nhập mã.</p>";
   }
 
-  /* ---------- Chấm điểm tự động: trang cham-diem/ (trang tĩnh gọi web app Apps Script), dữ liệu ở Google Sheet ---------- */
+  /* ---------- Chấm điểm tự động: mở trang cham-diem/ ở thẻ mới (trang tĩnh gọi web app Apps Script), dữ liệu ở Google Sheet.
+     Máy đã nhớ mật khẩu ("hsdh_cd_pass", chỉ ở trình duyệt) thì mở đuôi #gv-ho-so để vào thẳng trang giáo viên. ---------- */
+  function cdCo() { try { return !!localStorage.getItem("hsdh_cd_pass"); } catch (e) { return false; } }
+  function cdMo() { window.open(CFG.chamDiem.trang + (cdCo() ? "#gv-ho-so" : ""), "_blank", "noopener"); }
+  function cdNho() {
+    var p = prompt("Nhập MẬT KHẨU GIÁO VIÊN của Chấm điểm để máy này tự vào trang giáo viên.\nChỉ làm trên máy riêng: ai dùng trình duyệt này bấm mục Chấm điểm đều vào được.");
+    if (!p) return;
+    msg("cdMsg", "Đang kiểm tra mật khẩu…");
+    fetch(CFG.chamDiem.trang.replace(/[^/]*$/, "config.js"), { cache: "no-store" })
+      .then(function (r) { return r.text(); })
+      .then(function (s) {
+        var u = (/CP_API\s*=\s*"([^"]+)"/.exec(s) || [])[1];
+        if (!u) throw new Error();
+        return fetch(u, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ action: "ping", pass: p }) });
+      })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok || !r.admin) { msg("cdMsg", "Sai mật khẩu nên không lưu."); return; }
+        localStorage.setItem("hsdh_cd_pass", p); renderWork(); msg("cdMsg", "Đã nhớ. Từ giờ bấm mục Chấm điểm là vào thẳng trang giáo viên.");
+      })
+      .catch(function () { msg("cdMsg", "Chưa kiểm tra được: xem lại mạng rồi thử lại."); });
+  }
+  function cdQuen() { try { localStorage.removeItem("hsdh_cd_pass"); } catch (e) {} renderWork(); msg("cdMsg", "Đã quên mật khẩu trên máy này."); }
   function pageCD() {
-    var x = CFG.chamDiem;
-    return '<div class="head"><h2>' + esc(x.ten) + '</h2><span class="sp"></span><a class="btn noprint toan" target="_blank" rel="noopener" href="' + esc(x.trang) + '">Mở toàn trang</a></div>' +
-      '<p class="muted noprint">Học sinh chọn bài đang mở, nhập tên và trả lời; giáo viên đăng nhập bằng mật khẩu để mở/đóng bài, đọc phiếu từ ảnh, xem kết quả. Đáp án và kết quả nằm ở Google Sheet qua Apps Script; hồ sơ chỉ chứa giao diện.</p>' +
-      '<iframe class="otf" title="' + esc(x.ten) + '" src="' + esc(x.trang) + '" allow="camera; clipboard-write"></iframe>';
+    var x = CFG.chamDiem, co = cdCo();
+    return '<div class="head"><h2>' + esc(x.ten) + "</h2></div>" +
+      "<p>Trang mở ở thẻ mới. Nếu chưa thấy, bấm <b>Mở trang chấm điểm</b>.</p>" +
+      '<div class="row noprint"><button data-a="cdMo">Mở trang chấm điểm</button><button data-a="' + (co ? "cdQuen" : "cdNho") + '">' + (co ? "Quên mật khẩu trên máy này" : "Nhớ mật khẩu trên máy này") + "</button></div>" +
+      '<p id="cdMsg" role="status"></p>' +
+      '<p class="muted">' + (co ? "Máy này đã nhớ mật khẩu: mở từ hồ sơ là vào thẳng trang giáo viên. Máy dùng chung thì bấm Quên mật khẩu." : "Máy này chưa nhớ mật khẩu: mở ra trang học sinh, giáo viên phải đăng nhập.") +
+      " Mở bằng liên kết thường (Liên kết lưu trữ, dán vào trình duyệt) vẫn phải đăng nhập.</p>";
   }
 
   /* ---------- bài luyện nhúng (trang HTML riêng của từng chương) ---------- */
@@ -772,10 +797,13 @@
     var t = e.target.closest("[data-a]"); if (!t) return; var a = t.getAttribute("data-a"), b = curBai();
     if (a === "khoi") { V.khoi = t.getAttribute("data-k"); V.page = "tq"; V.tab = 0; IDX = null; V.chat = []; firstData(); render(); }
     else if (a === "bai") { V.page = "bai"; V.ch = +t.getAttribute("data-ch"); V.bai = +t.getAttribute("data-i"); V.quiz = null; render(); window.scrollTo(0, 0); }
-    else if (a === "page") { V.page = t.getAttribute("data-p"); V.edit = ""; if (V.page === "scn") scnMo(); render(); }
+    else if (a === "page") { V.page = t.getAttribute("data-p"); V.edit = ""; if (V.page === "scn") scnMo(); if (V.page === "cd") cdMo(); render(); }
     else if (a === "scnMo") scnMo();
     else if (a === "scnNho") scnNho();
     else if (a === "scnQuen") scnQuen();
+    else if (a === "cdMo") cdMo();
+    else if (a === "cdNho") cdNho();
+    else if (a === "cdQuen") cdQuen();
     else if (a === "lt") { V.page = "lt"; V.ch = +t.getAttribute("data-ch"); V.lt = +t.getAttribute("data-i"); render(); window.scrollTo(0, 0); }
     else if (a === "tab") { V.tab = +t.getAttribute("data-i"); if (t.getAttribute("data-ot")) V.ot = t.getAttribute("data-ot"); renderWork(); window.scrollTo(0, 0); }
     else if (a === "goOT") { if (firstOT()) { V.page = "bai"; V.tab = 4; V.ot = ""; render(); window.scrollTo(0, 0); } }
