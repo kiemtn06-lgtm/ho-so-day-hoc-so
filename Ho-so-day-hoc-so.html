@@ -2829,9 +2829,10 @@ window.HO_SO = {
   ten: "Hồ sơ dạy học số",
   namHoc: "2026-2027",
   khoiMacDinh: "12",
-  /* Sổ chủ nhiệm số (sổ theo dõi nề nếp, Apps Script). Trang so-chu-nhiem/ dựng bằng: node tools/dung_so_chu_nhiem.js (nguồn SoChuNhiem/trien_khai chỉ có trên máy).
-     Dữ liệu nằm ở Google Sheet, vào sổ phải có mã; địa chỉ web app ghi trong so-chu-nhiem/cau_noi.js. */
-  soChuNhiem: { ten: "Sổ chủ nhiệm số", lop: "10A5", trang: "so-chu-nhiem/index.html" },
+  /* Sổ chủ nhiệm số (sổ theo dõi nề nếp, Apps Script): mục trong hồ sơ mở thẳng liên kết web app, sửa sổ chỉ cần dán lên
+     Apps Script (nguồn SoChuNhiem/trien_khai chỉ có trên máy), không phải đẩy GitHub. Dữ liệu ở Google Sheet, vào sổ phải có mã.
+     KHÔNG ghi mã nào vào đây (kho công khai): mã tự vào sổ chỉ lưu trong trình duyệt của giáo viên (app.js, scnMa). */
+  soChuNhiem: { ten: "Sổ chủ nhiệm số", lop: "10A5", trang: "https://script.google.com/macros/s/AKfycbxhoRJbCEg22IeDkhSJ6XImhifLZyKGZO2s5BK4oDEs6tXZVayoxA0Xzy2-ZXNAHGDA/exec" },
   /* Chấm điểm tự động (Apps Script + Google Sheet): trang tĩnh cham-diem/ chép từ "Cham tu dong/web" (chỉ trên máy),
      gọi web app bằng fetch; địa chỉ /exec ghi trong cham-diem/config.js. Đáp án, kết quả, mật khẩu GV nằm ở Apps Script. */
   chamDiem: { ten: "Chấm điểm tự động", trang: "cham-diem/index.html" },
@@ -4244,12 +4245,41 @@ window.HO_SO = {
   }
   function khoMo(f, sel) { V.khoF = f; renderWork(); var e = sel && $(sel); if (e) e.focus(); }
 
-  /* ---------- Sổ chủ nhiệm số: trang so-chu-nhiem/ (giao diện sổ Apps Script + cau_noi.js), dữ liệu ở Google Sheet ---------- */
+  /* ---------- Sổ chủ nhiệm số: mở thẳng web app Apps Script. Máy đã nhớ mã thì gắn đuôi #vao=MÃ để sổ tự đăng nhập
+     (chỉ khi bấm trong hồ sơ). Mã chỉ ở trình duyệt: "hsdh_scn_ma", chưa có thì dùng mã đang bật đồng bộ ("hsdh_sd_db");
+     "-" = đã bấm Quên mã. KHÔNG đưa mã vào href, ô sao chép hay tệp trong kho. ---------- */
+  function scnMa() {
+    try {
+      var m = localStorage.getItem("hsdh_scn_ma");
+      if (m === "-") return "";
+      return m || (JSON.parse(localStorage.getItem("hsdh_sd_db") || "{}") || {}).ma || "";
+    } catch (e) { return ""; }
+  }
+  function scnMo() {
+    var ma = scnMa();
+    window.open(CFG.soChuNhiem.trang + (ma ? "#vao=" + encodeURIComponent(ma) : ""), "_blank", "noopener");
+  }
+  function scnNho() {
+    var ma = (prompt("Nhập MÃ GIÁO VIÊN CHỦ NHIỆM để máy này tự vào sổ.\nChỉ làm trên máy riêng: ai dùng trình duyệt này bấm mục Sổ chủ nhiệm số đều vào được sổ.") || "").trim().toUpperCase();
+    if (!ma) return;
+    msg("scnMsg", "Đang kiểm tra mã…");
+    fetch(CFG.soChuNhiem.trang, { method: "POST", body: JSON.stringify({ viec: "dangNhap", ma: ma }), redirect: "follow", cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok || r.vai !== "gvcn") { msg("scnMsg", r.ok ? "Đây không phải mã giáo viên chủ nhiệm nên không lưu." : (r.loi || "Mã không dùng được.")); return; }
+        localStorage.setItem("hsdh_scn_ma", ma); renderWork(); msg("scnMsg", "Đã nhớ mã. Từ giờ bấm mục Sổ chủ nhiệm số là vào thẳng sổ.");
+      })
+      .catch(function () { msg("scnMsg", "Chưa kiểm tra được mã: xem lại mạng rồi thử lại."); });
+  }
+  function scnQuen() { try { localStorage.setItem("hsdh_scn_ma", "-"); } catch (e) {} renderWork(); msg("scnMsg", "Đã quên mã trên máy này."); }
   function pageSCN() {
-    var x = CFG.soChuNhiem;
-    return '<div class="head"><h2>' + esc(x.ten) + (x.lop ? " · lớp " + esc(x.lop) : "") + '</h2><span class="sp"></span><a class="btn noprint toan" target="_blank" rel="noopener" href="' + esc(x.trang) + '">Mở toàn trang</a></div>' +
-      '<p class="muted noprint">Sổ theo dõi nề nếp dùng chung với ban cán sự: dữ liệu nằm ở Google Sheet của giáo viên, vào sổ bằng mã như khi mở từ đường dẫn Apps Script. Hồ sơ chỉ chứa giao diện, không chứa danh sách lớp hay mã nào.</p>' +
-      '<iframe class="otf" title="' + esc(x.ten) + '" src="' + esc(x.trang) + '"></iframe>';
+    var x = CFG.soChuNhiem, co = !!scnMa();
+    return '<div class="head"><h2>' + esc(x.ten) + (x.lop ? " · lớp " + esc(x.lop) : "") + "</h2></div>" +
+      "<p>Sổ mở ở thẻ mới. Nếu chưa thấy, bấm <b>Mở sổ</b>.</p>" +
+      '<div class="row noprint"><button data-a="scnMo">Mở sổ</button><button data-a="' + (co ? "scnQuen" : "scnNho") + '">' + (co ? "Quên mã trên máy này" : "Nhớ mã trên máy này") + "</button></div>" +
+      '<p id="scnMsg" role="status"></p>' +
+      '<p class="muted">' + (co ? "Máy này đã nhớ mã: mở từ hồ sơ là vào thẳng sổ. Máy dùng chung (máy lớp, máy phòng giáo viên) thì bấm Quên mã." : "Máy này chưa nhớ mã: mở sổ xong cần nhập mã.") +
+      " Mở bằng liên kết thường (Liên kết lưu trữ, dán vào trình duyệt) luôn phải nhập mã.</p>";
   }
 
   /* ---------- Chấm điểm tự động: trang cham-diem/ (trang tĩnh gọi web app Apps Script), dữ liệu ở Google Sheet ---------- */
@@ -4635,7 +4665,10 @@ window.HO_SO = {
     var t = e.target.closest("[data-a]"); if (!t) return; var a = t.getAttribute("data-a"), b = curBai();
     if (a === "khoi") { V.khoi = t.getAttribute("data-k"); V.page = "tq"; V.tab = 0; IDX = null; V.chat = []; firstData(); render(); }
     else if (a === "bai") { V.page = "bai"; V.ch = +t.getAttribute("data-ch"); V.bai = +t.getAttribute("data-i"); V.quiz = null; render(); window.scrollTo(0, 0); }
-    else if (a === "page") { V.page = t.getAttribute("data-p"); V.edit = ""; render(); }
+    else if (a === "page") { V.page = t.getAttribute("data-p"); V.edit = ""; if (V.page === "scn") scnMo(); render(); }
+    else if (a === "scnMo") scnMo();
+    else if (a === "scnNho") scnNho();
+    else if (a === "scnQuen") scnQuen();
     else if (a === "lt") { V.page = "lt"; V.ch = +t.getAttribute("data-ch"); V.lt = +t.getAttribute("data-i"); render(); window.scrollTo(0, 0); }
     else if (a === "tab") { V.tab = +t.getAttribute("data-i"); if (t.getAttribute("data-ot")) V.ot = t.getAttribute("data-ot"); renderWork(); window.scrollTo(0, 0); }
     else if (a === "goOT") { if (firstOT()) { V.page = "bai"; V.tab = 4; V.ot = ""; render(); window.scrollTo(0, 0); } }

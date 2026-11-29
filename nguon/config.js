@@ -11,9 +11,10 @@ window.HO_SO = {
   ten: "Hồ sơ dạy học số",
   namHoc: "2026-2027",
   khoiMacDinh: "12",
-  /* Sổ chủ nhiệm số (sổ theo dõi nề nếp, Apps Script). Trang so-chu-nhiem/ dựng bằng: node tools/dung_so_chu_nhiem.js (nguồn SoChuNhiem/trien_khai chỉ có trên máy).
-     Dữ liệu nằm ở Google Sheet, vào sổ phải có mã; địa chỉ web app ghi trong so-chu-nhiem/cau_noi.js. */
-  soChuNhiem: { ten: "Sổ chủ nhiệm số", lop: "10A5", trang: "so-chu-nhiem/index.html" },
+  /* Sổ chủ nhiệm số (sổ theo dõi nề nếp, Apps Script): mục trong hồ sơ mở thẳng liên kết web app, sửa sổ chỉ cần dán lên
+     Apps Script (nguồn SoChuNhiem/trien_khai chỉ có trên máy), không phải đẩy GitHub. Dữ liệu ở Google Sheet, vào sổ phải có mã.
+     KHÔNG ghi mã nào vào đây (kho công khai): mã tự vào sổ chỉ lưu trong trình duyệt của giáo viên (app.js, scnMa). */
+  soChuNhiem: { ten: "Sổ chủ nhiệm số", lop: "10A5", trang: "https://script.google.com/macros/s/AKfycbxhoRJbCEg22IeDkhSJ6XImhifLZyKGZO2s5BK4oDEs6tXZVayoxA0Xzy2-ZXNAHGDA/exec" },
   /* Chấm điểm tự động (Apps Script + Google Sheet): trang tĩnh cham-diem/ chép từ "Cham tu dong/web" (chỉ trên máy),
      gọi web app bằng fetch; địa chỉ /exec ghi trong cham-diem/config.js. Đáp án, kết quả, mật khẩu GV nằm ở Apps Script. */
   chamDiem: { ten: "Chấm điểm tự động", trang: "cham-diem/index.html" },
