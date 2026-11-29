@@ -1,0 +1,329 @@
+Bài tập trả lời ngắn K12 (Chấm điểm: k12-bt-1…9). Gõ lại từ ảnh Cham tu dong/de/k12bt*.png ngày 30/11/2026, đáp án đã dò (tính lại, xem đồ thị).
+Phần dẫn chung chép đủ vào từng câu để rút riêng câu nào cũng đọc được.
+
+### k12-bt-1-1 | 12-1:B1 | tln | 20
+nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 1
+anh: de/k12bt1-1.png@205,118,825,478
+Dùng một thiết bị đun có công suất không đổi 250 W để đun 0,25 kg một chất X, ban đầu ở thể rắn. Hình bên là đồ thị biểu diễn sự thay đổi nhiệt độ t của chất X theo thời gian đun τ. Coi toàn bộ nhiệt lượng thiết bị cung cấp đều truyền cho chất X.
+Nhiệt độ nóng chảy của chất X là bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: Đoạn nằm ngang đầu tiên (đang nóng chảy) ứng với nhiệt độ $20$ °C.
+
+### k12-bt-1-2 | 12-1:B4 | tln | 1000
+nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 2
+anh: de/k12bt1-1.png@205,118,825,478
+Dùng một thiết bị đun có công suất không đổi 250 W để đun 0,25 kg một chất X, ban đầu ở thể rắn. Hình bên là đồ thị biểu diễn sự thay đổi nhiệt độ t của chất X theo thời gian đun τ. Coi toàn bộ nhiệt lượng thiết bị cung cấp đều truyền cho chất X.
+Nhiệt dung riêng của chất X ở thể rắn là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: Thể rắn: từ $-20$ °C đến $20$ °C trong $40$ s → $Q=P\tau=250\cdot40=10000$ J; $c=\dfrac{Q}{m\Delta t}=\dfrac{10000}{0{,}25\cdot40}=1000$ J/(kg·K).
+
+### k12-bt-1-3 | 12-1:B5 | tln | 0,80
+nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 3
+anh: de/k12bt1-1.png@205,118,825,478
+Dùng một thiết bị đun có công suất không đổi 250 W để đun 0,25 kg một chất X, ban đầu ở thể rắn. Hình bên là đồ thị biểu diễn sự thay đổi nhiệt độ t của chất X theo thời gian đun τ. Coi toàn bộ nhiệt lượng thiết bị cung cấp đều truyền cho chất X.
+Nhiệt nóng chảy riêng của chất X bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
+LG: Nóng chảy từ $\tau=40$ s đến $120$ s (80 s) → $Q=250\cdot80=20000$ J; $\lambda=\dfrac{Q}{m}=\dfrac{20000}{0{,}25}=0{,}80\cdot10^5$ J/kg.
+
+### k12-bt-1-4 | 12-1:B4 | tln | 2000
+nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 4
+anh: de/k12bt1-1.png@205,118,825,478
+Dùng một thiết bị đun có công suất không đổi 250 W để đun 0,25 kg một chất X, ban đầu ở thể rắn. Hình bên là đồ thị biểu diễn sự thay đổi nhiệt độ t của chất X theo thời gian đun τ. Coi toàn bộ nhiệt lượng thiết bị cung cấp đều truyền cho chất X.
+Nhiệt dung riêng của chất X ở thể lỏng là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: Thể lỏng: từ $20$ °C lên $80$ °C trong 120 s (từ 120 s đến 240 s) → $Q=250\cdot120=30000$ J; $c=\dfrac{30000}{0{,}25\cdot60}=2000$ J/(kg·K).
+
+### k12-bt-1-5 | 12-1:B6 | tln | 2,00
+nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 5
+anh: de/k12bt1-1.png@205,118,825,478
+Dùng một thiết bị đun có công suất không đổi 250 W để đun 0,25 kg một chất X, ban đầu ở thể rắn. Hình bên là đồ thị biểu diễn sự thay đổi nhiệt độ t của chất X theo thời gian đun τ. Coi toàn bộ nhiệt lượng thiết bị cung cấp đều truyền cho chất X.
+Nhiệt hoá hơi riêng của chất X bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
+LG: Sôi từ $\tau=240$ s đến $440$ s (200 s) → $Q=250\cdot200=50000$ J; $L=\dfrac{Q}{m}=\dfrac{50000}{0{,}25}=2{,}00\cdot10^5$ J/kg.
+pv: Đề không cho biết tại τ = 440 s chất X đã hoá hơi hết (đồ thị chỉ dừng ở đó). Đáp án 2,00 chỉ đúng khi thêm dữ kiện này.
+
+### k12-bt-1-6 | 12-1:B4 | tln | 3000
+nhom: bt-cAB
+nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 6
+anh: de/k12bt1-6.png@205,150,825,506
+Hai khối chất lỏng A và B có cùng khối lượng 0,4 kg được đun bằng hai thiết bị giống nhau, cùng công suất không đổi 120 W. Hình bên là đồ thị biểu diễn nhiệt độ t của mỗi khối theo thời gian đun τ. Trong khoảng thời gian khảo sát, hai chất chưa chuyển thể; bỏ qua hao phí.
+Nhiệt dung riêng của chất A là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: Chất A tăng từ $20$ °C đến $40$ °C trong 200 s → $Q=120\cdot200=24000$ J; $c_A=\dfrac{24000}{0{,}4\cdot20}=3000$ J/(kg·K).
+
+### k12-bt-2-1 | 12-1:B4 | tln | 1200
+nhom: bt-cAB
+nguon: K12- Bài tập trả lời ngắn — Bộ 2, câu 1
+anh: de/k12bt1-6.png@205,150,825,506
+Hai khối chất lỏng A và B có cùng khối lượng 0,4 kg được đun bằng hai thiết bị giống nhau, cùng công suất không đổi 120 W. Hình bên là đồ thị biểu diễn nhiệt độ t của mỗi khối theo thời gian đun τ. Trong khoảng thời gian khảo sát, hai chất chưa chuyển thể; bỏ qua hao phí.
+Nhiệt dung riêng của chất B là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: Chất B tăng từ $20$ °C đến $70$ °C ($\Delta t=50$ K) → $c_B=\dfrac{24000}{0{,}4\cdot50}=1200$ J/(kg·K).
+
+### k12-bt-2-2 | 12-1:B4 | tln | 2,50
+nhom: bt-cAB
+nguon: K12- Bài tập trả lời ngắn — Bộ 2, câu 2
+anh: de/k12bt1-6.png@205,150,825,506
+Hai khối chất lỏng A và B có cùng khối lượng 0,4 kg được đun bằng hai thiết bị giống nhau, cùng công suất không đổi 120 W. Hình bên là đồ thị biểu diễn nhiệt độ t của mỗi khối theo thời gian đun τ. Trong khoảng thời gian khảo sát, hai chất chưa chuyển thể; bỏ qua hao phí.
+Tỉ số giữa nhiệt dung riêng của chất A và của chất B bằng bao nhiêu (làm tròn đến hàng phần trăm)?
+LG: $\dfrac{c_A}{c_B}=\dfrac{3000}{1200}=2{,}50$.
+
+### k12-bt-2-3 | 12-1:B4 | tln | 72
+nhom: bt-cAB
+nguon: K12- Bài tập trả lời ngắn — Bộ 2, câu 3
+anh: de/k12bt1-6.png@205,150,825,506
+Hai khối chất lỏng A và B có cùng khối lượng 0,4 kg được đun bằng hai thiết bị giống nhau, cùng công suất không đổi 120 W. Hình bên là đồ thị biểu diễn nhiệt độ t của mỗi khối theo thời gian đun τ. Trong khoảng thời gian khảo sát, hai chất chưa chuyển thể; bỏ qua hao phí.
+Cần cung cấp cho khối chất A nhiệt lượng bao nhiêu kJ để nhiệt độ của nó tăng thêm 60 °C (làm tròn đến hàng đơn vị)?
+LG: $Q=mc_A\Delta t=0{,}4\cdot3000\cdot60=72000$ J $=72$ kJ.
+
+### k12-bt-2-4 | 12-1:B4 | tln | 15
+nhom: bt-nuoc42W-1
+nguon: K12- Bài tập trả lời ngắn — Bộ 2, câu 4
+anh: de/k12bt2-4.png@205,148,795,506
+Để kiểm tra giả thuyết “nhiệt dung riêng của nước phụ thuộc vào khối lượng nước”, một nhóm học sinh làm hai lần thí nghiệm với cùng dây điện trở có công suất không đổi 42 W: lần (1) dùng 0,2 kg nước, lần (2) dùng 0,4 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của nước theo thời gian đun τ trong hai lần đó. Bỏ qua mọi hao phí.
+Trong 300 s, nhiệt độ của nước ở lần thí nghiệm (1) tăng thêm bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: Từ đồ thị: $24$ °C → $39$ °C nên tăng $15$ °C.
+
+### k12-bt-2-5 | 12-1:B4 | tln | 7,5
+nhom: bt-nuoc42W-2
+nguon: K12- Bài tập trả lời ngắn — Bộ 2, câu 5
+anh: de/k12bt2-4.png@205,148,795,506
+Để kiểm tra giả thuyết “nhiệt dung riêng của nước phụ thuộc vào khối lượng nước”, một nhóm học sinh làm hai lần thí nghiệm với cùng dây điện trở có công suất không đổi 42 W: lần (1) dùng 0,2 kg nước, lần (2) dùng 0,4 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của nước theo thời gian đun τ trong hai lần đó. Bỏ qua mọi hao phí.
+Trong 300 s, nhiệt độ của nước ở lần thí nghiệm (2) tăng thêm bao nhiêu °C (làm tròn đến hàng phần mười)?
+LG: Đọc đồ thị, đường (2): nhiệt độ tăng từ $24$ °C đến $31{,}5$ °C nên tăng $7{,}5$ °C.
+
+### k12-bt-2-6 | 12-1:B4 | tln | 4200
+nhom: bt-nuoc42W-1
+nguon: K12- Bài tập trả lời ngắn — Bộ 2, câu 6
+anh: de/k12bt2-4.png@205,148,795,506
+Để kiểm tra giả thuyết “nhiệt dung riêng của nước phụ thuộc vào khối lượng nước”, một nhóm học sinh làm hai lần thí nghiệm với cùng dây điện trở có công suất không đổi 42 W: lần (1) dùng 0,2 kg nước, lần (2) dùng 0,4 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của nước theo thời gian đun τ trong hai lần đó. Bỏ qua mọi hao phí.
+Nhiệt dung riêng của nước tính từ đường (1) là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: $c=\dfrac{Q}{m\Delta t}=\dfrac{12600}{0{,}2\cdot15}=4200$ J/(kg·K).
+
+### k12-bt-3-1 | 12-1:B4 | tln | 4200
+nhom: bt-nuoc42W-2
+nguon: K12- Bài tập trả lời ngắn — Bộ 3, câu 1
+anh: de/k12bt2-4.png@205,148,795,506
+Để kiểm tra giả thuyết “nhiệt dung riêng của nước phụ thuộc vào khối lượng nước”, một nhóm học sinh làm hai lần thí nghiệm với cùng dây điện trở có công suất không đổi 42 W: lần (1) dùng 0,2 kg nước, lần (2) dùng 0,4 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của nước theo thời gian đun τ trong hai lần đó. Bỏ qua mọi hao phí.
+Nhiệt dung riêng của nước tính từ đường (2) là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: $c=\dfrac{12600}{0{,}4\cdot7{,}5}=4200$ J/(kg·K) — bằng lần (1), nên nhiệt dung riêng không phụ thuộc khối lượng nước.
+
+### k12-bt-3-2 | 12-1:B4 | tln | 25
+nhom: bt-canbang
+nguon: K12- Bài tập trả lời ngắn — Bộ 3, câu 2
+anh: de/k12bt3-2.png@205,150,825,506
+Thả một vật kim loại khối lượng 0,5 kg đang ở nhiệt độ cao vào một bình cách nhiệt chứa 1 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của vật kim loại và của nước theo thời gian τ cho tới khi hệ đạt cân bằng nhiệt. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K); bỏ qua nhiệt lượng truyền cho bình.
+Nhiệt độ của hệ khi cân bằng nhiệt là bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: Khi cân bằng nhiệt hai đường gặp nhau ở $25$ °C.
+
+### k12-bt-3-3 | 12-1:B4 | tln | 75
+nhom: bt-canbang
+nguon: K12- Bài tập trả lời ngắn — Bộ 3, câu 3
+anh: de/k12bt3-2.png@205,150,825,506
+Thả một vật kim loại khối lượng 0,5 kg đang ở nhiệt độ cao vào một bình cách nhiệt chứa 1 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của vật kim loại và của nước theo thời gian τ cho tới khi hệ đạt cân bằng nhiệt. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K); bỏ qua nhiệt lượng truyền cho bình.
+Nhiệt độ của vật kim loại đã giảm bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: Vật kim loại giảm từ $100$ °C xuống $25$ °C: $\Delta t=75$ °C.
+
+### k12-bt-3-4 | 12-1:B4 | tln | 21
+nhom: bt-canbang
+nguon: K12- Bài tập trả lời ngắn — Bộ 3, câu 4
+anh: de/k12bt3-2.png@205,150,825,506
+Thả một vật kim loại khối lượng 0,5 kg đang ở nhiệt độ cao vào một bình cách nhiệt chứa 1 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của vật kim loại và của nước theo thời gian τ cho tới khi hệ đạt cân bằng nhiệt. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K); bỏ qua nhiệt lượng truyền cho bình.
+Nhiệt lượng mà nước đã thu vào là bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: Nước tăng từ $20$ °C lên $25$ °C: $Q=1\cdot4200\cdot5=21000$ J $=21$ kJ.
+
+### k12-bt-3-5 | 12-1:B4 | tln | 560
+nhom: bt-canbang
+nguon: K12- Bài tập trả lời ngắn — Bộ 3, câu 5
+anh: de/k12bt3-2.png@205,150,825,506
+Thả một vật kim loại khối lượng 0,5 kg đang ở nhiệt độ cao vào một bình cách nhiệt chứa 1 kg nước. Hình bên là đồ thị biểu diễn nhiệt độ t của vật kim loại và của nước theo thời gian τ cho tới khi hệ đạt cân bằng nhiệt. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K); bỏ qua nhiệt lượng truyền cho bình.
+Nhiệt dung riêng của kim loại làm vật là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: $Q_{tỏa}=Q_{thu}$: $c=\dfrac{21000}{0{,}5\cdot75}=560$ J/(kg·K).
+
+### k12-bt-3-6 | 12-1:B5 | tln | 1,80
+nhom: bt-lamdaA
+nguon: K12- Bài tập trả lời ngắn — Bộ 3, câu 6
+anh: de/k12bt3-6.png@205,116,825,476
+Hình bên là đồ thị biểu diễn nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn khối lượng m của hai chất kết tinh A và B, khi mỗi chất đã ở đúng nhiệt độ nóng chảy của nó.
+Nhiệt nóng chảy riêng của chất A bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
+LG: Chất A: $Q=450$ kJ ứng với $m=2{,}5$ kg → $\lambda_A=\dfrac{450}{2{,}5}=180$ kJ/kg $=1{,}80\cdot10^5$ J/kg.
+
+### k12-bt-4-1 | 12-1:B5 | tln | 1,00
+nhom: bt-lamdaB
+nguon: K12- Bài tập trả lời ngắn — Bộ 4, câu 1
+anh: de/k12bt3-6.png@205,116,825,476
+Hình bên là đồ thị biểu diễn nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn khối lượng m của hai chất kết tinh A và B, khi mỗi chất đã ở đúng nhiệt độ nóng chảy của nó.
+Nhiệt nóng chảy riêng của chất B bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
+LG: Chất B: $Q=250$ kJ ứng với $m=2{,}5$ kg → $\lambda_B=\dfrac{250}{2{,}5}=100$ kJ/kg $=1{,}00\cdot10^5$ J/kg.
+
+### k12-bt-4-2 | 12-1:B5 | tln | 270
+nhom: bt-lamdaA
+nguon: K12- Bài tập trả lời ngắn — Bộ 4, câu 2
+anh: de/k12bt3-6.png@205,116,825,476
+Hình bên là đồ thị biểu diễn nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn khối lượng m của hai chất kết tinh A và B, khi mỗi chất đã ở đúng nhiệt độ nóng chảy của nó.
+Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 1,5 kg chất A là bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=m\lambda_A=1{,}5\cdot180=270$ kJ.
+
+### k12-bt-4-3 | 12-1:B5 | tln | 2,00
+nhom: bt-lamdaB
+nguon: K12- Bài tập trả lời ngắn — Bộ 4, câu 3
+anh: de/k12bt3-6.png@205,116,825,476
+Hình bên là đồ thị biểu diễn nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn khối lượng m của hai chất kết tinh A và B, khi mỗi chất đã ở đúng nhiệt độ nóng chảy của nó.
+Với nhiệt lượng 200 kJ thì làm nóng chảy hoàn toàn được bao nhiêu kilôgam chất B (làm tròn đến hàng phần trăm)?
+LG: $m=\dfrac{Q}{\lambda_B}=\dfrac{200}{100}=2{,}00$ kg.
+
+### k12-bt-4-4 | 12-1:B6 | tln | 45
+nhom: bt-soi40W
+nguon: K12- Bài tập trả lời ngắn — Bộ 4, câu 4
+anh: de/k12bt4-4.png@205,118,825,476
+Một chất lỏng X được giữ sôi ở nhiệt độ sôi của nó trong bình nhiệt lượng kế nhờ dây điện trở có công suất trung bình không đổi 40 W. Hình bên là đồ thị biểu diễn khối lượng m của chất lỏng còn lại trong bình theo thời gian τ. Bỏ qua mọi hao phí.
+Trong 900 s, khối lượng chất lỏng đã hoá hơi là bao nhiêu gam (làm tròn đến hàng đơn vị)?
+LG: Khối lượng giảm từ $0{,}200$ kg xuống $0{,}155$ kg: $\Delta m=0{,}045$ kg $=45$ g.
+
+### k12-bt-4-5 | 12-1:B6 | tln | 36
+nhom: bt-soi40W
+nguon: K12- Bài tập trả lời ngắn — Bộ 4, câu 5
+anh: de/k12bt4-4.png@205,118,825,476
+Một chất lỏng X được giữ sôi ở nhiệt độ sôi của nó trong bình nhiệt lượng kế nhờ dây điện trở có công suất trung bình không đổi 40 W. Hình bên là đồ thị biểu diễn khối lượng m của chất lỏng còn lại trong bình theo thời gian τ. Bỏ qua mọi hao phí.
+Nhiệt lượng dây điện trở toả ra trong 900 s là bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=P\tau=40\cdot900=36000$ J $=36$ kJ.
+
+### k12-bt-4-6 | 12-1:B6 | tln | 8,00
+nhom: bt-soi40W
+nguon: K12- Bài tập trả lời ngắn — Bộ 4, câu 6
+anh: de/k12bt4-4.png@205,118,825,476
+Một chất lỏng X được giữ sôi ở nhiệt độ sôi của nó trong bình nhiệt lượng kế nhờ dây điện trở có công suất trung bình không đổi 40 W. Hình bên là đồ thị biểu diễn khối lượng m của chất lỏng còn lại trong bình theo thời gian τ. Bỏ qua mọi hao phí.
+Nhiệt hoá hơi riêng của chất lỏng X bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
+LG: $L=\dfrac{Q}{\Delta m}=\dfrac{36000}{0{,}045}=8{,}00\cdot10^5$ J/kg.
+
+### k12-bt-5-1 | 12-1:B6 | tln | 4000
+nhom: bt-soi40W
+nguon: K12- Bài tập trả lời ngắn — Bộ 5, câu 1
+anh: de/k12bt4-4.png@205,118,825,476
+Một chất lỏng X được giữ sôi ở nhiệt độ sôi của nó trong bình nhiệt lượng kế nhờ dây điện trở có công suất trung bình không đổi 40 W. Hình bên là đồ thị biểu diễn khối lượng m của chất lỏng còn lại trong bình theo thời gian τ. Bỏ qua mọi hao phí.
+Kể từ thời điểm ban đầu, cần bao nhiêu giây để toàn bộ chất lỏng trong bình hoá hơi hết (làm tròn đến hàng đơn vị)?
+LG: Tốc độ hoá hơi $\dfrac{0{,}045}{900}=5\cdot10^{-5}$ kg/s; hoá hơi hết $0{,}200$ kg cần $\dfrac{0{,}2}{5\cdot10^{-5}}=4000$ s.
+
+### k12-bt-5-2 | 12-1:B3 | tln | 318
+nguon: K12- Bài tập trả lời ngắn — Bộ 5, câu 2
+Nhiệt độ của một vật là 45 °C. Nhiệt độ này bằng bao nhiêu kelvin (làm tròn đến hàng đơn vị)?
+LG: $T=t+273=45+273=318$ K.
+
+### k12-bt-5-3 | 12-1:B3 | tln | 127
+nguon: K12- Bài tập trả lời ngắn — Bộ 5, câu 3
+Một khối khí có nhiệt độ 400 K. Nhiệt độ này bằng bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: $t=T-273=400-273=127$ °C.
+
+### k12-bt-5-4 | 12-1:B3 | tln | 50
+nguon: K12- Bài tập trả lời ngắn — Bộ 5, câu 4
+Nhiệt độ của một vật tăng từ 15 °C lên 65 °C. Nhiệt độ của vật theo thang Kelvin đã tăng bao nhiêu kelvin (làm tròn đến hàng đơn vị)?
+LG: Độ tăng nhiệt độ theo hai thang bằng nhau: $\Delta T=\Delta t=65-15=50$ K.
+
+### k12-bt-5-5 | 12-1:B3 | tln | 30
+nguon: K12- Bài tập trả lời ngắn — Bộ 5, câu 5
+Một vật có nhiệt độ 86 °F. Nhiệt độ này bằng bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: $t=\dfrac{5}{9}(86-32)=30$ °C.
+
+### k12-bt-5-6 | 12-1:B4 | tln | 504
+nguon: K12- Bài tập trả lời ngắn — Bộ 5, câu 6
+Tính nhiệt lượng cần truyền cho 3 kg nước để nhiệt độ tăng từ 20 °C lên 60 °C. Cho c = 4 200 J/(kg·K). Kết quả bằng bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=mc\Delta t=3\cdot4200\cdot40=504000$ J $=504$ kJ.
+
+### k12-bt-6-1 | 12-1:B4 | tln | 16,8
+nguon: K12- Bài tập trả lời ngắn — Bộ 6, câu 1
+Tính nhiệt lượng cần truyền cho 0,8 kg nước đá để nhiệt độ tăng từ −10 °C lên 0 °C (chưa nóng chảy). Cho nhiệt dung riêng của nước đá là 2 100 J/(kg·K). Kết quả bằng bao nhiêu kJ (làm tròn đến hàng phần mười)?
+LG: $Q=mc\Delta t=0{,}8\cdot2100\cdot10=16800$ J $=16{,}8$ kJ.
+
+### k12-bt-6-2 | 12-1:B4 | tln | 106
+nguon: K12- Bài tập trả lời ngắn — Bộ 6, câu 2
+Một vật bằng nhôm khối lượng 2 kg nguội đi từ 90 °C xuống 30 °C. Cho c = 880 J/(kg·K). Nhiệt lượng vật đã toả ra là bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=2\cdot880\cdot60=105600$ J ≈ $106$ kJ.
+
+### k12-bt-6-3 | 12-1:B4 | tln | 900
+nguon: K12- Bài tập trả lời ngắn — Bộ 6, câu 3
+Một vật khối lượng 0,6 kg nhận nhiệt lượng 13 500 J thì nhiệt độ tăng thêm 25 °C, vật không chuyển thể. Nhiệt dung riêng của chất làm vật là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: $c=\dfrac{Q}{m\Delta t}=\dfrac{13500}{0{,}6\cdot25}=900$ J/(kg·K).
+
+### k12-bt-6-4 | 12-1:B5 | tln | 416
+nguon: K12- Bài tập trả lời ngắn — Bộ 6, câu 4
+Tính nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 1,5 kg sắt đang ở nhiệt độ nóng chảy. Cho $\lambda = 2{,}77\cdot10^5$ J/kg. Kết quả bằng bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=m\lambda=1{,}5\cdot2{,}77\cdot10^5=415500$ J ≈ $416$ kJ.
+
+### k12-bt-6-5 | 12-1:B5 | tln | 12,5
+nguon: K12- Bài tập trả lời ngắn — Bộ 6, câu 5
+Tính nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 0,5 kg chì đang ở nhiệt độ nóng chảy. Cho $\lambda = 0{,}25\cdot10^5$ J/kg. Kết quả bằng bao nhiêu kJ (làm tròn đến hàng phần mười)?
+LG: $Q=0{,}5\cdot0{,}25\cdot10^5=12500$ J $=12{,}5$ kJ.
+
+### k12-bt-6-6 | 12-1:B6 | tln | 257
+nguon: K12- Bài tập trả lời ngắn — Bộ 6, câu 6
+Tính nhiệt lượng cần cung cấp để hoá hơi hoàn toàn 0,3 kg rượu đang ở nhiệt độ sôi. Cho $L = 8{,}57\cdot10^5$ J/kg. Kết quả bằng bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=mL=0{,}3\cdot8{,}57\cdot10^5=257100$ J ≈ $257$ kJ.
+
+### k12-bt-7-1 | 12-1:B6 | tln | 570
+nguon: K12- Bài tập trả lời ngắn — Bộ 7, câu 1
+Tính nhiệt lượng cần cung cấp để hoá hơi hoàn toàn 2 kg thuỷ ngân đang ở nhiệt độ sôi. Cho $L = 2{,}85\cdot10^5$ J/kg. Kết quả bằng bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=2\cdot2{,}85\cdot10^5=570000$ J $=570$ kJ.
+
+### k12-bt-7-2 | 12-1:B7 | tln | 178
+nguon: K12- Bài tập trả lời ngắn — Bộ 7, câu 2
+Cần cung cấp bao nhiêu kJ nhiệt lượng để 0,5 kg nước đá ở −10 °C tan hoàn toàn thành nước ở 0 °C? Cho nhiệt dung riêng của nước đá là 2 100 J/(kg·K); $\lambda = 3{,}34\cdot10^5$ J/kg (làm tròn đến hàng đơn vị).
+LG: $Q_1=0{,}5\cdot2100\cdot10=10500$ J; $Q_2=0{,}5\cdot3{,}34\cdot10^5=167000$ J; $Q=177500$ J ≈ $178$ kJ.
+
+### k12-bt-7-3 | 12-1:B4 | tln | 546
+nhom: bt-amnhom
+nguon: K12- Bài tập trả lời ngắn — Bộ 7, câu 3
+Dùng bếp điện đun một ấm nhôm khối lượng 600 g đựng 1,5 lít nước ở 20 °C đến khi nước sôi ở 100 °C. Cho nhiệt dung riêng của nhôm là 880 J/(kg·K), của nước là 4 200 J/(kg·K); khối lượng riêng của nước là 1 kg/lít. Nhiệt lượng cần cung cấp cho ấm và nước là bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: $Q=(m_{nhôm}c_{nhôm}+m_{nước}c_{nước})\Delta t=(0{,}6\cdot880+1{,}5\cdot4200)\cdot80=546240$ J ≈ $546$ kJ.
+
+### k12-bt-7-4 | 12-1:B6 | tln | 678
+nhom: bt-amnhom
+nguon: K12- Bài tập trả lời ngắn — Bộ 7, câu 4
+Dùng bếp điện đun một ấm nhôm khối lượng 600 g đựng 1,5 lít nước ở 20 °C đến khi nước sôi ở 100 °C, sau đó có 20% lượng nước trong ấm hoá hơi ở 100 °C. Cho khối lượng riêng của nước là 1 kg/lít, $L = 2{,}26\cdot10^6$ J/kg. Nhiệt lượng cần cho quá trình hoá hơi này là bao nhiêu kJ (làm tròn đến hàng đơn vị)?
+LG: Khối lượng nước hoá hơi: $20\%\cdot1{,}5=0{,}3$ kg → $Q=0{,}3\cdot2{,}26\cdot10^6=678000$ J $=678$ kJ.
+
+### k12-bt-7-5 | 12-1:B7 | tln | 777
+nhom: bt-amnhom
+nguon: K12- Bài tập trả lời ngắn — Bộ 7, câu 5
+Dùng bếp điện đun một ấm nhôm khối lượng 600 g đựng 1,5 lít nước ở 20 °C đến khi nước sôi ở 100 °C, sau đó có 20% lượng nước trong ấm hoá hơi ở 100 °C. Toàn bộ quá trình diễn ra trong 35 phút và chỉ 75% nhiệt lượng bếp toả ra được dùng cho ấm nước. Cho nhiệt dung riêng của nhôm là 880 J/(kg·K), của nước là 4 200 J/(kg·K); khối lượng riêng của nước là 1 kg/lít; $L = 2{,}26\cdot10^6$ J/kg. Nhiệt lượng trung bình bếp cung cấp trong mỗi giây là bao nhiêu J (làm tròn đến hàng đơn vị)?
+LG: $Q_{ích}=546{,}24+678=1224{,}24$ kJ; $Q_{bếp}=\dfrac{1224{,}24}{0{,}75}=1632{,}32$ kJ; $\tau=35\cdot60=2100$ s → $P=\dfrac{1632320}{2100}\approx777$ J/s.
+
+### k12-bt-7-6 | 12-1:B2 | tln | 300
+nguon: K12- Bài tập trả lời ngắn — Bộ 7, câu 6
+Một lượng khí nhận nhiệt lượng 500 J, đồng thời dãn nở và thực hiện một công có độ lớn 200 J. Độ biến thiên nội năng của lượng khí là bao nhiêu J (làm tròn đến hàng đơn vị)?
+LG: $\Delta U=A+Q=-200+500=300$ J.
+
+### k12-bt-8-1 | 12-1:B2 | tln | 50
+nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 1
+Một lượng khí bị nén, nhận một công có độ lớn 80 J, đồng thời truyền cho môi trường nhiệt lượng 30 J. Độ biến thiên nội năng của lượng khí là bao nhiêu J (làm tròn đến hàng đơn vị)?
+LG: Khí nhận công $A=+80$ J, toả nhiệt $Q=-30$ J → $\Delta U=80-30=50$ J.
+
+### k12-bt-8-2 | 12-1:B2 | tln | 250
+nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 2
+Một lượng khí trong xilanh cách nhiệt bị nén bởi một công có độ lớn 250 J. Độ biến thiên nội năng của lượng khí là bao nhiêu J (làm tròn đến hàng đơn vị)?
+LG: Xilanh cách nhiệt: $Q=0$ nên $\Delta U=A=250$ J.
+
+### k12-bt-8-3 | 12-1:B4 | tln | 389
+nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 3
+Thả một vật kim loại khối lượng 0,3 kg ở 120 °C vào 0,5 kg nước ở 25 °C. Khi cân bằng nhiệt, nhiệt độ của hệ là 30 °C. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K); bỏ qua trao đổi nhiệt với bên ngoài. Nhiệt dung riêng của kim loại là bao nhiêu J/(kg·K) (làm tròn đến hàng đơn vị)?
+LG: $Q_{tỏa}=Q_{thu}$: $0{,}3\cdot c\cdot(120-30)=0{,}5\cdot4200\cdot(30-25)$ → $c=\dfrac{10500}{27}\approx389$ J/(kg·K).
+
+### k12-bt-8-4 | 12-1:B4 | tln | 60
+nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 4
+Trộn 3 kg nước ở 80 °C với 2 kg nước ở 30 °C. Bỏ qua trao đổi nhiệt với bên ngoài. Nhiệt độ của nước khi cân bằng nhiệt là bao nhiêu °C (làm tròn đến hàng đơn vị)?
+LG: $3(80-t)=2(t-30)$ → $t=60$ °C.
+
+### k12-bt-8-5 | 12-1:B4 | tln | 408
+nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 5
+Một thiết bị điện công suất 800 W dùng để đun 1 kg nước từ 30 °C lên 100 °C, biết chỉ 90% năng lượng tiêu thụ được dùng làm nóng nước. Cho c = 4 200 J/(kg·K). Thời gian đun là bao nhiêu giây (làm tròn đến hàng đơn vị)?
+LG: $Q=1\cdot4200\cdot70=294000$ J; $Q_{tiêu\ thụ}=\dfrac{294000}{0{,}9}\approx326667$ J; $\tau=\dfrac{326667}{800}\approx408$ s.
+
+### k12-bt-8-6 | 12-1:B6 | tln | 442
+nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 6
+Cung cấp nhiệt lượng 1,00 MJ cho một lượng nước đang sôi ở 100 °C. Cho $L = 2{,}26\cdot10^6$ J/kg, bỏ qua hao phí. Khối lượng nước đã hoá hơi là bao nhiêu gam (làm tròn đến hàng đơn vị)?
+LG: $m=\dfrac{Q}{L}=\dfrac{1{,}00\cdot10^6}{2{,}26\cdot10^6}\approx0{,}44248$ kg $=442{,}48$ g ≈ $442$ g.
+pv: Chấm điểm đang để đáp án 443; tính lại 1,00 MJ : 2,26·10^6 J/kg = 442,48 g, làm tròn là 442 g.
+
+### k12-bt-9-1 | 12-1:B7 | tln | 0,22
+nguon: K12- Bài tập trả lời ngắn — Bộ 9, câu 1
+Một vật khối lượng 0,5 kg rơi từ độ cao 20 m xuống đất. Coi toàn bộ cơ năng của vật chuyển thành nội năng của chính vật đó. Cho c = 900 J/(kg·K); g = 9,8 m/s². Nhiệt độ của vật tăng thêm bao nhiêu °C (làm tròn đến hàng phần trăm)?
+LG: $W_t=mgh=0{,}5\cdot9{,}8\cdot20=98$ J; $\Delta t=\dfrac{Q}{mc}=\dfrac{98}{0{,}5\cdot900}\approx0{,}22$ °C.
+
+### k12-bt-9-2 | 12-1:B7 | tln | 13
+nguon: K12- Bài tập trả lời ngắn — Bộ 9, câu 2
+Tính nhiệt lượng cần thiết để 5 kg nước ở 20 °C chuyển hoàn toàn thành hơi ở 100 °C. Cho c = 4 200 J/(kg·K); $L = 2{,}26\cdot10^6$ J/kg. Kết quả bằng bao nhiêu MJ (làm tròn đến hàng đơn vị)?
+LG: $Q_1=5\cdot4200\cdot80=1{,}68$ MJ; $Q_2=mL=5\cdot2{,}26=11{,}3$ MJ; $Q=12{,}98$ MJ ≈ $13$ MJ.
+pv: Ảnh đề gốc bị lỗi chữ "hàng đơn vị / àng phần trăm". Đang lấy làm tròn đến hàng đơn vị (13); nếu hàng phần trăm thì là 12,98.
+

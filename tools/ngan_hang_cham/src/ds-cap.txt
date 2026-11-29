@@ -1,0 +1,188 @@
+Đúng/Sai theo cấp (Chấm điểm: tf-cap-1, tf-cap-2 của K12; k10-ds-1, k10-ds-2 của K10). Gõ lại từ ảnh Cham tu dong/de/tf*-n*.png, k10ds*-n*.png ngày 26/11/2026, đáp án đã dò.
+tf-cap-1 câu 1 (chuyển động Brown) và câu 2 (ba ô phân tử) trùng hẳn câu k12-gk1-1-tf-2 và k12-gk1-1-tf-104-1 đã có trong src/k12-gk1.txt nên không nhập lại.
+
+### tf-cap-1-3 | 12-1:B2 | ds | DSDD
+nguon: K12- Đúng/Sai — Cấp 1, câu 3
+anh: de/tf1-n3.png@120,228,900,660
+Một nhóm học sinh tìm hiểu mối liên hệ giữa nội năng của vật và năng lượng của các phân tử cấu tạo nên vật. Dụng cụ gồm: ống nghiệm (1) chứa không khí, nút bấc (2) có kích thước vừa khít miệng ống, đèn cồn (3) và giá đỡ thí nghiệm (4) như hình bên. Tiến hành: dùng đèn cồn đun nóng ống nghiệm đã đậy kín bằng nút bấc; khi đun tới một nhiệt độ đủ cao, nút bấc bị bật ra.
+a) Trong quá trình đun, khi nút bấc chưa bị bật ra, không khí trong ống nghiệm nhận nhiệt lượng từ đèn cồn nên nội năng của nó tăng.
+b) Trong quá trình đun, khi nút bấc chưa bị bật ra, nội năng của không khí tăng chủ yếu là do thế năng tương tác giữa các phân tử khí tăng lên.
+c) Khi đun nóng tới nhiệt độ đủ cao, động năng của các phân tử khí tăng làm cho lực do các phân tử khí tác dụng lên nút tăng đến mức thắng được lực giữ nút, khiến nút bị bật ra.
+d) Ngay khi nút bấc vừa bị bật ra, khối khí thực hiện công nên nội năng của khí có xu hướng giảm.
+LG: a) Đúng: khí nhận nhiệt lượng (Q > 0), thể tích gần như không đổi nên nội năng tăng. b) Sai: thế năng tương tác giữa các phân tử khí rất nhỏ; nội năng tăng chủ yếu do động năng chuyển động nhiệt của các phân tử tăng (nhiệt độ tăng). c) Đúng: phân tử chuyển động nhanh hơn, va chạm mạnh hơn lên nút, áp lực tăng đến khi thắng lực giữ nút. d) Đúng: khí dãn ra, thực hiện công lên nút (A < 0) nên nội năng có xu hướng giảm.
+
+### tf-cap-1-4 | 12-1:B2 | ds | SDDS
+nguon: K12- Đúng/Sai — Cấp 1, câu 4
+anh: de/tf1-n4.png@140,228,900,645
+Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pit-tông cách nhiệt, có thể dịch chuyển không ma sát. Trong mỗi ngăn có một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Người ta tác dụng lực làm pit-tông dịch chuyển sang trái để nén khí ở ngăn 1 như hình bên. Bỏ qua mọi sự trao đổi nhiệt giữa hệ với môi trường bên ngoài.
+a) Nội năng của khối khí ở ngăn 1 không đổi do ngăn này được cách nhiệt.
+b) Khối khí ở ngăn 1 nhận công từ pit-tông.
+c) Khối khí ở ngăn 2 giãn ra, thực hiện công nên nhiệt độ của khí ở ngăn 2 giảm.
+d) Một phần nhiệt lượng truyền từ ngăn 1 sang ngăn 2 qua pit-tông làm nội năng của khí ở ngăn 2 tăng.
+LG: a) Sai: ngăn 1 cách nhiệt (Q = 0) nhưng nhận công (A > 0) nên $\Delta U = A > 0$, nội năng tăng. b) Đúng: pit-tông nén khí ở ngăn 1. c) Đúng: khí ở ngăn 2 dãn ra, thực hiện công (A < 0), Q = 0 nên nội năng và nhiệt độ giảm. d) Sai: pit-tông cách nhiệt nên không có nhiệt lượng truyền qua.
+
+### tf-cap-1-5 | 12-1:B2 | ds | DSDS
+nguon: K12- Đúng/Sai — Cấp 1, câu 5
+anh: de/tf1-n5.png@215,195,870,645
+Một lượng khí lí tưởng chứa trong xilanh nằm ngang được đun nóng, khí giãn nở đẩy pit-tông chuyển động rất chậm sao cho áp suất khí không đổi. Hình bên là đồ thị p – V của quá trình khí chuyển từ trạng thái (1) sang trạng thái (2). Quy ước: $\Delta U = A + Q$, trong đó A là công khí nhận được, Q là nhiệt lượng khí nhận được.
+a) Diện tích hình phẳng giới hạn bởi đồ thị, trục hoành và hai đường thẳng đứng đi qua (1), (2) biểu diễn độ lớn công mà khí thực hiện.
+b) Trong quá trình này khí nhận công từ bên ngoài, tức là A > 0.
+c) Trong quá trình này khí phải nhận nhiệt lượng (Q > 0); một phần nhiệt lượng làm tăng nội năng của khí, phần còn lại chuyển hóa thành công khí thực hiện.
+d) Nhiệt lượng khí nhận được trong quá trình này chỉ dùng để làm tăng nội năng của khí.
+LG: a) Đúng: độ lớn công $|A| = p\Delta V$ bằng diện tích hình chữ nhật dưới đồ thị. b) Sai: khí dãn nở, thực hiện công nên A < 0. c) Đúng: đẳng áp dãn nở thì nhiệt độ tăng ($\Delta U > 0$) và A < 0 nên $Q = \Delta U - A > 0$. d) Sai: một phần nhiệt lượng chuyển thành công khí thực hiện.
+
+### tf-cap-2-1 | 12-1:B3 | ds | DDSS
+nguon: K12- Đúng/Sai — Cấp 2, câu 1
+anh: de/tf2-n1.png@245,58,850,552
+Hình bên biểu diễn một số nhiệt độ mốc trên thang Celsius và thang Kelvin.
+a) Độ chia trong thang Kelvin có độ lớn bằng độ chia trong thang Celsius, nên khi nhiệt độ của một vật tăng thêm thì độ tăng nhiệt độ theo hai thang là như nhau.
+b) Ở độ không tuyệt đối, động năng chuyển động nhiệt của các phân tử bằng không và thế năng của chúng là tối thiểu.
+c) Nhiệt độ trong thang Kelvin có thể nhận cả giá trị dương và giá trị âm.
+d) Thang Kelvin được xác định bởi hai mốc là nhiệt độ nước đá đang tan và nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn.
+LG: a) Đúng: $T = t + 273$ nên $\Delta T = \Delta t$. b) Đúng. c) Sai: nhiệt độ Kelvin nhỏ nhất là 0 K nên không có giá trị âm. d) Sai: thang Kelvin lấy mốc là độ không tuyệt đối (0 K) và nhiệt độ điểm ba của nước (273,16 K).
+
+### tf-cap-2-2 | 12-1:B3 | ds | DDSD
+nguon: K12- Đúng/Sai — Cấp 2, câu 2
+anh: de/tf2-n2.png@70,225,1035,665
+Để khảo sát sự truyền nhiệt giữa hai vật tiếp xúc nhau, một nhóm học sinh đặt cốc nhôm (1) đựng nước ở nhiệt độ thấp hơn vào trong bình cách nhiệt (2) đựng lượng nước nhiều hơn ở nhiệt độ cao hơn. Dùng hai nhiệt kế theo dõi nhiệt độ của nước trong cốc và trong bình theo thời gian, thu được đồ thị ở hình bên (trục bên phải chia theo thang Kelvin). Bỏ qua sự trao đổi nhiệt với môi trường và nhiệt dung của cốc nhôm.
+a) Ngay sau khi hai lượng nước tiếp xúc, nhiệt năng được truyền từ nước trong bình (2) sang nước trong cốc (1).
+b) Càng gần trạng thái cân bằng nhiệt, chênh lệch nhiệt độ giữa hai lượng nước càng nhỏ nên tốc độ truyền nhiệt càng giảm.
+c) Từ đồ thị, độ giảm nhiệt độ của nước trong bình (2) bằng độ tăng nhiệt độ của nước trong cốc (1).
+d) Khi hai nhiệt kế chỉ cùng một nhiệt độ không đổi thì không còn sự truyền nhiệt năng giữa hai lượng nước.
+LG: a) Đúng: nhiệt truyền từ vật nóng hơn (73 °C) sang vật lạnh hơn (45 °C). b) Đúng: đồ thị dốc dần ít đi khi tiến tới 65 °C. c) Sai: nước trong bình giảm 73 − 65 = 8 °C, nước trong cốc tăng 65 − 45 = 20 °C; hai lượng nước có khối lượng khác nhau. d) Đúng: khi cân bằng nhiệt, hai vật cùng nhiệt độ nên không còn truyền nhiệt.
+
+### tf-cap-2-3 | 12-1:B4 | ds | DSSD
+nguon: K12- Đúng/Sai — Cấp 2, câu 3
+anh: de/tf2-n3.png@90,195,995,650
+Một nhóm học sinh đo nhiệt dung riêng của nước theo sơ đồ ở hình bên: biến thế nguồn cấp điện cho dây điện trở đặt trong nhiệt lượng kế chứa nước, oát kế cho biết công suất không đổi. Đồ thị bên phải là nhiệt độ t của nước theo thời gian đun $\tau$. Nhiệt dung riêng của nước được tính từ công thức $c = \dfrac{P\tau}{m\Delta t}$.
+a) Khi bật biến thế nguồn, điện năng được chuyển hóa thành nhiệt lượng làm nóng nước.
+b) Đồ thị t – $\tau$ cho thấy nhiệt độ của nước tăng theo thời gian, nên nhiệt dung riêng của nước tăng khi nhiệt độ tăng.
+c) Nhiệt lượng mà nước thu vào luôn đúng bằng điện năng mà dây điện trở tiêu thụ.
+d) Nếu bỏ qua phần nhiệt lượng truyền cho nhiệt lượng kế, que khuấy và tỏa ra môi trường thì giá trị nhiệt dung riêng tính được lớn hơn giá trị thực của nước.
+LG: a) Đúng. b) Sai: nhiệt độ tăng đều theo thời gian chứng tỏ nhiệt dung riêng gần như không đổi. c) Sai: một phần điện năng truyền cho nhiệt lượng kế, que khuấy và môi trường. d) Đúng: tính cả phần hao phí vào $P\tau$ làm nhiệt lượng tính được lớn hơn nhiệt lượng nước thực nhận, nên c tính được lớn hơn giá trị thực.
+
+### tf-cap-2-4 | 12-1:B4 | ds | DSDS
+nguon: K12- Đúng/Sai — Cấp 2, câu 4
+anh: de/tf2-n4.png@170,140,915,595
+Người ta đun nóng liên tục một khối nước đá ban đầu ở nhiệt độ âm bằng một nguồn nhiệt có công suất không đổi, ở áp suất tiêu chuẩn. Hình bên là đồ thị nhiệt độ t theo nhiệt lượng Q mà nguồn cung cấp (vẽ đúng tỉ lệ); điểm E ứng với lúc một phần nước đã hóa hơi.
+a) Trên đoạn AB, chất ở thể rắn và nhiệt lượng nhận vào làm tăng nhiệt độ của nước đá.
+b) Trên đoạn BC, nhiệt độ không đổi nên chất không nhận nhiệt lượng từ nguồn nhiệt.
+c) Độ dốc của đoạn AB lớn hơn độ dốc của đoạn CD, chứng tỏ nhiệt dung riêng của nước đá nhỏ hơn nhiệt dung riêng của nước.
+d) Trên đoạn DE, nhiệt lượng nhận vào dùng để làm tăng động năng trung bình của các phân tử nước nên nhiệt độ không đổi.
+LG: a) Đúng. b) Sai: đoạn BC là quá trình nóng chảy, chất vẫn nhận nhiệt lượng nhưng nhiệt độ không đổi. c) Đúng: $\Delta t = \dfrac{Q}{mc}$ nên đồ thị t – Q dốc hơn thì c nhỏ hơn. d) Sai: trên DE nước sôi, nhiệt lượng dùng để phá vỡ liên kết (tăng thế năng tương tác), động năng trung bình không đổi nên nhiệt độ không đổi.
+
+### tf-cap-2-5 | 12-1:B6 | ds | DSDS
+nguon: K12- Đúng/Sai — Cấp 2, câu 5
+anh: de/tf2-n5.png@195,225,895,675
+Để đo nhiệt hóa hơi riêng của nước, một học sinh dùng ấm đun siêu tốc có công suất P không đổi đặt trên cân điện tử. Khi nước vừa sôi, học sinh mở nắp ấm để nước bay hơi và bắt đầu bấm đồng hồ. Số chỉ m của cân theo thời gian $\tau$ được biểu diễn ở hình bên. Nhiệt hóa hơi riêng được tính theo công thức $L = \dfrac{P\tau}{\Delta m}$, với $\Delta m$ là khối lượng nước đã hóa hơi.
+a) Đồ thị m theo $\tau$ là đường thẳng đi xuống, chứng tỏ nước hóa hơi với tốc độ không đổi trong suốt quá trình đo.
+b) Trong khi nước sôi và hóa hơi, nhiệt độ của nước trong ấm tăng liên tục.
+c) Với cùng công suất P, đồ thị có độ dốc càng lớn thì nhiệt hóa hơi riêng của chất lỏng càng nhỏ.
+d) Nếu ấm đun hao phí nhiệt ra môi trường thì giá trị L tính theo công thức $L = \dfrac{P\tau}{\Delta m}$ nhỏ hơn giá trị thực của nhiệt hóa hơi riêng.
+LG: a) Đúng. b) Sai: khi sôi, nhiệt độ của nước không đổi. c) Đúng: độ dốc $\dfrac{\Delta m}{\tau} = \dfrac{P}{L}$, dốc hơn thì L nhỏ hơn. d) Sai: có hao phí thì nước hóa hơi ít hơn so với khi không hao phí, $\Delta m$ nhỏ đi nên L tính được lớn hơn giá trị thực.
+
+### k10-ds-1-1 | 10-1:B1 | ds | DDSS
+nguon: K10- BT đúng sai — Cấp 1, bài 1
+nhom: bayhoi10
+Một nhóm học sinh muốn tìm hiểu xem tốc độ bay hơi của nước có phụ thuộc vào nhiệt độ của nước và vào gió thổi trên mặt nước hay không. Nhóm dự đoán rằng nước càng nóng và gió càng mạnh thì nước bay hơi càng nhanh. Để kiểm tra dự đoán, nhóm lấy ba chiếc đĩa giống hệt nhau, mỗi đĩa đổ 100 mL nước, bố trí như Bảng 1, để trong 30 phút rồi đo thể tích nước còn lại trong mỗi đĩa.
+Bảng 1:
+– Đĩa 1: nhiệt độ nước ban đầu 30 °C; đặt nơi lặng gió.
+– Đĩa 2: nhiệt độ nước ban đầu 60 °C; đặt nơi lặng gió.
+– Đĩa 3: nhiệt độ nước ban đầu 30 °C; đặt trước quạt đang quay.
+a) Việc nhóm học sinh cho rằng nước càng nóng và gió càng mạnh thì nước bay hơi càng nhanh là bước "đưa ra dự đoán" trong phương pháp thực nghiệm.
+b) Để kiểm tra ảnh hưởng của nhiệt độ đến tốc độ bay hơi, nhóm cần so sánh kết quả của đĩa 1 và đĩa 2.
+c) Để kiểm tra ảnh hưởng của gió đến tốc độ bay hơi, nhóm cần so sánh kết quả của đĩa 2 và đĩa 3.
+d) Nếu sau 30 phút, đĩa 3 còn lại nhiều nước hơn đĩa 1 thì dự đoán của nhóm về ảnh hưởng của gió được thí nghiệm chứng tỏ là đúng.
+LG: a) Đúng: đây là bước đưa ra dự đoán của phương pháp thực nghiệm. b) Đúng: đĩa 1 và đĩa 2 chỉ khác nhau về nhiệt độ nước. c) Sai: đĩa 2 và đĩa 3 khác nhau cả về nhiệt độ lẫn gió; phải so sánh đĩa 1 và đĩa 3. d) Sai: đĩa 3 còn nhiều nước hơn nghĩa là bay hơi chậm hơn đĩa 1, trái với dự đoán.
+
+### k10-ds-1-2 | 10-1:B2 | ds | DSDS
+nguon: K10- BT đúng sai — Cấp 1, bài 2
+Khi làm thí nghiệm ở phòng thực hành vật lí, học sinh cần tuân thủ các quy tắc an toàn.
+a) Trước khi sử dụng thiết bị thí nghiệm, cần đọc kĩ hướng dẫn sử dụng và quan sát các kí hiệu trên thiết bị.
+b) Kí hiệu "AC" hoặc dấu "~" ghi trên thiết bị cho biết đó là dòng điện một chiều.
+c) Khi sử dụng máy biến áp (nguồn điện), phải đặt nút điều chỉnh hiệu điện thế ở mức thấp nhất rồi tăng dần lên.
+d) Khi phát hiện người bị điện giật, cần dùng tay kéo ngay người đó ra khỏi nguồn điện để cứu kịp thời.
+LG: a) Đúng. b) Sai: "AC" hoặc "~" là dòng điện xoay chiều; dòng điện một chiều kí hiệu "DC" hoặc "−". c) Đúng. d) Sai: phải ngắt nguồn điện hoặc dùng vật cách điện tách người bị giật ra, không dùng tay kéo trực tiếp.
+
+### k10-ds-1-3 | 10-1:B3 | ds | DSSD
+nguon: K10- BT đúng sai — Cấp 1, bài 3
+Một học sinh dùng đồng hồ bấm giây (sai số dụng cụ là 0,01 s) để đo thời gian chuyển động của một chiếc xe đồ chơi chạy bằng pin trên đoạn đường thẳng AB. Kết quả 5 lần đo thời gian t lần lượt là: 2,15 s; 2,18 s; 2,12 s; 2,16 s; 2,19 s.
+a) Phép đo thời gian t bằng đồng hồ bấm giây là phép đo trực tiếp.
+b) Giá trị trung bình của thời gian chuyển động là 2,15 s.
+c) Sai số ngẫu nhiên tuyệt đối trung bình của 5 lần đo là 0,04 s.
+d) Kết quả đo thời gian được viết là $t = 2{,}16 \pm 0{,}03$ s.
+LG: a) Đúng. b) Sai: $\bar{t} = \dfrac{2{,}15 + 2{,}18 + 2{,}12 + 2{,}16 + 2{,}19}{5} = 2{,}16$ s. c) Sai: các sai số tuyệt đối 0,01; 0,02; 0,04; 0,00; 0,03 nên $\overline{\Delta t} = 0{,}02$ s. d) Đúng: $\Delta t = 0{,}02 + 0{,}01 = 0{,}03$ s nên $t = 2{,}16 \pm 0{,}03$ s.
+
+### k10-ds-1-4 | 10-2:B4 | ds | DSDD
+nguon: K10- BT đúng sai — Cấp 1, bài 4
+anh: de/k10ds1-n4.png@115,160,1005,450
+Bạn A đạp xe trên đường thẳng từ nhà (gốc O) đến siêu thị cách nhà 800 m, rồi quay lại hiệu sách cách nhà 500 m để mua vở (hình bên). Chọn trục Ox trùng với đường đi, chiều dương hướng từ nhà đến siêu thị.
+a) Quãng đường bạn A đi được trong cả chuyến đi là 1100 m.
+b) Độ dịch chuyển của bạn A trong cả chuyến đi có độ lớn là 1100 m.
+c) Độ dịch chuyển của bạn A trên đoạn từ siêu thị về hiệu sách là −300 m.
+d) Độ lớn độ dịch chuyển của bạn A trong cả chuyến đi nhỏ hơn quãng đường đi được vì bạn A đã đổi chiều chuyển động.
+LG: a) Đúng: s = 800 + 300 = 1100 m. b) Sai: độ dịch chuyển d = 500 − 0 = 500 m. c) Đúng: d = 500 − 800 = −300 m. d) Đúng.
+
+### k10-ds-1-5 | 10-2:B5 | ds | SDDS
+nguon: K10- BT đúng sai — Cấp 1, bài 5
+Bố bạn B chở B đi học bằng xe máy, xuất phát từ nhà lúc 7 h và dừng trước cổng trường lúc 7 h 30 min. Quãng đường từ nhà đến trường dài 15 km. Lúc 7 h 15 min, tốc kế của xe chỉ 45 km/h. Coi xe chạy trên đường thẳng và không đổi chiều.
+a) Số chỉ của tốc kế trên xe máy cho biết tốc độ trung bình của xe.
+b) Tốc độ trung bình của xe trong cả chuyến đi là 30 km/h.
+c) Tốc độ của xe lúc 7 h 15 min là tốc độ tức thời.
+d) Vì lúc 7 h 15 min tốc kế chỉ 45 km/h nên xe luôn chạy với tốc độ 45 km/h trong suốt chuyến đi.
+LG: a) Sai: tốc kế chỉ tốc độ tức thời. b) Đúng: $v_{tb} = \dfrac{15}{0{,}5} = 30$ km/h. c) Đúng. d) Sai: tốc độ trung bình chỉ 30 km/h nên xe không luôn chạy 45 km/h.
+
+### k10-ds-2-1 | 10-2:B6 | ds | SDSD
+nguon: K10- BT đúng sai — Cấp 2, bài 1
+anh: de/k10ds2-n1.png@140,428,935,848
+Trong giờ thực hành, một nhóm học sinh đo tốc độ của viên bi thép lăn trên máng nghiêng (hình bên) theo các bước sau:
+Bước 1 (nêu vấn đề): Làm thế nào xác định tốc độ trung bình của viên bi trên đoạn EF và tốc độ tức thời của viên bi tại E, tại F?
+Bước 2 (giải quyết vấn đề): Dùng thước đo quãng đường EF; dùng đồng hồ đo thời gian hiện số MC964 với hai cổng quang điện E (nối ổ A) và F (nối ổ B) để đo thời gian; dùng thước kẹp đo đường kính d của viên bi, đo thời gian bi chắn mỗi cổng quang điện và coi tốc độ tức thời của bi tại cổng bằng thương số của d và thời gian chắn cổng đó.
+Kết quả (lấy giá trị trung bình sau nhiều lần đo): EF = 0,60 m; thời gian bi đi từ E đến F là 0,40 s; d = 2,0 cm; thời gian bi chắn cổng E là 0,020 s, chắn cổng F là 0,010 s.
+a) Để đo thời gian bi đi từ E đến F, cần đặt MODE của đồng hồ ở vị trí A + B.
+b) Tốc độ trung bình của viên bi trên đoạn EF là 1,5 m/s.
+c) Tốc độ tức thời của viên bi tại E là 2,0 m/s.
+d) Tốc độ tức thời của viên bi tại F lớn hơn tại E nên viên bi chuyển động nhanh dần trên đoạn EF.
+LG: a) Sai: đo thời gian đi từ cổng E đến cổng F phải đặt MODE ở A ↔ B. b) Đúng: $v = \dfrac{0{,}60}{0{,}40} = 1{,}5$ m/s. c) Sai: $v_E = \dfrac{0{,}020}{0{,}020} = 1{,}0$ m/s. d) Đúng: $v_F = \dfrac{0{,}020}{0{,}010} = 2{,}0$ m/s > $v_E$.
+
+### k10-ds-2-2 | 10-2:B7 | ds | DDSD
+nguon: K10- BT đúng sai — Cấp 2, bài 2
+anh: de/k10ds2-n2.png@180,92,910,585
+Hình bên là đồ thị độ dịch chuyển – thời gian của một người chạy bộ trên đường thẳng. Chọn gốc tọa độ là vị trí xuất phát, chiều dương là chiều chạy ban đầu.
+a) Trong 20 s đầu, người chạy bộ chuyển động thẳng đều với tốc độ 3 m/s.
+b) Từ giây thứ 20 đến giây thứ 35, người chạy bộ đứng yên tại vị trí cách vị trí xuất phát 60 m.
+c) Từ giây thứ 35 đến giây thứ 65, vận tốc của người chạy bộ là +2 m/s.
+d) Trong cả quá trình 65 s, độ dịch chuyển của người chạy bộ bằng 0 còn quãng đường đi được là 120 m.
+LG: a) Đúng: $v = \dfrac{60}{20} = 3$ m/s. b) Đúng. c) Sai: $v = \dfrac{0 - 60}{65 - 35} = -2$ m/s. d) Đúng: trở về vị trí xuất phát, s = 60 + 60 = 120 m.
+
+### k10-ds-2-3 | 10-2:B8 | ds | DSSD
+nguon: K10- BT đúng sai — Cấp 2, bài 3
+anh: de/k10ds2-n3.png@180,92,910,595
+Hình bên là đồ thị vận tốc – thời gian của một ô tô điều khiển từ xa chạy trên đường thẳng. Chọn chiều dương là chiều chuyển động ban đầu của ô tô.
+a) Trong 4 s đầu, gia tốc của ô tô là 3 m/s².
+b) Từ giây thứ 4 đến giây thứ 10, ô tô đứng yên.
+c) Từ giây thứ 10 đến giây thứ 16, ô tô chuyển động nhanh dần đều.
+d) Từ giây thứ 16 đến giây thứ 22, ô tô chuyển động nhanh dần đều theo chiều ngược với chiều ban đầu.
+LG: a) Đúng: $a = \dfrac{12}{4} = 3$ m/s². b) Sai: ô tô chuyển động thẳng đều với v = 12 m/s. c) Sai: vận tốc giảm từ 12 m/s về 0 nên chậm dần đều. d) Đúng: v âm và độ lớn tăng từ 0 đến 6 m/s.
+
+### k10-ds-2-4 | 10-2:B9 | ds | DDSS
+nguon: K10- BT đúng sai — Cấp 2, bài 4
+anh: de/k10ds2-n4.png@195,92,895,565
+Một ô tô con đang chạy thẳng trên đường thì bắt đầu tăng tốc đều tại thời điểm t = 0. Đồ thị vận tốc – thời gian của ô tô trong 8 s đầu như hình bên.
+a) Gia tốc của ô tô là 2 m/s².
+b) Vận tốc của ô tô tại thời điểm t = 5 s là 14 m/s.
+c) Độ dịch chuyển của ô tô trong 8 s đầu là 80 m.
+d) Chuyển động của ô tô là chuyển động thẳng chậm dần đều.
+LG: a) Đúng: $a = \dfrac{20 - 4}{8} = 2$ m/s². b) Đúng: v = 4 + 2·5 = 14 m/s. c) Sai: $d = 4\cdot 8 + \dfrac{1}{2}\cdot 2\cdot 8^2 = 96$ m. d) Sai: vận tốc tăng đều nên nhanh dần đều.
+
+### k10-ds-2-5 | 10-2:B10 | ds | DSDD
+nguon: K10- BT đúng sai — Cấp 2, bài 5
+Để tìm hiểu sự rơi của các vật, người ta tiến hành các bước sau:
+Bước 1 (nêu vấn đề): Vật nặng có rơi nhanh hơn vật nhẹ hay không?
+Bước 2 (giải quyết vấn đề): Thả cùng lúc một viên bi chì và một chiếc lông chim trong ống thủy tinh, lần 1 trong ống có không khí, lần 2 sau khi đã hút hết không khí trong ống. Sau đó, dùng ảnh hoạt nghiệm chụp sự rơi của một viên bi thép trong không khí, đo quãng đường rơi s sau những khoảng thời gian bằng nhau 0,1 s, thu được Bảng 3.
+Bảng 3: t (s) = 0,1; 0,2; 0,3; 0,4; 0,5 ứng với s (m) = 0,049; 0,197; 0,441; 0,785; 1,227.
+a) Khi thả trong ống có không khí, lông chim rơi chậm hơn viên bi chì là do lực cản của không khí tác dụng lên lông chim không thể bỏ qua so với trọng lượng của nó.
+b) Khi thả trong ống đã hút hết không khí, hai vật rơi nhanh như nhau; kết quả này chứng tỏ vật nặng luôn rơi nhanh hơn vật nhẹ.
+c) Từ Bảng 3, tỉ số $\dfrac{s}{t^2}$ gần như không đổi nên sự rơi của viên bi thép là chuyển động thẳng nhanh dần đều không vận tốc đầu.
+d) Từ Bảng 3, gia tốc rơi của viên bi thép xấp xỉ 9,8 m/s².
+LG: a) Đúng. b) Sai: hai vật rơi nhanh như nhau chứng tỏ khi không có lực cản, mọi vật rơi nhanh như nhau. c) Đúng: $\dfrac{s}{t^2}$ lần lượt ≈ 4,90; 4,93; 4,90; 4,91; 4,91 m/s². d) Đúng: $g = \dfrac{2s}{t^2} \approx 9{,}8$ m/s².

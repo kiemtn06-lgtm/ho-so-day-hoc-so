@@ -1,0 +1,180 @@
+### k11-gk1-2-mc-1 | 11-1:B1 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 1
+Dao động điều hòa là dao động mà li độ của vật là một hàm
+A. bậc nhất của thời gian.
+B. bậc hai của thời gian.
+C. côsin (hoặc sin) của thời gian.
+D. mũ của thời gian.
+LG: Li độ của dao động điều hòa biến thiên theo thời gian theo quy luật hàm côsin (hoặc sin).
+
+### k11-gk1-2-mc-2 | 11-1:B2 | tn | A
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 2
+Chu kì của dao động điều hòa là
+A. khoảng thời gian ngắn nhất để trạng thái dao động của vật lặp lại như cũ.
+B. số dao động toàn phần mà vật thực hiện được trong một giây.
+C. khoảng cách lớn nhất từ vật đến vị trí cân bằng.
+D. góc quay của vật sau mỗi giây.
+LG: Chu kì là khoảng thời gian ngắn nhất để trạng thái dao động lặp lại như cũ. B là định nghĩa tần số, C là biên độ.
+
+### k11-gk1-2-mc-3 | 11-1:B3 | tn | D
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 3
+Một vật dao động điều hòa với phương trình li độ x = Acos(ωt + φ). Phương trình vận tốc của vật là
+A. v = ωAcos(ωt + φ).
+B. v = –ω²Acos(ωt + φ).
+C. v = ωAsin(ωt + φ).
+D. v = –ωAsin(ωt + φ).
+LG: v = x′ = –ωAsin(ωt + φ).
+
+### k11-gk1-2-mc-4 | 11-1:B6 | tn | B
+nhom: tansocb
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 4
+Khi dao động cưỡng bức đã ổn định, tần số dao động của vật
+A. bằng tần số riêng của hệ.
+B. bằng tần số của lực cưỡng bức.
+C. nhỏ hơn tần số của lực cưỡng bức.
+D. luôn bằng không.
+LG: Dao động cưỡng bức ổn định có tần số bằng tần số của lực cưỡng bức.
+
+### k11-gk1-2-mc-5 | 11-1:B3 | tn | A
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 5
+Trong dao động điều hòa, gia tốc a của vật liên hệ với li độ x bởi hệ thức
+A. a = –ω²x.
+B. a = ω²x.
+C. a = –ωx.
+D. a = –ωx².
+LG: a = –ω²x (gia tốc ngược dấu với li độ, tỉ lệ với li độ).
+
+### k11-gk1-2-mc-6 | 11-1:B6 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 6
+Dao động tắt dần là dao động có
+A. biên độ không đổi theo thời gian.
+B. tần số tăng dần theo thời gian.
+C. biên độ giảm dần theo thời gian.
+D. chu kì giảm dần theo thời gian.
+LG: Do lực cản, biên độ của dao động tắt dần giảm dần theo thời gian.
+
+### k11-gk1-2-mc-7 | 11-1:B2 | tn | B
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 7
+anh: de/k11gk2-mc7.png
+Hình bên là đồ thị li độ – thời gian của một vật dao động điều hòa. Tần số góc của dao động là
+A. 2π rad/s.
+B. 4π rad/s.
+C. π/2 rad/s.
+D. 0,5π rad/s.
+LG: Từ đồ thị: T = 0,5 s nên ω = 2π/T = 4π rad/s.
+
+### k11-gk1-2-mc-8 | 11-1:B3 | tn | D
+nhom: vsompha
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 8
+Trong dao động điều hòa, so với li độ thì vận tốc biến thiên điều hòa
+A. cùng pha.
+B. ngược pha.
+C. trễ pha π/2.
+D. sớm pha π/2.
+LG: v = ωAcos(ωt + φ + π/2): vận tốc sớm pha π/2 so với li độ.
+
+### k11-gk1-2-mc-9 | 11-1:B3 | tn | A
+nhom: vabien
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 9
+Khi vật dao động điều hòa chuyển động từ vị trí biên về vị trí cân bằng thì
+A. độ lớn vận tốc tăng, độ lớn gia tốc giảm.
+B. độ lớn vận tốc giảm, độ lớn gia tốc giảm.
+C. độ lớn vận tốc tăng, độ lớn gia tốc tăng.
+D. độ lớn vận tốc giảm, độ lớn gia tốc tăng.
+LG: Từ biên về VTCB: |x| giảm nên |a| = ω²|x| giảm; vật chuyển động nhanh dần nên |v| tăng.
+
+### k11-gk1-2-mc-10 | 11-1:B6 | tn | D
+nhom: conghuonghai
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 10
+Trường hợp nào sau đây hiện tượng cộng hưởng có hại?
+A. Hộp đàn ghi-ta làm cho âm phát ra to và rõ.
+B. Đẩy xích đu đúng nhịp để xích đu lên cao.
+C. Dùng lò vi sóng để làm nóng thức ăn.
+D. Mặt cầu rung mạnh, có nguy cơ gãy khi đoàn người bước đều qua cầu.
+LG: Cộng hưởng làm mặt cầu rung mạnh, có nguy cơ gãy cầu nên có hại; các trường hợp còn lại là có lợi.
+
+### k11-gk1-2-mc-11 | 11-1:B4 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 11
+Một vật dao động điều hòa với chu kì 0,5 s. Quãng đường vật đi được trong một chu kì là 24 cm. Tốc độ cực đại của vật là
+A. 12π cm/s.
+B. 48π cm/s.
+C. 24π cm/s.
+D. 6π cm/s.
+LG: 4A = 24 cm nên A = 6 cm; ω = 2π/T = 4π rad/s; vmax = ωA = 24π cm/s.
+
+### k11-gk1-2-mc-12 | 11-1:B3 | tn | B
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần I câu 12
+Một vật dao động điều hòa với tần số góc 10 rad/s. Tại thời điểm vật có li độ x = –2 cm thì gia tốc của vật là
+A. –2 m/s².
+B. +2 m/s².
+C. –20 m/s².
+D. +20 m/s².
+LG: a = –ω²x = –100·(–0,02) = +2 m/s².
+
+### k11-gk1-2-tf-1 | 11-1:B2 | ds | DDSD
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần II câu 1
+anh: de/k11gk2-tf1.png
+Hình bên là đồ thị li độ – thời gian của một vật dao động điều hòa.
+a) Biên độ dao động của vật là 8 cm.
+b) Tần số của dao động là 0,5 Hz.
+c) Tại thời điểm t = 0, vật đi qua vị trí cân bằng theo chiều âm của trục tọa độ.
+d) Tại thời điểm t = 0,5 s, gia tốc của vật hướng về vị trí cân bằng và có độ lớn cực đại, xấp xỉ 79 cm/s².
+LG: a) Đúng. Từ đồ thị A = 8 cm. b) Đúng. T = 2 s nên f = 1/T = 0,5 Hz. c) Sai. Tại t = 0, x = 0 và x đang tăng nên vật qua VTCB theo chiều dương. d) Đúng. Tại t = 0,5 s vật ở biên dương (x = +8 cm), a = –ω²x = –π²·8 ≈ –79 cm/s²: hướng về VTCB và có độ lớn cực đại.
+
+### k11-gk1-2-tf-2 | 11-1:B6 | ds | DDSS
+nhom: tnconghuong
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần II câu 2
+anh: de/k11gk2-tf2.png
+Để tìm hiểu hiện tượng cộng hưởng, một nhóm học sinh đặt vấn đề: “Biên độ của dao động cưỡng bức phụ thuộc vào yếu tố nào?”. Nhóm nêu giả thuyết: “Biên độ dao động cưỡng bức lớn nhất khi tần số riêng của vật bằng tần số của lực cưỡng bức”. Nhóm dùng bộ thí nghiệm gồm con lắc đơn D (điều khiển) và ba con lắc đơn 1, 2, 3 có vật nặng giống hệt nhau, cùng treo trên một thanh ngang (hình bên). Chu kì dao động riêng của mỗi con lắc đơn là T = 2π√(l/g), với l là chiều dài con lắc. Thí nghiệm gồm các bước:
+(1) Chọn các con lắc 1, 2, 3 có chiều dài lần lượt là 10 cm, 40 cm, 90 cm; con lắc D dài 40 cm.
+(2) Kéo con lắc D lệch khỏi vị trí cân bằng một góc nhỏ, theo phương vuông góc với thanh ngang, rồi thả nhẹ cho D dao động; chờ các con lắc dao động ổn định.
+(3) Quan sát và so sánh biên độ dao động của các con lắc 1, 2, 3.
+Kết quả: cả ba con lắc đều dao động; con lắc 2 dao động với biên độ lớn nhất, con lắc 1 và con lắc 3 dao động với biên độ nhỏ hơn rõ rệt.
+a) Các con lắc 1, 2, 3 dao động cưỡng bức với tần số bằng tần số dao động của con lắc D.
+b) Con lắc 2 dao động mạnh nhất vì chu kì dao động riêng của nó bằng chu kì dao động của con lắc D nên xảy ra hiện tượng cộng hưởng.
+c) Việc chọn ba con lắc có chiều dài khác nhau là để kiểm tra ảnh hưởng của khối lượng vật nặng đến biên độ dao động cưỡng bức.
+d) Nếu thay con lắc D bằng một con lắc đơn dài 90 cm thì con lắc 1 sẽ dao động với biên độ lớn nhất.
+LG: a) Đúng. Con lắc 1, 2, 3 chịu lực cưỡng bức từ D qua thanh ngang nên dao động cưỡng bức với tần số của D. b) Đúng. T = 2π√(l/g): con lắc 2 cùng chiều dài 40 cm với D nên cùng chu kì riêng, xảy ra cộng hưởng. c) Sai. Ba con lắc có cùng khối lượng, khác chiều dài nhằm kiểm tra ảnh hưởng của tần số riêng, không phải của khối lượng. d) Sai. Nếu D dài 90 cm thì con lắc 3 (cùng chiều dài 90 cm) cộng hưởng và dao động mạnh nhất, không phải con lắc 1.
+
+### k11-gk1-2-sa-1 | 11-1:B2 | tln | 25,1
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 1
+Một vật dao động điều hòa với chu kì 0,25 s. Tính tần số góc của dao động, theo đơn vị rad/s. Làm tròn kết quả đến hàng phần mười.
+LG: ω = 2π/T = 2π/0,25 = 8π ≈ 25,13 rad/s ≈ 25,1 rad/s.
+
+### k11-gk1-2-sa-2 | 11-1:B2 | tln | 2,50
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 2
+Một vật dao động điều hòa có phương trình li độ x = 4cos(5πt + π/6) cm (t tính bằng giây). Tính tần số của dao động, theo đơn vị Hz. Làm tròn kết quả đến hàng phần trăm.
+LG: ω = 5π rad/s nên f = ω/2π = 2,5 Hz = 2,50 Hz.
+
+### k11-gk1-2-sa-3 | 11-1:B2 | tln | 0,40
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 3
+Một vật dao động điều hòa thực hiện được 30 dao động toàn phần trong khoảng thời gian 12 s. Tính chu kì dao động của vật, theo đơn vị giây. Làm tròn kết quả đến hàng phần trăm.
+LG: T = t/n = 12/30 = 0,4 s = 0,40 s.
+
+### k11-gk1-2-sa-4 | 11-1:B3 | tln | 1,26
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 4
+anh: de/k11gk2-sa4.png
+Hình bên là đồ thị biểu diễn sự phụ thuộc của gia tốc a vào li độ x của một vật dao động điều hòa. Tính chu kì dao động của vật, theo đơn vị giây. Làm tròn kết quả đến hàng phần trăm.
+LG: Từ đồ thị: a = –25x nên ω² = 25, ω = 5 rad/s; T = 2π/ω ≈ 1,26 s.
+
+### k11-gk1-2-sa-5 | 11-1:B4 | tln | 47,1
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 5
+anh: de/k11gk2-sa5.png
+Đồ thị li độ – thời gian của một vật dao động điều hòa được cho như hình bên. Tính tốc độ cực đại của vật, theo đơn vị cm/s. Làm tròn kết quả đến hàng phần mười.
+LG: A = 6 cm, T = 0,8 s nên ω = 2,5π rad/s; vmax = ωA = 15π ≈ 47,1 cm/s.
+
+### k11-gk1-2-sa-6 | 11-1:B2 | tln | -5,0
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 6
+Một vật dao động điều hòa theo phương trình x = 10cos(2πt + π/3) cm (t tính bằng giây). Tính li độ của vật tại thời điểm t = 0,5 s, theo đơn vị cm. Làm tròn kết quả đến hàng phần mười.
+LG: x = 10cos(π + π/3) = 10cos(4π/3) = –5 cm = –5,0 cm.
+
+### k11-gk1-2-sa-7 | 11-1:B3 | tln | 4,80
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 7
+Một vật dao động điều hòa với chu kì 0,5 s. Khi vật có li độ 3 cm thì độ lớn gia tốc của vật là bao nhiêu m/s²? Lấy π² = 10. Làm tròn kết quả đến hàng phần trăm.
+LG: ω = 2π/T = 4π nên ω² = 16π² = 160; |a| = ω²|x| = 160·0,03 = 4,8 m/s² = 4,80 m/s².
+
+### k11-gk1-2-sa-8 | 11-1:B6 | tln | 14,4
+nguon: K11- Đề ôn giữa kì I — Số 2, Phần III câu 8
+Một xe đẩy chạy trên đường lát các tấm bê tông dài 6 m; mỗi lần bánh xe qua khe nối giữa hai tấm, khung xe bị xóc một lần. Chu kì dao động riêng của khung xe trên các lò xo giảm xóc là 1,5 s. Hỏi xe chạy với tốc độ bao nhiêu km/h thì khung xe dao động mạnh nhất? Làm tròn kết quả đến hàng phần mười.
+LG: Cộng hưởng khi chu kì xóc bằng chu kì riêng: v = L/T = 6/1,5 = 4 m/s = 14,4 km/h.
+

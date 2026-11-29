@@ -1,0 +1,202 @@
+Đề ôn giữa kì I K11 — Số 1 (Chấm điểm: k11-gk1-1). Gõ lại từ ảnh Cham tu dong/de/k11gk1-*.png ngày 26/11/2026, đáp án đã dò.
+
+### k11-gk1-1-mc-1 | 11-1:B1 | tn | B
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 1
+Trong các dao động sau, dao động nào là dao động tuần hoàn?
+A. Dao động của cành cây khi gió thổi.
+B. Dao động của con lắc đồng hồ.
+C. Dao động của chiếc thuyền khi có sóng.
+D. Dao động của lá cờ trong cơn bão.
+LG: Con lắc đồng hồ lặp lại trạng thái dao động sau những khoảng thời gian bằng nhau nên dao động tuần hoàn; các dao động còn lại không lặp lại đều đặn.
+
+### k11-gk1-1-mc-2 | 11-1:B1 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 2
+Đồ thị li độ – thời gian của một vật dao động điều hoà có dạng
+A. đường thẳng.
+B. đường parabol.
+C. đường hình sin.
+D. đường elip.
+LG: Li độ biến thiên theo hàm côsin (sin) của thời gian nên đồ thị là đường hình sin.
+
+### k11-gk1-1-mc-3 | 11-1:B2 | tn | D
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 3
+Trong phương trình dao động điều hoà $x = A\cos(\omega t + \varphi)$, đại lượng $(\omega t + \varphi)$ được gọi là
+A. biên độ của dao động.
+B. pha ban đầu của dao động.
+C. tần số góc của dao động.
+D. pha của dao động tại thời điểm t.
+LG: $(\omega t + \varphi)$ là pha của dao động tại thời điểm t; $\varphi$ là pha ban đầu.
+
+### k11-gk1-1-mc-4 | 11-1:B2 | tn | A
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 4
+Mối liên hệ giữa tần số góc $\omega$, chu kì T và tần số f của dao động điều hoà là
+A. $\omega = \dfrac{2\pi}{T} = 2\pi f$.
+B. $\omega = \dfrac{T}{2\pi} = \dfrac{f}{2\pi}$.
+C. $\omega = 2\pi T = \dfrac{2\pi}{f}$.
+D. $\omega = \dfrac{1}{T} = 2\pi f$.
+LG: $\omega = \dfrac{2\pi}{T} = 2\pi f$.
+
+### k11-gk1-1-mc-5 | 11-1:B2 | tn | A
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 5
+anh: de/k11gk1-mc-5.png@345,72,690,275
+Hình bên là đồ thị li độ – thời gian của hai dao động điều hoà (1) và (2) cùng chu kì T. Độ lệch pha giữa hai dao động này là
+A. dao động (1) sớm pha $\pi/2$ so với dao động (2).
+B. dao động (1) trễ pha $\pi/2$ so với dao động (2).
+C. hai dao động cùng pha.
+D. hai dao động ngược pha.
+LG: Dao động (1) đạt cực đại tại t = 0, dao động (2) đạt cực đại tại t = T/4, tức (1) đi trước (2) một phần tư chu kì: (1) sớm pha $\pi/2$ so với (2).
+
+### k11-gk1-1-mc-6 | 11-1:B2 | tn | B
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 6
+Phát biểu nào sau đây đúng khi nói về độ lệch pha giữa hai dao động điều hoà cùng chu kì?
+A. Độ lệch pha thay đổi theo thời gian.
+B. Độ lệch pha bằng hiệu hai pha ban đầu và không phụ thuộc vào thời điểm quan sát.
+C. Độ lệch pha phụ thuộc vào biên độ của hai dao động.
+D. Độ lệch pha của hai dao động luôn bằng không.
+LG: Hai dao động cùng tần số góc nên $\Delta\varphi = (\omega t + \varphi_1) - (\omega t + \varphi_2) = \varphi_1 - \varphi_2$, không đổi theo thời gian.
+
+### k11-gk1-1-mc-7 | 11-1:B3 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 7
+nhom: vsompha
+Trong dao động điều hoà, vận tốc biến thiên điều hoà
+A. cùng pha với li độ.
+B. ngược pha với li độ.
+C. sớm pha $\pi/2$ so với li độ.
+D. trễ pha $\pi/2$ so với li độ.
+LG: $v = x' = \omega A\cos(\omega t + \varphi + \pi/2)$: vận tốc sớm pha $\pi/2$ so với li độ.
+
+### k11-gk1-1-mc-8 | 11-1:B3 | tn | D
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 8
+nhom: vabien
+Một vật dao động điều hoà đi từ vị trí cân bằng ra vị trí biên. Trong quá trình đó,
+A. độ lớn vận tốc tăng, độ lớn gia tốc tăng.
+B. độ lớn vận tốc giảm, độ lớn gia tốc giảm.
+C. độ lớn vận tốc tăng, độ lớn gia tốc giảm.
+D. độ lớn vận tốc giảm, độ lớn gia tốc tăng.
+LG: Từ vị trí cân bằng ra biên, |x| tăng nên $|a| = \omega^2|x|$ tăng; vật chuyển động chậm dần nên |v| giảm.
+
+### k11-gk1-1-mc-9 | 11-1:B3 | tn | B
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 9
+anh: de/k11gk1-mc-9.png@150,70,890,245
+Đồ thị nào ở hình bên biểu diễn đúng sự phụ thuộc của gia tốc a vào li độ x của vật dao động điều hoà?
+A. Đồ thị A.
+B. Đồ thị B.
+C. Đồ thị C.
+D. Đồ thị D.
+LG: $a = -\omega^2 x$: đồ thị là đoạn thẳng đi qua gốc toạ độ, có hệ số góc âm (Đồ thị B).
+
+### k11-gk1-1-mc-10 | 11-1:B5 | tn | A
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 10
+Một vật dao động điều hoà với chu kì T. Động năng của vật biến thiên tuần hoàn với chu kì
+A. T/2.
+B. T.
+C. 2T.
+D. T/4.
+LG: $W_đ = \dfrac{1}{2}m\omega^2A^2\sin^2(\omega t + \varphi) = \dfrac{W}{2}[1 - \cos(2\omega t + 2\varphi)]$ nên động năng biến thiên với chu kì T/2.
+
+### k11-gk1-1-mc-11 | 11-1:B5 | tn | D
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 11
+Con lắc lò xo dao động điều hoà. Nếu biên độ dao động tăng gấp đôi (các điều kiện khác không đổi) thì cơ năng của con lắc
+A. tăng gấp 2 lần.
+B. tăng gấp $\sqrt{2}$ lần.
+C. không đổi.
+D. tăng gấp 4 lần.
+LG: $W = \dfrac{1}{2}kA^2$ tỉ lệ với $A^2$: A tăng 2 lần thì W tăng 4 lần.
+
+### k11-gk1-1-mc-12 | 11-1:B5 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 12
+anh: de/k11gk1-mc-12.png@375,70,650,345
+Hình bên là đồ thị biểu diễn sự phụ thuộc của động năng $W_đ$ và thế năng $W_t$ của vật dao động điều hoà vào li độ x (A là biên độ). Phát biểu nào sau đây sai?
+A. Tại x = 0, động năng cực đại còn thế năng bằng 0.
+B. Tại $x = \pm A$, thế năng cực đại còn động năng bằng 0.
+C. Động năng bằng thế năng tại các li độ $x = \pm \dfrac{A}{2}$.
+D. Tại mọi li độ, tổng động năng và thế năng không đổi.
+LG: $W_đ = W_t$ khi $W_t = \dfrac{W}{2}$, tức $x = \pm\dfrac{A}{\sqrt{2}}$, không phải $\pm\dfrac{A}{2}$. Phát biểu C sai.
+
+### k11-gk1-1-mc-13 | 11-1:B6 | tn | A
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 13
+Nguyên nhân làm cho dao động của con lắc trong không khí tắt dần là do
+A. lực cản và lực ma sát của môi trường.
+B. trọng lượng của vật nặng.
+C. chiều dài của con lắc giảm dần.
+D. lực cưỡng bức tuần hoàn tác dụng lên con lắc.
+LG: Lực cản, lực ma sát của môi trường làm cơ năng chuyển dần thành nhiệt nên biên độ giảm dần.
+
+### k11-gk1-1-mc-14 | 11-1:B6 | tn | B
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 14
+nhom: tansocb
+Phát biểu nào sau đây đúng khi nói về dao động cưỡng bức đã ổn định?
+A. Tần số của dao động bằng tần số riêng của hệ.
+B. Tần số của dao động bằng tần số của lực cưỡng bức.
+C. Biên độ của dao động giảm dần theo thời gian.
+D. Biên độ của dao động chỉ phụ thuộc vào tần số riêng của hệ.
+LG: Dao động cưỡng bức ổn định có tần số bằng tần số của lực cưỡng bức, biên độ không đổi và phụ thuộc vào cả biên độ, tần số của lực cưỡng bức lẫn lực cản.
+
+### k11-gk1-1-mc-15 | 11-1:B6 | tn | C
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 15
+anh: de/k11gk1-mc-15.png@355,78,665,345
+Hình bên là đồ thị cộng hưởng của một hệ dao động (f là tần số của lực cưỡng bức, $f_0$ là tần số riêng của hệ). Kết luận nào sau đây đúng?
+A. Đường cong có đỉnh A ứng với lực cản của môi trường lớn hơn đường cong có đỉnh B.
+B. Biên độ dao động cưỡng bức luôn tăng khi tần số f của lực cưỡng bức tăng.
+C. Cộng hưởng xảy ra khi $f = f_0$; lực cản của môi trường càng nhỏ thì biên độ cộng hưởng càng lớn.
+D. Khi $f = f_0$, biên độ dao động không phụ thuộc vào lực cản của môi trường.
+LG: Biên độ cực đại (cộng hưởng) khi $f = f_0$; đường có đỉnh A cao hơn ứng với lực cản nhỏ hơn. Vậy C đúng.
+
+### k11-gk1-1-mc-16 | 11-1:B6 | tn | D
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần I câu 16
+nhom: conghuonghai
+Trường hợp nào sau đây, hiện tượng cộng hưởng là có hại?
+A. Hộp đàn ghi-ta phát ra âm to và rõ.
+B. Người đẩy xích đu đúng nhịp để xích đu lên cao.
+C. Lò vi sóng làm nóng thức ăn.
+D. Chiếc cầu rung mạnh, có nguy cơ gãy đổ khi đoàn người bước đều qua cầu.
+LG: Cộng hưởng làm cầu rung mạnh, có nguy cơ gãy đổ nên có hại; các trường hợp còn lại là ứng dụng có lợi.
+
+### k11-gk1-1-tf-1 | 11-1:B3 | ds | DSDS
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần II câu 1
+anh: de/k11gk1-tf-1.png@250,140,780,392
+Hình bên là ba đồ thị biểu diễn li độ x, vận tốc v và gia tốc a của cùng một vật dao động điều hoà theo thời gian t (T là chu kì). Để dễ so sánh, các đồ thị được vẽ theo đơn vị tương đối: $\dfrac{x}{A}$, $\dfrac{v}{\omega A}$ và $\dfrac{a}{\omega^2 A}$, với A là biên độ và $\omega$ là tần số góc. Các đường (1), (2), (3) chưa được gán cho đại lượng nào.
+a) Đường (3) là đồ thị li độ, đường (2) là đồ thị vận tốc và đường (1) là đồ thị gia tốc của vật.
+b) Tại thời điểm t = T/4, vật ở vị trí biên dương, vận tốc bằng 0 và gia tốc hướng theo chiều dương của trục toạ độ.
+c) Tại thời điểm hai đường (2) và (3) cắt nhau lần đầu, động năng của vật bằng thế năng của nó.
+d) Trong khoảng thời gian từ t = 0 đến t = T/4, vận tốc và gia tốc của vật cùng dấu nên vật chuyển động nhanh dần.
+LG: a) Đúng: đường (3) tăng từ 0 lên cực đại tại T/4 là li độ; vận tốc sớm pha $\pi/2$ so với li độ nên là đường (2); gia tốc ngược pha với li độ nên là đường (1). b) Sai: tại T/4 vật ở biên dương, $v = 0$ nhưng $a = -\omega^2 x < 0$, gia tốc hướng về vị trí cân bằng (chiều âm). c) Đúng: (2) và (3) cắt nhau khi $\dfrac{x}{A} = \dfrac{v}{\omega A}$, tức $\omega^2x^2 = v^2$ nên $W_t = \dfrac{1}{2}m\omega^2x^2 = \dfrac{1}{2}mv^2 = W_đ$. d) Sai: từ 0 đến T/4 vận tốc dương còn gia tốc âm (khác dấu) nên vật chuyển động chậm dần.
+
+### k11-gk1-1-tf-2 | 11-1:B6 | ds | DDSD
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần II câu 2
+nhom: tnconghuong
+anh: de/k11gk1-tf-2.png@418,222,628,532
+Khi tìm hiểu về hiện tượng cộng hưởng, một nhóm học sinh đặt vấn đề: Vì sao khi con lắc điều khiển (Đ) dao động thì các con lắc còn lại cũng dao động nhưng với biên độ khác nhau? Nhóm đưa ra giả thuyết: "Con lắc có vật nặng khối lượng càng lớn thì dao động với biên độ càng lớn." Để kiểm tra giả thuyết, nhóm sử dụng bộ thí nghiệm ở hình bên, gồm con lắc đơn điều khiển (Đ) và ba con lắc đơn 1, 2, 3 cùng treo trên một thanh ngang. Chu kì dao động riêng của mỗi con lắc đơn là $T = 2\pi\sqrt{\dfrac{l}{g}}$, với l là chiều dài con lắc. Thí nghiệm được tiến hành theo các bước:
+(1) Chọn ba con lắc có chiều dài $l_1 < l_2 < l_3$, trong đó $l_3$ bằng chiều dài của con lắc Đ; vật nặng của con lắc 1 có khối lượng lớn nhất, vật nặng của con lắc 3 có khối lượng nhỏ nhất.
+(2) Kéo con lắc Đ lệch khỏi vị trí cân bằng một góc nhỏ theo phương vuông góc với thanh rồi thả nhẹ; chờ cho các con lắc dao động ổn định.
+(3) Quan sát và so sánh biên độ dao động của các con lắc 1, 2, 3.
+Kết quả: cả ba con lắc đều dao động; con lắc 3 dao động với biên độ lớn nhất, còn con lắc 1 và con lắc 2 có biên độ nhỏ hơn rõ rệt.
+a) Các con lắc 1, 2, 3 dao động cưỡng bức với tần số bằng tần số dao động của con lắc Đ.
+b) Con lắc 3 dao động mạnh nhất vì tần số riêng của nó bằng tần số dao động của con lắc Đ, nên xảy ra hiện tượng cộng hưởng.
+c) Nếu tăng khối lượng vật nặng của con lắc 3 lên 4 lần (giữ nguyên chiều dài) thì chu kì dao động riêng của nó tăng lên 2 lần.
+d) Kết quả thí nghiệm bác bỏ giả thuyết của nhóm học sinh.
+LG: a) Đúng: con lắc 1, 2, 3 chịu lực cưỡng bức do con lắc Đ truyền qua thanh ngang nên dao động cưỡng bức với tần số của Đ. b) Đúng: $l_3 = l_Đ$ nên $T_3 = T_Đ$, xảy ra cộng hưởng, biên độ con lắc 3 lớn nhất. c) Sai: $T = 2\pi\sqrt{\dfrac{l}{g}}$ không phụ thuộc khối lượng vật nặng nên chu kì không đổi. d) Đúng: con lắc 3 có khối lượng nhỏ nhất nhưng dao động mạnh nhất, trái với giả thuyết.
+
+### k11-gk1-1-sa-1 | 11-1:B4 | tln | 36,3
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần III câu 1
+anh: de/k11gk1-sa-1.png@298,72,735,322
+Đồ thị li độ – thời gian của một vật dao động điều hoà được cho như hình bên. Tính tốc độ của vật tại thời điểm t = 1,0 s, theo đơn vị cm/s. Làm tròn kết quả đến hàng phần mười.
+LG: A = 8 cm; hai cực đại liên tiếp ở t = 0,2 s và t = 1,4 s nên T = 1,2 s, $\omega = \dfrac{2\pi}{T} = \dfrac{5\pi}{3} \approx 5{,}236$ rad/s. Tại t = 1,0 s đọc đồ thị được x = −4 cm. Tốc độ $v = \omega\sqrt{A^2 - x^2} = 5{,}236\cdot\sqrt{64 - 16} \approx 36{,}3$ cm/s.
+
+### k11-gk1-1-sa-2 | 11-1:B3 | tln | 0,36
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần III câu 2
+anh: de/k11gk1-sa-2.png@315,72,725,315
+Hình bên là đồ thị biểu diễn sự phụ thuộc của gia tốc a vào li độ x của một vật dao động điều hoà. Tính chu kì dao động của vật, theo đơn vị giây. Làm tròn kết quả đến hàng phần trăm.
+LG: $a = -\omega^2 x$; tại x = 10 cm = 0,10 m có |a| = 30 m/s². Suy ra $\omega^2 = \dfrac{30}{0{,}10} = 300$ s⁻², $\omega \approx 17{,}32$ rad/s, $T = \dfrac{2\pi}{\omega} \approx 0{,}36$ s.
+
+### k11-gk1-1-sa-3 | 11-1:B5 | tln | 0,89
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần III câu 3
+anh: de/k11gk1-sa-3.png@325,102,725,352
+Một con lắc lò xo nằm ngang gồm vật nhỏ khối lượng 0,4 kg dao động điều hoà. Đồ thị động năng $W_đ$ của con lắc theo li độ x được cho như hình bên. Tính tốc độ của vật khi nó ở li độ x = 6 cm, theo đơn vị m/s. Làm tròn kết quả đến hàng phần trăm.
+LG: Tại x = 0: $W_đ = W = 0{,}25$ J; $W_đ = 0$ tại x = ±10 cm nên A = 10 cm. Tại x = 6 cm: $W_t = W\dfrac{x^2}{A^2} = 0{,}09$ J nên $W_đ = 0{,}16$ J. Tốc độ $v = \sqrt{\dfrac{2W_đ}{m}} = \sqrt{\dfrac{2\cdot 0{,}16}{0{,}4}} \approx 0{,}89$ m/s.
+
+### k11-gk1-1-sa-4 | 11-1:B6 | tln | 39,5
+nguon: K11- Đề ôn giữa kì I — Số 1, Phần III câu 4
+anh: de/k11gk1-sa-4.png@295,228,725,480
+Một vật nhỏ khối lượng 250 g gắn vào lò xo nhẹ tạo thành con lắc lò xo, chịu tác dụng của ngoại lực cưỡng bức tuần hoàn có tần số f thay đổi được. Đồ thị hình bên biểu diễn biên độ dao động cưỡng bức của con lắc theo f trong hai trường hợp: đường (1) ứng với lực cản của môi trường nhỏ, đường (2) ứng với lực cản lớn hơn. Tính độ cứng k của lò xo, theo đơn vị N/m. Biết tần số góc của con lắc lò xo là $\omega = \sqrt{\dfrac{k}{m}}$, m (kg) là khối lượng của vật. Làm tròn kết quả đến hàng phần mười.
+LG: Biên độ cực đại (cộng hưởng) khi $f = f_0$; đồ thị cho $f_0 = 2{,}0$ Hz. $\omega = 2\pi f_0 = 4\pi$ rad/s, $k = m\omega^2 = 0{,}25\cdot(4\pi)^2 \approx 39{,}5$ N/m.

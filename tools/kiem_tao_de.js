@@ -11,11 +11,18 @@ global.localStorage = { getItem: () => null, setItem: () => {} };
 global.document = { addEventListener: () => {}, getElementById: () => null };
 global.atob = global.atob || (s => Buffer.from(s, 'base64').toString('binary'));
 window.katex = require(path.join(R, 'nguon/lib/katex.js'));
-for (const f of ['k12-2.js', 'k10-3.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 eval(fs.readFileSync(path.join(R, 'nguon/lib/tao_de.js'), 'utf8'));
 TaoDe.init({ cfg: window.HO_SO, data: window.HSDH_DATA, ve: () => {} });
 const X = TaoDe._;
 let loi = 0; const sai = m => { loi++; console.log('  ✗ ' + m); };
+
+/* 0. mã câu được đánh dấu (loại / cần xem lại / đi kèm) phải còn trong dữ liệu */
+const dsDau = Object.keys(X.LOAI).concat(Object.keys(X.PHAN_VAN), Object.keys(X.DI_KEM));
+Object.keys(X.DI_KEM).forEach(k => dsDau.push(k.split(':')[0] + ':' + X.DI_KEM[k]));
+dsDau.forEach(k => { if (!X.cau(k)) sai('mã câu được đánh dấu không còn trong ngân hàng: ' + k); });
+if (X.boNguon('Sử dụng dữ kiện sau trả lời câu 1 và câu 2: Hai học sinh') !== 'Hai học sinh') sai('chưa bỏ lời dẫn "trả lời câu 1 và câu 2"');
+if (/trả lời/.test(X.boNguon('Sử dụng thông tin sau trả lời cho Câu 1 và Câu 2\nMột nhóm'))) sai('chưa bỏ lời dẫn "cho Câu 1 và Câu 2"');
 
 /* 1. công thức */
 let nct = 0;
@@ -42,6 +49,8 @@ function thu(ten, chon, n, soMa) {
   ['tn', 'ds', 'tln'].forEach(d => { if (tong(d) !== n[d]) sai(ten + ': ' + d + ' rút ' + tong(d) + ' câu, cần ' + n[d]); });
   const tat = []; ['tn', 'ds', 'tln'].forEach(d => de.cau[d].forEach(ks => tat.push(...ks)));
   if (new Set(tat).size !== tat.length) sai(ten + ': có câu bị lặp');
+  const nh = tat.map(k => X.cau(k).nhom).filter(Boolean);
+  if (new Set(nh).size !== nh.length) sai(ten + ': rút hai câu cùng nhóm câu giống nhau');
   tat.forEach(k => { const dl = k.split(':')[0], q = X.cau(k); const l = X.hopLe(dl, q); if (l) sai(k + ' không hợp lệ mà vẫn rút: ' + l); });
   codes.forEach(c => {
     const x = ma[c], a = X.dapAnMa(x);
@@ -50,8 +59,6 @@ function thu(ten, chon, n, soMa) {
     /* đáp án rải đều: mỗi chữ không quá ceil(n/4) + số câu không đảo được */
     const dem = {}, coDinh = x.tn.filter(it => it.pa.join() === '0,1,2,3').length; a.tn.forEach(c => dem[c] = (dem[c] || 0) + 1);
     Object.keys(dem).forEach(c => { if (dem[c] > Math.ceil(x.tn.length / 4) + coDinh) sai(c + ': đáp án ' + c + ' xuất hiện ' + dem[c] + '/' + x.tn.length + ' lần'); });
-    /* câu kèm câu mẹ phải đứng ngay sau */
-    x.tln.forEach((it, i) => { if (it.k === '10-3:B15-TLN2' && (!x.tln[i - 1] || x.tln[i - 1].k !== '10-3:B15-TLN1')) sai(c + ': B15-TLN2 không đứng sau B15-TLN1'); });
   });
   /* bài gửi Chấm điểm: đọc lại bằng parseKey* của cham-diem */
   const h = fs.readFileSync(path.join(R, 'cham-diem/index.html'), 'utf8');
@@ -71,6 +78,16 @@ const de2 = thu('KT K10 Chương 3 mẫu 36-8-6', k10, { tn: 36, ds: 8, tln: 6 }
 const de3 = thu('KT K12 Chương 2', k12, { tn: 18, ds: 4, tln: 6 }, 2);
 /* thiếu câu thì báo, không treo */
 X.S.chon = k12; X.S.n = { tn: 40, ds: 10, tln: 10 }; X.taoDe();
+/* ngân hàng lấy từ Chấm điểm (nguon/data/ngan_hang.js): mọi chương có câu đều tạo được đề, hình là tệp ngan-hang/hinh/ có thật */
+const deNH = {};
+for (const dl in (window.HSDH_NH || { chuong: {} }).chuong) {
+  const c = X.khoCua(dl); if (!c) { sai('chương ' + dl + ' của ngân hàng không khớp chương nào trong config.js'); continue; }
+  const chon = {}; c.bai.forEach(b => chon[dl + ':' + b.ma] = 1);
+  const co = X.demCo(chon), n = { tn: Math.min(18, co.tn), ds: Math.min(4, co.ds), tln: Math.min(6, co.tln) };
+  deNH[dl] = thu('Ngân hàng ' + dl, chon, n, 2);
+  X.canAnh(deNH[dl]).forEach(u => { const p = path.join(R, u); if (!fs.existsSync(p)) sai('thiếu tệp hình ' + u); else X.BYTES[u] = new Uint8Array(fs.readFileSync(p)); });
+}
+for (const k in HSDH_NH.anh) if (!fs.existsSync(path.join(R, HSDH_NH.anh[k]))) sai('thiếu tệp hình ' + HSDH_NH.anh[k]);
 
 /* 3. Word */
 const out = process.argv[2];
@@ -80,8 +97,10 @@ if (out) {
   fs.writeFileSync(path.join(out, 'dap-an-k10-923.docx'), X.docxDapAn(de1));
   fs.writeFileSync(path.join(out, 'de-k10-3686.docx'), X.docxDe(de2));
   fs.writeFileSync(path.join(out, 'de-k12.docx'), X.docxDe(de3));
+  for (const dl in deNH) fs.writeFileSync(path.join(out, 'de-nh-' + dl + '.docx'), X.docxDe(deNH[dl]));
   console.log('Đã ghi tệp Word mẫu vào ' + out);
 } else { X.docxDe(de1); X.docxDapAn(de1); }
 if (Buffer.from(X.docxDe(de2)).toString('utf8').indexOf('(SGK tr') >= 0) sai('đề in còn ghi nguồn (SGK tr...)');
+if (/<w:br\/>/.test(Buffer.from(X.docxDe(deNH['12-1'])).toString('utf8'))) sai('đề in còn xuống dòng mềm (chữ bị giãn)');
 console.log(loi ? '\nCÓ ' + loi + ' LỖI' : '\nĐúng hết.');
 process.exit(loi ? 1 : 0);

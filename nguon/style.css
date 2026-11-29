@@ -202,3 +202,27 @@ table.key{border-collapse:collapse}table.key td{border:1px solid var(--bd);paddi
   .bigurl{padding:24px 18px;font-size:20px}
 }
 @media (display-mode: standalone){ body{overscroll-behavior-y:contain} }
+
+/* Nhập đề từ Word / PDF */
+.ndKhung{border-width:2px}
+.ndChon{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:14px;flex-wrap:wrap}
+.ndHai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:900px){.ndHai{grid-template-columns:minmax(0,1fr)}}
+.ndSua label{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mu);margin-bottom:6px}
+.ndSua textarea,.ndSua input:not([type=radio]):not([type=checkbox]){font:inherit;font-size:14px;width:100%;box-sizing:border-box}
+.ndSua label.ndMuc{flex-direction:row;align-items:center;gap:6px}
+.ndSua label.ndMuc select{flex:none}
+.ndSua label.link{display:inline-block;cursor:pointer}
+.ndAnh{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.ndAnh figure{margin:0;border:1px dashed #999;border-radius:6px;padding:4px;max-width:100%}
+.ndAnh figure img{max-width:180px;max-height:130px;display:block;background:#fff}
+.ndAnh figcaption label{display:inline-flex;flex-direction:row;gap:4px;margin:0}
+.ndXem{min-width:0;overflow-wrap:anywhere}
+.ndTruoc img{max-width:100%;max-height:260px;display:block;margin:6px auto;background:#fff}
+.ndGocAnh{position:relative;border:1px solid #bbb;background:#fff;touch-action:none;cursor:crosshair;user-select:none}
+.ndGocAnh img{width:100%;display:block}
+.ndGocAnh i{position:absolute;display:none;border:2px solid #e74c3c;background:rgba(231,76,60,.15);pointer-events:none}
+.ndLoi{color:#c0392b;font-size:14px;margin-top:6px}
+.ndOk{color:#1e8449;font-size:14px;margin-top:6px}
+.ndNgoai{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.ndNgoai img{max-width:220px;max-height:140px;background:#fff;border:1px solid #bbb}

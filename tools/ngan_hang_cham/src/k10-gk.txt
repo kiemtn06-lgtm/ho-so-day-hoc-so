@@ -1,0 +1,173 @@
+### k10-gk-1-mc-1 | 10-1:B1 | tn | B
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 1
+Đối tượng nghiên cứu của Vật lí học là
+A. các hiện tượng xã hội và hành vi của con người.
+B. các dạng vận động của vật chất và năng lượng.
+C. sự biến đổi chất trong các phản ứng hóa học.
+D. cấu tạo và chức năng của cơ thể sinh vật.
+LG: Vật lí học nghiên cứu các dạng vận động của vật chất và năng lượng.
+
+### k10-gk-1-mc-2 | 10-1:B1 | tn | D
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 2
+Cách làm nào sau đây là phương pháp thực nghiệm?
+A. Dùng phép tính toán học để dự đoán hiện tượng mà chưa làm thí nghiệm.
+B. Chỉ quan sát hiện tượng rồi suy đoán, không đo đạc.
+C. Dựa vào lời kể của người khác để rút ra kết luận.
+D. Bố trí thí nghiệm, đo đạc số liệu rồi rút ra kết luận.
+LG: Phương pháp thực nghiệm: bố trí thí nghiệm, đo đạc số liệu rồi rút ra kết luận.
+
+### k10-gk-1-mc-3 | 10-1:B2 | tn | A
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 3
+Quy tắc an toàn nào sau đây là đúng khi sử dụng thiết bị điện trong phòng thực hành?
+A. Kiểm tra dây dẫn, ổ cắm và nguồn điện trước khi cắm thiết bị.
+B. Cắm điện khi tay còn ướt cho nhanh.
+C. Dùng dây điện có vỏ bọc bị hở.
+D. Rút phích cắm bằng cách kéo mạnh dây điện.
+LG: Cần kiểm tra dây dẫn, ổ cắm, nguồn điện trước khi cắm thiết bị; các hành động còn lại đều mất an toàn.
+
+### k10-gk-1-mc-4 | 10-1:B3 | tn | C
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 4
+Sai số xuất hiện do dụng cụ đo chưa được chỉnh về số 0 (kim chỉ lệch khi chưa đo) là
+A. sai số ngẫu nhiên.
+B. sai số tương đối.
+C. sai số hệ thống.
+D. sai số do làm tròn.
+LG: Lỗi dụng cụ chưa chỉnh số 0 làm kết quả lệch theo một hướng nhất định nên là sai số hệ thống.
+
+### k10-gk-1-mc-5 | 10-2:B4 | tn | B
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 5
+Độ dịch chuyển của một vật là
+A. quãng đường vật đi được.
+B. đại lượng vectơ cho biết độ dài và hướng của sự thay đổi vị trí của vật.
+C. khoảng cách giữa hai vật.
+D. đại lượng chỉ có độ lớn, không có hướng.
+LG: Độ dịch chuyển là đại lượng vectơ cho biết độ dài và hướng của sự thay đổi vị trí của vật.
+
+### k10-gk-1-mc-6 | 10-2:B5 | tn | A
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 6
+Vận tốc trung bình được xác định bằng thương số giữa
+A. độ dịch chuyển và thời gian dịch chuyển.
+B. quãng đường đi được và thời gian đi.
+C. độ dịch chuyển và quãng đường đi được.
+D. thời gian và độ dịch chuyển.
+LG: Vận tốc trung bình = độ dịch chuyển / thời gian dịch chuyển. B là tốc độ trung bình.
+
+### k10-gk-1-mc-7 | 10-2:B4 | tn | D
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 7
+Một vật chuyển động thẳng từ A đến B rồi quay lại đúng vị trí A. Phát biểu nào sau đây đúng?
+A. Quãng đường vật đi được bằng không.
+B. Độ dịch chuyển bằng quãng đường vật đi được.
+C. Độ dịch chuyển lớn hơn quãng đường vật đi được.
+D. Độ dịch chuyển bằng không, quãng đường đi được lớn hơn không.
+LG: Vị trí đầu và cuối trùng nhau nên độ dịch chuyển bằng 0, còn quãng đường là 2AB > 0.
+
+### k10-gk-1-mc-8 | 10-2:B7 | tn | C
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 8
+Trong đồ thị độ dịch chuyển – thời gian của chuyển động thẳng, đoạn đồ thị nằm ngang (song song với trục thời gian) cho biết vật
+A. chuyển động nhanh dần.
+B. chuyển động thẳng đều.
+C. đứng yên.
+D. chuyển động chậm dần.
+LG: Đoạn nằm ngang: độ dịch chuyển không đổi theo thời gian nên vật đứng yên.
+
+### k10-gk-1-mc-9 | 10-2:B7 | tn | B
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 9
+anh: de/k10gk1-mc9.png
+Hình bên là đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng. Vận tốc của vật là
+A. 4 m/s.
+B. 5 m/s.
+C. 6,25 m/s.
+D. 20 m/s.
+LG: Từ đồ thị: v = (25 – 5)/(4 – 0) = 5 m/s.
+
+### k10-gk-1-mc-10 | 10-2:B8 | tn | A
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 10
+Gia tốc của chuyển động là đại lượng
+A. đặc trưng cho độ nhanh, chậm của sự biến thiên vận tốc; đơn vị là m/s².
+B. đặc trưng cho độ nhanh, chậm của chuyển động; đơn vị là m/s.
+C. cho biết quãng đường vật đi được trong 1 s; đơn vị là m.
+D. cho biết vật có đổi chiều chuyển động hay không; đơn vị là m/s².
+LG: Gia tốc a = Δv/Δt đặc trưng cho độ nhanh, chậm của sự biến thiên vận tốc, đơn vị m/s².
+
+### k10-gk-1-mc-11 | 10-2:B9 | tn | D
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 11
+Đồ thị vận tốc – thời gian của một vật chuyển động thẳng là đoạn thẳng đi xuống, từ vận tốc 10 m/s tại t = 0 đến vận tốc 0 tại t = 5 s. Vật chuyển động
+A. nhanh dần đều với gia tốc 2 m/s².
+B. chậm dần đều với gia tốc có độ lớn 10 m/s².
+C. đều với tốc độ 10 m/s.
+D. chậm dần đều với gia tốc có độ lớn 2 m/s².
+LG: Vận tốc giảm đều từ 10 m/s về 0 nên chậm dần đều; |a| = 10/5 = 2 m/s².
+
+### k10-gk-1-mc-12 | 10-2:B9 | tn | C
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần I câu 12
+Một xe rời bến, chuyển động thẳng nhanh dần đều với gia tốc 0,5 m/s². Vận tốc của xe sau 10 s kể từ lúc rời bến là
+A. 0,05 m/s.
+B. 2,5 m/s.
+C. 5 m/s.
+D. 10 m/s.
+LG: v = at = 0,5·10 = 5 m/s.
+
+### k10-gk-1-tf-1 | 10-1:B1 | ds | DDSD
+nhom: bayhoi10
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần II câu 1
+Một nhóm học sinh đặt vấn đề: “Tốc độ bay hơi của nước có phụ thuộc vào nhiệt độ của nước và vào gió thổi trên mặt nước hay không?”. Nhóm dự đoán: nước càng nóng và gió càng mạnh thì nước bay hơi càng nhanh. Để kiểm tra, nhóm lấy ba cốc giống hệt nhau, mỗi cốc đổ 100 mL nước, bố trí như Bảng 1, để trong 60 phút rồi đọc thể tích nước còn lại trong mỗi cốc.
+Bảng 1:
+– Cốc A: nhiệt độ nước ban đầu 30 °C; nơi lặng gió; thể tích còn lại sau 60 phút: 90 mL.
+– Cốc B: nhiệt độ nước ban đầu 60 °C; nơi lặng gió; thể tích còn lại sau 60 phút: 78 mL.
+– Cốc C: nhiệt độ nước ban đầu 30 °C; trước quạt đang quay; thể tích còn lại sau 60 phút: 82 mL.
+a) Việc bố trí thí nghiệm, đo thể tích nước còn lại để kiểm tra dự đoán là phương pháp thực nghiệm.
+b) Để kiểm tra ảnh hưởng của nhiệt độ đến tốc độ bay hơi, nhóm cần so sánh kết quả của cốc A và cốc B.
+c) Để kiểm tra ảnh hưởng của gió đến tốc độ bay hơi, nhóm cần so sánh kết quả của cốc B và cốc C.
+d) Kết quả thí nghiệm phù hợp với dự đoán của nhóm: nước bay hơi nhanh hơn khi nhiệt độ ban đầu cao hơn và khi có gió thổi.
+LG: a) Đúng. Bố trí thí nghiệm, đo số liệu để kiểm tra dự đoán là phương pháp thực nghiệm. b) Đúng. Cốc A và B chỉ khác nhau về nhiệt độ, các điều kiện khác như nhau. c) Sai. Cốc B và C khác nhau cả về nhiệt độ lẫn gió; phải so sánh cốc A và C (chỉ khác nhau về gió). d) Đúng. Cốc B (78 mL) và cốc C (82 mL) còn ít nước hơn cốc A (90 mL), tức bay hơi nhanh hơn khi nước nóng hơn hoặc có gió, phù hợp dự đoán.
+
+### k10-gk-1-tf-2 | 10-2:B7 | ds | DSDS
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần II câu 2
+anh: de/k10gk1-tf2.png
+Hình bên là đồ thị độ dịch chuyển – thời gian của một xe đồ chơi chuyển động thẳng, độ dịch chuyển d được đo từ vị trí xuất phát, chiều dương là chiều xe bắt đầu chuyển động.
+a) Tại thời điểm t = 2 s, xe cách vị trí xuất phát 10 m.
+b) Trong khoảng thời gian từ 2 s đến 4 s, xe chuyển động thẳng đều với tốc độ 5 m/s.
+c) Trong khoảng thời gian từ 4 s đến 8 s, xe chuyển động thẳng đều theo chiều ngược với chiều dương.
+d) Trong 8 s đầu, tốc độ trung bình của xe bằng không.
+LG: a) Đúng. Tại t = 2 s, d = 10 m. b) Sai. Từ 2 s đến 4 s đồ thị nằm ngang nên xe đứng yên. c) Đúng. Từ 4 s đến 8 s, d giảm từ 10 m về 0: v = –10/4 = –2,5 m/s, xe chuyển động thẳng đều ngược chiều dương. d) Sai. Quãng đường 10 + 10 = 20 m nên tốc độ trung bình = 20/8 = 2,5 m/s ≠ 0 (chỉ vận tốc trung bình mới bằng 0).
+
+### k10-gk-1-sa-1 | 10-2:B5 | tln | 1,33
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 1
+Một người đi bộ đi được quãng đường 3,6 km trong 45 phút. Tính tốc độ trung bình của người đó, theo đơn vị m/s. Làm tròn kết quả đến hàng phần trăm.
+LG: s = 3600 m, t = 45 phút = 2700 s nên v = 3600/2700 ≈ 1,33 m/s.
+
+### k10-gk-1-sa-2 | 10-2:B5 | tln | 1,50
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 2
+Một vật chuyển động thẳng có độ dịch chuyển 12 m sau 8 s. Tính độ lớn vận tốc trung bình của vật, theo đơn vị m/s. Làm tròn kết quả đến hàng phần trăm.
+LG: v = d/t = 12/8 = 1,5 m/s = 1,50 m/s.
+
+### k10-gk-1-sa-3 | 10-2:B4 | tln | 4,00
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 3
+Một xe đi từ A đến B theo đường thẳng, dài 6 km, rồi quay đầu đi ngược lại trên cùng đường thẳng đến C cách B 2 km. Tính độ lớn độ dịch chuyển của xe so với A, theo đơn vị km. Làm tròn kết quả đến hàng phần trăm.
+LG: AB = 6 km, BC = 2 km ngược chiều nên độ dịch chuyển = 6 – 2 = 4 km = 4,00 km.
+
+### k10-gk-1-sa-4 | 10-2:B7 | tln | 3,00
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 4
+anh: de/k10gk1-sa4.png
+Hình bên là đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng đều. Tính tốc độ của vật, theo đơn vị m/s. Làm tròn kết quả đến hàng phần trăm.
+LG: Độ dốc đồ thị: v = (14 – 2)/(4 – 0) = 3 m/s = 3,00 m/s.
+
+### k10-gk-1-sa-5 | 10-2:B7 | tln | 10,0
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 5
+Hai xe chuyển động thẳng đều ngược chiều trên cùng một đường thẳng, cùng xuất phát lúc t = 0: xe thứ nhất đi từ A với tốc độ 12 m/s, xe thứ hai đi từ B với tốc độ 18 m/s, A cách B 300 m (chọn gốc tọa độ tại A, chiều dương từ A đến B). Hai xe gặp nhau sau bao nhiêu giây? Làm tròn kết quả đến hàng phần mười.
+LG: x₁ = 12t; x₂ = 300 – 18t. Gặp nhau khi x₁ = x₂ nên 30t = 300, t = 10 s = 10,0 s.
+
+### k10-gk-1-sa-6 | 10-2:B6 | tln | 2,50
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 6
+Trong thí nghiệm đo tốc độ bằng cổng quang điện, tấm chắn sáng có bề rộng 2,0 cm đi qua cổng và thời gian che sáng ghi được là 8,0 ms. Tính tốc độ tức thời của tấm chắn khi qua cổng, theo đơn vị m/s. Làm tròn kết quả đến hàng phần trăm.
+LG: v = Δx/Δt = 0,020/0,0080 = 2,5 m/s = 2,50 m/s.
+
+### k10-gk-1-sa-7 | 10-2:B5 | tln | 8,00
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 7
+Một người đi xe đạp trên đoạn đường thẳng: nửa đoạn đường đầu với tốc độ 12 km/h, nửa đoạn đường sau với tốc độ 6 km/h. Tính tốc độ trung bình trên cả đoạn đường, theo đơn vị km/h. Làm tròn kết quả đến hàng phần trăm.
+LG: Gọi nửa quãng đường là s: v = 2s/(s/12 + s/6) = 2/(1/12 + 1/6) = 8 km/h = 8,00 km/h.
+
+### k10-gk-1-sa-8 | 10-2:B10 | tln | 20,0
+nguon: K10 - ĐỀ ÔN GIỮA KÌ — Đề số 1, Phần III câu 8
+Một vật được thả rơi tự do không vận tốc đầu. Tính vận tốc của vật sau 2 s kể từ lúc thả, theo đơn vị m/s. Lấy g = 10 m/s². Làm tròn kết quả đến hàng phần mười.
+LG: v = gt = 10·2 = 20 m/s = 20,0 m/s.

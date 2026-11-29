@@ -18,3 +18,10 @@ so_diem*.xlsx
 
 # Chấm điểm tự động: nguồn Apps Script (Code*.gs), đề Word/PDF, web.zip. Chỉ trên máy (trang đưa lên nằm ở cham-diem/)
 Cham tu dong/
+
+# dữ liệu thô trích từ Chấm điểm (có đáp án mọi bộ): chỉ trên máy, tạo lại bằng trich.js
+tools/ngan_hang_cham/nguon.json
+
+# gói soát của "Nhập đề từ Word/PDF": có đề và đáp án của cô
+goi-soat-de-*.json
+goi-da-soat*.json

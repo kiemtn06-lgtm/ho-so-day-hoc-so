@@ -22,21 +22,17 @@
     tln: "Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu {n}."
   };
 
-  /* ---------- kết quả dò đáp án ngân hàng (26/11/2026): mọi đáp án đã tính lại, khớp; các câu dưới đây cần cô xem ---------- */
+  /* ---------- kết quả dò đáp án ngân hàng (26/11, 30/11/2026): mọi đáp án đã tính lại, đối chiếu hình, khớp; các câu dưới đây cần cô xem.
+     Mã câu đổi (gộp câu trùng, thêm câu Word) thì sửa theo; tools/kiem_tao_de.js báo lỗi khi có mã không còn trong dữ liệu. ---------- */
   var LOAI = { /* không rút tự động */
-    "10-3:B14-TN10": "chỉ có 2 phương án A, B: không hợp phiếu 4 phương án",
-    "10-3:B17-DS2": "ý c) (góc 30°) phải nhìn hình mà ngân hàng không có hình",
-    "10-3:B17-TN2": "câu chọn hình nhưng ngân hàng không có hình",
-    "10-3:B17-TN8": "câu chọn hình nhưng ngân hàng không có hình"
+    "10-3:B14-TN10": "chỉ có 2 phương án A, B: không hợp phiếu 4 phương án"
   };
   var PHAN_VAN = {
-    "10-3:B13-TN1": "phương án có chú thích gợi ý \"(cộng vectơ)\", \"(luôn đúng)\": nên xóa chú thích khi in",
-    "10-3:B15-TN3": "phương án có chú thích \"(m là vectơ)\", \"(vế trái vô hướng)\": nên xóa chú thích khi in",
-    "10-3:B13-DS2": "ý d) \"Nếu vật đứng yên thì hai lực là hai lực cân bằng\" (Đúng): hiểu là vật đứng yên lâu dài; nếu chỉ đứng yên tức thời thì chưa chắc",
-    "10-3:B17-TLN5": "Hình 17.6 ghi sẵn T₁ = T₁' = T₂ = T₂' nên gần như lộ đáp án",
-    "10-3:B15-TLN2": "dùng số liệu của câu trước (B15-TLN1): luôn in liền sau câu đó"
+    "10-3:B13-W-DS1": "ý d) \"Nếu vật đứng yên thì hai lực là hai lực cân bằng\" (Đúng): hiểu là vật đứng yên lâu dài; nếu chỉ đứng yên tức thời thì chưa chắc",
+    "10-3:B15-W-DS2": "ý a) \"thực hiện đúng tiến trình phương pháp thực nghiệm\" (Đúng) dễ gây tranh luận vì ý d) cho rằng số liệu chưa đủ để kết luận",
+    "10-3:B17-TLN5": "Hình 17.6 ghi sẵn T₁ = T₁' = T₂ = T₂' nên gần như lộ đáp án"
   };
-  var DI_KEM = { "10-3:B15-TLN2": "B15-TLN1" }; /* câu con → câu mẹ phải in ngay trước */
+  var DI_KEM = {}; /* câu con → câu mẹ phải in ngay trước: { "10-3:B1-TLN2": "B1-TLN1" } */
 
   /* ---------- tiện ích ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -49,24 +45,38 @@
   function boDau(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D"); }
 
   /* ---------- ngân hàng ---------- */
-  function nguon() { /* [{ dl, ten, bai:[{ma,ten}] }] mọi chương có dữ liệu của mọi khối */
-    var out = [], cfg = A.cfg;
+  /* kho = dữ liệu bài học của hồ sơ (nguon/data/k*.js) + ngân hàng lấy từ Chấm điểm (nguon/data/ngan_hang.js, HSDH_NH),
+     gộp theo khối → chương → bài. Dựng một lần: KHO = [{ dl, ten, bai:[{ma,ten,cau_hoi}] }], IDX["dl:id"] = câu */
+  var KHO = null, IDX = {};
+  function NH() { return window.HSDH_NH || { chuong: {}, anh: {} }; }
+  function dungKho() {
+    KHO = []; IDX = {};
+    var cfg = A.cfg, nh = NH().chuong, tep = (window.HSDH_NHAP || { chuong: {} }).chuong;
     Object.keys(cfg.khoi).forEach(function (k) {
       cfg.khoi[k].chuong.forEach(function (ch, i) {
-        var d = ch.duLieu && A.data[ch.duLieu]; if (!d) return;
-        out.push({ dl: ch.duLieu, ten: "Khối " + k + " · Chương " + (i + 1) + ". " + ch.ten, bai: d.bai.map(function (b) { return { ma: b.ma, ten: b.ten }; }) });
+        var d = ch.duLieu && A.data[ch.duLieu], dl = ch.duLieu, them = null, nhap = null;
+        for (var x in nh) if (nh[x].khoi === k && nh[x].chuong === ch.ten) { them = nh[x]; if (!dl) dl = x; }
+        nhap = tep[k + "|" + ch.ten] || null; /* câu cô nhập từ Word/PDF (nhap_de.js) */
+        if (!d && !them && !nhap) return;
+        if (!dl) dl = k + "-" + (i + 1);
+        var bai = [], theo = {};
+        function gop(b) { var o = theo[b.ma]; if (!o) { o = theo[b.ma] = { ma: b.ma, ten: b.ten, cau_hoi: [] }; bai.push(o); } o.cau_hoi = o.cau_hoi.concat(b.cau_hoi || []); }
+        if (d) d.bai.forEach(gop);
+        if (them) them.bai.forEach(gop);
+        if (nhap) nhap.bai.forEach(gop);
+        bai.sort(function (a, b) { return (parseInt(a.ma.slice(1), 10) || 0) - (parseInt(b.ma.slice(1), 10) || 0); });
+        bai.forEach(function (b) { b.cau_hoi.forEach(function (q) { IDX[dl + ":" + q.id] = q; }); });
+        KHO.push({ dl: dl, ten: "Khối " + k + " · Chương " + (i + 1) + ". " + ch.ten, bai: bai });
       });
     });
-    return out;
   }
-  function cau(k) { /* k = "10-3:B13-TN1" */
-    var p = k.indexOf(":"), d = A.data[k.slice(0, p)], id = k.slice(p + 1);
-    if (!d) return null;
-    for (var i = 0; i < d.bai.length; i++) for (var j = 0; j < d.bai[i].cau_hoi.length; j++) if (d.bai[i].cau_hoi[j].id === id) return d.bai[i].cau_hoi[j];
-    return null;
-  }
-  function anhCua(q) { if (!q || !q.anh) return ""; for (var m in A.data) if (A.data[m].anh && A.data[m].anh[q.anh]) return A.data[m].anh[q.anh]; return ""; }
+  function nguon() { if (!KHO) dungKho(); return KHO; }
+  function khoCua(dl) { var ds = nguon(); for (var i = 0; i < ds.length; i++) if (ds[i].dl === dl) return ds[i]; return null; }
+  function cau(k) { if (!KHO) dungKho(); return IDX[k] || null; } /* k = "10-3:B13-TN1" */
+  /* hình: dữ liệu bài học nhúng sẵn (data:), ngân hàng Chấm điểm là tệp riêng ngan-hang/hinh/... */
+  function anhCua(q) { if (!q || !q.anh) return ""; for (var m in A.data) if (A.data[m].anh && A.data[m].anh[q.anh]) return A.data[m].anh[q.anh]; return NH().anh[q.anh] || ((window.HSDH_NHAP || {}).anh || {})[q.anh] || ""; }
   function dapSo(q) { return so(q.tln.dap_so); }
+  function pvCua(k) { return PHAN_VAN[k] || (cau(k) || {}).phan_van || ""; }
   /* câu có in được lên phiếu không */
   function hopLe(dl, q) {
     var k = dl + ":" + q.id;
@@ -83,8 +93,7 @@
   function nhomCau(chon) {
     var out = [];
     nguon().forEach(function (c) {
-      var d = A.data[c.dl];
-      d.bai.forEach(function (b) {
+      c.bai.forEach(function (b) {
         if (!chon[c.dl + ":" + b.ma]) return;
         var me = {};
         Object.keys(DI_KEM).forEach(function (k) { if (k.indexOf(c.dl + ":") === 0) me[c.dl + ":" + DI_KEM[k]] = k; });
@@ -98,21 +107,32 @@
     });
     return out;
   }
-  function demCo(chon) { var n = { tn: 0, ds: 0, tln: 0 }; nhomCau(chon).forEach(function (g) { n[g.dang] += g.ks.length; }); return n; }
+  /* số câu rút được tối đa: câu gần giống nhau (cùng q.nhom) chỉ tính một */
+  function demCo(chon) {
+    var n = { tn: 0, ds: 0, tln: 0 }, da = {};
+    nhomCau(chon).forEach(function (g) {
+      var nh = g.ks.map(function (k) { return (cau(k) || {}).nhom; }).filter(Boolean);
+      if (nh.some(function (x) { return da[x]; })) return;
+      nh.forEach(function (x) { da[x] = 1; }); n[g.dang] += g.ks.length;
+    });
+    return n;
+  }
 
   /* rút câu: chia đều cho các bài đã chọn (lần lượt từng bài), mỗi bài xáo ngẫu nhiên */
   function rut(dang, can, chon, r, bo) {
     var theoBai = {}, thuTu = [];
     nhomCau(chon).forEach(function (g) { if (g.dang !== dang || g.ks.some(function (k) { return bo[k]; })) return; if (!theoBai[g.bai]) { theoBai[g.bai] = []; thuTu.push(g.bai); } theoBai[g.bai].push(g); });
     thuTu.forEach(function (b) { theoBai[b] = tron(theoBai[b], r); });
-    var lay = [], n = 0, conLai = true;
+    var lay = [], n = 0, conLai = true, daNhom = {};
+    /* câu gần giống nhau (cùng q.nhom): mỗi đề chỉ một câu */
+    function nhomCua(g) { return g.ks.map(function (k) { return (cau(k) || {}).nhom; }).filter(Boolean); }
     while (n < can && conLai) {
       conLai = false;
       for (var i = 0; i < thuTu.length && n < can; i++) {
         var ds = theoBai[thuTu[i]]; if (!ds.length) continue; conLai = true;
-        var j = 0; while (j < ds.length && n + ds[j].ks.length > can) j++;
+        var j = 0; while (j < ds.length && (n + ds[j].ks.length > can || nhomCua(ds[j]).some(function (x) { return daNhom[x]; }))) j++;
         if (j === ds.length) { ds.length = 0; continue; }
-        var g = ds.splice(j, 1)[0]; lay.push(g); n += g.ks.length;
+        var g = ds.splice(j, 1)[0]; lay.push(g); n += g.ks.length; nhomCua(g).forEach(function (x) { daNhom[x] = 1; });
       }
     }
     /* giữ thứ tự theo bài trong đề gốc */
@@ -177,11 +197,11 @@
     thongBao = thieu.length ? "Chưa đủ câu: " + thieu.join("; ") + ". Cô chọn thêm bài hoặc giảm số câu." : "Đã tạo đề. Cô xem lại từng câu bên dưới, bấm \"Đổi câu\" nếu muốn thay.";
   }
   function doiCau(d, i) {
-    var de = S.de, cu = de.cau[d][i], dung = {};
-    DANG.forEach(function (x) { de.cau[x].forEach(function (ks) { ks.forEach(function (k) { dung[k] = 1; }); }); });
+    var de = S.de, cu = de.cau[d][i], dung = {}, nhom = {};
+    DANG.forEach(function (x) { de.cau[x].forEach(function (ks, j) { ks.forEach(function (k) { dung[k] = 1; if (!(x === d && j === i) && (cau(k) || {}).nhom) nhom[cau(k).nhom] = 1; }); }); });
     var bai = cu[0].replace(/-[A-Z]+\d+$/, ""), cung = [], khac = [];
     nhomCau(S.chon).forEach(function (g) {
-      if (g.dang !== d || g.ks.length !== cu.length || g.ks.some(function (k) { return dung[k]; })) return;
+      if (g.dang !== d || g.ks.length !== cu.length || g.ks.some(function (k) { return dung[k] || nhom[(cau(k) || {}).nhom]; })) return;
       (g.ks[0].replace(/-[A-Z]+\d+$/, "") === bai ? cung : khac).push(g.ks);
     });
     var ds = cung.length ? cung : khac;
@@ -195,6 +215,7 @@
     var ng = nguon(), co = demCo(S.chon);
     var h = '<div class="head"><h2>Tạo đề kiểm tra</h2></div>' +
       '<p class="muted noprint">Rút câu từ ngân hàng của hồ sơ theo số câu của mẫu phiếu, trộn nhiều mã đề, tải Word (đề và đáp án) để in, gửi đáp án sang <b>Chấm điểm tự động</b> để học sinh tô phiếu rồi chụp chấm. Câu tự luận và câu thiếu hình không được rút.</p>';
+    if (window.NhapDe) h += NhapDe.html();
     h += '<div class="card"><div class="tdLuoi">' +
       '<label>Tên bài kiểm tra<input id="tdTen" value="' + esc(S.ten) + '" placeholder="VD: KT thường xuyên Chương 3 - 10A5"></label>' +
       '<label>Mẫu phiếu<select id="tdMau">' + MAU.map(function (m) { return '<option value="' + m.id + '"' + (m.id === S.mau ? " selected" : "") + ">" + esc(m.ten) + "</option>"; }).join("") + "</select></label>" +
@@ -208,11 +229,17 @@
     ng.forEach(function (c) {
       var tat = c.bai.every(function (b) { return S.chon[c.dl + ":" + b.ma]; });
       h += '<div class="tdCh"><label class="tdChk"><input type="checkbox" data-tdch="' + c.dl + '"' + (tat ? " checked" : "") + "> <b>" + esc(c.ten) + "</b></label><div class=\"tdBai\">" +
-        c.bai.map(function (b) { var k = c.dl + ":" + b.ma; return '<label class="tdChk"><input type="checkbox" data-tdbai="' + k + '"' + (S.chon[k] ? " checked" : "") + "> " + esc(b.ten) + "</label>"; }).join("") + "</div></div>";
+        c.bai.map(function (b) {
+          var k = c.dl + ":" + b.ma, n = { tn: 0, ds: 0, tln: 0 };
+          b.cau_hoi.forEach(function (q) { if (!hopLe(c.dl, q)) n[q.dang]++; });
+          return '<label class="tdChk"><input type="checkbox" data-tdbai="' + k + '"' + (S.chon[k] ? " checked" : "") + "> <span>" + esc(b.ten) + ' <span class="muted">(' + n.tn + " · " + n.ds + " · " + n.tln + ")</span></span></label>";
+        }).join("") + "</div></div>";
     });
-    h += '<div class="muted">Hồ sơ mới có ngân hàng của các chương trên. Chương khác cần nạp câu hỏi vào hồ sơ trước.</div></div>';
+    h += '<div class="muted">Số trong ngoặc: số câu nhiều lựa chọn · đúng/sai · trả lời ngắn dùng được của bài. Gồm câu hỏi bài học của hồ sơ và câu lấy từ các bài của Chấm điểm tự động (gõ lại, xếp theo bài).</div></div>';
     h += '<div class="row"><button class="go" data-td="tao">' + (S.de ? "Tạo lại đề (rút câu mới)" : "Tạo đề") + '</button><span id="tdMsg" class="muted" role="status">' + esc(thongBao) + "</span></div>";
-    if (S.de) h += xemDe();
+    /* đề đang lưu có câu không còn trong ngân hàng (câu cô nhập đã xóa, hoặc chưa nạp xong) thì chưa hiện */
+    if (S.de && DANG.every(function (d) { return S.de.cau[d].every(function (g) { return g.every(cau); }); })) h += xemDe();
+    else if (S.de) h += '<p class="warn">Đề đã lưu có câu không còn trong ngân hàng. Cô bấm "Tạo lại đề".</p>';
     return h;
   }
   function mau() { for (var i = 0; i < MAU.length; i++) if (MAU[i].id === S.mau) return MAU[i]; return MAU[0]; }
@@ -227,9 +254,9 @@
       var n = 0;
       de.cau[d].forEach(function (g, gi) {
         g.forEach(function (k, j) {
-          n++; var q = cau(k), dl = k.split(":")[0], note = PHAN_VAN[k];
+          n++; var q = cau(k), dl = k.split(":")[0], note = pvCua(k);
           if (note) pv.push({ k: k, n: n, d: d, note: note });
-          h += '<div class="card tdCau' + (note ? " tdPV" : "") + '"><div class="row" style="margin:0 0 4px"><b>Câu ' + n + ".</b><span class=\"tag m\">" + esc(q.id) + "</span>" + (dl === "12-2" ? '<span class="tag m">Khối 12</span>' : "") + (note ? '<span class="tag tdTagPV">⚠ cần xem lại</span>' : "") + '<span class="sp"></span>' + (j === 0 ? '<button class="link noprint" data-td="doi" data-d="' + d + '" data-i="' + gi + '">Đổi câu</button>' : "") + "</div>";
+          h += '<div class="card tdCau' + (note ? " tdPV" : "") + '"><div class="row" style="margin:0 0 4px"><b>Câu ' + n + ".</b><span class=\"tag m\">" + esc(q.id) + "</span>" + (/^CD-/.test(q.id) ? '<span class="tag m">Chấm điểm</span>' : "") + (note ? '<span class="tag tdTagPV">⚠ cần xem lại</span>' : "") + '<span class="sp"></span>' + (j === 0 ? '<button class="link noprint" data-td="doi" data-d="' + d + '" data-i="' + gi + '">Đổi câu</button>' : "") + "</div>";
           h += T(q.dang === "ds" ? (q.ds.dan || q.de) : q.de);
           var u = anhCua(q); if (u) h += '<div class="qimg"><img alt="Hình câu ' + n + '" src="' + u + '"></div>';
           if (d === "tn") h += '<div class="opts">' + q.tn.phuong_an.map(function (p, i) { var dung = "ABCD"[i] === q.tn.dap_an; return '<div' + (dung ? ' class="tdDung"' : "") + "><b>" + "ABCD"[i] + ".</b> " + T(p) + "</div>"; }).join("") + "</div>";
@@ -280,8 +307,12 @@
 
   /* ---------- Word ---------- */
   function tenTep(s) { return boDau(s || "De-kiem-tra").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "De-kiem-tra"; }
+  function canAnh(de) { var ma = lamMa(de), u = {}; Object.keys(ma).forEach(function (c) { DANG.forEach(function (d) { ma[c][d].forEach(function (it) { var x = anhCua(cau(it.k)); if (x && !/^data:/.test(x) && !BYTES[x]) u[x] = 1; }); }); }); return Object.keys(u); }
+  function taiAnh(ds) { return Promise.all(ds.map(function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error("không tải được hình " + u); return r.arrayBuffer(); }).then(function (b) { BYTES[u] = new Uint8Array(b); }); })); }
   function taiWord(laDA) {
     if (!S.de) return;
+    var ds = laDA ? [] : canAnh(S.de);
+    if (ds.length) { bao("Đang tải " + ds.length + " hình…"); taiAnh(ds).then(function () { taiWord(laDA); }, function (x) { bao("Chưa tạo được tệp Word: " + x.message); }); return; }
     try {
       var b = laDA ? docxDapAn(S.de) : docxDe(S.de);
       var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([b], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }));
@@ -394,7 +425,8 @@
   }
 
   /* --- ảnh --- */
-  function b64(u) { var m = String(u).match(/^data:image\/(png|jpe?g);base64,(.*)$/); if (!m) return null; var s = atob(m[2]), b = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i); return { ext: m[1] === "png" ? "png" : "jpeg", b: b }; }
+  var BYTES = {}; /* hình dạng tệp (ngan-hang/hinh/...) đã tải về trước khi dựng Word */
+  function b64(u) { if (BYTES[u]) return { ext: /\.png$/i.test(u) ? "png" : "jpeg", b: BYTES[u] }; var m = String(u).match(/^data:image\/(png|jpe?g);base64,(.*)$/); if (!m) return null; var s = atob(m[2]), b = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i); return { ext: m[1] === "png" ? "png" : "jpeg", b: b }; }
   function coAnh(b) { /* [rộng, cao] theo điểm ảnh */
     if (b[0] === 0x89 && b[1] === 0x50) return [(b[16] << 24 | b[17] << 16 | b[18] << 8 | b[19]) >>> 0, (b[20] << 24 | b[21] << 16 | b[22] << 8 | b[23]) >>> 0];
     var i = 2; while (i < b.length) { if (b[i] !== 0xFF) { i++; continue; } var mk = b[i + 1], L = b[i + 2] << 8 | b[i + 3]; if (mk >= 0xC0 && mk <= 0xCF && mk !== 0xC4 && mk !== 0xC8 && mk !== 0xCC) return [b[i + 7] << 8 | b[i + 8], b[i + 5] << 8 | b[i + 6]]; i += 2 + L; }
@@ -461,7 +493,7 @@
     return ds.map(function (x, i) { return para(nh(i), { thut: 284, keep: i < 3 }); }).join("");
   }
   /* đề in không ghi nguồn "(SGK tr. 66)", "(SGK tr. 58, Hình 13.7)" ở đầu câu */
-  function boNguon(s) { return String(s).replace(/^\s*\(SGK[^)]*\)\s*/, ""); }
+  function boNguon(s) { return String(s).replace(/^\s*\(SGK[^)]*\)\s*/, "").replace(/^\s*Sử dụng (thông tin|dữ kiện)[^:\n]*?(câu|Câu) 1 và (câu |Câu )?2\s*:?\s*/, ""); } /* số câu trong lời dẫn sai khi trộn đề */
   function docxDe(de) {
     var D = new Doc(), ma = lamMa(de), body = "", dau = true;
     Object.keys(ma).forEach(function (code) {
@@ -474,7 +506,10 @@
         body += para(run(TEN_PHAN[d] + ". ", { b: true }) + run(LOI_PHAN[d].replace("{n}", ds.length)), { tr: 120, sau: 40, keep: true, jc: "both" });
         ds.forEach(function (it, i) {
           var q = cau(it.k), u = anhCua(q), de0 = boNguon(d === "ds" ? (q.ds.dan || q.de) : q.de);
-          body += para(run("Câu " + (i + 1) + ". ", { b: true }) + chu(de0), { tr: 40, keep: true, jc: "both" });
+          /* mỗi dòng của đề là một đoạn: xuống dòng mềm trong đoạn căn đều hai lề sẽ bị giãn chữ */
+          String(de0).split(/\n+/).filter(function (l) { return l.trim(); }).forEach(function (l, j) {
+            body += para((j ? "" : run("Câu " + (i + 1) + ". ", { b: true })) + chu(l), { tr: j ? 0 : 40, keep: true, jc: "both" });
+          });
           if (u) body += para(D.hinh(u), { jc: "center", keep: true });
           if (d === "tn") body += phuongAn(q, it.pa);
           if (d === "ds") body += q.ds.y.map(function (y, j) { return para(run("abcd"[j] + ") ", { b: true }) + chu(y.noi_dung), { thut: 284, keep: j < 3, jc: "both" }); }).join("");
@@ -511,7 +546,7 @@
         var gt = d === "tn" ? q.tn.giai_thich : d === "tln" ? q.tln.cach_giai : "";
         if (gt) body += para(chu(gt), { thut: 284, jc: "both" });
         if (d === "ds") q.ds.y.forEach(function (y, j) { if (y.giai_thich) body += para(run("abcd"[j] + ") ") + chu(y.giai_thich), { thut: 284, jc: "both" }); });
-        if (PHAN_VAN[it.k]) body += para(run("⚠ Cần cô xem lại: " + PHAN_VAN[it.k], { i: true }), { thut: 284 });
+        if (pvCua(it.k)) body += para(run("⚠ Cần cô xem lại: " + pvCua(it.k), { i: true }), { thut: 284 });
       });
     });
     return D.zip(body);
@@ -570,9 +605,12 @@
   }
 
   window.TaoDe = {
-    init: function (api) { A = api; },
+    init: function (api) {
+      A = api; KHO = null;
+      if (window.NhapDe) NhapDe.init({ cfg: A.cfg, kho: nguon, T: T, omml: omml, lamMoi: function () { KHO = null; if (document.getElementById("tdGoc")) A.ve(); } });
+    },
     html: function () { return '<div id="tdGoc">' + html() + "</div>"; },
     /* cho tools/kiem_tao_de.js */
-    _: { omml: omml, docxDe: docxDe, docxDapAn: docxDapAn, lamMa: lamMa, dapAnMa: dapAnMa, nhomCau: nhomCau, demCo: demCo, rut: rut, rng: rng, baiCham: baiCham, hopLe: hopLe, cau: cau, S: S, taoDe: taoDe }
+    _: { LOAI: LOAI, PHAN_VAN: PHAN_VAN, DI_KEM: DI_KEM, boNguon: boNguon, BYTES: BYTES, canAnh: canAnh, khoCua: khoCua, omml: omml, docxDe: docxDe, docxDapAn: docxDapAn, lamMa: lamMa, dapAnMa: dapAnMa, nhomCau: nhomCau, demCo: demCo, rut: rut, rng: rng, baiCham: baiCham, hopLe: hopLe, cau: cau, S: S, taoDe: taoDe }
   };
 })();

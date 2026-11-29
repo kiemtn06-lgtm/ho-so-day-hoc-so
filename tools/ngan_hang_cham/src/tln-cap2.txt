@@ -1,0 +1,252 @@
+Trả lời ngắn K12 theo cấp, Bộ 2 mức dễ (Chấm điểm: tln-cap-8…14). Gõ lại từ ảnh Cham tu dong/de/cap*-n*.png ngày 30/11/2026, đáp án đã dò (tính lại, xem đồ thị).
+Mỗi ảnh là phần dẫn chung cho 2 câu: chép đủ phần dẫn vào cả 2 câu để rút riêng câu nào cũng đọc được.
+Cấp 8 câu 1–2 trùng hẳn k12-gk1-1-sa-103-1, -2 nên không nhập lại.
+
+### tln-cap-8-3 | 12-1:B1 | tln | 80
+nguon: K12- Trả lời ngắn — Cấp 8, câu 3
+anh: de/cap8-n2.png@225,128,865,530
+Một chất rắn kết tinh được đun nóng liên tục bằng một nguồn nhiệt. Hình bên là đồ thị nhiệt độ của chất theo thời gian đun.
+Nhiệt độ nóng chảy của chất là bao nhiêu °C?
+LG: Đoạn BC nằm ngang ứng với quá trình nóng chảy ở 80 °C.
+
+### tln-cap-8-4 | 12-1:B1 | tln | 6
+nguon: K12- Trả lời ngắn — Cấp 8, câu 4
+anh: de/cap8-n2.png@225,128,865,530
+Một chất rắn kết tinh được đun nóng liên tục bằng một nguồn nhiệt. Hình bên là đồ thị nhiệt độ của chất theo thời gian đun.
+Chất tồn tại đồng thời ở thể rắn và thể lỏng trong khoảng thời gian bao nhiêu phút?
+LG: Rắn và lỏng cùng tồn tại trong quá trình nóng chảy (đoạn BC), từ phút thứ 4 đến phút thứ 10: 6 phút.
+
+### tln-cap-8-5 | 12-1:B2 | tln | 200
+nguon: K12- Trả lời ngắn — Cấp 8, câu 5
+Một lượng khí trong xilanh có thể trao đổi công và nhiệt với môi trường. Lần thứ nhất, khí nhận công 120 J và nhận nhiệt lượng 80 J. Lần thứ hai, khí nhận nhiệt lượng 50 J và thực hiện công 30 J.
+Độ biến thiên nội năng của khí trong lần thứ nhất là bao nhiêu J?
+LG: $A = +120$ J, $Q = +80$ J → $\Delta U = A + Q = 200$ J.
+
+### tln-cap-8-6 | 12-1:B2 | tln | 20
+nguon: K12- Trả lời ngắn — Cấp 8, câu 6
+Một lượng khí trong xilanh có thể trao đổi công và nhiệt với môi trường. Lần thứ nhất, khí nhận công 120 J và nhận nhiệt lượng 80 J. Lần thứ hai, khí nhận nhiệt lượng 50 J và thực hiện công 30 J.
+Độ biến thiên nội năng của khí trong lần thứ hai là bao nhiêu J?
+LG: Khí thực hiện công nên $A = -30$ J, $Q = +50$ J → $\Delta U = -30 + 50 = 20$ J.
+
+### tln-cap-9-1 | 12-1:B2 | tln | 600
+nguon: K12- Trả lời ngắn — Cấp 9, câu 1
+anh: de/cap9-n1.png@265,170,825,570
+Một lượng khí trong xilanh được đun nóng, dãn nở đẩy pit-tông sao cho áp suất khí không đổi. Hình bên là đồ thị p – V của quá trình khí chuyển từ trạng thái (1) sang trạng thái (2). Biết nội năng của khí tăng thêm 200 J; 1 lít = $10^{-3}$ m³.
+Công mà khí thực hiện trong quá trình trên là bao nhiêu J?
+LG: $|A| = p\Delta V = 2\cdot 10^5\cdot 3\cdot 10^{-3} = 600$ J.
+
+### tln-cap-9-2 | 12-1:B2 | tln | 800
+nguon: K12- Trả lời ngắn — Cấp 9, câu 2
+anh: de/cap9-n1.png@265,170,825,570
+Một lượng khí trong xilanh được đun nóng, dãn nở đẩy pit-tông sao cho áp suất khí không đổi. Hình bên là đồ thị p – V của quá trình khí chuyển từ trạng thái (1) sang trạng thái (2). Biết nội năng của khí tăng thêm 200 J; 1 lít = $10^{-3}$ m³.
+Nhiệt lượng mà khí nhận được trong quá trình trên là bao nhiêu J?
+LG: Khí thực hiện công nên $A = -600$ J; $Q = \Delta U - A = 200 + 600 = 800$ J.
+
+### tln-cap-9-3 | 12-1:B2 | tln | 40
+nguon: K12- Trả lời ngắn — Cấp 9, câu 3
+Một lượng khí được truyền nhiệt lượng 100 J; khí dãn nở và nội năng của khí tăng thêm 60 J. Sau đó khí được nén bằng một bơm: khí nhận công 50 J và nội năng của khí tăng thêm 30 J.
+Công mà khí thực hiện khi dãn nở là bao nhiêu J?
+LG: $A = \Delta U - Q = 60 - 100 = -40$ J, tức khí thực hiện công 40 J.
+
+### tln-cap-9-4 | 12-1:B2 | tln | 20
+nguon: K12- Trả lời ngắn — Cấp 9, câu 4
+Một lượng khí được truyền nhiệt lượng 100 J; khí dãn nở và nội năng của khí tăng thêm 60 J. Sau đó khí được nén bằng một bơm: khí nhận công 50 J và nội năng của khí tăng thêm 30 J.
+Khi bị nén, khí tỏa ra môi trường nhiệt lượng bao nhiêu J?
+LG: $Q = \Delta U - A = 30 - 50 = -20$ J, tức khí tỏa ra 20 J.
+
+### tln-cap-9-5 | 12-1:B2 | tln | 20
+nguon: K12- Trả lời ngắn — Cấp 9, câu 5
+Một viên đá khối lượng 0,2 kg được thả rơi từ độ cao 10 m xuống nền đất cứng và nằm yên ngay sau khi chạm đất. Lấy g = 10 m/s². Giả sử chỉ 60% độ giảm thế năng của viên đá chuyển hóa thành nội năng của viên đá và nền đất.
+Độ giảm thế năng của viên đá là bao nhiêu J?
+LG: $W_t = mgh = 0{,}2\cdot 10\cdot 10 = 20$ J.
+
+### tln-cap-9-6 | 12-1:B2 | tln | 12
+nguon: K12- Trả lời ngắn — Cấp 9, câu 6
+Một viên đá khối lượng 0,2 kg được thả rơi từ độ cao 10 m xuống nền đất cứng và nằm yên ngay sau khi chạm đất. Lấy g = 10 m/s². Giả sử chỉ 60% độ giảm thế năng của viên đá chuyển hóa thành nội năng của viên đá và nền đất.
+Độ tăng nội năng của viên đá và nền đất là bao nhiêu J? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Độ giảm thế năng 20 J; $\Delta U = 60\%\cdot 20 = 12$ J.
+
+### tln-cap-10-1 | 12-1:B3 | tln | 310
+nguon: K12- Trả lời ngắn — Cấp 10, câu 1
+Cơ thể người khỏe mạnh có nhiệt độ khoảng 37 °C.
+Nhiệt độ cơ thể người khỏe mạnh theo thang Kelvin là bao nhiêu K?
+LG: $T = 37 + 273 = 310$ K.
+
+### tln-cap-10-2 | 12-1:B3 | tln | 27
+nguon: K12- Trả lời ngắn — Cấp 10, câu 2
+Trong một phòng thí nghiệm, nhiệt độ được ghi là 300 K.
+Nhiệt độ trong phòng thí nghiệm theo thang Celsius là bao nhiêu °C?
+LG: $t = 300 - 273 = 27$ °C.
+
+### tln-cap-10-3 | 12-1:B3 | tln | 273
+nguon: K12- Trả lời ngắn — Cấp 10, câu 3
+anh: de/cap10-n2.png@270,132,820,532
+Hình bên là đồ thị biểu diễn nhiệt độ T theo thang Kelvin phụ thuộc vào nhiệt độ t theo thang Celsius.
+Theo đồ thị, nhiệt độ 0 °C ứng với bao nhiêu K?
+LG: Đồ thị cho: t = 0 °C ứng với T = 273 K.
+
+### tln-cap-10-4 | 12-1:B3 | tln | 100
+nguon: K12- Trả lời ngắn — Cấp 10, câu 4
+anh: de/cap10-n2.png@270,132,820,532
+Hình bên là đồ thị biểu diễn nhiệt độ T theo thang Kelvin phụ thuộc vào nhiệt độ t theo thang Celsius.
+Theo đồ thị, nhiệt độ 373 K ứng với bao nhiêu °C?
+LG: Đồ thị cho: T = 373 K ứng với t = 100 °C.
+
+### tln-cap-10-5 | 12-1:B3 | tln | 77
+nguon: K12- Trả lời ngắn — Cấp 10, câu 5
+Nitơ lỏng sôi ở nhiệt độ −196 °C.
+Nhiệt độ sôi của nitơ lỏng theo thang Kelvin là bao nhiêu K?
+LG: $T = -196 + 273 = 77$ K.
+
+### tln-cap-10-6 | 12-1:B3 | tln | 30
+nguon: K12- Trả lời ngắn — Cấp 10, câu 6
+Một vật được làm nóng từ 20 °C lên 50 °C.
+Độ tăng nhiệt độ của vật theo thang Kelvin là bao nhiêu K?
+LG: Độ chia của hai thang bằng nhau nên $\Delta T = \Delta t = 30$ K.
+
+### tln-cap-11-1 | 12-1:B4 | tln | 12
+nguon: K12- Trả lời ngắn — Cấp 11, câu 1
+anh: de/cap11-n1.png@245,172,846,568
+Một lượng chất lỏng khối lượng 0,200 kg được đun nóng bằng một nguồn nhiệt, chưa xảy ra sự chuyển thể. Hình bên là đồ thị nhiệt độ t của chất lỏng theo nhiệt lượng Q mà chất lỏng nhận vào.
+Để nhiệt độ chất lỏng tăng đến 50 °C cần cung cấp nhiệt lượng bao nhiêu kJ?
+LG: Từ đồ thị: t = 50 °C ứng với Q = 12 kJ.
+
+### tln-cap-11-2 | 12-1:B4 | tln | 2000
+nguon: K12- Trả lời ngắn — Cấp 11, câu 2
+anh: de/cap11-n1.png@245,172,846,568
+Một lượng chất lỏng khối lượng 0,200 kg được đun nóng bằng một nguồn nhiệt, chưa xảy ra sự chuyển thể. Hình bên là đồ thị nhiệt độ t của chất lỏng theo nhiệt lượng Q mà chất lỏng nhận vào.
+Nhiệt dung riêng của chất lỏng là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Q = 12000 J ứng với $\Delta t = 50 - 20 = 30$ K; $c = \dfrac{12000}{0{,}2\cdot 30} = 2000$ J/(kg·K).
+
+### tln-cap-11-3 | 12-1:B4 | tln | 3600
+nguon: K12- Trả lời ngắn — Cấp 11, câu 3
+Một chất lỏng khối lượng 0,500 kg được đun nóng bằng điện trở có công suất không đổi 36 W; coi toàn bộ nhiệt lượng do điện trở tỏa ra đều truyền cho chất lỏng.
+Nhiệt lượng do điện trở tỏa ra trong 100 s là bao nhiêu J?
+LG: $Q = P\tau = 36\cdot 100 = 3600$ J.
+
+### tln-cap-11-4 | 12-1:B4 | tln | 1800
+nguon: K12- Trả lời ngắn — Cấp 11, câu 4
+anh: de/cap11-n2.png@243,172,846,572
+Một chất lỏng khối lượng 0,500 kg được đun nóng bằng điện trở có công suất không đổi 36 W; coi toàn bộ nhiệt lượng do điện trở tỏa ra đều truyền cho chất lỏng. Hình bên là đồ thị nhiệt độ của chất lỏng theo thời gian đun.
+Nhiệt dung riêng của chất lỏng là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Sau 100 s: Q = 3600 J, $\Delta t = 24 - 20 = 4$ K; $c = \dfrac{3600}{0{,}5\cdot 4} = 1800$ J/(kg·K).
+
+### tln-cap-11-5 | 12-1:B4 | tln | 83,6
+nguon: K12- Trả lời ngắn — Cấp 11, câu 5
+Nhiệt dung riêng của nước là 4180 J/(kg·K). Người ta đun nóng 2 kg nước từ 20 °C lên 30 °C.
+Nhiệt lượng cần cung cấp cho lượng nước đó là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: $Q = mc\Delta t = 2\cdot 4180\cdot 10 = 83600$ J = 83,6 kJ.
+
+### tln-cap-11-6 | 12-1:B4 | tln | 10
+nguon: K12- Trả lời ngắn — Cấp 11, câu 6
+Nhiệt dung riêng của nhôm là 880 J/(kg·K). Một miếng nhôm khối lượng 0,5 kg nhận nhiệt lượng 4,4 kJ.
+Nhiệt độ của miếng nhôm tăng thêm bao nhiêu độ (K)? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: $\Delta t = \dfrac{Q}{mc} = \dfrac{4400}{0{,}5\cdot 880} = 10$ K.
+
+### tln-cap-12-1 | 12-1:B4 | tln | 500
+nguon: K12- Trả lời ngắn — Cấp 12, câu 1
+anh: de/cap12-n1.png@243,222,846,624
+pv: Hai đường "vật A", "vật B" trong hình là hai sắc xám gần nhau; cô xem hình khi in có phân biệt được không.
+Hai vật A và B cùng khối lượng 0,500 kg, cùng nhiệt độ ban đầu 20 °C, được đun bằng hai nguồn nhiệt giống nhau, mỗi nguồn có công suất 100 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho vật (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ của hai vật theo thời gian đun.
+Nhiệt dung riêng của chất làm vật A là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Sau 100 s: $Q = 100\cdot 100 = 10000$ J; vật A tăng $60 - 20 = 40$ K → $c = \dfrac{10000}{0{,}5\cdot 40} = 500$ J/(kg·K).
+
+### tln-cap-12-2 | 12-1:B4 | tln | 2
+nguon: K12- Trả lời ngắn — Cấp 12, câu 2
+anh: de/cap12-n1.png@243,222,846,624
+pv: Hai đường "vật A", "vật B" trong hình là hai sắc xám gần nhau; cô xem hình khi in có phân biệt được không.
+Hai vật A và B cùng khối lượng 0,500 kg, cùng nhiệt độ ban đầu 20 °C, được đun bằng hai nguồn nhiệt giống nhau, mỗi nguồn có công suất 100 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho vật (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ của hai vật theo thời gian đun.
+Nhiệt dung riêng của chất làm vật B gấp bao nhiêu lần của chất làm vật A?
+LG: Cùng m, cùng Q nên c tỉ lệ nghịch với $\Delta t$: $\dfrac{c_B}{c_A} = \dfrac{40}{20} = 2$.
+
+### tln-cap-12-3 | 12-1:B5 | tln | 300
+nguon: K12- Trả lời ngắn — Cấp 12, câu 3
+anh: de/cap12-n2.png@243,173,850,574
+Người ta đo nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn các khối chất rắn X khác nhau, mỗi khối đang ở nhiệt độ nóng chảy. Hình bên là đồ thị nhiệt lượng Q theo khối lượng m của khối chất.
+Nhiệt nóng chảy riêng của chất X là bao nhiêu kJ/kg? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Điểm (0,2 kg; 60 kJ): $\lambda = \dfrac{Q}{m} = \dfrac{60}{0{,}2} = 300$ kJ/kg.
+
+### tln-cap-12-4 | 12-1:B5 | tln | 90
+nguon: K12- Trả lời ngắn — Cấp 12, câu 4
+anh: de/cap12-n2.png@243,173,850,574
+Người ta đo nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn các khối chất rắn X khác nhau, mỗi khối đang ở nhiệt độ nóng chảy. Hình bên là đồ thị nhiệt lượng Q theo khối lượng m của khối chất.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn 0,3 kg chất X (đang ở nhiệt độ nóng chảy) là bao nhiêu kJ?
+LG: Từ đồ thị λ = 300 kJ/kg nên $Q = m\lambda = 0{,}3\cdot 300 = 90$ kJ.
+
+### tln-cap-12-5 | 12-1:B5 | tln | 300
+nguon: K12- Trả lời ngắn — Cấp 12, câu 5
+anh: de/cap12-n3.png@230,170,855,570
+Một khối chất rắn kết tinh khối lượng 0,500 kg được đun nóng liên tục bằng nguồn nhiệt công suất không đổi 200 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho khối chất. Hình bên là đồ thị nhiệt độ của khối chất theo thời gian đun.
+Thời gian khối chất nóng chảy là bao nhiêu giây?
+LG: Đoạn BC (nóng chảy) từ 100 s đến 400 s: 300 s.
+
+### tln-cap-12-6 | 12-1:B5 | tln | 120
+nguon: K12- Trả lời ngắn — Cấp 12, câu 6
+anh: de/cap12-n3.png@230,170,855,570
+Một khối chất rắn kết tinh khối lượng 0,500 kg được đun nóng liên tục bằng nguồn nhiệt công suất không đổi 200 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho khối chất. Hình bên là đồ thị nhiệt độ của khối chất theo thời gian đun.
+Nhiệt nóng chảy riêng của chất là bao nhiêu kJ/kg? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: $Q = P\tau = 200\cdot 300 = 60000$ J; $\lambda = \dfrac{Q}{m} = \dfrac{60000}{0{,}5} = 120000$ J/kg = 120 kJ/kg.
+
+### tln-cap-13-1 | 12-1:B5 | tln | 668
+nguon: K12- Trả lời ngắn — Cấp 13, câu 1
+Nhiệt nóng chảy riêng của nước đá là $3{,}34\cdot 10^5$ J/kg. Một khối nước đá khối lượng 2 kg đang ở 0 °C.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn khối nước đá là bao nhiêu kJ?
+LG: $Q = m\lambda = 2\cdot 3{,}34\cdot 10^5 = 6{,}68\cdot 10^5$ J = 668 kJ.
+
+### tln-cap-13-2 | 12-1:B5 | tln | 33,4
+nguon: K12- Trả lời ngắn — Cấp 13, câu 2
+Nhiệt nóng chảy riêng của nước đá là $3{,}34\cdot 10^5$ J/kg. Một khối nước đá khối lượng 0,1 kg đang ở 0 °C.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn khối nước đá là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: $Q = m\lambda = 0{,}1\cdot 3{,}34\cdot 10^5 = 33400$ J = 33,4 kJ.
+
+### tln-cap-13-3 | 12-1:B6 | tln | 80
+nguon: K12- Trả lời ngắn — Cấp 13, câu 3
+anh: de/cap13-n2.png@228,174,862,574
+Một ấm điện có công suất 836 W đun nước ở áp suất tiêu chuẩn; coi toàn bộ nhiệt lượng ấm tỏa ra đều truyền cho nước, bỏ qua nhiệt dung của ấm. Hình bên là đồ thị nhiệt độ của nước theo thời gian đun. Nhiệt dung riêng của nước là 4180 J/(kg·K).
+Từ lúc bắt đầu đun đến lúc nước sôi mất bao nhiêu giây?
+LG: Nước sôi khi nhiệt độ đạt 100 °C và không tăng nữa, tại τ = 80 s.
+
+### tln-cap-13-4 | 12-1:B4 | tln | 0,20
+nguon: K12- Trả lời ngắn — Cấp 13, câu 4
+anh: de/cap13-n2.png@228,174,862,574
+Một ấm điện có công suất 836 W đun nước ở áp suất tiêu chuẩn; coi toàn bộ nhiệt lượng ấm tỏa ra đều truyền cho nước, bỏ qua nhiệt dung của ấm. Hình bên là đồ thị nhiệt độ của nước theo thời gian đun. Nhiệt dung riêng của nước là 4180 J/(kg·K).
+Khối lượng nước trong ấm là bao nhiêu kg? (làm tròn kết quả đến chữ số hàng phần trăm)
+LG: $Q = P\tau = 836\cdot 80 = 66880$ J; $\Delta t = 80$ K; $m = \dfrac{Q}{c\Delta t} = \dfrac{66880}{4180\cdot 80} = 0{,}20$ kg.
+
+### tln-cap-13-5 | 12-1:B6 | tln | 2300
+nguon: K12- Trả lời ngắn — Cấp 13, câu 5
+anh: de/cap13-n3.png@244,172,848,570
+Người ta đo nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn các lượng chất lỏng Y khác nhau, mỗi lượng đang ở nhiệt độ sôi. Hình bên là đồ thị nhiệt lượng Q theo khối lượng m của chất lỏng.
+Nhiệt hóa hơi riêng của chất Y là bao nhiêu kJ/kg? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Điểm (0,10 kg; 230 kJ): $L = \dfrac{Q}{m} = \dfrac{230}{0{,}10} = 2300$ kJ/kg.
+
+### tln-cap-13-6 | 12-1:B6 | tln | 345
+nguon: K12- Trả lời ngắn — Cấp 13, câu 6
+anh: de/cap13-n3.png@244,172,848,570
+Người ta đo nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn các lượng chất lỏng Y khác nhau, mỗi lượng đang ở nhiệt độ sôi. Hình bên là đồ thị nhiệt lượng Q theo khối lượng m của chất lỏng.
+Nhiệt lượng cần để làm hóa hơi hoàn toàn 0,15 kg chất Y (đang ở nhiệt độ sôi) là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Từ đồ thị L = 2300 kJ/kg nên $Q = mL = 0{,}15\cdot 2300 = 345$ kJ.
+
+### tln-cap-14-1 | 12-1:B6 | tln | 1150
+nguon: K12- Trả lời ngắn — Cấp 14, câu 1
+Nhiệt hóa hơi riêng của nước ở 100 °C là $2{,}3\cdot 10^6$ J/kg.
+Nhiệt lượng cần để làm hóa hơi hoàn toàn 0,5 kg nước ở 100 °C là bao nhiêu kJ?
+LG: $Q = mL = 0{,}5\cdot 2{,}3\cdot 10^6 = 1{,}15\cdot 10^6$ J = 1150 kJ.
+
+### tln-cap-14-2 | 12-1:B6 | tln | 460
+nguon: K12- Trả lời ngắn — Cấp 14, câu 2
+Nhiệt hóa hơi riêng của nước ở 100 °C là $2{,}3\cdot 10^6$ J/kg.
+Nhiệt lượng tỏa ra khi 0,2 kg hơi nước ở 100 °C ngưng tụ hoàn toàn thành nước ở 100 °C là bao nhiêu kJ?
+LG: $Q = mL = 0{,}2\cdot 2{,}3\cdot 10^6 = 4{,}6\cdot 10^5$ J = 460 kJ.
+
+### tln-cap-14-3 | 12-1:B4 | tln | 33,4
+nguon: K12- Trả lời ngắn — Cấp 14, câu 3
+Người ta đun 0,10 kg nước từ 20 °C đến khi hóa hơi hoàn toàn ở 100 °C. Nhiệt dung riêng của nước là 4180 J/(kg·K); nhiệt hóa hơi riêng của nước là $2{,}3\cdot 10^6$ J/kg. Bỏ qua hao phí nhiệt.
+Nhiệt lượng cần để đun nóng lượng nước đó từ 20 °C lên 100 °C là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: $Q_1 = mc\Delta t = 0{,}1\cdot 4180\cdot 80 = 33440$ J ≈ 33,4 kJ.
+
+### tln-cap-14-4 | 12-1:B6 | tln | 263
+nguon: K12- Trả lời ngắn — Cấp 14, câu 4
+Người ta đun 0,10 kg nước từ 20 °C đến khi hóa hơi hoàn toàn ở 100 °C. Nhiệt dung riêng của nước là 4180 J/(kg·K); nhiệt hóa hơi riêng của nước là $2{,}3\cdot 10^6$ J/kg. Bỏ qua hao phí nhiệt.
+Nhiệt lượng cần cho cả quá trình (đun từ 20 °C đến hóa hơi hoàn toàn ở 100 °C) là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: $Q_1 = 33{,}44$ kJ; $Q_2 = mL = 230$ kJ; $Q = 263{,}44$ kJ ≈ 263 kJ.

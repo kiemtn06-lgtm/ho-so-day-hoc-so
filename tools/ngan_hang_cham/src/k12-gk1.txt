@@ -1,0 +1,803 @@
+### k12-gk1-1-mc-1 | 12-1:B1 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 1
+Sự chuyển từ thể khí sang thể lỏng gọi là
+A. sự ngưng kết.
+B. sự đông đặc.
+C. sự ngưng tụ.
+D. sự thăng hoa.
+LG: Khí → lỏng là ngưng tụ (Bài 1).
+
+### k12-gk1-1-mc-2 | 12-1:B1 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 2
+Sau khi bơi xong, một học sinh bước lên bờ trong lúc trời không lạnh nhưng vẫn thấy người lạnh hơn rõ rệt, nhất là khi có gió thổi. Nguyên nhân của hiện tượng này là do
+A. nước còn đọng trên da ngưng tụ, nên tỏa nhiệt lượng làm da lạnh đi
+B. nước còn đọng trên da nóng chảy, nên lấy nhiệt lượng từ không khí xung quanh
+C. nước còn đọng trên da bay hơi, nên thu nhiệt lượng từ cơ thể và làm cơ thể mất bớt nhiệt
+D. nước còn đọng trên da đông đặc, nên lấy nhiệt lượng từ cơ thể và làm da lạnh đi
+LG: Nước trên da bay hơi (hóa hơi) nên thu nhiệt lượng từ cơ thể, làm cơ thể lạnh đi. Gió làm tăng tốc độ bay hơi nên cảm giác lạnh rõ hơn. Ngưng tụ và đông đặc đều tỏa nhiệt, còn nóng chảy xảy ra khi chất rắn thu nhiệt, nên các phương án A, B, D sai.
+
+### k12-gk1-1-mc-3 | 12-1:B2 | tn | D
+nhom: dl1
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 3
+Biểu thức của định luật I nhiệt động lực học là
+A. ΔU = A − Q.
+B. ΔU = Q/A.
+C. ΔU = A.Q.
+D. ΔU = A + Q.
+LG: Độ biến thiên nội năng bằng tổng công và nhiệt lượng vật nhận được: ΔU = A + Q.
+
+### k12-gk1-1-mc-4 | 12-1:B2 | tn | C
+nhom: cachU
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 4
+Hai cách làm thay đổi nội năng của một vật là
+A. chỉ truyền nhiệt.
+B. chỉ thực hiện công.
+C. thực hiện công và truyền nhiệt.
+D. thay đổi vị trí và vận tốc của vật.
+LG: Nội năng thay đổi nhờ thực hiện công hoặc truyền nhiệt (hoặc cả hai).
+
+### k12-gk1-1-mc-5 | 12-1:B2 | tn | A
+nhom: dauAQ
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 5
+Trong hệ thức $\Delta U = A + Q$ của định luật I của nhiệt động lực học, nếu vật vừa nhận công vừa tỏa nhiệt lượng ra môi trường thì dấu của A và Q là
+A. $A > 0$ và $Q < 0$
+B. $A < 0$ và $Q > 0$
+C. $A > 0$ và $Q > 0$
+D. $A < 0$ và $Q < 0$
+LG: Theo quy ước, vật nhận công thì $A > 0$, vật tỏa nhiệt thì $Q < 0$. Vậy $A > 0$ và $Q < 0$.
+
+### k12-gk1-1-mc-6 | 12-1:B2 | tn | D
+nhom: thayU
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 6
+Cách nào sau đây làm thay đổi nội năng của vật bằng thực hiện công?
+A. Đun nước bằng bếp.
+B. Phơi vật ngoài nắng.
+C. Nhúng thìa vào cốc nước nóng.
+D. Cọ xát hai vật vào nhau.
+LG: Cọ xát: lực ma sát thực hiện công lên vật; các cách còn lại là truyền nhiệt (Bài 2).
+
+### k12-gk1-1-mc-7 | 12-1:B2 | tn | A
+nhom: noinang
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 7
+Nội năng của một vật là
+A. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+B. tổng động năng của các phân tử cấu tạo nên vật.
+C. tổng cơ năng của vật trong quá trình chuyển động.
+D. nhiệt lượng mà vật đã nhận được.
+
+### k12-gk1-1-mc-8 | 12-1:B2 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 8
+Xét ba tình huống: (1) dùng búa đóng đinh làm đầu đinh nóng lên; (2) thả thìa kim loại nguội vào cốc nước nóng làm thìa nóng lên; (3) bơm nhanh xe đạp làm thân bơm nóng lên. Cách làm thay đổi nội năng của vật trong mỗi tình huống lần lượt là
+A. truyền nhiệt, thực hiện công, truyền nhiệt
+B. thực hiện công, thực hiện công, truyền nhiệt
+C. truyền nhiệt, truyền nhiệt, thực hiện công
+D. thực hiện công, truyền nhiệt, thực hiện công
+LG: Tình huống (1) và (3): có lực tác dụng làm vật dịch chuyển (búa đập, nén khí) nên nội năng thay đổi do thực hiện công. Tình huống (2): thìa nhận năng lượng từ nước nóng khi tiếp xúc, không có công cơ học nên là truyền nhiệt.
+
+### k12-gk1-1-mc-9 | 12-1:B2 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 9
+Trong một quá trình đoạn nhiệt (Q = 0), hệ thức của định luật I trở thành
+A. ΔU = Q.
+B. ΔU = A.
+C. ΔU = 0.
+D. ΔU = A + Q.
+
+### k12-gk1-1-mc-10 | 12-1:B3 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 10
+Nhiệt kế thuỷ ngân hoạt động dựa trên hiện tượng
+A. nóng chảy của chất rắn.
+B. bay hơi của chất lỏng.
+C. giãn nở vì nhiệt của chất lỏng.
+D. thăng hoa của chất rắn.
+LG: Cột thuỷ ngân (hoặc rượu nhuộm màu) giãn nở đều khi nhiệt độ thay đổi.
+
+### k12-gk1-1-mc-11 | 12-1:B3 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 11
+Nhiệt độ không tuyệt đối (0 K) là nhiệt độ mà tại đó
+A. các phân tử của mọi chất đều ngừng tương tác với nhau và thế năng của chúng bằng không
+B. động năng chuyển động nhiệt của các phân tử hoặc nguyên tử bằng không và thế năng của chúng là tối thiểu
+C. các chất đều chuyển sang thể rắn và nội năng của chúng đều bằng không
+D. nước tinh khiết tồn tại đồng thời ở thể rắn, thể lỏng và thể hơi ở áp suất tiêu chuẩn
+LG: Nhiệt độ không tuyệt đối là nhiệt độ mà tất cả các chất có động năng chuyển động nhiệt của các phân tử hoặc nguyên tử bằng không và thế năng của chúng là tối thiểu (không phải bằng không). Phương án D mô tả điểm ba của nước.
+
+### k12-gk1-1-mc-12 | 12-1:B3 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 12
+Biết hệ thức chuyển đổi giữa thang Kelvin và thang Celsius là $T = t + 273$. Cặp giá trị nhiệt độ nào sau đây là tương ứng với nhau?
+A. $27$ °C và $246$ K
+B. $-273$ °C và $273$ K
+C. $300$ K và $573$ °C
+D. $27$ °C và $300$ K
+LG: Theo $T = t + 273$: 27 °C ứng với 300 K. Các cặp còn lại sai vì: 27 °C ứng với 300 K chứ không phải 246 K; −273 °C ứng với 0 K; 300 K ứng với 27 °C.
+
+### k12-gk1-1-mc-13 | 12-1:B5 | tn | B
+nhom: lamda
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 13
+Nhiệt nóng chảy riêng của một chất rắn là nhiệt lượng cần cung cấp để
+A. làm tăng nhiệt độ của 1 kg chất rắn đó thêm 1 K
+B. làm 1 kg chất rắn đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy
+C. làm một khối chất rắn đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy
+D. làm 1 kg chất rắn đó nóng chảy hoàn toàn ở bất kì nhiệt độ nào
+LG: Nhiệt nóng chảy riêng là nhiệt lượng cần cung cấp để làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy. Phương án A là định nghĩa nhiệt dung riêng.
+
+### k12-gk1-1-mc-14 | 12-1:B6 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 14
+Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần cung cấp để
+A. làm 1 kg chất lỏng đó hoá hơi một phần ở nhiệt độ bất kì
+B. làm tăng nhiệt độ của 1 kg chất lỏng đó đến nhiệt độ sôi
+C. làm 1 kg chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ sôi
+D. làm một khối chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ sôi
+LG: Nhiệt hoá hơi riêng là nhiệt lượng cần cung cấp để làm 1 kg chất lỏng hoá hơi hoàn toàn ở nhiệt độ sôi, xác định với khối lượng 1 kg và ở nhiệt độ sôi.
+
+### k12-gk1-1-mc-15 | 12-1:B4 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 15
+Nhiệt dung riêng của nhôm xấp xỉ $880$ J/(kg·K). Con số này có ý nghĩa là
+A. cần cung cấp nhiệt lượng khoảng $880$ J để làm tăng nhiệt độ của 1 kg nhôm thêm 1 K
+B. cần cung cấp nhiệt lượng khoảng $880$ J để làm nóng chảy hoàn toàn 1 kg nhôm
+C. cần cung cấp nhiệt lượng khoảng $880$ J để làm tăng nhiệt độ của mọi khối nhôm thêm 1 K
+D. nhôm tỏa ra nhiệt lượng khoảng $880$ J khi nhiệt độ của nó tăng thêm 1 K
+LG: Nhiệt dung riêng $880$ J/(kg·K) nghĩa là cần truyền nhiệt lượng 880 J cho 1 kg nhôm để nhiệt độ của nó tăng thêm 1 K. Phương án B nhầm với nhiệt nóng chảy riêng; C bỏ qua khối lượng 1 kg; D sai vì khi nhiệt độ tăng thì vật thu nhiệt chứ không tỏa nhiệt.
+
+### k12-gk1-1-mc-16 | 12-1:B6 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 16
+Trong quá trình chất lỏng đang sôi ở áp suất không đổi, nhiệt độ của chất lỏng không đổi vì nhiệt lượng nhận vào
+A. dùng để tăng động năng trung bình của các phân tử.
+B. dùng để thắng lực liên kết giữa các phân tử (tăng thế năng tương tác) khi chúng chuyển sang thể khí.
+C. làm giảm khối lượng của chất lỏng mà không cần năng lượng.
+D. toả hết ra môi trường.
+LG: Nhiệt độ liên hệ với động năng trung bình, giữ nguyên khi năng lượng chỉ làm thay đổi thế năng tương tác.
+
+### k12-gk1-1-mc-17 | 12-1:B2 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 17
+Trong động cơ đốt trong, tác nhân nhận nhiệt từ nguồn nóng là
+A. hơi nước trong nồi súp-de.
+B. khí do nhiên liệu bị đốt cháy toả ra trong xi lanh.
+C. không khí bên ngoài động cơ.
+D. dầu bôi trơn.
+
+### k12-gk1-1-mc-18 | 12-1:B4 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 18
+Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở, nhiệt kế và đồng hồ bấm giây. Nhóm tính nhiệt dung riêng theo công thức $c = \frac{U\cdot I\cdot t}{m\cdot \Delta T}$, trong đó U, I là hiệu điện thế và cường độ dòng điện qua dây điện trở, t là thời gian đun, m là khối lượng nước, ΔT là độ tăng nhiệt độ của nước. Kết quả các lần đo đều lớn hơn giá trị tra trong bảng. Phương án cải tiến nào sau đây hợp lí nhất để kết quả đo gần giá trị thực hơn?
+A. Chọn dây điện trở có điện trở lớn hơn để cường độ dòng điện qua dây nhỏ đi, nhờ đó nước nhận nhiệt chậm và đều hơn.
+B. Đun nước đến gần nhiệt độ sôi rồi mới bắt đầu bấm giờ để nhiệt độ nước tăng ổn định hơn khi đo.
+C. Dùng nhiệt lượng kế có vỏ cách nhiệt tốt, đậy nắp kín và vừa đun vừa khuấy nhẹ liên tục để nhiệt độ nước đồng đều.
+D. Bỏ qua số chỉ ban đầu của nhiệt kế và chỉ đọc nhiệt độ cuối vì nhiệt kế chỉ dùng để đo, không thu nhiệt lượng.
+LG: Công thức $c = \frac{U\cdot I\cdot t}{m\cdot \Delta T}$ coi toàn bộ nhiệt lượng $U\cdot I\cdot t$ do dây tỏa ra đều truyền cho nước. Thực tế một phần nhiệt lượng truyền cho vỏ bình, nhiệt kế và môi trường nên nước nhận được ít hơn, làm giá trị c tính ra lớn hơn giá trị thực. Muốn giảm sai số cần hạn chế thất thoát nhiệt (vỏ cách nhiệt, đậy nắp) và khuấy nhẹ để nhiệt độ nước đồng đều, nên C đúng. A không làm giảm thất thoát nhiệt. B làm nước ở nhiệt độ cao, chênh lệch với môi trường lớn nên mất nhiệt nhiều hơn. D làm sai cách xác định ΔT vì phải dùng cả nhiệt độ đầu và nhiệt độ cuối.
+
+### k12-gk1-1-tf-1 | 12-1:B1 | ds | DSDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 1
+Khi thắp một cây nến, phần sáp (parafin) ở gần ngọn lửa mềm ra rồi chảy thành chất lỏng, dâng dần theo bấc nến. Ở sát ngọn lửa, sáp lỏng bị biến thành hơi rồi cháy. Phần sáp lỏng chảy xuống rìa nến thì nguội dần và đông cứng lại, trong khi phần sáp ở xa ngọn lửa vẫn ở thể rắn.
+a) Sự biến đổi của sáp nến từ thể rắn sang thể lỏng ở gần ngọn lửa là sự nóng chảy.
+b) Khi sáp nến ở thể hơi (thể khí), các phân tử sáp sắp xếp có trật tự và chỉ dao động quanh vị trí cân bằng cố định.
+c) Sáp ở gần ngọn lửa nóng chảy vì các phân tử sáp nhận thêm năng lượng nên dao động mạnh hơn, liên kết giữa chúng yếu đi và sự sắp xếp có trật tự bị phá vỡ; còn sáp ở xa ngọn lửa nhận ít năng lượng nên vẫn ở thể rắn.
+d) Sáp lỏng ở gần ngọn lửa chỉ có thể hoá hơi khi nhiệt độ của nó đạt đúng nhiệt độ sôi, vì sự hoá hơi của chất lỏng chỉ xảy ra khi chất lỏng sôi.
+LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai.
+
+### k12-gk1-1-tf-2 | 12-1:B1 | ds | DSSD
+nhom: brown
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 2
+anh: de/k12gk1-h2.png
+Năm 1827, nhà thực vật học Robert Brown quan sát dưới kính hiển vi các hạt phấn hoa lơ lửng trong nước và thấy chúng chuyển động hỗn loạn, không ngừng theo những đường gấp khúc bất kì (chuyển động Brown). Hình 1a mô tả một hạt phấn hoa bị các phân tử nước va chạm; hình 1b là quỹ đạo của một hạt phấn hoa, vị trí được ghi lại sau những khoảng thời gian bằng nhau.
+a) Chuyển động hỗn loạn của hạt phấn hoa là do các phân tử nước chuyển động không ngừng và va chạm vào hạt phấn hoa từ mọi phía.
+b) Nếu giảm nhiệt độ của nước thì các hạt phấn hoa sẽ chuyển động nhanh hơn và hỗn loạn hơn.
+c) Nếu thay bằng các hạt phấn hoa có kích thước lớn hơn thì chuyển động hỗn loạn quan sát được sẽ rõ rệt hơn.
+d) Thí nghiệm cung cấp bằng chứng gián tiếp cho thấy các phân tử nước chuyển động hỗn loạn không ngừng.
+LG: Đáp án: a) Đúng · b) Sai · c) Sai · d) Đúng.
+
+### k12-gk1-1-tf-3 | 12-1:B2 | ds | DSDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 3
+Một nhóm học sinh tìm hiểu cách làm thay đổi nội năng của một khối hạt chì. Dụng cụ gồm: một ống nhựa dài 1,0 m, hai đầu bịt kín, bên ngoài bọc lớp xốp cách nhiệt, bên trong chứa 200 g hạt chì nhỏ; một cảm biến nhiệt độ đặt cố định trong khối hạt chì. Tiến hành: Bước 1: ghi nhiệt độ ban đầu của hạt chì. Bước 2: lật ngược ống thật nhanh 100 lần liên tiếp, sau mỗi lần lật các hạt chì rơi từ đầu trên xuống đầu dưới của ống. Bước 3: ghi nhiệt độ của hạt chì ngay sau khi lật xong, thấy nhiệt độ tăng khoảng 2 °C. Bước 4: để ống yên trong phòng một thời gian dài thì nhiệt độ của hạt chì giảm dần về nhiệt độ phòng. Quy ước: $\Delta U = A + Q$, trong đó A là công vật nhận được, Q là nhiệt lượng vật nhận được.
+a) Nội năng của khối hạt chì là tổng động năng và thế năng của các phân tử cấu tạo nên khối hạt chì.
+b) Nội năng của khối hạt chì chỉ phụ thuộc vào khối lượng và tốc độ chuyển động của cả khối hạt chì.
+c) Ở bước 2, nhiệt độ của hạt chì tăng là do hạt chì nhận công khi va chạm với nhau và với đáy ống, chứ không phải do nhận nhiệt từ một vật nóng nào.
+d) Ở bước 4, hạt chì không nhận công ($A = 0$) và tỏa nhiệt ra môi trường ($Q < 0$); theo định luật I của nhiệt động lực học, $\Delta U = Q$ nên nội năng của hạt chì tăng.
+LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai.
+
+### k12-gk1-1-tf-4 | 12-1:B6 | ds | DSDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4
+Một nhóm học sinh thiết kế phương án đo nhiệt hoá hơi riêng của nước bằng các dụng cụ sau: bình đun cách nhiệt có dây điện trở (dùng nguồn điện có hiệu điện thế U và cường độ dòng điện I không đổi), cân điện tử, nhiệt kế, đồng hồ bấm giây. Các bước tiến hành: (1) Cho nước vào bình rồi đun cho đến khi nước sôi ổn định, nhiệt kế chỉ nhiệt độ không đổi. (2) Đặt cả bình lên cân, đọc khối lượng bình và nước tại thời điểm $t_{1}$ là $m_{1}$. (3) Tiếp tục đun, đến thời điểm $t_{2}$ đọc khối lượng $m_{2}$. (4) Tính nhiệt lượng do dây điện trở toả ra trong khoảng thời gian Δt = $t_{2} - t_{1}$ bằng $Q = U\cdot I\cdot \Delta t$, rồi tính nhiệt hoá hơi riêng theo $L = \frac{Q}{\Delta m}$, với Δm = $m_{1} - m_{2}$. Kết quả nhóm thu được lớn hơn giá trị tham khảo của nước ở nhiệt độ sôi là $2{,}26\times 10^6$ J/kg.
+a) Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần cung cấp để 1 kg chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ sôi.
+b) Giá trị nhiệt hoá hơi riêng của nước khoảng $2{,}26\times 10^6$ J/kg có nghĩa là cần cung cấp nhiệt lượng $2{,}26\times 10^6$ J để 1 kg nước tăng thêm 1 K ở nhiệt độ sôi.
+c) Vì nước đang sôi có nhiệt độ không đổi nên phương án trên xác định nhiệt hoá hơi riêng thông qua khối lượng nước đã hoá hơi trong khoảng thời gian đun và nhiệt lượng do dây điện trở toả ra trong khoảng thời gian đó.
+d) Kết quả đo lớn hơn giá trị tham khảo là do hao phí nhiệt ra môi trường, vì hao phí nhiệt làm giá trị nhiệt hoá hơi riêng đo được nhỏ hơn giá trị thực.
+LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai.
+
+### k12-gk1-1-sa-1 | 12-1:B5 | tln | 33,6
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 1
+anh: de/k12gk1-g1.png
+Một khối nước đá khối lượng $m = 0{,}10$ kg ở −20 °C được đun nóng liên tục bằng nguồn nhiệt có công suất không đổi $P = 70$ W ở áp suất tiêu chuẩn. Coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho khối chất. Đồ thị nhiệt độ của chất theo thời gian đun được cho ở hình vẽ (đồ thị chỉ ghi đến lúc nước đang sôi, chưa cạn).
+Trong quá trình nóng chảy, nhiệt độ của chất không đổi nhưng chất vẫn nhận nhiệt lượng từ nguồn. Dựa vào đồ thị, nhiệt lượng mà khối chất nhận được trong suốt quá trình nóng chảy là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: Quá trình nóng chảy ứng với đoạn nằm ngang ở 0 °C, từ phút thứ 1 đến phút thứ 9, kéo dài 8 phút = 480 s. Nhiệt lượng nhận được: $Q = P\cdot t = 70\times 480 = 33600$ J = 33,6 kJ.
+
+### k12-gk1-1-sa-2 | 12-1:B6 | tln | 0,67
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 2
+anh: de/k12gk1-g1.png
+Một khối nước đá khối lượng $m = 0{,}10$ kg ở −20 °C được đun nóng liên tục bằng nguồn nhiệt có công suất không đổi $P = 70$ W ở áp suất tiêu chuẩn. Coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho khối chất. Đồ thị nhiệt độ của chất theo thời gian đun được cho ở hình vẽ (đồ thị chỉ ghi đến lúc nước đang sôi, chưa cạn).
+Nhiệt lượng khối chất nhận được trong giai đoạn nóng chảy là $Q_{1}$. Nhiệt lượng khối chất nhận được trong giai đoạn nước đang sôi từ phút thứ 19 đến phút thứ 31 là $Q_{2}$. Tính tỉ số $\frac{Q_{1}}{Q_{2}}$. (làm tròn kết quả đến chữ số hàng phần trăm)
+LG: Nguồn có công suất không đổi nên nhiệt lượng nhận được tỉ lệ với thời gian đun. Giai đoạn nóng chảy kéo dài 8 phút (từ phút 1 đến phút 9). Giai đoạn sôi kéo dài 12 phút (từ phút 19 đến phút 31). Do đó $\frac{Q_{1}}{Q_{2}} = \frac{8}{12} \approx  0{,}67$.
+
+### k12-gk1-1-sa-3 | 12-1:B2 | tln | 0,23
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 3
+Khí nhận nhiệt lượng 0,85 kJ và nội năng của nó tăng 0,62 kJ. Khí thực hiện công bao nhiêu kJ lên môi trường? (làm tròn đến hàng phần trăm)
+LG: A = ΔU − Q = 0,62 − 0,85 = −0,23 kJ ⇒ khí thực hiện công 0,23 kJ.
+
+### k12-gk1-1-sa-4 | 12-1:B4 | tln | 43,9
+nhom: sat500
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 4
+Một bình nhôm khối lượng 0,5 kg chứa 4 kg nước ở 20 °C. Người ta thả vào bình một miếng sắt khối lượng 0,2 kg đã nung nóng tới 500 °C. Bỏ qua sự truyền nhiệt ra môi trường xung quanh. Nhiệt dung riêng của nhôm là 896 J/(kg·K), của nước là 4180 J/(kg·K), của sắt là 460 J/(kg·K). Nhiệt lượng do miếng sắt tỏa ra là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: Q = 0,2 × 460 × (500 − 22,56) ≈ 43 925 J ≈ 43,9 kJ.
+
+### k12-gk1-1-sa-5 | 12-1:B4 | tln | 21,3
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 5
+anh: de/k12gk1-g2.png
+Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Khối lượng nước trong nhiệt lượng kế là $m = 0{,}300$ kg. Dây điện trở được nối với nguồn có hiệu điện thế $U = 12{,}0$ V và cường độ dòng điện $I = 4{,}0$ A, cả hai giá trị đều không đổi. Nước được khuấy nhẹ liên tục, nhiệt độ được ghi theo thời gian kể từ lúc đóng điện. Khi tính giá trị đo, bỏ qua nhiệt dung của nhiệt lượng kế và coi toàn bộ nhiệt lượng do dây điện trở tỏa ra $Q = U\cdot I\cdot t$ truyền cho nước. Đồ thị nhiệt độ của nước theo thời gian được cho ở hình vẽ; trên các đoạn đồ thị này nhiệt độ tăng đều theo thời gian.
+Dựa vào đồ thị, tính nhiệt lượng do dây điện trở tỏa ra từ lúc đóng điện cho đến khi nhiệt độ của nước đạt 40 °C, theo đơn vị kJ. (làm tròn kết quả đến chữ số hàng phần mười)
+LG: Nhiệt độ tăng đều 13 °C sau mỗi 6 phút. Để tăng từ 24 °C lên 40 °C (tăng 16 °C) cần thời gian $t = \frac{16\times 6}{13} \approx  7{,}385$ phút ≈ 443,1 s. Công suất của dây điện trở: $P = U\cdot I = 12{,}0\times 4{,}0 = 48$ W. Nhiệt lượng: $Q = P\cdot t = 48\times 443{,}1 \approx  21268$ J ≈ 21,3 kJ.
+
+### k12-gk1-1-sa-6 | 12-1:B4 | tln | 4,43
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 6
+anh: de/k12gk1-g2.png
+Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Khối lượng nước trong nhiệt lượng kế là $m = 0{,}300$ kg. Dây điện trở được nối với nguồn có hiệu điện thế $U = 12{,}0$ V và cường độ dòng điện $I = 4{,}0$ A, cả hai giá trị đều không đổi. Nước được khuấy nhẹ liên tục, nhiệt độ được ghi theo thời gian kể từ lúc đóng điện. Khi tính giá trị đo, bỏ qua nhiệt dung của nhiệt lượng kế và coi toàn bộ nhiệt lượng do dây điện trở tỏa ra $Q = U\cdot I\cdot t$ truyền cho nước. Đồ thị nhiệt độ của nước theo thời gian được cho ở hình vẽ; trên các đoạn đồ thị này nhiệt độ tăng đều theo thời gian.
+Từ số liệu của cả quá trình đo (từ phút 0 đến phút thứ 12), tính nhiệt dung riêng của nước theo đơn vị kJ/(kg·K). (làm tròn kết quả đến chữ số hàng phần trăm)
+LG: Thời gian đun: $t = 12\times 60 = 720$ s. Nhiệt lượng do dây điện trở tỏa ra: $Q = U\cdot I\cdot t = 12{,}0\times 4{,}0\times 720 = 34560$ J. Độ tăng nhiệt độ của nước: $\Delta t = 50 - 24 = 26$ °C, tức 26 K. Nhiệt dung riêng đo được: $c = \frac{Q}{m\cdot \Delta t} = \frac{34560}{0{,}300\times 26} \approx  4430{,}8$ J/(kg·K) ≈ 4,43 kJ/(kg·K). Giá trị này lớn hơn giá trị chuẩn 4,18 kJ/(kg·K) do trong thực tế có hao phí nhiệt.
+
+### k12-gk1-1-mc-102-1 | 12-1:B5 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 1 (mã 102)
+Công thức Q = λm dùng để tính nhiệt lượng cần cung cấp cho khối chất rắn kết tinh khi
+A. chất đang ở nhiệt độ nóng chảy và nóng chảy hoàn toàn.
+B. nhiệt độ của chất tăng thêm 1 K.
+C. chất đang ở thể khí.
+D. chất ở nhiệt độ bất kì.
+LG: Q = λm là nhiệt lượng làm khối chất (khối lượng m) nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+
+### k12-gk1-1-mc-102-2 | 12-1:B1 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 2 (mã 102)
+Quần áo ướt phơi ngoài trời nắng, có gió khô nhanh hơn vì
+A. ánh nắng làm nước trong quần áo sôi.
+B. gió làm nước ngưng tụ nhanh hơn.
+C. nhiệt độ cao và gió làm tăng tốc độ bay hơi của nước.
+D. gió làm nước đông đặc rồi thăng hoa.
+LG: Nhiệt độ cao và gió làm tăng tốc độ bay hơi của nước nên quần áo mau khô.
+
+### k12-gk1-1-mc-102-4 | 12-1:B2 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 4 (mã 102)
+Đơn vị của nội năng trong hệ SI là
+A. W.
+B. J.
+C. N.
+D. Pa.
+LG: Nội năng là một dạng năng lượng nên có đơn vị là jun (J).
+
+### k12-gk1-1-mc-102-6 | 12-1:B2 | tn | A
+nhom: noinang
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 6 (mã 102)
+Nội năng của một vật là
+A. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+B. động năng của vật khi chuyển động.
+C. nhiệt lượng vật nhận được khi bị đun nóng.
+D. cơ năng của vật.
+LG: Nội năng là tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+
+### k12-gk1-1-mc-102-7 | 12-1:B3 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 7 (mã 102)
+Hai vật tiếp xúc nhau và có cùng nhiệt độ. Kết luận nào sau đây là đúng?
+A. Giữa chúng vẫn có sự truyền nhiệt năng theo một chiều xác định.
+B. Chúng ở trạng thái cân bằng nhiệt và không có sự truyền nhiệt năng giữa chúng.
+C. Nội năng của hai vật bằng nhau.
+D. Khối lượng của hai vật bằng nhau.
+LG: Hai vật cùng nhiệt độ thì ở trạng thái cân bằng nhiệt, không có sự truyền nhiệt giữa chúng. Nội năng còn phụ thuộc khối lượng, chất cấu tạo nên chưa chắc bằng nhau.
+
+### k12-gk1-1-mc-102-9 | 12-1:B2 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 9 (mã 102)
+Phát biểu nào sau đây là đúng?
+A. Vật nào có nhiệt độ cao hơn thì chứa nhiều nhiệt lượng hơn.
+B. Nhiệt lượng là phần năng lượng được truyền từ vật này sang vật khác trong quá trình truyền nhiệt.
+C. Mọi vật đều chứa sẵn một lượng nhiệt lượng xác định.
+D. Nhiệt lượng và nội năng là hai tên gọi của cùng một đại lượng.
+LG: Nhiệt lượng là số đo phần nội năng được truyền đi trong quá trình truyền nhiệt, không phải là lượng nhiệt vật “chứa sẵn”.
+
+### k12-gk1-1-mc-102-10 | 12-1:B3 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 10 (mã 102)
+Nhiệt độ của một vật là đại lượng đặc trưng cho
+A. nhiệt lượng chứa trong vật.
+B. khối lượng của vật.
+C. mức độ nóng, lạnh của vật.
+D. thể tích của vật.
+LG: Nhiệt độ đặc trưng cho mức độ nóng, lạnh của vật.
+
+### k12-gk1-1-mc-102-11 | 12-1:B3 | tn | B
+nhom: 0K
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 11 (mã 102)
+Độ không tuyệt đối (0 K) tương ứng với nhiệt độ
+A. −373 °C.
+B. −273 °C.
+C. −100 °C.
+D. 0 °C.
+LG: 0 K = −273,15 °C ≈ −273 °C.
+
+### k12-gk1-1-mc-102-12 | 12-1:B3 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 12 (mã 102)
+Mỗi độ chia (1 K) trong thang Kelvin bằng
+A. 1/100 khoảng cách giữa hai nhiệt độ mốc.
+B. 1/273,16 khoảng cách giữa hai nhiệt độ mốc của thang này.
+C. 1/273,15 nhiệt độ sôi của nước.
+D. 1/1,8 độ chia của thang Fahrenheit.
+LG: Thang Kelvin có hai mốc là độ không tuyệt đối (0 K) và điểm ba của nước (273,16 K); 1 K bằng 1/273,16 khoảng cách giữa hai mốc đó.
+
+### k12-gk1-1-mc-102-13 | 12-1:B4 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 13 (mã 102)
+Hiệu suất của quá trình đun nóng một vật bằng nguồn nhiệt là
+A. tích của công suất và thời gian đun.
+B. tỉ số giữa nhiệt lượng do nguồn cung cấp và nhiệt lượng có ích.
+C. hiệu giữa nhiệt lượng cung cấp và nhiệt lượng có ích.
+D. tỉ số giữa nhiệt lượng có ích và nhiệt lượng do nguồn cung cấp.
+LG: Hiệu suất H = Q có ích / Q cung cấp.
+
+### k12-gk1-1-mc-102-14 | 12-1:B3 | tn | A
+nhom: 0K
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 14 (mã 102)
+Nhiệt độ 0 K ứng với nhiệt độ nào sau đây?
+A. −273 °C.
+B. −100 °C.
+C. 0 °C.
+D. 273 °C.
+LG: T(K) = t(°C) + 273 nên 0 K ứng với −273 °C.
+
+### k12-gk1-1-mc-102-15 | 12-1:B4 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 15 (mã 102)
+Một nhóm học sinh đo nhiệt dung riêng của nước với ba khối lượng nước khác nhau và thu được ba giá trị gần bằng nhau. Kết luận đúng rút ra từ thí nghiệm là
+A. nhiệt dung riêng của nước không phụ thuộc vào khối lượng nước.
+B. nhiệt dung riêng của nước tỉ lệ với khối lượng nước.
+C. phép đo đã sai vì ba giá trị phải khác nhau.
+D. nhiệt dung riêng của nước phụ thuộc vào công suất dây điện trở.
+LG: Ba giá trị gần bằng nhau cho thấy nhiệt dung riêng là đặc trưng của chất, không phụ thuộc khối lượng.
+
+### k12-gk1-1-mc-102-16 | 12-1:B4 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 16 (mã 102)
+Trong bộ tản nhiệt của máy biến thế người ta dùng dầu thay cho nước, mặc dù nhiệt dung riêng của nước lớn hơn. Lí do chủ yếu là vì
+A. dầu rẻ hơn nước.
+B. dầu không dẫn điện nên bảo đảm an toàn cho thiết bị điện.
+C. dầu có nhiệt độ sôi thấp hơn nước.
+D. dầu có khối lượng riêng lớn hơn nước.
+LG: Dầu là chất cách điện nên bảo đảm an toàn cho thiết bị điện, còn nước dẫn điện.
+
+### k12-gk1-1-mc-102-17 | 12-1:B5 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 17 (mã 102)
+Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá bằng nhiệt lượng kế, cần lau khô nước đá trước khi thả vào vì
+A. nước đá ướt có nhiệt độ thấp hơn 0 °C.
+B. lượng nước bám ngoài làm sai khối lượng nước đá thực sự đã nóng chảy.
+C. nước đá ướt không nóng chảy được.
+D. nước bám ngoài làm tăng nhiệt dung riêng của nước đá.
+LG: Nước bám ngoài làm khối lượng đo được lớn hơn khối lượng nước đá thực sự nóng chảy, gây sai số.
+
+### k12-gk1-1-mc-102-18 | 12-1:B4 | tn | C
+nhom: nangluongmc18
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 18 (mã 102)
+anh: de/k12gk102-mc18.png
+Đồ thị hình bên biểu diễn nhiệt lượng Q theo độ tăng nhiệt độ ΔT của hai vật làm từ cùng một chất. Tỉ số khối lượng $m_1/m_2$ bằng
+A. 0,5.
+B. 1.
+C. 2.
+D. 4.
+LG: Tại ΔT = 10 K: $Q_1 = 8{,}4$ kJ, $Q_2 = 4{,}2$ kJ. Cùng chất nên cùng c, và $Q = mc\Delta T$ nên $\dfrac{m_1}{m_2} = \dfrac{Q_1}{Q_2} = \dfrac{8{,}4}{4{,}2} = 2$.
+
+### k12-gk1-1-tf-102-1 | 12-1:B1 | ds | DSSD
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 1 (mã 102)
+anh: de/k12gk102-tf1.png
+Trong phòng có nhiệt độ không khí 30 °C, một học sinh đặt hai nhiệt kế giống nhau cạnh nhau: nhiệt kế (1) để khô, bầu của nhiệt kế (2) được bọc bằng một lớp bông tẩm cồn. Theo dõi số chỉ của hai nhiệt kế theo thời gian τ, học sinh vẽ được đồ thị như Hình 1.
+a) Nhiệt độ của nhiệt kế (2) giảm vì khi cồn bay hơi, các phân tử cồn có động năng lớn thoát ra khỏi mặt thoáng, làm động năng trung bình của các phân tử cồn còn lại giảm.
+b) Sự bay hơi của cồn chỉ xảy ra khi cồn đạt tới nhiệt độ sôi (78 °C).
+c) Từ phút thứ 4 trở đi, nhiệt độ của nhiệt kế (2) tăng dần vì hơi cồn ngưng tụ trở lại trên lớp bông và tỏa nhiệt.
+d) Nhiệt độ thấp nhất mà nhiệt kế (2) chỉ thấp hơn nhiệt độ không khí trong phòng 8 K.
+LG: Đáp án: a) Đúng · b) Sai · c) Sai · d) Đúng. a) Đúng: các phân tử có động năng lớn nhất thoát ra trước nên động năng trung bình của phần còn lại giảm, nhiệt độ giảm. b) Sai: sự bay hơi xảy ra ở mọi nhiệt độ, còn sôi mới xảy ra ở nhiệt độ sôi. c) Sai: từ phút thứ 4 cồn đã bay hơi hết nên nhiệt kế (2) nhận nhiệt từ không khí và nóng dần trở về 30 °C. d) Đúng: nhiệt độ thấp nhất là 22 °C, thấp hơn 30 °C là 8 °C = 8 K.
+
+### k12-gk1-1-tf-102-2 | 12-1:B1 | ds | DDSD
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 2 (mã 102)
+anh: de/k12gk102-tf2.png
+Bình chữa cháy CO₂ chứa khí CO₂ được nén ở dạng lỏng. Khi mở vòi phun, áp suất giảm đột ngột làm một phần CO₂ lỏng hóa hơi; quá trình này thu nhiệt mạnh nên phần hơi còn lại bị lạnh đột ngột và biến thành các hạt tuyết đá CO₂ (thể rắn). Tuyết đá này khi gặp đám cháy chuyển trực tiếp thành khí. Các quá trình được tóm tắt ở hình 3.
+a) Quá trình ① là sự hóa hơi và thu nhiệt lượng.
+b) Quá trình ② là sự chuyển từ thể khí sang thể rắn (sự ngưng kết).
+c) Quá trình ③ là sự nóng chảy của tuyết đá CO₂.
+d) Quá trình ③ thu nhiệt lượng từ đám cháy nên góp phần làm giảm nhiệt độ vùng cháy.
+LG: Đáp án: a) Đúng · b) Đúng · c) Sai · d) Đúng. a) Đúng: lỏng → khí là hóa hơi, thu nhiệt. b) Đúng: khí → rắn là sự ngưng kết. c) Sai: rắn → khí trực tiếp là sự thăng hoa, không phải nóng chảy. d) Đúng: thăng hoa thu nhiệt từ vùng cháy nên làm giảm nhiệt độ vùng cháy.
+
+### k12-gk1-1-tf-102-3 | 12-1:B3 | ds | DSDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 3 (mã 102)
+anh: de/k12gk102-tf3.png
+Hai vật X và Y được đặt tiếp xúc với nhau như hình 7. Nhiệt năng truyền từ vật X sang vật Y cho đến khi hai vật đạt trạng thái cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với môi trường.
+a) Nhiệt độ ban đầu của vật X cao hơn nhiệt độ ban đầu của vật Y.
+b) Nội năng của vật X luôn lớn hơn nội năng của vật Y.
+c) Khi hai vật đạt cân bằng nhiệt thì chúng có cùng nhiệt độ.
+d) Khi hai vật đạt cân bằng nhiệt thì nội năng của chúng bằng nhau.
+LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai. a) Đúng: nhiệt truyền từ vật có nhiệt độ cao (X, 70 °C) sang vật có nhiệt độ thấp (Y, 30 °C). b) Sai: nội năng còn phụ thuộc khối lượng và chất cấu tạo, không chỉ phụ thuộc nhiệt độ. c) Đúng: cân bằng nhiệt nghĩa là hai vật có cùng nhiệt độ t. d) Sai: cùng nhiệt độ chưa chắc nội năng bằng nhau vì nội năng còn phụ thuộc khối lượng, chất.
+
+### k12-gk1-1-tf-102-4 | 12-1:B6 | ds | DDDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4 (mã 102)
+anh: de/k12gk102-tf4.png
+Đun 0,5 kg chất rắn kết tinh X bằng nguồn nhiệt công suất không đổi 200 W, bỏ qua hao phí, cho đến khi X hoá hơi hoàn toàn. Đồ thị nhiệt độ – thời gian như hình bên.
+a) Nhiệt độ nóng chảy của X là 60 °C và nhiệt độ sôi của X là 140 °C.
+b) Trong 4 phút đầu, nhiệt lượng X nhận vào làm tăng động năng trung bình của các phân tử X ở thể rắn.
+c) Nhiệt dung riêng của X ở thể lỏng là 4800 J/(kg.K).
+d) Nhiệt hoá hơi riêng của X gấp 1,5 lần nhiệt nóng chảy riêng của X.
+LG: Đáp án: a) Đúng · b) Đúng · c) Đúng · d) Sai. a) Đúng: hai đoạn nằm ngang ở 60 °C (nóng chảy) và 140 °C (sôi). b) Đúng: trong 4 phút đầu nhiệt độ của chất rắn tăng nên động năng trung bình của các phân tử tăng. c) Đúng: thể lỏng từ phút 12 đến 28 (960 s), nhiệt độ tăng 60 → 140 °C: $c = \dfrac{200\cdot 960}{0{,}5\cdot 80} = 4800$ J/(kg·K). d) Sai: $\lambda = \dfrac{200\cdot 480}{0{,}5} = 1{,}92\cdot 10^5$ J/kg (8 phút); $L = \dfrac{200\cdot 960}{0{,}5} = 3{,}84\cdot 10^5$ J/kg (16 phút). Vậy L gấp 2 lần λ.
+
+### k12-gk1-1-sa-102-1 | 12-1:B4 | tln | 2000
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 1 (mã 102)
+anh: de/k12gk102-sa-g1.png
+Một khối chất rắn kết tinh có khối lượng 0,50 kg được đun nóng liên tục bằng một nguồn nhiệt có công suất không đổi 200 W; coi mọi nhiệt lượng nguồn tỏa ra đều truyền cho khối chất. Đồ thị nhiệt độ của khối chất theo thời gian ở hình 1.
+Nhiệt dung riêng của chất ở thể rắn là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Đoạn AB (thể rắn): $t = 300$ s, $\Delta t = 80 - 20 = 60$ K. $Q = Pt = 200\cdot 300 = 60000$ J. $c = \dfrac{Q}{m\Delta t} = \dfrac{60000}{0{,}5\cdot 60} = 2000$ J/(kg·K).
+
+### k12-gk1-1-sa-102-2 | 12-1:B5 | tln | 480
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 2 (mã 102)
+anh: de/k12gk102-sa-g1.png
+Một khối chất rắn kết tinh có khối lượng 0,50 kg được đun nóng liên tục bằng một nguồn nhiệt có công suất không đổi 200 W; coi mọi nhiệt lượng nguồn tỏa ra đều truyền cho khối chất. Đồ thị nhiệt độ của khối chất theo thời gian ở hình 1.
+Nhiệt nóng chảy riêng của chất là bao nhiêu kJ/kg? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Đoạn BC (nóng chảy): $t = 1500 - 300 = 1200$ s. $Q = 200\cdot 1200 = 240000$ J. $\lambda = \dfrac{Q}{m} = \dfrac{240000}{0{,}5} = 480000$ J/kg $= 480$ kJ/kg.
+
+### k12-gk1-1-sa-102-3 | 12-1:B2 | tln | 1,0
+nhom: congkhi
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 3 (mã 102)
+Cung cấp nhiệt lượng 1,5 J cho khí trong một xilanh nằm ngang. Khí nở ra, đẩy pit-tông chuyển động thẳng đều sang phải một đoạn 5,0 cm; nội năng của khí tăng thêm 0,5 J. Pit-tông chịu lực ma sát từ xilanh.
+Công mà khí thực hiện trong quá trình trên có độ lớn là bao nhiêu J? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: $\Delta U = A + Q$ nên $A = \Delta U - Q = 0{,}5 - 1{,}5 = -1{,}0$ J. Công khí nhận là −1,0 J, tức khí thực hiện công có độ lớn 1,0 J.
+
+### k12-gk1-1-sa-102-4 | 12-1:B2 | tln | 20
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 4 (mã 102)
+Cung cấp nhiệt lượng 1,5 J cho khí trong một xilanh nằm ngang. Khí nở ra, đẩy pit-tông chuyển động thẳng đều sang phải một đoạn 5,0 cm; nội năng của khí tăng thêm 0,5 J. Pit-tông chịu lực ma sát từ xilanh.
+Độ lớn lực ma sát giữa pit-tông và xilanh là bao nhiêu N? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Pit-tông chuyển động thẳng đều nên lực khí đẩy pit-tông cân bằng với lực ma sát: $F_{ms} = F$. Công của khí $A' = F\cdot s$ nên $F_{ms} = \dfrac{A'}{s} = \dfrac{1{,}0}{0{,}05} = 20$ N.
+
+### k12-gk1-1-sa-102-5 | 12-1:B4 | tln | 2400
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 5 (mã 102)
+anh: de/k12gk102-sa-g10.png
+Người ta đun nóng liên tục 0,200 kg chất lỏng X, ban đầu ở 28 °C, bằng một nguồn nhiệt có công suất không đổi, ở áp suất tiêu chuẩn, cho đến khi chất lỏng hóa hơi hoàn toàn. Hình 10 là đồ thị nhiệt độ t của chất theo nhiệt lượng Q nhận được. Bỏ qua sự trao đổi nhiệt với môi trường.
+Nhiệt dung riêng của chất lỏng X là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Đoạn AB: $Q = 24$ kJ, $\Delta t = 78 - 28 = 50$ K. $c = \dfrac{Q}{m\Delta t} = \dfrac{24000}{0{,}2\cdot 50} = 2400$ J/(kg·K).
+
+### k12-gk1-1-sa-102-6 | 12-1:B6 | tln | 850
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 6 (mã 102)
+anh: de/k12gk102-sa-g10.png
+Người ta đun nóng liên tục 0,200 kg chất lỏng X, ban đầu ở 28 °C, bằng một nguồn nhiệt có công suất không đổi, ở áp suất tiêu chuẩn, cho đến khi chất lỏng hóa hơi hoàn toàn. Hình 10 là đồ thị nhiệt độ t của chất theo nhiệt lượng Q nhận được. Bỏ qua sự trao đổi nhiệt với môi trường.
+Nhiệt hóa hơi riêng của chất lỏng X ở nhiệt độ sôi là bao nhiêu kJ/kg? (làm tròn kết quả đến chữ số hàng đơn vị)
+LG: Đoạn BC (sôi): $Q = 194 - 24 = 170$ kJ. $L = \dfrac{Q}{m} = \dfrac{170}{0{,}2} = 850$ kJ/kg.
+
+### k12-gk1-1-mc-103-1 | 12-1:B4 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 1 (mã 103)
+Không thể dùng công thức Q = m.c.ΔT để tính nhiệt lượng trao đổi trong quá trình
+A. khối nhôm nguội đi từ 100 °C xuống 30 °C.
+B. nước lỏng nóng lên từ 20 °C đến 60 °C.
+C. chất đang chuyển thể ở nhiệt độ không đổi.
+D. nước đá nóng lên từ −10 °C đến 0 °C.
+LG: Khi chất đang chuyển thể, nhiệt độ không đổi (ΔT = 0) nhưng vẫn trao đổi nhiệt; nhiệt lượng khi đó tính bằng Q = λm hoặc Q = Lm.
+
+### k12-gk1-1-mc-103-7 | 12-1:B2 | tn | B
+nhom: dl1
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 7 (mã 103)
+Hệ thức của định luật I của nhiệt động lực học là
+A. ΔU = A – Q.
+B. ΔU = A + Q.
+C. ΔU = Q – A.
+D. ΔU = A.Q.
+LG: Theo quy ước của chương trình (A là công vật nhận được, Q là nhiệt lượng vật nhận được): ΔU = A + Q. (Hệ thức ΔU = Q − A chỉ đúng khi A là công vật thực hiện lên môi trường.)
+
+### k12-gk1-1-mc-103-8 | 12-1:B2 | tn | B
+nhom: thayU
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 8 (mã 103)
+Cọ xát hai vật vào nhau làm chúng nóng lên. Nội năng của các vật tăng chủ yếu do
+A. vật truyền nhiệt cho môi trường.
+B. vật nhận công từ lực ma sát.
+C. vật thực hiện công lên môi trường.
+D. động năng của các phân tử giảm.
+LG: Lực ma sát thực hiện công lên các vật nên nội năng của chúng tăng.
+
+### k12-gk1-1-mc-103-10 | 12-1:B3 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 10 (mã 103)
+Khi dùng nhiệt kế đo nhiệt độ của một vật, số chỉ của nhiệt kế ổn định khi
+A. nhiệt kế nhận hết nhiệt lượng của vật.
+B. nhiệt kế và vật đạt cân bằng nhiệt.
+C. vật ngừng truyền công.
+D. vật có nhiệt độ bằng 0 °C.
+LG: Số chỉ ổn định khi nhiệt kế và vật có cùng nhiệt độ, tức đạt cân bằng nhiệt.
+
+### k12-gk1-1-mc-103-11 | 12-1:B3 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 11 (mã 103)
+Theo thang Celsius, nước đá đang tan (áp suất khí quyển chuẩn) có nhiệt độ
+A. 273 °C.
+B. 100 °C.
+C. 32 °C.
+D. 0 °C.
+LG: Nhiệt độ nước đá đang tan ở áp suất chuẩn là 0 °C (mốc dưới của thang Celsius).
+
+### k12-gk1-1-mc-103-13 | 12-1:B5 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 13 (mã 103)
+Đại lượng nào sau đây có đơn vị là J/kg?
+A. Nhiệt dung riêng.
+B. Nhiệt nóng chảy riêng.
+C. Nội năng.
+D. Nhiệt độ.
+LG: Nhiệt nóng chảy riêng λ = Q/m có đơn vị J/kg. Nhiệt dung riêng có đơn vị J/(kg·K); nội năng có đơn vị J; nhiệt độ có đơn vị K.
+
+### k12-gk1-1-mc-103-14 | 12-1:B6 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 14 (mã 103)
+Đơn vị của nhiệt hoá hơi riêng trong hệ SI là
+A. J/(kg.K).
+B. W/kg.
+C. J.kg.
+D. J/kg.
+LG: L = Q/m nên đơn vị là J/kg.
+
+### k12-gk1-1-mc-103-15 | 12-1:B6 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 15 (mã 103)
+Ra mồ hôi giúp cơ thể mát hơn khi trời nóng vì
+A. mồ hôi làm tăng nhiệt dung riêng của cơ thể.
+B. mồ hôi ngưng tụ và toả nhiệt vào cơ thể.
+C. mồ hôi có nhiệt độ thấp hơn 0 °C.
+D. mồ hôi bay hơi và thu nhiệt lượng từ cơ thể.
+LG: Mồ hôi bay hơi thu nhiệt lượng từ cơ thể nên cơ thể mát hơn.
+
+### k12-gk1-1-mc-103-16 | 12-1:B5 | tn | A
+nhom: lamdadothi
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 16 (mã 103)
+anh: de/k12gk103-mc16.png
+Đun nước đá bằng nguồn nhiệt ổn định, đồ thị nhiệt độ – thời gian như hình bên. Đoạn nằm ngang từ giây 21 đến giây 188 ứng với
+A. nước đá đang nóng chảy, rắn và lỏng cùng tồn tại ở 0 °C.
+B. nước đang sôi ở 0 °C.
+C. nước đá chỉ ở thể rắn, không nhận nhiệt.
+D. nước lỏng đang hoá hơi.
+LG: Đoạn nằm ngang ở 0 °C là giai đoạn nóng chảy: nhiệt độ không đổi, chất rắn và chất lỏng cùng tồn tại, chất vẫn nhận nhiệt.
+
+### k12-gk1-1-mc-103-17 | 12-1:B5 | tn | B
+nhom: lamda
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 17 (mã 103)
+Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần để
+A. làm 1 kg chất đó nóng lên thêm 1 °C.
+B. làm 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+C. làm 1 kg chất đó hoá hơi hoàn toàn.
+D. làm nóng chảy hoàn toàn khối chất đó.
+LG: Nhiệt nóng chảy riêng là nhiệt lượng cần để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+
+### k12-gk1-1-mc-103-18 | 12-1:B5 | tn | C
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 18 (mã 103)
+anh: de/k12gk103-mc18.png
+Với hai chất A, B ở đồ thị hình bên (cùng khối lượng, cùng công suất nguồn nhiệt), tỉ số nhiệt nóng chảy riêng $\dfrac{\lambda_B}{\lambda_A}$ bằng
+A. 0,42.
+B. 1,25.
+C. 2,40.
+D. 3,60.
+LG: Cùng khối lượng và cùng công suất nên $\lambda \sim$ thời gian nóng chảy. Chất A nóng chảy từ phút 2 đến phút 7 (5 phút); chất B nóng chảy từ phút 5 đến phút 17 (12 phút). $\dfrac{\lambda_B}{\lambda_A} = \dfrac{12}{5} = 2{,}40$.
+
+### k12-gk1-1-tf-103-1 | 12-1:B1 | ds | SDDS
+nhom: brown
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 1 (mã 103)
+anh: de/k12gk103-tf1.png
+Một nhóm học sinh tìm hiểu chuyển động của các phân tử. Họ dùng kính hiển vi quan sát một hạt phấn hoa trong nước ở hai nhiệt độ khác nhau (hạt phấn hoa như nhau, ghi vị trí của hạt sau những khoảng thời gian bằng nhau). Quỹ đạo thu được ở hình 1: hình (a) ứng với nước ở nhiệt độ thấp hơn, hình (b) ứng với nước ở nhiệt độ cao hơn.
+a) Chuyển động của các phân tử nước chính là chuyển động Brown.
+b) Quỹ đạo gấp khúc, bất kì của hạt phấn hoa cho thấy hạt chịu các lực va chạm không cân bằng từ các phân tử nước xung quanh.
+c) Ở nước có nhiệt độ cao hơn, hạt phấn hoa dịch chuyển mạnh hơn, chứng tỏ các phân tử nước chuyển động nhanh hơn.
+d) Kết quả quan sát cho thấy các hạt phấn hoa chuyển động còn các phân tử nước thì đứng yên.
+LG: Đáp án: a) Sai · b) Đúng · c) Đúng · d) Sai. a) Sai: chuyển động Brown là chuyển động của hạt phấn hoa (hạt lơ lửng), không phải của các phân tử nước. b) Đúng: các lực va chạm từ các phía không cân bằng nên hạt chuyển động hỗn loạn theo quỹ đạo gấp khúc. c) Đúng: nhiệt độ cao hơn thì các phân tử nước chuyển động nhanh hơn, va chạm mạnh hơn nên hạt dịch chuyển nhiều hơn. d) Sai: chính vì các phân tử nước chuyển động (không đứng yên) và va chạm vào hạt phấn hoa nên hạt mới chuyển động.
+
+### k12-gk1-1-tf-103-2 | 12-1:B1 | ds | DSDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 2 (mã 103)
+anh: de/k12gk103-tf2.png
+Đặt 2,0 g tinh thể iodine (màu tím đen) vào đáy một cốc thủy tinh, đậy miệng cốc bằng một đĩa thủy tinh đựng nước đá rồi đun nhẹ đáy cốc. Trong cốc xuất hiện khí màu tím, sau đó các tinh thể iodine bám vào mặt dưới của đĩa. Đồ thị khối lượng iodine rắn ở đáy cốc – đường (1) và bám trên đĩa – đường (2) theo thời gian τ được cho như Hình 1. Coi toàn bộ iodine không nằm ở đáy cốc hay trên đĩa đã thoát ra ngoài qua khe hở.
+a) Ở đáy cốc, iodine chuyển trực tiếp từ thể rắn sang thể khí; đó là sự thăng hoa.
+b) Khi hơi iodine gặp mặt đĩa lạnh và chuyển thành tinh thể, iodine thu nhiệt lượng từ đĩa.
+c) Sau 10 phút, khối lượng iodine đã thoát ra ngoài qua khe hở là 0,2 g.
+d) Tốc độ thăng hoa trung bình của iodine ở đáy cốc là 0,2 g/phút.
+LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai. a) Đúng: rắn → khí trực tiếp là sự thăng hoa. b) Sai: khí → rắn (ngưng kết) là quá trình tỏa nhiệt lượng cho đĩa. c) Đúng: sau 10 phút còn 0,8 g ở đáy cốc và 1,0 g trên đĩa nên đã thoát ra $2{,}0 - 0{,}8 - 1{,}0 = 0{,}2$ g. d) Sai: iodine ở đáy cốc giảm từ 2,0 g xuống 0,8 g trong 10 phút nên tốc độ là $\dfrac{1{,}2}{10} = 0{,}12$ g/phút.
+
+### k12-gk1-1-tf-103-3 | 12-1:B2 | ds | DDSD
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 3 (mã 103)
+anh: de/k12gk103-tf3.png
+Hình 5 mô tả khí trong một xilanh đặt thẳng đứng, đáy kín: người ta ấn pit-tông xuống nhanh, đồng thời dùng đèn cồn đun nóng đáy xilanh. Quy ước: ΔU = A + Q, trong đó A là công khí nhận được, Q là nhiệt lượng khí nhận được.
+a) Khi pit-tông bị ấn xuống, khí nhận công từ bên ngoài nên A > 0.
+b) Đèn cồn truyền nhiệt lượng cho khí nên Q > 0.
+c) Khí vừa nhận công vừa nhận nhiệt lượng nên nội năng của khí giảm.
+d) Nếu ngừng đun mà vẫn nén nhanh khí trong xilanh cách nhiệt thì nội năng của khí vẫn tăng.
+LG: Đáp án: a) Đúng · b) Đúng · c) Sai · d) Đúng. a) Đúng: khí bị nén nhận công nên A > 0. b) Đúng: khí nhận nhiệt từ đèn cồn nên Q > 0. c) Sai: A > 0 và Q > 0 nên ΔU = A + Q > 0, nội năng tăng. d) Đúng: xilanh cách nhiệt nên Q = 0, khí nhận công A > 0 nên ΔU = A > 0, nội năng tăng.
+
+### k12-gk1-1-tf-103-4 | 12-1:B4 | ds | DDDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4 (mã 103)
+anh: de/k12gk103-tf4.png
+Một học sinh xác định nhiệt dung riêng của một kim loại bằng phương pháp trộn: đổ 0,30 kg nước ở 20 °C vào nhiệt lượng kế, thả vào đó khối kim loại 0,20 kg đã đun nóng đến 100 °C, khuấy đều và theo dõi nhiệt độ của nước theo thời gian (đồ thị hình bên). Bỏ qua nhiệt dung của nhiệt lượng kế và hao phí; $c_{nước} = 4180$ J/(kg.K).
+a) Nhiệt độ cân bằng của hệ là 30 °C.
+b) Nhiệt lượng nước thu vào bằng nhiệt lượng khối kim loại toả ra.
+c) Nhiệt lượng nước thu vào khoảng 12,54 kJ.
+d) Nhiệt dung riêng của kim loại khoảng 1,79 kJ/(kg.K).
+LG: Đáp án: a) Đúng · b) Đúng · c) Đúng · d) Sai. a) Đúng: đồ thị cho thấy nhiệt độ của nước tăng từ 20 °C rồi ổn định ở 30 °C. b) Đúng: bỏ qua hao phí và nhiệt dung của nhiệt lượng kế nên $Q_{thu} = Q_{tỏa}$. c) Đúng: $Q_{thu} = 0{,}30\cdot 4180\cdot (30 - 20) = 12540$ J = 12,54 kJ. d) Sai: $c = \dfrac{Q}{m\Delta t} = \dfrac{12540}{0{,}20\cdot (100 - 30)} \approx 896$ J/(kg·K) ≈ 0,90 kJ/(kg·K) (không phải 1,79).
+
+### k12-gk1-1-sa-103-1 | 12-1:B1 | tln | 3
+nhom: dem5phatbieu
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 1 (mã 103)
+Cho các phát biểu về cấu trúc của các thể của chất: (1) Các phân tử chất rắn dao động quanh vị trí cân bằng xác định. (2) Các phân tử chất khí chuyển động hỗn loạn không ngừng. (3) Khoảng cách giữa các phân tử chất khí nhỏ hơn khoảng cách giữa các phân tử chất lỏng. (4) Chất lỏng có thể tích xác định nhưng không có hình dạng xác định. (5) Chất rắn dễ bị nén hơn chất khí.
+Có bao nhiêu phát biểu đúng trong 5 phát biểu trên?
+LG: Phát biểu (1), (2), (4) đúng. (3) sai vì khoảng cách giữa các phân tử khí lớn hơn của chất lỏng. (5) sai vì chất khí dễ bị nén hơn chất rắn. Vậy có 3 phát biểu đúng.
+
+### k12-gk1-1-sa-103-2 | 12-1:B1 | tln | 2
+nhom: demquatrinh
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 2 (mã 103)
+Cho các quá trình chuyển thể: nóng chảy, đông đặc, bay hơi, ngưng tụ, thăng hoa.
+Trong 5 quá trình chuyển thể đã nêu, có bao nhiêu quá trình tỏa nhiệt lượng?
+LG: Nóng chảy, bay hơi, thăng hoa là các quá trình thu nhiệt. Đông đặc và ngưng tụ là các quá trình tỏa nhiệt. Vậy có 2 quá trình.
+
+### k12-gk1-1-sa-103-3 | 12-1:B2 | tln | 88,2
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 3 (mã 103)
+Một vật khối lượng 1,0 kg trượt không vận tốc đầu từ đỉnh xuống chân một mặt phẳng nghiêng dài 18,0 m, nghiêng 30° so với mặt phẳng ngang. Tốc độ của vật ở chân mặt phẳng nghiêng là 4,0 m/s. Bỏ qua sự trao đổi nhiệt giữa hệ (vật và mặt phẳng nghiêng) với môi trường. Lấy g = 9,8 m/s².
+Độ giảm thế năng của vật trong quá trình trượt là bao nhiêu J? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: Độ cao của đỉnh: $h = \ell\sin 30° = 18{,}0\cdot 0{,}5 = 9{,}0$ m. Độ giảm thế năng: $W_t = mgh = 1{,}0\cdot 9{,}8\cdot 9{,}0 = 88{,}2$ J.
+
+### k12-gk1-1-sa-103-4 | 12-1:B2 | tln | 80,2
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 4 (mã 103)
+Một vật khối lượng 1,0 kg trượt không vận tốc đầu từ đỉnh xuống chân một mặt phẳng nghiêng dài 18,0 m, nghiêng 30° so với mặt phẳng ngang. Tốc độ của vật ở chân mặt phẳng nghiêng là 4,0 m/s. Bỏ qua sự trao đổi nhiệt giữa hệ (vật và mặt phẳng nghiêng) với môi trường. Lấy g = 9,8 m/s².
+Độ tăng nội năng của hệ (vật và mặt phẳng nghiêng) trong quá trình trượt là bao nhiêu J? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: Độ tăng động năng: $W_đ = \dfrac{1}{2}mv^2 = \dfrac{1}{2}\cdot 1{,}0\cdot 4{,}0^2 = 8{,}0$ J. Phần cơ năng giảm chuyển thành nội năng: $\Delta U = 88{,}2 - 8{,}0 = 80{,}2$ J.
+
+### k12-gk1-1-sa-103-5 | 12-1:B5 | tln | 16,7
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 5 (mã 103)
+Một bình nhôm khối lượng 200 g chứa 300 g nước ở 20 °C. Người ta thả vào bình một cục nước đá khối lượng 50 g ở 0 °C. Bỏ qua sự trao đổi nhiệt với môi trường. Nhiệt dung riêng của nhôm là 880 J/(kg·K), của nước là 4180 J/(kg·K); nhiệt nóng chảy riêng của nước đá là 3,34×10⁵ J/kg.
+Nhiệt lượng cần thiết để làm cục nước đá tan hoàn toàn ở 0 °C là bao nhiêu kJ? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: $Q = \lambda m = 3{,}34\cdot 10^5\cdot 0{,}05 = 16700$ J = 16,7 kJ.
+
+### k12-gk1-1-sa-103-6 | 12-1:B5 | tln | 7,3
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 6 (mã 103)
+Một bình nhôm khối lượng 200 g chứa 300 g nước ở 20 °C. Người ta thả vào bình một cục nước đá khối lượng 50 g ở 0 °C. Bỏ qua sự trao đổi nhiệt với môi trường. Nhiệt dung riêng của nhôm là 880 J/(kg·K), của nước là 4180 J/(kg·K); nhiệt nóng chảy riêng của nước đá là 3,34×10⁵ J/kg.
+Nhiệt độ của hệ khi có cân bằng nhiệt là bao nhiêu °C? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: Nhiệt lượng bình và nước tỏa ra khi hạ xuống 0 °C: $(0{,}2\cdot 880 + 0{,}3\cdot 4180)\cdot 20 = 28600$ J, lớn hơn 16700 J nên nước đá tan hết. Phương trình cân bằng nhiệt: $(0{,}2\cdot 880 + 0{,}3\cdot 4180)(20 - t) = 16700 + 0{,}05\cdot 4180\cdot t$. Suy ra $28600 - 1430t = 16700 + 209t$ nên $t = \dfrac{11900}{1639} \approx 7{,}3$ °C.
+
+### k12-gk1-1-mc-104-1 | 12-1:B1 | tn | D
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 1 (mã 104)
+Sự chuyển trực tiếp từ thể khí sang thể rắn gọi là
+A. sự thăng hoa.
+B. sự đông đặc.
+C. sự ngưng tụ.
+D. sự ngưng kết.
+LG: Khí → rắn trực tiếp là sự ngưng kết. (Rắn → khí trực tiếp mới là sự thăng hoa.)
+
+### k12-gk1-1-mc-104-7 | 12-1:B2 | tn | B
+nhom: dauAQ
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 7 (mã 104)
+Theo quy ước về dấu trong hệ thức ΔU = A + Q, trường hợp vật truyền nhiệt lượng cho vật khác ứng với
+A. Q > 0.
+B. Q < 0.
+C. A > 0.
+D. A < 0.
+LG: Vật nhận nhiệt thì Q > 0; vật truyền (tỏa) nhiệt lượng cho vật khác thì Q < 0.
+
+### k12-gk1-1-mc-104-8 | 12-1:B2 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 8 (mã 104)
+Vì sao nội năng của một vật phụ thuộc vào cả nhiệt độ và thể tích của vật?
+A. Vì nhiệt độ quyết định động năng phân tử, còn thể tích liên quan tới khoảng cách nên quyết định thế năng phân tử.
+B. Vì thể tích quyết định số phân tử của vật.
+C. Vì nhiệt độ quyết định khối lượng của vật.
+D. Vì nội năng tỉ lệ với tích của nhiệt độ và thể tích.
+LG: Nội năng gồm động năng phân tử (phụ thuộc nhiệt độ) và thế năng phân tử (phụ thuộc khoảng cách giữa các phân tử, tức thể tích).
+
+### k12-gk1-1-mc-104-9 | 12-1:B2 | tn | C
+nhom: cachU
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 9 (mã 104)
+Có thể làm thay đổi nội năng của một vật bằng hai cách là
+A. nung nóng và làm lạnh.
+B. nén và dãn.
+C. thực hiện công và truyền nhiệt.
+D. cọ xát và chiếu sáng.
+LG: Hai cách làm thay đổi nội năng là thực hiện công và truyền nhiệt.
+
+### k12-gk1-1-mc-104-12 | 12-1:B3 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 12 (mã 104)
+Hai nhiệt độ được dùng làm mốc của thang nhiệt độ Celsius là nhiệt độ
+A. đông đặc và nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn.
+B. của nước đá và nhiệt độ cơ thể người.
+C. thấp nhất có thể có và nhiệt độ sôi của nước.
+D. điểm ba của nước và nhiệt độ nóng chảy của vàng.
+LG: Thang Celsius lấy nhiệt độ đông đặc (0 °C) và nhiệt độ sôi (100 °C) của nước tinh khiết ở áp suất tiêu chuẩn làm hai mốc.
+
+### k12-gk1-1-mc-104-13 | 12-1:B5 | tn | A
+nhom: lamda
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 13 (mã 104)
+Nhiệt nóng chảy riêng của một chất rắn là nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn
+A. 1 kg chất đó ở nhiệt độ nóng chảy.
+B. 1 kg chất đó bắt đầu từ 0 °C.
+C. một vật có khối lượng bất kì ở nhiệt độ phòng.
+D. 1 g chất đó ở nhiệt độ bất kì.
+LG: Nhiệt nóng chảy riêng là nhiệt lượng cần để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+
+### k12-gk1-1-mc-104-14 | 12-1:B6 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 14 (mã 104)
+Nhiệt độ sôi của một chất lỏng phụ thuộc vào
+A. bản chất chất lỏng và áp suất trên mặt thoáng.
+B. chỉ khối lượng chất lỏng.
+C. chỉ thể tích bình chứa.
+D. công suất của nguồn nhiệt.
+LG: Nhiệt độ sôi phụ thuộc bản chất chất lỏng và áp suất khí trên mặt thoáng.
+
+### k12-gk1-1-mc-104-15 | 12-1:B4 | tn | A
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 15 (mã 104)
+Ban ngày thường có gió mát thổi từ biển vào đất liền. Nguyên nhân chính là do
+A. nhiệt dung riêng của nước lớn hơn của đất nên đất nóng lên nhanh hơn nước.
+B. nhiệt dung riêng của nước nhỏ hơn của đất.
+C. nước biển có khối lượng riêng lớn hơn đất.
+D. nước biển hấp thụ ít năng lượng mặt trời hơn đất.
+LG: Nhiệt dung riêng của nước lớn nên nước nóng lên chậm hơn đất; không khí trên đất liền nóng hơn bốc lên, không khí mát từ biển thổi vào.
+
+### k12-gk1-1-mc-104-17 | 12-1:B3 | tn | B
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 17 (mã 104)
+Nhiệt độ điểm ba của nước là nhiệt độ mà tại đó nước tinh khiết
+A. bắt đầu sôi ở áp suất tiêu chuẩn.
+B. tồn tại đồng thời ở cả ba thể rắn, lỏng và hơi.
+C. có khối lượng riêng lớn nhất.
+D. chuyển hoàn toàn thành hơi.
+LG: Điểm ba của nước (273,16 K) là nhiệt độ mà nước tồn tại đồng thời ở cả ba thể rắn, lỏng, hơi.
+
+### k12-gk1-1-mc-104-18 | 12-1:B4 | tn | C
+nhom: nangluongmc18
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 18 (mã 104)
+anh: de/k12gk104-mc18.png
+Đồ thị hình bên biểu diễn nhiệt lượng Q theo độ tăng nhiệt độ ΔT của hai vật làm từ cùng một chất. Khi 2 vật đều có độ tăng nhiệt độ 20 K thì nhiệt lượng chênh lệch của 2 vật nhận được là bao nhiêu kJ?
+A. 16,8.
+B. 4,8.
+C. 8,4.
+D. 4,2.
+LG: Từ đồ thị: tại ΔT = 10 K, $Q_1 = 8{,}4$ kJ và $Q_2 = 4{,}2$ kJ; Q tỉ lệ thuận với ΔT nên tại ΔT = 20 K: $Q_1 = 16{,}8$ kJ, $Q_2 = 8{,}4$ kJ. Chênh lệch: $16{,}8 - 8{,}4 = 8{,}4$ kJ.
+
+### k12-gk1-1-tf-104-1 | 12-1:B1 | ds | DDSD
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 1 (mã 104)
+anh: de/k12gk104-tf1.png
+Hình 2 gồm ba ô (1), (2), (3) mô tả sự sắp xếp của các phân tử (hình tròn) khi cùng một chất ở ba thể rắn, lỏng, khí; ba ô được sắp xếp theo thứ tự rắn – lỏng – khí. Bên phải là sơ đồ các quá trình chuyển thể, mỗi mũi tên được đánh số từ ① đến ⑥ và chỉ chiều chuyển thể.
+a) Ô (1) là thể rắn: các phân tử sắp xếp có trật tự và chỉ dao động quanh vị trí cân bằng cố định.
+b) Ô (2) là thể lỏng: các phân tử dao động quanh vị trí cân bằng không cố định nên chất có thể tích xác định nhưng không có hình dạng xác định.
+c) Ô (3) là thể khí: khoảng cách giữa các phân tử lớn và lực liên kết giữa chúng rất mạnh nên chất khí có thể tích xác định.
+d) Quá trình ① là sự nóng chảy (thu nhiệt lượng), quá trình ④ là sự ngưng tụ (tỏa nhiệt lượng).
+LG: Đáp án: a) Đúng · b) Đúng · c) Sai · d) Đúng. a) Đúng. b) Đúng. c) Sai: ở thể khí, khoảng cách giữa các phân tử lớn nhưng lực liên kết rất yếu nên chất khí không có hình dạng và thể tích xác định. d) Đúng: ① là rắn → lỏng (nóng chảy, thu nhiệt); ④ là khí → lỏng (ngưng tụ, tỏa nhiệt).
+
+### k12-gk1-1-tf-104-2 | 12-1:B1 | ds | DDSS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 2 (mã 104)
+anh: de/k12gk104-tf2.png
+Hình 1 mô tả cùng một chất khi ở thể rắn, thể lỏng và thể khí, được chuyển từ vật chứa này sang vật chứa khác.
+a) Khối chất rắn giữ nguyên hình dạng và thể tích khi được chuyển sang vật chứa khác.
+b) Chất lỏng khi đổ sang bình khác giữ nguyên thể tích nhưng thay đổi hình dạng theo bình chứa.
+c) Chất khí luôn chiếm toàn bộ thể tích của bình chứa vì lực liên kết giữa các phân tử khí rất mạnh.
+d) Các phân tử trong chất lỏng đứng yên tại các vị trí cố định, sát nhau.
+LG: Đáp án: a) Đúng · b) Đúng · c) Sai · d) Sai. a) Đúng: chất rắn có hình dạng và thể tích xác định. b) Đúng: chất lỏng có thể tích xác định, hình dạng theo bình chứa. c) Sai: chất khí chiếm toàn bộ thể tích bình chứa vì lực liên kết giữa các phân tử khí rất yếu. d) Sai: các phân tử chất lỏng không đứng yên mà dao động quanh các vị trí cân bằng luôn thay đổi.
+
+### k12-gk1-1-tf-104-3 | 12-1:B2 | ds | DSDS
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 3 (mã 104)
+anh: de/k12gk104-tf3.png
+Hình 2 là sơ đồ nguyên tắc hoạt động của động cơ nhiệt: trong mỗi chu trình, tác nhân nhận nhiệt lượng Q1 từ nguồn nóng, truyền nhiệt lượng Q2 cho nguồn lạnh và thực hiện công cơ học A. Một động cơ nhiệt có Q1 = 800 J và Q2 = 560 J trong mỗi chu trình.
+a) Động cơ nhiệt hoạt động dựa trên nguyên tắc biến đổi nội năng của nhiên liệu thành cơ năng.
+b) Công cơ học mà động cơ thực hiện trong mỗi chu trình là 1 360 J.
+c) Hiệu suất của động cơ (tỉ số giữa công cơ học A và nhiệt lượng Q1) là 30%.
+d) Sau mỗi chu trình, tác nhân trở về trạng thái ban đầu và độ biến thiên nội năng của tác nhân là 240 J.
+LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai. a) Đúng: động cơ nhiệt biến một phần nội năng của nhiên liệu thành công cơ học. b) Sai: $A = Q_1 - Q_2 = 800 - 560 = 240$ J. c) Đúng: $H = \dfrac{A}{Q_1} = \dfrac{240}{800} = 30\%$. d) Sai: sau mỗi chu trình tác nhân trở về trạng thái ban đầu nên $\Delta U = 0$.
+
+### k12-gk1-1-tf-104-4 | 12-1:B4 | ds | DSSD
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4 (mã 104)
+anh: de/k12gk104-tf4.png
+Ba khối kim loại bằng nhôm, sắt và đồng có cùng khối lượng 0,5 kg. Đồ thị nhiệt lượng Q cần cung cấp cho mỗi khối theo độ tăng nhiệt độ Δt của nó được cho như Hình 1; các đường (1), (2), (3) ứng với ba khối kim loại (chưa theo thứ tự). Biết nhiệt dung riêng của nhôm, sắt, đồng lần lượt là 880 J/kg.K, 440 J/kg.K và 380 J/kg.K (Bảng 4.1 SGK).
+a) Hệ số góc của mỗi đường trên đồ thị bằng tích mc của khối kim loại tương ứng.
+b) Đường (1) ứng với khối đồng.
+c) Nhiệt lượng cần cung cấp để khối nhôm tăng nhiệt độ từ 20 °C lên 60 °C là 1,76 kJ.
+d) Khi được cung cấp cùng một nhiệt lượng, độ tăng nhiệt độ của khối đồng lớn gấp khoảng 2,3 lần độ tăng nhiệt độ của khối nhôm.
+LG: Đáp án: a) Đúng · b) Sai · c) Sai · d) Đúng. a) Đúng: $Q = mc\Delta t$ nên hệ số góc của đường Q – Δt bằng $mc$. b) Sai: đường (1) dốc nhất (17,6 kJ tại 40 K, hệ số góc 440 J/K = 0,5·880) nên ứng với khối nhôm. c) Sai: $Q = 0{,}5\cdot 880\cdot 40 = 17600$ J = 17,6 kJ. d) Đúng: cùng Q, cùng m thì $\dfrac{\Delta t_{Cu}}{\Delta t_{Al}} = \dfrac{c_{Al}}{c_{Cu}} = \dfrac{880}{380} \approx 2{,}3$.
+
+### k12-gk1-1-sa-104-3 | 12-1:B2 | tln | 1,0
+nhom: congkhi
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 3 (mã 104)
+Cung cấp nhiệt lượng 1,5 J cho khí trong một xilanh nằm ngang. Khí nở ra, đẩy pit-tông chuyển động thẳng đều sang phải một đoạn 5,0 cm; nội năng của khí tăng thêm 0,5 J. Pit-tông chịu lực ma sát từ xilanh.
+Công mà khí thực hiện trong quá trình trên là bao nhiêu J? (làm tròn kết quả đến chữ số hàng phần mười)
+LG: $\Delta U = A + Q$ nên $A = \Delta U - Q = 0{,}5 - 1{,}5 = -1{,}0$ J. Công khí nhận là −1,0 J, tức khí thực hiện công 1,0 J.
+
+### k12-gk1-1-sa-104-5 | 12-1:B5 | tln | 3,34
+nhom: lamdadothi
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 5 (mã 104)
+anh: de/k12gk104-sa.png
+Đun nước đá khối lượng 0,50 kg bằng nguồn nhiệt công suất 1000 W; đồ thị nhiệt độ – thời gian như hình bên (nóng chảy từ giây 21 đến giây 188).
+Tính nhiệt nóng chảy riêng của nước đá theo đơn vị 10⁵ J/kg. (làm tròn đến hàng phần trăm)
+LG: Thời gian nóng chảy: $188 - 21 = 167$ s. $Q = Pt = 1000\cdot 167 = 167000$ J. $\lambda = \dfrac{Q}{m} = \dfrac{167000}{0{,}5} = 3{,}34\cdot 10^5$ J/kg.
+
+### k12-gk1-1-sa-104-6 | 12-1:B4 | tln | 2,10
+nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần III câu 6 (mã 104)
+anh: de/k12gk104-sa.png
+Đun nước đá khối lượng 0,50 kg bằng nguồn nhiệt công suất 1000 W; đồ thị nhiệt độ – thời gian như hình bên (từ −20 °C đến 0 °C trong 21 s đầu).
+Từ đoạn đầu của đồ thị, tính nhiệt dung riêng của nước đá theo kJ/(kg.K). (làm tròn đến hàng phần trăm)
+LG: $Q = Pt = 1000\cdot 21 = 21000$ J, $\Delta t = 0 - (-20) = 20$ K. $c = \dfrac{Q}{m\Delta t} = \dfrac{21000}{0{,}5\cdot 20} = 2100$ J/(kg·K) $= 2{,}10$ kJ/(kg·K).
