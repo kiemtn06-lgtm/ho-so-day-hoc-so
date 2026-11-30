@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giao thoa hai nguồn · GeoGebra</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0b1220;color:#e5e7eb;font:15px/1.4 "Segoe UI",Roboto,Arial,sans-serif}
+body{display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 64px 8px 12px;background:#111a2e;border-bottom:1px solid #24304a}
+header h1{margin:0;font-size:17px;flex:1;min-width:200px}
+header button,header a{font:600 14px "Segoe UI",sans-serif;color:#e5e7eb;background:#1c2742;border:1px solid #33415f;border-radius:999px;padding:7px 14px;cursor:pointer;text-decoration:none}
+header button:disabled{opacity:.4;cursor:default}
+p{margin:0;padding:6px 12px;color:#aab4c8;font-size:14px}
+main{flex:1;min-height:0;padding:6px}
+.khung{width:100%;height:100%;overflow:hidden}
+#bao{color:#fde047;text-align:center;padding:16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Bài 12. Giao thoa sóng mặt nước: hai nguồn S₁, S₂</h1>
+  <button type="button" id="bChay" disabled>⏸ Dừng sóng</button>
+  <button type="button" id="bLai" disabled>↺ Đặt lại</button>
+  <button type="button" id="bToan">⛶ Toàn màn hình</button>
+  <a href="k11-B12/giao-thoa-song-nuoc.ggb" download>⬇ Tải tệp .ggb</a>
+</header>
+<p>Kéo thanh λ (bước sóng) và d (khoảng cách S₁S₂) rồi quan sát số đường cực đại, cực tiểu. Đường đỏ: cực đại; đường nét đứt xanh lá: cực tiểu. Vòng tròn xanh nét liền là đỉnh sóng, nét đứt là hõm sóng.</p>
+<div id="bao">Đang tải GeoGebra… (cần có mạng)</div>
+<main><div class="khung" id="khung"><div id="ggb"></div></div></main>
+<script src="https://www.geogebra.org/apps/deployggb.js"></script>
+<script>
+var GGB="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";
+(function(){
+  var $=function(i){return document.getElementById(i)},api=null,chay=true;
+  function nut(){$("bChay").textContent=chay?"⏸ Dừng sóng":"▶ Cho sóng chạy"}
+  $("bToan").onclick=function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()};
+  $("bChay").onclick=function(){chay=!chay;if(chay)api.startAnimation();else api.stopAnimation();nut()};
+  $("bLai").onclick=function(){api.setBase64(GGB,function(){api.setCoordSystem(-12,12,-6.55,5.55);chay=true;api.startAnimation();nut()})};
+  if(!window.GGBApplet){$("bao").textContent="Không tải được GeoGebra. Kiểm tra mạng rồi mở lại, hoặc tải tệp .ggb để mở bằng phần mềm GeoGebra trên máy.";return}
+  new GGBApplet({appName:"classic",ggbBase64:GGB,width:1358,height:684,scaleContainerClass:"khung",autoHeight:false,allowUpscale:true,
+    showToolBar:false,showMenuBar:false,showAlgebraInput:false,showResetIcon:false,enableRightClick:false,enableShiftDragZoom:false,
+    language:"vi",borderColor:"#ffffff",
+    appletOnLoad:function(a){api=a;a.setCoordSystem(-12,12,-6.55,5.55);$("bao").hidden=true;a.startAnimation();$("bChay").disabled=$("bLai").disabled=false}},true).inject("ggb");
+})();
+</script>
+<!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
+<!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
+<!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
+</body>
+</html>

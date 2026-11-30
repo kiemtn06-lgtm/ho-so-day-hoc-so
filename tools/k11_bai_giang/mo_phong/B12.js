@@ -108,6 +108,7 @@
         } else {
           ui.chon("Hiện đường cực đại (nét liền)", cd, function (x) { cd = x });
           ui.chon("Hiện đường cực tiểu (nét đứt)", ct, function (x) { ct = x });
+          ui.nut("▶ Mô phỏng GeoGebra", function () { window.open("k11-B12-geogebra.html", "_blank", "noopener") });
         }
         return {
           ve: function (ctx, W, H, t) {
