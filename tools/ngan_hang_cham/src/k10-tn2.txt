@@ -1,0 +1,729 @@
+K10 trắc nghiệm (Chấm điểm: k10-tn-32), các câu CHỈ có ở mã đề 002–008 (câu đã có ở mã 001 thì không nhập lại). Gõ lại từ ảnh Cham tu dong/de/k10tn-00N-*.png ngày 01/12/2026, đã giải lại.
+Câu thiếu hoặc sai trong đề gốc đã sửa trong kho (ghi ở dòng nguon).
+
+### k10-tn-m002-1 | 10-2:B7 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 1
+nhom: tn-dothi-thangdeu
+anh: de/k10tn-002-1.png@328,56,772,146
+Chọn đồ thị biểu diễn sự phụ thuộc của độ dịch chuyển vào thời gian của vật chuyển động thẳng đều (độ dịch chuyển tính từ vị trí của vật lúc t = 0).
+A. Hình 3.
+B. Hình 1.
+C. Hình 2.
+D. Hình 4.
+LG: Chuyển động thẳng đều có d = vt: đồ thị là đường thẳng xiên góc đi qua gốc toạ độ.
+
+### k10-tn-m002-2 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 2
+nhom: tn-loai-saiso
+Sai số có tính quy luật và được lặp lại ở tất cả các lần đo gọi là
+A. sai số tương đối.
+B. sai số hệ thống.
+C. sai số tuyệt đối.
+D. sai số ngẫu nhiên.
+LG: Đó là định nghĩa sai số hệ thống.
+
+### k10-tn-m002-3 | 10-2:B7 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 3
+nhom: tn-dothi-3gd
+anh: k10-dothi-3gd.png
+Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh **vận tốc trung bình** trong các giai đoạn 1, 2, 3.
+A. $v_2 < v_3 < v_1$.
+B. $v_1 = v_2 < v_3$.
+C. $v_3 < v_1 < v_2$.
+D. $v_3 < v_2 = v_1$.
+LG: $v_1 = \dfrac{6}{3} = 2$ m/s; $v_2 = \dfrac{4-6}{1} = -2$ m/s; $v_3 = 0$. Vậy $v_2 < v_3 < v_1$.
+
+### k10-tn-m002-13 | 10-2:B7 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 13
+nhom: tn-dothi-3gd
+anh: k10-dothi-3gd.png
+Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh **tốc độ trung bình** trong các giai đoạn 1, 2, 3.
+A. $v_3 < v_2 = v_1$.
+B. $v_3 < v_1 < v_2$.
+C. $v_1 = v_2 < v_3$.
+D. $v_2 < v_3 < v_1$.
+LG: Tốc độ: $v_1 = 2$ m/s; $v_2 = 2$ m/s; $v_3 = 0$.
+
+### k10-tn-m002-4 | 10-2:B7 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 4
+nhom: tn-hai-duong
+anh: de/k10tn-002-4.png@22,37,455,377
+Cho hai chất điểm xuất phát từ cùng một vị trí, chuyển động trên cùng một đường thẳng có đồ thị độ dịch chuyển – thời gian như hình bên. So sánh vận tốc trung bình của hai xe (xe 1 ứng với đường I, xe 2 ứng với đường II).
+A. $v_1 = v_2$.
+B. $v_1 < v_2$.
+C. $v_2 < v_1$.
+D. Xe 2 đi nhanh hơn.
+LG: $v_1 = \dfrac{180}{3} = 60$ km/h; $v_2 = \dfrac{60}{3} = 20$ km/h.
+
+### k10-tn-m002-5 | 10-2:B5 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 5
+Khi vật đi được quãng đường $\Delta s$ rất nhỏ, độ dịch chuyển d, trong khoảng thời gian $\Delta t$ rất nhỏ thì công thức tính tốc độ tức thời là
+A. $v = \Delta s\cdot\Delta t$.
+B. $v = \dfrac{\Delta t}{\Delta s}$.
+C. $v = \dfrac{\Delta s}{\Delta t}$.
+D. $v = \dfrac{d}{\Delta t}$.
+LG: Tốc độ tức thời là tốc độ trung bình tính trong khoảng thời gian rất nhỏ.
+
+### k10-tn-m002-6 | 10-1:B2 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 6
+anh: de/k10tn-002-6.png@350,3,388,34
+Biển báo ở hình bên mang ý nghĩa là
+A. nơi nguy hiểm về điện.
+B. lưu ý cẩn thận.
+C. cẩn thận sét đánh.
+D. cảnh báo tia laser.
+LG: Biển tam giác có tia sét cảnh báo nơi nguy hiểm về điện.
+
+### k10-tn-m002-7 | 10-2:B8 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 7
+Gia tốc là một đại lượng
+A. vectơ, đặc trưng cho sự biến đổi nhanh hay chậm của vận tốc.
+B. vectơ, đặc trưng cho sự biến đổi nhanh hay chậm của chuyển động.
+C. đại số, đặc trưng cho sự biến đổi nhanh hay chậm của chuyển động.
+D. đại số, đặc trưng cho tính không đổi của vận tốc.
+LG: Gia tốc là đại lượng vectơ, đặc trưng cho sự biến đổi của vận tốc.
+
+### k10-tn-m002-10 | 10-1:B3 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 10
+nhom: tn-donvi-coban
+Candela là đơn vị của đại lượng nào?
+A. Cường độ dòng điện.
+B. Lượng chất.
+C. Nhiệt độ.
+D. Cường độ sáng.
+LG: Candela (cd) là đơn vị cường độ sáng.
+
+### k10-tn-m002-19 | 10-1:B3 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 19
+nhom: tn-donvi-coban
+Giây là đơn vị của đại lượng nào?
+A. Cường độ dòng điện.
+B. Nhiệt độ.
+C. Thời gian.
+D. Lượng chất.
+LG: Giây (s) là đơn vị thời gian.
+
+### k10-tn-m002-21 | 10-1:B3 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 21
+nhom: tn-donvi-coban
+Hệ SI có bao nhiêu đơn vị đo cơ bản?
+A. 2.
+B. 9.
+C. 7.
+D. 5.
+LG: Hệ SI có 7 đơn vị cơ bản.
+
+### k10-tn-m002-30 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 30
+nhom: tn-donvi-coban
+Mét là đơn vị của đại lượng nào?
+A. Nhiệt độ.
+B. Chiều dài.
+C. Lượng chất.
+D. Cường độ dòng điện.
+LG: Mét (m) là đơn vị chiều dài.
+
+### k10-tn-m003-8 | 10-1:B3 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 8
+nhom: tn-donvi-coban
+Kelvin là đơn vị của đại lượng nào?
+A. Cường độ sáng.
+B. Cường độ dòng điện.
+C. Nhiệt độ.
+D. Lượng chất.
+LG: Kelvin (K) là đơn vị nhiệt độ.
+
+### k10-tn-m004-29 | 10-1:B3 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 29
+nhom: tn-donvi-coban
+Mol là đơn vị của đại lượng nào?
+A. Cường độ dòng điện.
+B. Nhiệt độ.
+C. Lượng chất.
+D. Cường độ sáng.
+LG: Mol là đơn vị lượng chất.
+
+### k10-tn-m004-31 | 10-1:B3 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 31
+nhom: tn-donvi-coban
+Ampe là đơn vị của đại lượng nào?
+A. Lượng chất.
+B. Cường độ sáng.
+C. Cường độ dòng điện.
+D. Nhiệt độ.
+LG: Ampe (A) là đơn vị cường độ dòng điện.
+
+### k10-tn-m003-22 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 22
+nhom: tn-donvi-coban
+Phương án nào sau đây chỉ gồm các đơn vị cơ bản của hệ SI?
+A. Niutơn; mol.
+B. Candela; ampe.
+C. Vôn; jun.
+D. Mét; ôm.
+LG: Candela và ampe đều là đơn vị cơ bản.
+
+### k10-tn-m002-11 | 10-1:B1 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 11
+nhom: tn-ungdung-vatli
+Thấu kính hội tụ được chế tạo làm vật kính trong kính thiên văn là ứng dụng vật lí thuộc lĩnh vực nghề nghiệp nào?
+A. Y tế, sức khoẻ.
+B. Thông tin liên lạc.
+C. Công nghiệp.
+D. Nghiên cứu khoa học.
+LG: Kính thiên văn dùng để nghiên cứu vũ trụ.
+
+### k10-tn-m003-30 | 10-1:B1 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 30
+nhom: tn-ungdung-vatli
+Truyền tải thông tin giữa vệ tinh và Trái Đất bằng sóng vô tuyến là ứng dụng vật lí thuộc lĩnh vực nghề nghiệp nào?
+A. Y tế, sức khoẻ.
+B. Công nghiệp.
+C. Thông tin liên lạc.
+D. Nghiên cứu khoa học.
+LG: Đây là lĩnh vực thông tin liên lạc.
+
+### k10-tn-m004-9 | 10-1:B1 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 9
+nhom: tn-ungdung-vatli
+Dây chuyền sản xuất tự động là ứng dụng của Vật lí thuộc lĩnh vực nghề nghiệp nào?
+A. Thông tin liên lạc.
+B. Nghiên cứu khoa học.
+C. Y tế.
+D. Công nghiệp.
+LG: Tự động hoá sản xuất thuộc công nghiệp.
+
+### k10-tn-m004-23 | 10-1:B1 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 23
+nhom: tn-ungdung-vatli
+Công nghệ cảm biến trong việc kiểm soát chất lượng nông sản là ứng dụng của Vật lí vào ngành nào?
+A. Y tế.
+B. Thông tin liên lạc.
+C. Nông nghiệp.
+D. Giao thông vận tải.
+LG: Kiểm soát chất lượng nông sản thuộc nông nghiệp.
+
+### k10-tn-m008-14 | 10-1:B1 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 008, câu 14
+nhom: tn-ungdung-vatli
+Ví dụ nào sau đây thể hiện ứng dụng của Vật lí trong lĩnh vực y tế, sức khoẻ?
+A. Chụp X-quang, chụp cộng hưởng từ (MRI), nội soi, xạ trị giúp phát hiện và chữa bệnh.
+B. Sử dụng cáp quang để truyền dữ liệu Internet tốc độ cao.
+C. Phân bón hoá học giúp cây trồng phát triển.
+D. Máy cày kéo trên đồng ruộng.
+LG: Các kĩ thuật chẩn đoán và điều trị này thuộc y tế.
+
+### k10-tn-m002-26 | 10-1:B2 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 26
+Quy tắc nào sau đây không phải là quy tắc an toàn trong phòng thực hành Vật lí?
+A. Tự ý thay đổi quy trình thí nghiệm để nhanh gọn hơn.
+B. Đọc kĩ chỉ dẫn và kí hiệu trên các thiết bị thí nghiệm.
+C. Tiến hành thí nghiệm xong thì sắp xếp các dụng cụ gọn gàng, đúng chỗ.
+D. Chỉ tiến hành thí nghiệm khi được giáo viên hướng dẫn cho phép.
+LG: Không được tự ý thay đổi quy trình thí nghiệm.
+
+### k10-tn-m004-4 | 10-1:B2 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 4
+anh: de/k10tn-004-4.png@40,35,915,93
+Biển báo nào ở hình dưới đây cảnh báo khu vực có chất phóng xạ?
+A. Hình A.
+B. Hình B.
+C. Hình C.
+D. Hình D.
+LG: Biển có kí hiệu ba cánh quạt cảnh báo chất phóng xạ.
+
+### k10-tn-m004-22 | 10-1:B2 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 22
+Chọn câu sai. Hoạt động tuân thủ nguyên tắc an toàn khi sử dụng điện là
+A. kiểm tra mạch có điện bằng bút thử điện.
+B. thường xuyên kiểm tra hệ thống đường điện và dụng cụ sử dụng điện.
+C. đến gần nhưng không tiếp xúc với máy biến thế và lưới điện cao áp.
+D. bọc kĩ các dây điện bằng vật liệu cách điện.
+LG: Phải giữ khoảng cách an toàn với máy biến thế và lưới điện cao áp.
+
+### k10-tn-m004-25 | 10-1:B2 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 25
+Khi có sự cố chập cháy dây điện trong lúc làm thí nghiệm ở phòng thực hành, việc cần làm trước tiên là
+A. ngắt nguồn điện.
+B. nhanh chóng thoát ra ngoài.
+C. dùng nước để dập tắt đám cháy.
+D. dùng khí $CO_2$ để dập đám cháy.
+LG: Phải ngắt nguồn điện trước.
+
+### k10-tn-m007-32 | 10-1:B2 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 007, câu 32
+Hoạt động nào sau đây bảo đảm an toàn trong phòng thí nghiệm?
+A. Dùng tay ướt cắm điện vào nguồn điện.
+B. Bỏ chất thải thí nghiệm vào đúng nơi quy định.
+C. Chạy nhảy, vui đùa trong phòng thí nghiệm.
+D. Mang đồ ăn, thức uống vào phòng thí nghiệm.
+LG: Chất thải phải bỏ đúng nơi quy định.
+
+### k10-tn-m003-19 | 10-1:B2 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 19
+pv: Năm hình trong đề gốc rất nhỏ, khó nhìn rõ từng vi phạm; cô xem hình trước khi in.
+anh: de/k10tn-003-19.png@102,64,350,152
+Trong các hình ở hình bên, số hình không phù hợp với quy tắc an toàn trong phòng thực hành Vật lí là
+A. ba hình.
+B. hai hình.
+C. năm hình.
+D. bốn hình.
+LG: Cả năm hình đều có việc làm không an toàn (theo đáp án của đề gốc).
+
+### k10-tn-m003-4 | 10-1:B3 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 4
+nhom: tn-hanche-saiso
+Chọn đáp án đúng. Phương pháp để hạn chế sai số ngẫu nhiên là
+A. hiệu chỉnh dụng cụ đo trước khi đo.
+B. thực hiện phép đo trong mọi điều kiện.
+C. đo nhiều lần rồi lấy giá trị trung bình.
+D. chọn dụng cụ đo có độ chính xác cao.
+LG: Đo nhiều lần và lấy trung bình làm giảm sai số ngẫu nhiên.
+
+### k10-tn-m003-26 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 26
+nhom: tn-hanche-saiso
+Chọn đáp án sai. Về phương pháp để hạn chế sai số:
+A. Thực hiện phép đo trong điều kiện tối ưu nhất.
+B. Chỉ cần làm cẩn thận là được.
+C. Chọn dụng cụ đo có độ chính xác cao.
+D. Hiệu chỉnh dụng cụ đo trước khi đo.
+LG: Chỉ cẩn thận thì chưa đủ để hạn chế sai số.
+
+### k10-tn-m006-29 | 10-1:B3 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 006, câu 29
+nhom: tn-hanche-saiso
+Chọn đáp án đúng nhất. Phương pháp để hạn chế sai số hệ thống là
+A. hiệu chỉnh dụng cụ đo trước khi đo, chọn dụng cụ đo có độ chính xác cao.
+B. hiệu chỉnh dụng cụ đo trước khi đo.
+C. đo nhiều lần rồi lấy giá trị trung bình.
+D. chọn dụng cụ đo có độ chính xác cao.
+LG: Sai số hệ thống gắn với dụng cụ đo.
+
+### k10-tn-m003-13 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 13
+nhom: tn-congthuc-saiso
+Sai số tỉ đối của đại lượng $F = x\cdot y$ được tính bằng công thức nào sau đây?
+A. $\delta F = \delta x - \delta y$.
+B. $\delta F = \delta x + \delta y$.
+C. $\delta F = \delta x\cdot\delta y$.
+D. $\delta F = \dfrac{\delta x}{\delta y}$.
+LG: Sai số tỉ đối của một tích bằng tổng các sai số tỉ đối.
+
+### k10-tn-m004-8 | 10-1:B3 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 8
+nhom: tn-congthuc-saiso
+Sai số tuyệt đối của đại lượng $F = x \pm y$ được tính bằng công thức nào sau đây?
+A. $\Delta F = \Delta x - \Delta y$.
+B. $\Delta F = \Delta x\cdot\Delta y$.
+C. $\Delta F = \Delta x \pm \Delta y$.
+D. $\Delta F = \Delta x + \Delta y$.
+LG: Sai số tuyệt đối của tổng hay hiệu bằng tổng các sai số tuyệt đối.
+
+### k10-tn-m003-27 | 10-1:B3 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 27
+nhom: tn-congthuc-saiso
+Khi đo trực tiếp đại lượng x, gọi $\overline{x}$ là giá trị trung bình, $\Delta x_{dc}$ là sai số dụng cụ, $\overline{\Delta x}$ là sai số tuyệt đối trung bình, $\Delta x$ là sai số tuyệt đối của phép đo. Sai số tỉ đối của phép đo được xác định bằng công thức
+A. $\delta x = \dfrac{\Delta x_{dc}}{\overline{\Delta x}}\cdot 100\%$.
+B. $\delta x = \dfrac{\overline{\Delta x}}{\overline{x}}\cdot 100\%$.
+C. $\delta x = \dfrac{\Delta x_{dc}}{\overline{x}}\cdot 100\%$.
+D. $\delta x = \dfrac{\Delta x}{\overline{x}}\cdot 100\%$.
+LG: Sai số tỉ đối bằng tỉ số giữa sai số tuyệt đối và giá trị trung bình.
+
+### k10-tn-m006-2 | 10-1:B3 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 006, câu 2
+nhom: tn-congthuc-saiso
+Kết quả phép đo một đại lượng được biểu diễn bằng công thức
+A. $x = \overline{x} \pm \Delta x$.
+B. $x = x \pm \Delta x$.
+C. $x = x - \Delta x$.
+D. $x = \overline{x} + \Delta x$.
+LG: Ghi kết quả dưới dạng giá trị trung bình kèm sai số tuyệt đối.
+
+### k10-tn-m003-20 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 20
+nhom: tn-loai-saiso
+Sai số xuất phát từ sai sót, phản xạ của người làm thí nghiệm hoặc từ những yếu tố ngẫu nhiên bên ngoài gọi là
+A. sai số tương đối.
+B. sai số ngẫu nhiên.
+C. sai số hệ thống.
+D. sai số tuyệt đối.
+LG: Đó là sai số ngẫu nhiên.
+
+### k10-tn-m007-15 | 10-1:B3 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 007, câu 15
+nhom: tn-loai-saiso
+anh: de/k10tn-007-15.png@95,56,460,176
+Đo nhiều lần chiều dài một chiếc bút chì bằng một thước thẳng, kết quả mỗi lần đo chênh lệch nhỏ do cách đặt vật, góc nhìn khác nhau (hình bên). Sự chênh lệch này là do sai số
+A. tuyệt đối.
+B. ngẫu nhiên.
+C. hệ thống.
+D. tương đối.
+LG: Chênh lệch không theo quy luật là sai số ngẫu nhiên.
+
+### k10-tn-m002-32 | 10-1:B3 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 32
+anh: de/k10tn-002-32.png@26,49,272,117
+Hình bên là các cân đồng hồ có số chỉ tối đa khác nhau. Để cân một vật có khối lượng khoảng 20 kg, nên chọn cân ở hình nào?
+A. Hình 1.
+B. Hình 2.
+C. Hình 4.
+D. Hình 3.
+LG: Chọn cân có giới hạn đo lớn hơn và gần 20 kg nhất: cân 30 kg.
+
+### k10-tn-m002-16 | 10-2:B5 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 16
+nhom: tn-tocdo-tucthoi
+Tốc độ tức thời cho biết
+A. mức độ nhanh chậm trong khoảng thời gian xác định.
+B. mức độ nhanh chậm của chuyển động tại một thời điểm xác định.
+C. độ nhanh, chậm của một chuyển động.
+D. vận tốc của vật biến đổi nhanh hay chậm.
+LG: Tốc độ tức thời gắn với một thời điểm.
+
+### k10-tn-m002-25 | 10-2:B5 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 25
+nhom: tn-dungcu-tocdo
+Thiết bị dùng để đo tốc độ chuyển động của vật là
+A. tốc kế.
+B. gia tốc kế.
+C. nhiệt kế.
+D. ampe kế.
+LG: Tốc kế đo tốc độ.
+
+### k10-tn-m003-9 | 10-2:B5 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 9
+nhom: tn-dungcu-tocdo
+Để đo tốc độ tức thời của các phương tiện giao thông trên đường, cảnh sát giao thông sử dụng
+A. súng bắn tốc độ.
+B. cổng quang điện.
+C. thước và đồng hồ đo thời gian.
+D. đồng hồ công tơ mét (tốc kế) của xe vi phạm.
+LG: Cảnh sát giao thông dùng súng bắn tốc độ.
+
+### k10-tn-m003-2 | 10-2:B5 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 2
+Chuyển động thẳng đều có
+A. tốc độ tức thời thay đổi.
+B. tốc độ tức thời không đổi.
+C. vận tốc trung bình dương, âm hoặc bằng 0.
+D. tốc độ trung bình bằng không.
+LG: Chuyển động thẳng đều có tốc độ không đổi.
+
+### k10-tn-m003-3 | 10-2:B5 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 3
+Vận tốc của hệ quy chiếu chuyển động đối với hệ quy chiếu đứng yên gọi là
+A. vận tốc tương đối.
+B. vận tốc kéo theo.
+C. vận tốc tuyệt đối.
+D. vận tốc trung bình.
+LG: Đó là vận tốc kéo theo.
+
+### k10-tn-m002-23 | 10-2:B5 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 23
+Gọi (1) là vật chuyển động, (2) là hệ quy chiếu chuyển động, (3) là hệ quy chiếu đứng yên. Biểu thức tính độ dịch chuyển tổng hợp là
+A. $\vec d_{13} = \vec d_{12} - \vec d_{23}$.
+B. $\vec d_{13} = \vec d_{12} + \vec d_{23}$.
+C. $d_{13} = d_{12} + d_{23}$.
+D. $\vec d_{12} = \vec d_{13} + \vec d_{23}$.
+LG: Cộng vectơ: $\vec d_{13} = \vec d_{12} + \vec d_{23}$.
+
+### k10-tn-m003-32 | 10-2:B5 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 32
+nhom: tn-congthuc-vtb
+Gọi s là quãng đường vật đi được, $\vec d$ là độ dịch chuyển, $\Delta t$ là khoảng thời gian. Biểu thức xác định vận tốc trung bình của vật trong khoảng thời gian $\Delta t$ là
+A. $\vec v_{tb} = \dfrac{\Delta t}{\vec d}$.
+B. $\vec v_{tb} = \dfrac{s}{\Delta t}$.
+C. $\vec v_{tb} = \vec d\cdot\Delta t$.
+D. $\vec v_{tb} = \dfrac{\vec d}{\Delta t}$.
+LG: Vận tốc trung bình bằng độ dịch chuyển chia thời gian.
+
+### k10-tn-m008-13 | 10-2:B5 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 008, câu 13
+nhom: tn-congthuc-vtb
+Gọi s là quãng đường vật đi được, $\vec d$ là độ dịch chuyển, $\Delta t$ là khoảng thời gian. Biểu thức xác định tốc độ trung bình của vật trong khoảng thời gian $\Delta t$ là
+A. $\vec v_{tb} = \dfrac{s}{\Delta t}$.
+B. $v_{tb} = \dfrac{s}{\Delta t}$.
+C. $v_{tb} = \vec d\cdot\Delta t$.
+D. $\vec v_{tb} = \dfrac{\vec d}{\Delta t}$.
+LG: Tốc độ trung bình bằng quãng đường chia thời gian, là đại lượng vô hướng.
+
+### k10-tn-m005-26 | 10-2:B5 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 26
+nhom: tn-congthuc-vtb
+Người ta dùng độ dịch chuyển trong cùng một đơn vị thời gian để xác định độ nhanh, chậm và hướng của chuyển động. Đại lượng này gọi là
+A. tốc độ tức thời.
+B. tốc độ trung bình.
+C. vận tốc trung bình.
+D. vận tốc tức thời.
+LG: Đại lượng cho biết cả độ nhanh chậm và hướng là vận tốc.
+
+### k10-tn-m007-11 | 10-2:B5 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 007, câu 11
+nhom: tn-congthuc-vtb
+Người ta thường dùng quãng đường đi được trong cùng một đơn vị thời gian để xác định độ nhanh, chậm của chuyển động trên quãng đường. Đại lượng này gọi là
+A. tốc độ tức thời.
+B. vận tốc trung bình.
+C. tốc độ trung bình.
+D. vận tốc tức thời.
+LG: Quãng đường chia thời gian là tốc độ trung bình.
+
+### k10-tn-m004-17 | 10-2:B5 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 17
+nhom: tn-tinh-tuongdoi
+Một người ngồi trên chiếc thuyền thả trôi theo dòng nước. Câu nào sau đây không đúng?
+A. Người đó đứng yên so với dòng nước.
+B. Người đó chuyển động so với bờ sông.
+C. Người đó đứng yên so với chiếc thuyền.
+D. Người đó đứng yên so với bờ sông.
+LG: Thuyền trôi nên người chuyển động so với bờ.
+
+### k10-tn-m005-6 | 10-2:B5 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 6
+nhom: tn-tinh-tuongdoi
+Vận tốc của vật có tính tương đối vì
+A. chuyển động của vật có thể bị thay đổi bởi các tác nhân bên ngoài.
+B. không phải lúc nào cũng đo được vận tốc của vật.
+C. vận tốc của vật có thể thay đổi theo thời gian.
+D. chuyển động của vật quan sát trong các hệ quy chiếu khác nhau thì khác nhau.
+LG: Vận tốc phụ thuộc hệ quy chiếu.
+
+### k10-tn-m005-12 | 10-2:B5 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 12
+nhom: tn-tinh-tuongdoi
+Nhận xét nào sau đây về hành khách ngồi trên đoàn tàu đang chạy là đúng?
+A. Hành khách đang ngồi trên tàu không chuyển động so với đầu tàu.
+B. Cột đèn bên đường đứng yên so với toa tàu.
+C. Đầu tàu chuyển động so với toa tàu.
+D. Người soát vé đang đi trên tàu đứng yên so với đầu tàu.
+LG: Hành khách ngồi yên có vị trí không đổi so với đầu tàu.
+
+### k10-tn-m005-27 | 10-2:B5 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 27
+Chọn câu sai khi nói về vận tốc của vật chuyển động thẳng.
+A. Vận tốc là đại lượng vectơ.
+B. Độ lớn vận tốc tức thời chính là tốc độ tức thời.
+C. Tốc độ trung bình bằng độ lớn vận tốc trung bình khi vật chuyển động thẳng.
+D. Xét trong khoảng thời gian rất nhỏ, vận tốc trung bình trở thành vận tốc tức thời.
+LG: Chỉ đúng khi vật chuyển động thẳng và không đổi chiều.
+
+### k10-tn-m002-20 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 20
+nhom: tn-tamgiac-AC
+anh: de/k10tn-001-28.png@228,57,322,155
+Cùng một lúc, hai người đi xe đạp từ A đến C. Người thứ nhất đi từ A đến B rồi từ B đến C; người thứ hai đi thẳng từ A đến C (hình bên). Hai người đến C cùng một thời điểm. Độ dịch chuyển của người thứ hai là
+A. ABC.
+B. 0.
+C. $\overrightarrow{CA}$.
+D. $\overrightarrow{AC}$.
+LG: Độ dịch chuyển là vectơ nối vị trí đầu A với vị trí cuối C.
+
+### k10-tn-m004-21 | 10-2:B4 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 21
+nhom: tn-tamgiac-AC
+anh: de/k10tn-001-28.png@228,57,322,155
+Cùng một lúc, hai người đi xe đạp từ A đến C. Người thứ nhất đi từ A đến B rồi từ B đến C; người thứ hai đi thẳng từ A đến C (hình bên). Hai người đến C cùng một thời điểm. Độ dịch chuyển của người thứ nhất là
+A. 0.
+B. $\overrightarrow{CA}$.
+C. $\overrightarrow{AC}$.
+D. ABC.
+LG: Hai người có cùng điểm đầu và điểm cuối nên cùng độ dịch chuyển $\overrightarrow{AC}$.
+
+### k10-tn-m004-18 | 10-2:B4 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 18
+nhom: tn-tamgiac-AC
+anh: de/k10tn-001-28.png@228,57,322,155
+Cùng một lúc, hai người đi xe đạp từ A đến C. Người thứ nhất đi từ A đến B rồi từ B đến C; người thứ hai đi thẳng từ A đến C (hình bên). Chọn câu sai.
+A. Hai người có quãng đường đi khác nhau.
+B. Quãng đường và độ lớn độ dịch chuyển bằng nhau khi vật chuyển động thẳng không đổi chiều.
+C. Người thứ nhất đi quãng đường ngắn hơn người thứ hai.
+D. Hai người có cùng độ dịch chuyển.
+LG: Người thứ nhất đi 4 km, dài hơn người thứ hai.
+
+### k10-tn-m002-22 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 22
+nhom: tn-nuatron
+anh: de/k10tn-002-22.png@460,27,578,84
+Một vật đi trên quỹ đạo như hình bên (từ O đến A, đến B, qua C rồi đến D) gồm hai nửa đường tròn. Cho OB = 2 m; BD = 3 m. Quãng đường vật đi được là
+A. $3\pi$ m.
+B. $1\pi$ m.
+C. $5\pi$ m.
+D. $2{,}5\pi$ m.
+LG: $s = \pi\cdot 1 + \pi\cdot 1{,}5 = 2{,}5\pi$ m.
+
+### k10-tn-m002-29 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 29
+nhom: tn-nuatron
+anh: de/k10tn-002-22.png@460,27,578,84
+Một vật đi trên quỹ đạo như hình bên (từ O đến A, đến B, qua C rồi đến D) gồm hai nửa đường tròn. Cho OB = 2 m; BD = 3 m. Độ lớn độ dịch chuyển của vật là
+A. 1,5 m.
+B. 2 m.
+C. 3 m.
+D. 5 m.
+LG: d = OD = OB + BD = 5 m.
+
+### k10-tn-m002-28 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 28
+nhom: tn-conkien
+Một con kiến bò quanh miệng một cái chén được đúng 1 vòng hết 5 giây. Bán kính của miệng chén là 3 cm. Độ lớn độ dịch chuyển của kiến trong quá trình này là
+A. $6\pi$ cm.
+B. 3 cm.
+C. $3\pi$ cm.
+D. 0 cm.
+LG: Kiến trở về vị trí đầu nên độ dịch chuyển bằng 0.
+
+### k10-tn-m004-27 | 10-2:B4 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 27
+nhom: tn-conkien
+Một con kiến bò quanh miệng một cái chén được đúng 1 vòng hết 5 giây. Bán kính của miệng chén là 3 cm. Quãng đường kiến đi được trong quá trình này là
+A. $6\pi$ cm.
+B. 0 cm.
+C. 3 cm.
+D. $3\pi$ cm.
+LG: $s = 2\pi R = 6\pi$ cm.
+
+### k10-tn-m002-27 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 27
+anh: de/k10tn-002-27.png@315,30,422,119
+Một chất điểm chuyển động trên một đường thẳng, đồ thị độ dịch chuyển – thời gian như hình bên. Độ dịch chuyển của chất điểm trong khoảng thời gian từ 0 s đến 4 s là
+A. 10 cm.
+B. 2 cm.
+C. −6 cm.
+D. −2 cm.
+LG: Lúc t = 4 s, d = −2 cm; lúc t = 0, d = 0.
+
+### k10-tn-m003-16 | 10-2:B4 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 16
+nhom: tn-baDiem
+Trên trục Ox (chiều dương từ A đến B) có ba điểm theo thứ tự A, B, C với AB = 200 m, BC = 300 m. Một người xuất phát từ A đi đến C rồi quay về B. Độ dịch chuyển của người này trong cả chuyến đi là
+A. 700 m.
+B. 500 m.
+C. 200 m.
+D. 400 m.
+LG: Điểm đầu A, điểm cuối B nên d = AB = 200 m.
+
+### k10-tn-m003-29 | 10-2:B4 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 29 (đề gốc ghi 700 m nên không có phương án đúng: đã sửa thành 800 m, ảnh Chấm điểm cũng đã sửa)
+nhom: tn-baDiem
+Trên trục Ox (chiều dương từ A đến B) có ba điểm theo thứ tự A, B, C với AB = 200 m, BC = 300 m. Một người xuất phát từ A đi đến C rồi quay về B. Quãng đường người này đi được trong cả chuyến đi là
+A. 500 m.
+B. 800 m.
+C. 200 m.
+D. 400 m.
+LG: s = AC + CB = 500 + 300 = 800 m.
+
+### k10-tn-m005-18 | 10-2:B4 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 18
+anh: de/k10tn-005-18.png@590,34,665,101
+Hoàng đi dạo trong khu dân cư từ A đến B rồi đến C như hình bên. Biết AB = 300 m, BC = 400 m. Độ lớn độ dịch chuyển và quãng đường Hoàng đi được lần lượt là
+A. −500 m và 500 m.
+B. 500 m và 700 m.
+C. 700 m và 700 m.
+D. 500 m và 500 m.
+LG: $d = \sqrt{300^2 + 400^2} = 500$ m; s = 700 m.
+
+### k10-tn-m003-28 | 10-2:B4 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 28
+Biểu thức xác định độ dịch chuyển của vật chuyển động thẳng dọc theo trục Ox là
+A. $d = \Delta x = x_1\cdot x_2$.
+B. $d = \Delta x = x_2 - x_1$.
+C. $d = \Delta x = x_1 - x_2$.
+D. $d = \Delta x = \dfrac{x_2}{x_1}$.
+LG: Độ dịch chuyển bằng toạ độ cuối trừ toạ độ đầu.
+
+### k10-tn-m003-31 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 31
+Độ dịch chuyển là
+A. khoảng cách mà vật di chuyển.
+B. độ dài quãng đường vật di chuyển.
+C. tỉ số giữa quãng đường và thời gian di chuyển.
+D. đại lượng vectơ, có độ lớn bằng khoảng cách giữa vị trí đầu và vị trí cuối.
+LG: Định nghĩa độ dịch chuyển.
+
+### k10-tn-m005-20 | 10-2:B4 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 20
+Quãng đường là một đại lượng
+A. vô hướng, có thể âm.
+B. vectơ vì có hướng.
+C. vô hướng, bằng 0 hoặc dương.
+D. vectơ vì vừa có hướng, vừa có độ lớn.
+LG: Quãng đường là đại lượng vô hướng, không âm.
+
+### k10-tn-m005-25 | 10-2:B4 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 25
+Độ lớn độ dịch chuyển bằng quãng đường đi được khi vật
+A. chuyển động thẳng và không đổi chiều.
+B. chuyển động tròn.
+C. chuyển động thẳng và chỉ đổi chiều hai lần.
+D. chuyển động thẳng và chỉ đổi chiều một lần.
+LG: Chỉ khi chuyển động thẳng không đổi chiều.
+
+### k10-tn-m004-26 | 10-2:B4 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 26
+Hai đại lượng nào sau đây là đại lượng vectơ?
+A. Tốc độ và vận tốc.
+B. Quãng đường và độ dịch chuyển.
+C. Quãng đường và tốc độ.
+D. Độ dịch chuyển và vận tốc.
+LG: Độ dịch chuyển và vận tốc có hướng.
+
+### k10-tn-m003-7 | 10-2:B6 | tn | C
+nguon: K10 - Trắc nghiệm 32 câu, mã 003, câu 7
+Chọn câu đúng về chức năng của đồng hồ đo thời gian hiện số.
+A. MODE A + B: đo thời gian từ lúc vật bắt đầu chắn cổng quang điện nối với ổ A tới lúc chắn cổng quang điện nối với ổ B.
+B. MODE A: đo thời gian từ lúc vật bắt đầu chuyển động đến khi chắn cổng quang điện nối với ổ A.
+C. MODE A + B: đo tổng của hai khoảng thời gian vật chắn cổng quang điện nối với ổ A và chắn cổng quang điện nối với ổ B.
+D. MODE B: đo thời gian từ lúc vật bắt đầu chuyển động đến khi chắn cổng quang điện nối với ổ B.
+LG: MODE A + B cộng hai khoảng thời gian chắn của hai cổng.
+
+### k10-tn-m004-30 | 10-2:B6 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 30
+anh: de/k10tn-004-30.png@22,65,375,189
+Khi làm thí nghiệm đo tốc độ tức thời như hình bên (bài 6, sách giáo khoa Vật lí 10, bộ Chân trời sáng tạo), nút MODE của đồng hồ đo thời gian hiện số (1) được đặt ở vị trí
+A. $A \leftrightarrow B$.
+B. A (hoặc B).
+C. A + B.
+D. T.
+LG: Đo tốc độ tức thời cần thời gian viên bi chắn một cổng quang điện.
+
+### k10-tn-m008-17 | 10-2:B6 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 008, câu 17
+anh: de/k10tn-008-17.png@398,32,700,99
+Thiết bị nào trong các hình bên là cổng quang điện?
+A. Hình 1.
+B. Hình 2.
+C. Hình 3.
+D. Hình 4.
+LG: Cổng quang điện có dạng hình chữ U (hình 2).
+
+### k10-tn-m004-32 | 10-2:B7 | tn | D
+nguon: K10 - Trắc nghiệm 32 câu, mã 004, câu 32
+nhom: tn-dothi-thangdeu
+anh: de/k10tn-004-32.png@28,36,390,104
+Cho đồ thị độ dịch chuyển – thời gian của bốn chuyển động thẳng như hình bên. Đồ thị của chuyển động thẳng đều là
+A. Hình 4.
+B. Hình 3 và hình 1.
+C. Hình 3.
+D. Hình 2 và hình 4.
+LG: Đồ thị của chuyển động thẳng đều là đường thẳng xiên góc: hình 2 và hình 4.
+
+### k10-tn-m005-21 | 10-2:B7 | tn | B
+nguon: K10 - Trắc nghiệm 32 câu, mã 005, câu 21
+nhom: tn-dothi-thangdeu
+anh: de/k10tn-005-21.png@315,53,735,145
+Chọn đồ thị biểu diễn sự phụ thuộc của vận tốc vào thời gian của vật chuyển động thẳng đều.
+A. Hình 2.
+B. Hình 3.
+C. Hình 4.
+D. Hình 1.
+LG: Vận tốc không đổi: đồ thị song song với trục thời gian.
+
+### k10-tn-m008-28 | 10-2:B7 | tn | A
+nguon: K10 - Trắc nghiệm 32 câu, mã 008, câu 28
+anh: de/k10tn-008-28.png@692,31,850,179
+Hình bên là đồ thị độ dịch chuyển – thời gian của một ô tô chuyển động thẳng theo một hướng xác định. Ô tô đi với tốc độ lớn nhất ở đoạn nào?
+A. (3).
+B. (2).
+C. (1).
+D. (4).
+LG: Đoạn (3) dốc nhất.

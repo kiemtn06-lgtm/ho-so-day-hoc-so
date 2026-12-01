@@ -18,10 +18,18 @@ Quy trình mỗi bộ:
 | k10-ds-1, 2 | 10 | ảnh | 10-1, 10-2 | XONG 26/11 (src/ds-cap.txt) |
 | tln-cap-1…14 | 80 → 67 (13 câu trùng k12-gk1) | ảnh | 12-1 | XONG 30/11 (src/tln-cap.txt, tln-cap2.txt) |
 | k12-bt-1…9 | 50 | ảnh | 12-1 | XONG 30/11 (src/k12-bt.txt); đáp án bộ 8 câu 6 sửa 443 → 442 (tệp .gs trên máy đã sửa; bản Chấm điểm đang chạy phải sửa ở trang giáo viên) |
-| k10-tn-32 (8 mã) | 32 (mã 001; các mã khác là đảo) | ảnh | 10-1, 10-2 | XONG 01/12 (src/k10-tn.txt); câu 23 ảnh mã 001 cụt phương án, lấy từ mã 004 câu 10 |
+| k10-tn-32 (8 mã) | mã 001: 32; thêm 73 câu chỉ có ở mã 002–008 | ảnh | 10-1, 10-2 | XONG 01/12 (src/k10-tn.txt, k10-tn2.txt); đã dò đủ 8 mã × 32 đáp án |
 | k12-gki20-11…20 | 280 | ảnh | 12-1, 12-2 | XONG 01/12 (src/gki11…gki20.txt) |
 | k12-tx-gk1, đề chính thức K10/K11 | — | chỉ có đáp án, không có đề | — | bỏ |
 
-XONG HẾT 01/12: 604 câu, không còn câu phân vân. Đáp án 312 câu gki/k10-tn trùng khớp Chấm điểm (đã tự giải lại).
-Câu thiếu hằng số, thiếu dữ kiện đã gõ thêm vào đề (cô dặn "thiếu thì gõ thêm"). Ảnh gốc thiếu đồ thị: gki13 sa3, gki16 sa3, gki20 sa3 (đề ghi thay bằng số liệu theo ảnh lời giải).
+XONG HẾT 01/12: 677 câu. Câu phân vân duy nhất: k10-tn-m003-19 (5 hình an toàn trong đề gốc quá nhỏ).
+Đáp án gki (280) và k10-tn (8 mã, 256 ô) trùng Chấm điểm, đã tự giải lại.
+Câu thiếu hằng số, thiếu dữ kiện đã gõ thêm vào đề (cô dặn "thiếu thì gõ thêm").
+
+Ảnh đề Chấm điểm đã sửa 01/12 (51 ảnh ở cham-diem/de, "Cham tu dong/de" và web/de; bản gốc lưu ở "Cham tu dong/de_goc_truoc_01-12-2026", chỉ trên máy). Không phải sửa Google Sheet vì chữ đáp án giữ nguyên:
+- k10tn 003-29, 004-28, 008-23: 700 m → 800 m (trước đó không phương án nào đúng).
+- k10tn 001-23, 004-13: ảnh mất 4 phương án, đã dựng lại (D đúng như đáp án đang chấm).
+- k10tn 002-3, 002-13, 004-5, 004-24, 005-2, 006-24, 007-19, 007-22: đồ thị bị cắt, đã vẽ lại; xoá mẩu đồ thị thừa ở 8 ảnh câu liền trước.
+- k12gki 27 ảnh: thêm dòng "Cho: …" ở cuối ảnh; gki13/16/20 sa3 (mất đồ thị): viết lại đề bằng số liệu theo lời giải.
+Chưa sửa: câu "chọn đồ thị d–t chuyển động thẳng đều" (002-1, 003-10, 004-1, 006-17, 008-20) có Hình 4 cũng là đường thẳng xiên (đáp án đang lấy Hình 1); trong kho đã thêm "(độ dịch chuyển tính từ vị trí lúc t = 0)".
 Cắt hình xong phải ghép các hình trong `ngan-hang/hinh/` thành một ảnh để xem: nhãn trục không bị cụt, không dính chữ của đề.

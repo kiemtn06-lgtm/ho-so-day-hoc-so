@@ -21,6 +21,7 @@ D. $v_3 < v_1 < v_2$.
 LG: $v_1 = 10$ m/s; $v_2 = 20$ m/s; $v_3 = \dfrac{20-30}{4-2} = -5$ m/s. Vậy $v_3 < v_1 < v_2$.
 
 ### k10-tn-3 | 10-1:B3 | tn | A
+nhom: tn-congthuc-saiso
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 3
 Sai số tỉ đối của phép tính $F = \dfrac{x^3}{y}$ được tính bằng công thức
 A. $\delta F = 3\delta x + \delta y$.
@@ -59,6 +60,7 @@ D. 2, 3, 4, 1, 5.
 LG: Quan sát → đề xuất giả thuyết → thiết kế phương án kiểm chứng → phân tích số liệu → kết luận.
 
 ### k10-tn-7 | 10-2:B7 | tn | C
+nhom: tn-hai-duong
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 7
 anh: de/k10tn-001-7.png@674,44,796,134
 Đường biểu diễn độ dịch chuyển – thời gian của hai vật chuyển động thẳng đều như hình bên. Tốc độ của các vật là $v_1$ và $v_2$. Chọn câu đúng.
@@ -106,6 +108,7 @@ D. đồng hồ đo thời gian hiện số, cổng quang điện, viên bi, má
 LG: Đo đường kính viên bi bằng thước kẹp và thời gian viên bi chắn cổng quang bằng đồng hồ hiện số.
 
 ### k10-tn-12 | 10-1:B3 | tn | B
+nhom: tn-donvi-coban
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 12
 Kilôgam là đơn vị của đại lượng nào?
 A. Lượng chất.
@@ -142,6 +145,7 @@ D. lí thuyết và suy luận toán học.
 LG: Hai phương pháp chính là phương pháp thực nghiệm và phương pháp lí thuyết.
 
 ### k10-tn-16 | 10-2:B6 | tn | D
+nhom: tn-dungcu-tocdo
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 16
 Dụng cụ có thể đo được trực tiếp tốc độ tức thời của vật là
 A. cổng quang điện.
@@ -198,6 +202,7 @@ D. mm/s.
 LG: Tốc độ có đơn vị là độ dài chia cho thời gian.
 
 ### k10-tn-22 | 10-1:B3 | tn | B
+nhom: tn-loai-saiso
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 22
 anh: de/k10tn-001-22.png@143,60,497,132
 Một vật có chiều dài 7,3 cm nhưng lại được đo bằng thước có độ chia nhỏ nhất 0,5 cm (hình bên). Học sinh đo đúng cách và đọc đúng quy tắc nên giá trị đọc được là 7,5 cm. Sai lệch này là sai số
@@ -217,6 +222,7 @@ D. $\vec v_{13} = \vec v_{12} + \vec v_{23}$.
 LG: Vận tốc tuyệt đối bằng tổng vectơ của vận tốc tương đối và vận tốc kéo theo.
 
 ### k10-tn-24 | 10-1:B1 | tn | C
+nhom: tn-ungdung-vatli
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 24
 Việc chế tạo và điều khiển vũ khí bằng các phương tiện điện tử công nghệ cao là ứng dụng của Vật lí trong lĩnh vực nào?
 A. Nông nghiệp.
@@ -226,6 +232,7 @@ D. Y tế.
 LG: Vũ khí công nghệ cao thuộc lĩnh vực quân sự.
 
 ### k10-tn-25 | 10-1:B3 | tn | D
+nhom: tn-loai-saiso
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 25
 Sai số của phép đo gồm
 A. sai số ngẫu nhiên và sai số tương đối.
@@ -257,6 +264,7 @@ D. $v_2 < v_3 < v_1$.
 LG: $v_1 = 4$ km/h; $v_2 = \dfrac{3-6}{1{,}5} = -2$ km/h; $v_3 = 0$. Vậy $v_2 < v_3 < v_1$.
 
 ### k10-tn-28 | 10-2:B4 | tn | B
+nhom: tn-tamgiac-AC
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 28
 anh: de/k10tn-001-28.png@228,57,322,155
 Cùng một lúc, hai người đi xe đạp từ A đến C. Người thứ nhất đi theo đường từ A đến B rồi từ B đến C; người thứ hai đi thẳng từ A đến C (hình bên, AB = BC = 2 km, vuông góc tại B). Hai người đến C cùng một thời điểm. Độ lớn độ dịch chuyển của người thứ hai là
@@ -278,6 +286,7 @@ D. 3000 m.
 LG: $s = AB + BC = 2000 + 1000 = 3000$ m.
 
 ### k10-tn-30 | 10-2:B7 | tn | B
+nhom: tn-dothi-thangdeu
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 30
 anh: de/k10tn-001-30.png@312,70,742,167
 Trong các đồ thị ở hình bên, đồ thị nào biểu diễn sự phụ thuộc của vận tốc vào thời gian của vật chuyển động thẳng đều?
