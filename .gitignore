@@ -25,3 +25,6 @@ tools/ngan_hang_cham/nguon.json
 # gói soát của "Nhập đề từ Word/PDF": có đề và đáp án của cô
 goi-soat-de-*.json
 goi-da-soat*.json
+
+# Kho câu hỏi dùng chung (bản gom trên máy, có đáp án của phòng thi): KHÔNG đưa lên kho công khai
+kho-cau-hoi/

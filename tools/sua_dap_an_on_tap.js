@@ -7,7 +7,19 @@ const SUA = [
     '<div class=\\"mo ok\\"><b>B.</b><span>(2) và (3).</span></div><div class=\\"mo\\"><b>C.</b><span>(3) và (1).</span></div><div class=\\"mo\\"><b>D.</b><span>cả (1), (2) và (3).</span>',
     '<div class=\\"mo\\"><b>B.</b><span>(2) và (3).</span></div><div class=\\"mo\\"><b>C.</b><span>(3) và (1).</span></div><div class=\\"mo ok\\"><b>D.</b><span>cả (1), (2) và (3).</span>'],
 ];
+/* Mở rộng Bài 11 (tệp .docx gốc đặt lệch hình): đồ thị p–T của câu 12 nằm lẫn trong phương án B câu 11. Chuyển xuống dưới đề câu 12. */
+function chuyenHinhB11(h, ten) {
+  const lan = /(<span>Áp suất và thể tích cùng giảm thì nhiệt độ của lượng khí giảm\.) ?(<img alt=\\"hình minh hoạ\\" class=\\"ph\\"[^>]*?\/>)(<\/span>)/g;
+  const cho = 'như đồ thị biểu diễn như hình bên. Sự biến đổi khí trên trải qua hai quá trình</p>';
+  const ds = [...h.matchAll(lan)];
+  if (!ds.length) return h;
+  if (ds.length !== 1 || h.split(cho).length !== 2) { console.log('  KHÔNG chuyển được hình Mở rộng Bài 11 (đoạn cần sửa không còn đúng 1 chỗ)', ten || ''); return h; }
+  const anh = ds[0][2];
+  console.log('  sửa: chuyển hình Mở rộng Bài 11 từ câu 11 sang câu 12', ten ? '· ' + ten : '');
+  return h.replace(lan, (m, a, b, c) => a + c).replace(cho, () => cho + '<p class=\\"mq-s\\">' + anh + '</p>');
+}
 function sua(h, ten) {
+  h = chuyenHinhB11(h, ten);
   for (const [gc, cu, moi] of SUA) {
     const n = h.split(cu).length - 1;
     if (n) { h = h.split(cu).join(moi); console.log('  sửa (' + n + ' chỗ):', gc, ten ? '· ' + ten : ''); }

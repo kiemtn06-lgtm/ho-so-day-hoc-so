@@ -1,0 +1,189 @@
+{
+ "ghi_chu": "Cặp câu đã xem tận mắt và xác nhận là một câu. giu = bản giữ, bo = bản gộp vào.",
+ "gop": [
+  {
+   "giu": "p-chatkhi:B8-TH-I-17",
+   "bo": "p-chatkhi:MR8-I-15",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B8-TH-II-05",
+   "bo": "p-chatkhi:MR8-II-02",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-NB-I-45",
+   "bo": "p-chatkhi:MR9-I-07",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-TH-I-25",
+   "bo": "p-chatkhi:MR9-I-09",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-TH-I-30",
+   "bo": "p-chatkhi:MR9-I-10",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-TH-I-33",
+   "bo": "p-chatkhi:MR9-I-11",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-VDC-I-02",
+   "bo": "p-chatkhi:MR9-I-16",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-VDC-I-01",
+   "bo": "p-chatkhi:MR9-I-17",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-VD-II-02",
+   "bo": "p-chatkhi:MR9-II-03",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B9-VD-II-04",
+   "bo": "p-chatkhi:MR9-II-04",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-TH-I-18",
+   "bo": "p-chatkhi:MR10-I-04",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-TH-I-19",
+   "bo": "p-chatkhi:MR10-I-05",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-TH-I-20",
+   "bo": "p-chatkhi:MR10-I-06",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-TH-I-21",
+   "bo": "p-chatkhi:MR10-I-09",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-VD-I-02",
+   "bo": "p-chatkhi:MR10-I-13",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-TH-II-11",
+   "bo": "p-chatkhi:MR10-II-01",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-VD-II-01",
+   "bo": "p-chatkhi:MR10-II-02",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-TH-II-13",
+   "bo": "p-chatkhi:MR10-II-03",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-TH-I-32",
+   "bo": "p-chatkhi:MR11-I-03",
+   "ly": "cùng một hình, khác bản lưu (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-TH-I-41",
+   "bo": "p-chatkhi:MR11-I-11",
+   "ly": "cùng câu; hình ở bản Mở rộng là hình của câu 12 gắn nhầm (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-TH-I-39",
+   "bo": "p-chatkhi:MR11-I-12",
+   "ly": "cùng câu; bản Mở rộng thiếu hình (đã xem 01/12/2026)"
+  },
+  {
+   "giu": "hoso:B9-TN9",
+   "bo": "p-chatkhi:TH-B9-TN9",
+   "ly": "cùng câu; hình đúng là đồ thị vẽ riêng ở bản trong phòng (đã xem 01/12/2026)",
+   "lay_hinh": true
+  },
+  {
+   "giu": "hoso:B10-TN8",
+   "bo": "p-chatkhi:TH-B10-TN8",
+   "ly": "cùng câu; hình đúng là đồ thị vẽ riêng ở bản trong phòng (đã xem 01/12/2026)",
+   "lay_hinh": true
+  },
+  {
+   "giu": "hoso:B13-TN5",
+   "bo": "p-chatkhi:TH-B13-TN5",
+   "ly": "cùng câu; hình đúng là đồ thị vẽ riêng ở bản trong phòng (đã xem 01/12/2026)",
+   "lay_hinh": true
+  },
+  {
+   "giu": "hoso:B13-TN6",
+   "bo": "p-chatkhi:TH-B13-TN6",
+   "ly": "cùng câu; hình đúng là đồ thị vẽ riêng ở bản trong phòng (đã xem 01/12/2026)",
+   "lay_hinh": true
+  },
+  {
+   "giu": "chamdiem:CD-k12-gk1-1-sa-102-3",
+   "bo": "chamdiem:CD-k12-gk1-1-sa-104-3",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-TH-I-08",
+   "bo": "p-chatkhi:MR8-I-12",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B12-TH-I-33",
+   "bo": "p-chatkhi:MR8-I-13",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-NB-I-17",
+   "bo": "p-chatkhi:MR10-I-02",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-TH-I-18",
+   "bo": "p-chatkhi:MR11-I-07",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-VDC-III-08",
+   "bo": "p-chatkhi:MR11-III-03",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "hoso:B8-TN2",
+   "bo": "p-chatkhi:TH-B8-TN2",
+   "ly": "cùng một câu, chỉ khác dấu câu / thứ tự phương án / vài chữ (đã đọc 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B10-VD-II-03",
+   "bo": "p-chatkhi:MR10-II-04",
+   "ly": "cùng chữ, cùng hình và số liệu (đã xem hình 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-VD-I-05",
+   "bo": "p-chatkhi:MR11-I-15",
+   "ly": "cùng chữ, cùng hình và số liệu (đã xem hình 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-VD-II-11",
+   "bo": "p-chatkhi:MR11-II-02",
+   "ly": "cùng chữ, cùng hình và số liệu (đã xem hình 01/12/2026)"
+  },
+  {
+   "giu": "p-chatkhi:B11-TH-II-13",
+   "bo": "p-chatkhi:MR11-II-03",
+   "ly": "cùng chữ, cùng hình và số liệu (đã xem hình 01/12/2026)"
+  }
+ ]
+}
