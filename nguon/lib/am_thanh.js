@@ -89,4 +89,49 @@
     document.body.appendChild(nut); capNhat();
   }
   if (document.body) gan(); else document.addEventListener("DOMContentLoaded", gan);
+
+  /* ---------- tắt/mở GIỌNG ĐỌC câu hỏi (một lựa chọn chung cho mọi bài) ----------
+     Chỉ hiện nút trên bài có giọng đọc (có hàm speakQ, hoặc trang nhúng khung *-tuong-tac.html).
+     Khi tắt: không tự đọc lúc mở câu hỏi; bấm nút "Đọc lại" (onclick gọi speakQ) thì vẫn đọc. */
+  var KHOA_GIONG = "giongDocTat", giongTam = false;
+  function giongTat() { try { return localStorage.getItem(KHOA_GIONG) === "1"; } catch (e) { return giongTam; } }
+  function ngungDoc() {
+    try { if (typeof window.stopSpeak === "function") window.stopSpeak(); } catch (e) {}
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+  }
+  function ganGiong() {
+    var coHam = typeof window.speakQ === "function";
+    if (coHam) {
+      var docGoc = window.speakQ;
+      window.speakQ = function () {
+        var ev = window.event, b = ev && ev.type === "click" && ev.target && ev.target.closest ? ev.target.closest("button") : null;
+        var chuDong = !!b && /speakQ\(/.test(b.getAttribute("onclick") || "");
+        if (giongTat() && !chuDong) { ngungDoc(); return; }
+        return docGoc.apply(this, arguments);
+      };
+    }
+    var nutG = null;
+    function veNut() {
+      if (!nutG) return;
+      var t = giongTat();
+      nutG.textContent = t ? "Giọng đọc: Tắt" : "Giọng đọc: Bật";
+      nutG.title = t ? "Đang tắt tự đọc câu hỏi (bấm để mở). Nút Đọc lại vẫn dùng được." : "Đang tự đọc câu hỏi (bấm để tắt)";
+      nutG.setAttribute("aria-pressed", t ? "false" : "true");
+    }
+    window.addEventListener("storage", function (e) { if (e.key === KHOA_GIONG) { if (e.newValue === "1") ngungDoc(); veNut(); } });
+    if (window.top !== window.self) return;   // trong khung: nút nằm ở trang chứa
+    if (!coHam && document.documentElement.innerHTML.indexOf("-tuong-tac.html") < 0) return;
+    var css = document.createElement("style");
+    css.textContent = "#giongNut{position:fixed;right:44px;top:8px;z-index:2147482990;height:30px;padding:0 11px;border-radius:15px;border:1px solid #cbd5e1;background:rgba(255,255,255,.92);color:#14213d;font:600 13px/1 system-ui,sans-serif;cursor:pointer;opacity:.7;box-shadow:0 1px 4px rgba(0,0,0,.15)}#giongNut:hover{opacity:1}#giongNut[aria-pressed=false]{background:#fee2e2;border-color:#fca5a5;color:#991b1b;opacity:.9}@media print{#giongNut{display:none!important}}";
+    document.head.appendChild(css);
+    nutG = document.createElement("button"); nutG.id = "giongNut"; nutG.type = "button"; nutG.setAttribute("data-im", "1");
+    nutG.addEventListener("click", function () {
+      giongTam = !giongTat();
+      try { localStorage.setItem(KHOA_GIONG, giongTam ? "1" : "0"); } catch (e) {}
+      if (giongTam) ngungDoc();
+      veNut(); phat(giongTam ? "dong" : "mo");
+    });
+    document.body.appendChild(nutG); veNut();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ganGiong); else ganGiong();
 })();
