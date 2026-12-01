@@ -200,9 +200,10 @@ def cong_cu_lop(ma):
 
 
 TRANG = r'''<!doctype html>
-<html lang="vi">
+<html lang="vi" translate="no">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>__TEN__ · Vật lí 11</title>
 <script>window.__hsdhHash=location.hash;</script>
