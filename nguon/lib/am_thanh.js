@@ -4,7 +4,9 @@
    - nút mở/hiện (Hiện đáp án, Mở...): hai nốt đi lên; nút ẩn/đóng (Ẩn đáp án, Đóng...): hai nốt đi xuống
    - chuyển slide/bài bằng phím mũi tên, PageUp/PageDown, O, F: tiếng "tách"
    - bấm vào phương án làm hiện kết quả đúng/sai: thêm tiếng đúng (chuông) hoặc sai (trầm)
-   Nút loa nhỏ ở góc trên bên phải để tắt/bật tiếng (nhớ lựa chọn). Đặt data-im="1" lên phần tử nếu muốn nó im lặng. */
+   Nút loa nhỏ để tắt/bật tiếng (nhớ lựa chọn). Đặt data-im="1" lên phần tử nếu muốn nó im lặng.
+   VỊ TRÍ NÚT: không được đè lên nút, chữ hay vùng bấm của trang. Trang có thanh công cụ thì nút nằm TRONG thanh
+   (phần tử [data-cho-am], hoặc thanh slide chứa #bSau); chỉ trang không có thanh mới để nút nổi ở góc trên phải. */
 (function () {
   if (window.__amThanh) return; window.__amThanh = 1;
   var KHOA = "amThanhTat", tat = false, AC = null;
@@ -76,22 +78,44 @@
     if (/^(ArrowLeft|ArrowRight|PageUp|PageDown|Home|End)$/.test(ev.key) || /^[ofOF]$/.test(ev.key)) phat("tach");
   }, true);
 
+  /* chỗ đặt nút trong thanh công cụ có sẵn của trang (rỗng: trang không có thanh, nút để nổi) */
+  var dsCho = null;
+  function choDat() {
+    if (dsCho) return dsCho;
+    dsCho = [].slice.call(document.querySelectorAll("[data-cho-am]"));
+    var b = document.getElementById("bSau");   // thanh điều khiển của trang slide
+    if (!dsCho.length && b && b.parentNode) { var s = document.createElement("span"); s.style.marginLeft = "auto"; b.parentNode.appendChild(s); dsCho = [s]; }
+    if (dsCho.length) {
+      var css = document.createElement("style");
+      css.textContent = ".amCho{display:inline-flex;gap:6px;align-items:center;flex:none}.amCho button{white-space:nowrap}@media screen and (max-width:560px){#thanh{flex-wrap:wrap;height:auto;min-height:96px;align-content:center}#san{bottom:96px}#thuoc{bottom:96px}}@media print{.amCho{display:none!important}}";
+      document.head.appendChild(css);
+      dsCho.forEach(function (c) { c.classList.add("amCho"); });
+    }
+    return dsCho;
+  }
+
   /* nút loa: tắt/bật tiếng */
-  var nut = null;
-  function capNhat() { if (nut) { nut.textContent = tat ? "🔇" : "🔊"; nut.title = tat ? "Đang tắt tiếng thao tác (bấm để bật)" : "Tắt tiếng thao tác"; } }
+  var dsNut = [];
+  function capNhat() { dsNut.forEach(function (n) { n.textContent = tat ? "🔇" : "🔊"; n.title = tat ? "Đang tắt tiếng thao tác (bấm để bật)" : "Tắt tiếng thao tác"; n.setAttribute("aria-label", n.title); }); }
+  function taoLoa(cha, noi) {
+    var n = document.createElement("button"); n.type = "button"; n.className = "amNut"; if (noi) n.id = "amNut"; n.setAttribute("data-im", "1");
+    n.addEventListener("click", function () { window.amThanh.tat(!tat); if (!tat) phat("mo"); });
+    cha.appendChild(n); dsNut.push(n);
+  }
   function gan() {
     if (window.top !== window.self) return;   // trang nằm trong khung: dùng nút loa của trang chứa nó (cùng lựa chọn qua localStorage)
+    var cho = choDat();
+    if (cho.length) { cho.forEach(function (c) { taoLoa(c, false); }); capNhat(); return; }
     var css = document.createElement("style");
     css.textContent = "#amNut{position:fixed;right:8px;top:8px;z-index:2147482990;width:30px;height:30px;padding:0;border-radius:50%;border:1px solid #cbd5e1;background:rgba(255,255,255,.85);color:#334155;font:15px/1 system-ui,sans-serif;cursor:pointer;opacity:.55;box-shadow:0 1px 4px rgba(0,0,0,.15)}#amNut:hover{opacity:1}@media print{#amNut{display:none!important}}";
     document.head.appendChild(css);
-    nut = document.createElement("button"); nut.id = "amNut"; nut.type = "button"; nut.setAttribute("data-im", "1");
-    nut.addEventListener("click", function () { window.amThanh.tat(!tat); if (!tat) phat("mo"); });
-    document.body.appendChild(nut); capNhat();
+    taoLoa(document.body, true); capNhat();
   }
   if (document.body) gan(); else document.addEventListener("DOMContentLoaded", gan);
 
   /* ---------- tắt/mở GIỌNG ĐỌC câu hỏi (một lựa chọn chung cho mọi bài) ----------
-     Chỉ hiện nút trên bài có giọng đọc (có hàm speakQ, hoặc trang nhúng khung *-tuong-tac.html).
+     Chỉ hiện nút trên bài có giọng đọc (có hàm speakQ, hoặc trang slide nhúng khung *-tuong-tac.html).
+     Bài nằm trong khung trình chiếu của hồ sơ thì báo cho trang chứa để hiện nút trên thanh trình chiếu.
      Khi tắt: không tự đọc lúc mở câu hỏi; bấm nút "Đọc lại" (onclick gọi speakQ) thì vẫn đọc. */
   var KHOA_GIONG = "giongDocTat", giongTam = false;
   function giongTat() { try { return localStorage.getItem(KHOA_GIONG) === "1"; } catch (e) { return giongTam; } }
@@ -110,28 +134,49 @@
         return docGoc.apply(this, arguments);
       };
     }
-    var nutG = null;
+    var dsG = [];
     function veNut() {
-      if (!nutG) return;
       var t = giongTat();
-      nutG.textContent = t ? "Giọng đọc: Tắt" : "Giọng đọc: Bật";
-      nutG.title = t ? "Đang tắt tự đọc câu hỏi (bấm để mở). Nút Đọc lại vẫn dùng được." : "Đang tự đọc câu hỏi (bấm để tắt)";
-      nutG.setAttribute("aria-pressed", t ? "false" : "true");
+      dsG.forEach(function (n) {
+        n.textContent = t ? "Giọng đọc: Tắt" : "Giọng đọc: Bật";
+        n.title = t ? "Đang tắt tự đọc câu hỏi (bấm để mở). Nút Đọc lại vẫn dùng được." : "Đang tự đọc câu hỏi (bấm để tắt)";
+        n.setAttribute("aria-pressed", t ? "false" : "true");
+      });
+    }
+    function taoGiong(cha, noi) {
+      var n = document.createElement("button"); n.type = "button"; n.className = "giongNut"; if (noi) n.id = "giongNut"; n.setAttribute("data-im", "1");
+      n.addEventListener("click", function () {
+        giongTam = !giongTat();
+        try { localStorage.setItem(KHOA_GIONG, giongTam ? "1" : "0"); } catch (e) {}
+        if (giongTam) ngungDoc();
+        veNut(); phat(giongTam ? "dong" : "mo");
+      });
+      if (noi) cha.appendChild(n); else cha.insertBefore(n, cha.firstChild);
+      dsG.push(n); veNut(); return n;
     }
     window.addEventListener("storage", function (e) { if (e.key === KHOA_GIONG) { if (e.newValue === "1") ngungDoc(); veNut(); } });
-    if (window.top !== window.self) return;   // trong khung: nút nằm ở trang chứa
-    if (!coHam && document.documentElement.innerHTML.indexOf("-tuong-tac.html") < 0) return;
+    var coGiong = coHam || (!!document.getElementById("bSau") && document.documentElement.innerHTML.indexOf("-tuong-tac.html") >= 0);
+    if (window.top !== window.self) {   // trong khung: nút nằm ở trang chứa
+      if (coGiong) try { window.parent.postMessage({ hsdh: "coGiong" }, "*"); } catch (e) {}
+      return;
+    }
+    /* thanh trình chiếu của hồ sơ: nút chỉ hiện khi bài đang mở trong khung báo là có giọng đọc, thoát thì ẩn */
+    var choKhung = document.querySelector('[data-cho-am="trinh-chieu"]'), khung = document.getElementById("llFrame");
+    if (choKhung && khung) {
+      var nutK = null, thoat = document.getElementById("llThoat");
+      window.addEventListener("message", function (e) {
+        if (!e.data || e.data.hsdh !== "coGiong" || e.source !== khung.contentWindow) return;
+        if (!nutK) nutK = taoGiong(choKhung, false); nutK.hidden = false;
+      });
+      if (thoat) thoat.addEventListener("click", function () { if (nutK) nutK.hidden = true; });
+    }
+    if (!coGiong) return;
+    var cho = choDat();
+    if (cho.length) { cho.forEach(function (c) { taoGiong(c, false); }); return; }
     var css = document.createElement("style");
     css.textContent = "#giongNut{position:fixed;right:44px;top:8px;z-index:2147482990;height:30px;padding:0 11px;border-radius:15px;border:1px solid #cbd5e1;background:rgba(255,255,255,.92);color:#14213d;font:600 13px/1 system-ui,sans-serif;cursor:pointer;opacity:.7;box-shadow:0 1px 4px rgba(0,0,0,.15)}#giongNut:hover{opacity:1}#giongNut[aria-pressed=false]{background:#fee2e2;border-color:#fca5a5;color:#991b1b;opacity:.9}@media print{#giongNut{display:none!important}}";
     document.head.appendChild(css);
-    nutG = document.createElement("button"); nutG.id = "giongNut"; nutG.type = "button"; nutG.setAttribute("data-im", "1");
-    nutG.addEventListener("click", function () {
-      giongTam = !giongTat();
-      try { localStorage.setItem(KHOA_GIONG, giongTam ? "1" : "0"); } catch (e) {}
-      if (giongTam) ngungDoc();
-      veNut(); phat(giongTam ? "dong" : "mo");
-    });
-    document.body.appendChild(nutG); veNut();
+    taoGiong(document.body, true);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ganGiong); else ganGiong();
 })();

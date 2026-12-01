@@ -170,6 +170,7 @@ table.key{border-collapse:collapse}table.key td{border:1px solid var(--bd);paddi
   .top{position:sticky;top:0;z-index:30;gap:6px 8px;padding-top:calc(8px + env(safe-area-inset-top));padding-bottom:8px;flex-wrap:wrap;justify-content:flex-start}
   #nutMenu{display:inline-flex;gap:6px;align-items:center;flex:none;min-height:44px;background:var(--acbg);color:var(--ac);border-color:var(--ac);font-weight:500}
   .top .seg{flex:1;order:2;min-width:0}
+  .top>[data-cho-am]{order:2}
   .top>.sp{display:none}
   #topNut{order:4}
   .top .seg button{flex:1;padding-left:4px;padding-right:4px}
