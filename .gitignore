@@ -31,3 +31,9 @@ kho-cau-hoi/
 
 # danh sách sửa câu của phòng K11 (có đáp án phòng): chỉ trên máy
 tools/k11_bai_tap/hk1/sua_sau.py
+
+# Tệp có đáp án phòng thi: giữ trên máy và ở kho riêng tư ho-so-kho-rieng, không đưa lên kho công khai
+tools/k11_bai_tap/hk1/
+tools/k11_bai_tap/chuan_hk1.py
+K11/On_tap_HK1/PHONG_MO_RONG_HK1_CAN_DUYET.md
+chương 2- Chất khí/

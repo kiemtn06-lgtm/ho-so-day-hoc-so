@@ -45,6 +45,12 @@ Nút `✎ Sửa` (`nguon/lib/nut_sua.js`) có trên mọi trang. Bảng có 2 th
 Mọi trang (kể cả phòng làm bài) phải chặn trình duyệt tự dịch (laptop từng hiện "Thu gọn" thành "Thứ Năm", "A." thành "Một.", giọng đọc sai theo): `translate="no"` + meta `notranslate`; các `build_*.js` và khung slide tự thêm, trang khác chạy `node tools/chan_dich.js <tệp>`. Giọng đọc câu hỏi K10 được vá khi dựng bằng `tools/va_giong.js` (giọng trực tuyến cần meta `referrer` no-referrer).
 Trang `.html` lớn (vài MB, dòng rất dài): tìm bằng Grep, sửa bằng `node -e` thay đúng một chuỗi (kiểm tra chuỗi cũ khớp đúng 1 lần), không đọc cả tệp.
 
+## Kho riêng tư và đáp án phòng thi (từ 02/12/2026)
+
+- Mọi kho GitHub của phòng làm bài (`D:\phong-*`) để RIÊNG TƯ; Render vẫn tự triển khai từ kho riêng tư (đã thử). Phòng mới tạo kho cũng phải để riêng tư.
+- Kho `ho-so-day-hoc-so` phải công khai (GitHub Pages). KHÔNG đưa vào đó tệp có đáp án chỉ dành cho phòng thi. Các tệp loại này giữ trên máy (đã `.gitignore`) và lưu ở kho riêng tư `kiemtn06-lgtm/ho-so-kho-rieng` (`D:\ho-so-kho-rieng`): `tools/k11_bai_tap/hk1/`, `tools/k11_bai_tap/chuan_hk1.py`, `K11/On_tap_HK1/PHONG_MO_RONG_HK1_CAN_DUYET.md`, `chương 2- Chất khí/`. Sửa các tệp đó thì chép sang kho riêng rồi commit.
+- Đáp án của các trang cho học sinh tự luyện (Bài tập theo bài, Mở rộng cuối bài, Ôn tập, bài tập trong hồ sơ) vẫn công khai theo ý đồ của trang, kể cả khi phòng thi dùng lại câu đó.
+
 ## Sửa theo phiếu trên GitHub (Claude chạy trong `.github/workflows/claude-sua.yml`)
 
 Giáo viên bấm `✎ Sửa` trên trang, tạo phiếu (Issue, nhãn `sua`) gồm vị trí, đoạn cần sửa, yêu cầu.
