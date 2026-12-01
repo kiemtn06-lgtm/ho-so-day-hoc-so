@@ -33,9 +33,8 @@ LG: Thể lỏng: từ $20$ °C lên $80$ °C trong 120 s (từ 120 s đến 240
 nguon: K12- Bài tập trả lời ngắn — Bộ 1, câu 5
 anh: de/k12bt1-1.png@205,118,825,478
 Dùng một thiết bị đun có công suất không đổi 250 W để đun 0,25 kg một chất X, ban đầu ở thể rắn. Hình bên là đồ thị biểu diễn sự thay đổi nhiệt độ t của chất X theo thời gian đun τ. Coi toàn bộ nhiệt lượng thiết bị cung cấp đều truyền cho chất X.
-Nhiệt hoá hơi riêng của chất X bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
-LG: Sôi từ $\tau=240$ s đến $440$ s (200 s) → $Q=250\cdot200=50000$ J; $L=\dfrac{Q}{m}=\dfrac{50000}{0{,}25}=2{,}00\cdot10^5$ J/kg.
-pv: Đề không cho biết tại τ = 440 s chất X đã hoá hơi hết (đồ thị chỉ dừng ở đó). Đáp án 2,00 chỉ đúng khi thêm dữ kiện này.
+Biết tại thời điểm τ = 440 s, chất X vừa hoá hơi hết. Nhiệt hoá hơi riêng của chất X bằng bao nhiêu $10^5$ J/kg (làm tròn đến hàng phần trăm)?
+LG: Sôi từ $\tau=240$ s đến lúc hoá hơi hết ở $440$ s (200 s) → $Q=250\cdot200=50000$ J; $L=\dfrac{Q}{m}=\dfrac{50000}{0{,}25}=2{,}00\cdot10^5$ J/kg.
 
 ### k12-bt-1-6 | 12-1:B4 | tln | 3000
 nhom: bt-cAB
@@ -314,7 +313,6 @@ LG: $Q=1\cdot4200\cdot70=294000$ J; $Q_{tiêu\ thụ}=\dfrac{294000}{0{,}9}\appr
 nguon: K12- Bài tập trả lời ngắn — Bộ 8, câu 6
 Cung cấp nhiệt lượng 1,00 MJ cho một lượng nước đang sôi ở 100 °C. Cho $L = 2{,}26\cdot10^6$ J/kg, bỏ qua hao phí. Khối lượng nước đã hoá hơi là bao nhiêu gam (làm tròn đến hàng đơn vị)?
 LG: $m=\dfrac{Q}{L}=\dfrac{1{,}00\cdot10^6}{2{,}26\cdot10^6}\approx0{,}44248$ kg $=442{,}48$ g ≈ $442$ g.
-pv: Chấm điểm đang để đáp án 443; tính lại 1,00 MJ : 2,26·10^6 J/kg = 442,48 g, làm tròn là 442 g.
 
 ### k12-bt-9-1 | 12-1:B7 | tln | 0,22
 nguon: K12- Bài tập trả lời ngắn — Bộ 9, câu 1
@@ -325,5 +323,4 @@ LG: $W_t=mgh=0{,}5\cdot9{,}8\cdot20=98$ J; $\Delta t=\dfrac{Q}{mc}=\dfrac{98}{0{
 nguon: K12- Bài tập trả lời ngắn — Bộ 9, câu 2
 Tính nhiệt lượng cần thiết để 5 kg nước ở 20 °C chuyển hoàn toàn thành hơi ở 100 °C. Cho c = 4 200 J/(kg·K); $L = 2{,}26\cdot10^6$ J/kg. Kết quả bằng bao nhiêu MJ (làm tròn đến hàng đơn vị)?
 LG: $Q_1=5\cdot4200\cdot80=1{,}68$ MJ; $Q_2=mL=5\cdot2{,}26=11{,}3$ MJ; $Q=12{,}98$ MJ ≈ $13$ MJ.
-pv: Ảnh đề gốc bị lỗi chữ "hàng đơn vị / àng phần trăm". Đang lấy làm tròn đến hàng đơn vị (13); nếu hàng phần trăm thì là 12,98.
 

@@ -123,16 +123,14 @@ LG: $\Delta t = \dfrac{400}{0{,}02\cdot 234} \approx 85{,}5$ K.
 ### tln-cap-5-1 | 12-1:B4 | tln | 1000
 nguon: K12- Trả lời ngắn — Cấp 5, câu 1
 anh: de/cap5-n1.png@245,172,850,568
-pv: Hai đường "vật A", "vật B" trong hình cùng một màu xám nên khó phân biệt; đáp án coi đường dốc hơn là vật A. Cô xem lại hình hoặc ghi rõ tên trên từng đường trước khi in.
-Hai vật A và B có cùng khối lượng 0,25 kg, cùng nhiệt độ ban đầu 20 °C, lần lượt được cung cấp nhiệt lượng (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ t của hai vật theo nhiệt lượng Q mà mỗi vật nhận vào.
+Hai vật A và B có cùng khối lượng 0,25 kg, cùng nhiệt độ ban đầu 20 °C, lần lượt được cung cấp nhiệt lượng (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ t của hai vật theo nhiệt lượng Q mà mỗi vật nhận vào. Trong hình, đường dốc hơn là của vật A.
 Nhiệt dung riêng của chất làm vật A là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
 LG: Vật A: $Q = 10000$ J thì $\Delta t = 60 - 20 = 40$ K → $c = \dfrac{10000}{0{,}25\cdot 40} = 1000$ J/(kg·K).
 
 ### tln-cap-5-2 | 12-1:B4 | tln | 2000
 nguon: K12- Trả lời ngắn — Cấp 5, câu 2
 anh: de/cap5-n1.png@245,172,850,568
-pv: Hai đường "vật A", "vật B" trong hình cùng một màu xám nên khó phân biệt; đáp án coi đường thoải hơn là vật B. Cô xem lại hình hoặc ghi rõ tên trên từng đường trước khi in.
-Hai vật A và B có cùng khối lượng 0,25 kg, cùng nhiệt độ ban đầu 20 °C, lần lượt được cung cấp nhiệt lượng (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ t của hai vật theo nhiệt lượng Q mà mỗi vật nhận vào.
+Hai vật A và B có cùng khối lượng 0,25 kg, cùng nhiệt độ ban đầu 20 °C, lần lượt được cung cấp nhiệt lượng (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ t của hai vật theo nhiệt lượng Q mà mỗi vật nhận vào. Trong hình, đường dốc hơn là của vật A.
 Nhiệt dung riêng của chất làm vật B là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
 LG: Vật B: $Q = 10000$ J thì $\Delta t = 40 - 20 = 20$ K → $c = \dfrac{10000}{0{,}25\cdot 20} = 2000$ J/(kg·K).
 

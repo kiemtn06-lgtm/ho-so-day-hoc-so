@@ -1,0 +1,235 @@
+K12 giữa kì I, đề ôn tập số 14 (Chấm điểm: k12-gki20-14). Gõ lại từ ảnh Cham tu dong/de/k12gki14-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki14-mc1 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 1
+Chất nào sau đây là chất rắn vô định hình?
+A. Thuỷ tinh.
+B. Kim cương.
+C. Đồng.
+D. Muối ăn.
+LG: Thuỷ tinh không có cấu trúc tinh thể.
+
+### gki14-mc2 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 2
+Quá trình chuyển thể nào sau đây chất toả nhiệt lượng ra môi trường?
+A. Ngưng tụ.
+B. Sôi.
+C. Nóng chảy.
+D. Bay hơi.
+LG: Ngưng tụ toả nhiệt.
+
+### gki14-mc3 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 3
+Vào những ngày nóng và khô, người ta thường dùng quạt hơi nước hoặc phun sương để làm mát. Giải thích nào sau đây là đúng?
+A. Các giọt nước đông đặc làm không khí mát hơn.
+B. Các giọt nước ngưng tụ, thu nhiệt lượng từ không khí.
+C. Các giọt nước nhỏ bay hơi nhanh, thu nhiệt lượng từ không khí làm không khí mát hơn.
+D. Hơi nước lạnh truyền nhiệt lạnh cho không khí.
+LG: Bay hơi thu nhiệt.
+
+### gki14-mc4 | 12-1:B2 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 4
+Nung nóng một vật làm vật dãn nở. Nội năng của vật thay đổi vì
+A. chỉ có thế năng trọng trường của vật thay đổi.
+B. cả động năng chuyển động nhiệt và thế năng tương tác giữa các phân tử đều thay đổi.
+C. động năng chuyển động của cả vật thay đổi.
+D. khối lượng của vật thay đổi.
+LG: Nhiệt độ đổi làm đổi động năng phân tử; dãn nở làm đổi thế năng tương tác.
+
+### gki14-mc5 | 12-1:B2 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 5
+Một hệ cô lập (không trao đổi công và nhiệt lượng với bên ngoài) thì nội năng của hệ
+A. không đổi.
+B. luôn giảm.
+C. bằng không.
+D. luôn tăng.
+LG: A = 0, Q = 0 nên $\Delta U = 0$.
+
+### gki14-mc6 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 6
+Khi một thiên thạch bay vào bầu khí quyển Trái Đất với tốc độ rất lớn, nó nóng đỏ và bốc cháy. Nguyên nhân chủ yếu là
+A. không khí lạnh truyền nhiệt cho thiên thạch.
+B. thiên thạch nhận nhiệt lượng từ Mặt Trời.
+C. ma sát và sự nén mạnh lớp không khí phía trước (thực hiện công) làm nội năng của thiên thạch tăng.
+D. thiên thạch nhận nhiệt lượng từ mặt đất.
+LG: Nội năng tăng do thực hiện công.
+
+### gki14-mc7 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 7
+Trong thang nhiệt độ Celsius, khoảng nhiệt độ giữa nhiệt độ nóng chảy của nước đá và nhiệt độ sôi của nước (ở áp suất tiêu chuẩn) được chia thành
+A. 212 phần bằng nhau.
+B. 273 phần bằng nhau.
+C. 100 phần bằng nhau.
+D. 10 phần bằng nhau.
+LG: Từ 0 °C đến 100 °C chia 100 phần.
+
+### gki14-mc8 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 8
+Để thí nghiệm cho thấy chiều truyền nhiệt khi thả một thanh đồng nóng vào một cốc nước lạnh, cần đo đại lượng nào theo thời gian?
+A. Áp suất của không khí trên mặt nước.
+B. Khối lượng của thanh đồng và của nước.
+C. Nhiệt độ của thanh đồng và của nước.
+D. Thể tích của nước.
+LG: Chiều truyền nhiệt thể hiện qua sự tăng, giảm nhiệt độ của hai vật.
+
+### gki14-mc9 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 9
+Nhiệt độ thấp nhất từng đo được trên mặt đất của Trái Đất là khoảng −89 °C. Trong thang Kelvin, nhiệt độ này bằng
+A. 89 K.
+B. 362 K.
+C. −184 K.
+D. 184 K.
+LG: $T = -89 + 273 = 184$ K.
+
+### gki14-mc10 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 10
+Nhiệt lượng mà một vật khối lượng m toả ra khi nhiệt độ của nó giảm từ $t_1$ xuống $t_2$ là
+A. $Q = Lm$.
+B. $Q = mc(t_1 - t_2)$.
+C. $Q = mc(t_2 - t_1)$.
+D. $Q = \lambda m$.
+LG: Độ lớn nhiệt lượng toả ra $Q = mc(t_1 - t_2)$.
+
+### gki14-mc11 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 11
+Khi ăn bánh nướng vừa lấy ra khỏi lò, phần nhân mứt (chứa nhiều nước) thường gây bỏng miệng hơn hẳn phần vỏ bánh dù cả hai có nhiệt độ gần như nhau. Nguyên nhân chủ yếu là
+A. nhân bánh đang sôi.
+B. nhân chứa nhiều nước có nhiệt dung riêng lớn nên toả ra nhiều nhiệt lượng hơn khi nguội đi.
+C. nhân có nhiệt dung riêng nhỏ nên toả ít nhiệt lượng.
+D. vỏ bánh có nhiệt độ thấp hơn 0 °C.
+LG: $Q = mc\Delta t$.
+
+### gki14-mc12 | 12-1:B5 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 12
+Phát biểu nào sau đây về nhiệt nóng chảy riêng là đúng?
+A. Mọi chất có nhiệt nóng chảy riêng như nhau.
+B. Nhiệt nóng chảy riêng tỉ lệ thuận với khối lượng của vật.
+C. Nhiệt nóng chảy riêng có đơn vị là J/(kg·K).
+D. Nhiệt nóng chảy riêng là đại lượng đặc trưng cho chất rắn kết tinh, không phụ thuộc vào khối lượng của vật.
+LG: λ đặc trưng cho chất, đơn vị J/kg.
+
+### gki14-mc13 | 12-1:B6 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 13
+Để làm 1 kg nước ở 100 °C hoá hơi hoàn toàn cần nhiệt lượng 2,3 MJ. Để làm 3 kg nước ở 100 °C hoá hơi hoàn toàn cần nhiệt lượng
+A. 2,3 MJ.
+B. 0,77 MJ.
+C. 6,9 MJ.
+D. 9,2 MJ.
+LG: $Q = Lm$ tỉ lệ với khối lượng: $3\cdot2{,}3 = 6{,}9$ MJ.
+
+### gki14-mc14 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 14
+anh: de/k12gki14-mc14.png@354,90,845,375
+Hình bên là đồ thị nhiệt độ theo thời gian khi đặt một cốc nước vào ngăn đá tủ lạnh. Phát biểu nào sau đây là đúng?
+A. Nước đông đặc ở −10 °C.
+B. Từ phút thứ 4 đến phút thứ 12, nước không trao đổi nhiệt với môi trường.
+C. Từ phút thứ 4 đến phút thứ 12, nước thu nhiệt lượng từ môi trường.
+D. Từ phút thứ 4 đến phút thứ 12, nước đông đặc và toả nhiệt lượng ra môi trường.
+LG: Đoạn nằm ngang ở 0 °C ứng với quá trình đông đặc, toả nhiệt.
+
+### gki14-mc15 | 12-2:B12 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 15
+Theo mô hình động học phân tử, khi các phân tử khí va chạm vào thành bình thì
+A. chúng biến mất.
+B. chúng tác dụng lực lên thành bình, gây ra áp suất.
+C. chúng bị dính lại trên thành bình.
+D. chúng dừng lại hoàn toàn.
+LG: Va chạm của phân tử lên thành bình gây ra áp suất.
+
+### gki14-mc16 | 12-2:B12 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 16
+Nồi áp suất có van an toàn; nếu van bị tắc trong khi vẫn tiếp tục đun thì rất nguy hiểm. Theo thuyết động học phân tử, nguyên nhân là
+A. nhiệt độ tăng làm các phân tử khí (hơi) chuyển động nhanh hơn, mật độ hơi tăng, va chạm lên thành nồi mạnh và nhiều hơn nên áp suất tăng rất lớn.
+B. các phân tử hơi nước nở to ra.
+C. các phân tử hơi nước đứng yên và dồn vào nắp nồi.
+D. lực hút giữa các phân tử hơi nước tăng.
+LG: Áp suất phụ thuộc mật độ và động năng phân tử.
+
+### gki14-mc17 | 12-2:B9 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 17
+anh: de/k12gki14-mc17.png@358,147,845,479
+Khi khảo sát định luật Boyle, một nhóm học sinh đọc thể tích khí trên vạch chia của xi lanh rồi vẽ đồ thị V theo $\dfrac1p$, thu được đường thẳng cắt trục V tại một giá trị âm (hình bên). Nguyên nhân hợp lí nhất là
+A. khí bị rò rỉ ra ngoài.
+B. áp kế luôn chỉ giá trị gấp đôi giá trị thật.
+C. nhiệt độ khí tăng dần trong quá trình đo.
+D. chưa tính phần thể tích khí trong ống nối giữa xi lanh và áp kế.
+LG: Thể tích thật $V + V_0$ tỉ lệ với $\dfrac1p$ nên $V = \dfrac{C}{p} - V_0$.
+
+### gki14-mc18 | 12-2:B9 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần I câu 18
+Một bình xịt tưới cây có bơm tay: sau khi bơm căng và xịt được một lúc thì tia nước yếu dần. Coi nhiệt độ không đổi. Nguyên nhân là
+A. nước phun ra làm thể tích khí trong bình giảm nên áp suất khí giảm.
+B. nước phun ra làm thể tích khí trong bình tăng nên áp suất khí giảm.
+C. khí trong bình bị ngưng tụ thành nước.
+D. nhiệt độ khí trong bình tăng.
+LG: Định luật Boyle: V tăng thì p giảm.
+
+### gki14-tf1 | 12-1:B1 | ds | SDDS
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần II câu 1
+Xét các phát biểu sau về cấu trúc của chất, sự chuyển thể và nội năng:
+a) Chất rắn vô định hình có nhiệt độ nóng chảy xác định.
+b) Hơi nước ở 100 °C gây bỏng nặng hơn nước sôi ở 100 °C vì khi ngưng tụ trên da, hơi nước toả thêm một nhiệt lượng lớn.
+c) Nội năng của một vật có thể tăng khi vật nhận nhiệt lượng hoặc nhận công.
+d) Trong quá trình nước đá tan ở 0 °C, động năng chuyển động nhiệt trung bình của các phân tử tăng.
+LG: a) Sai: chất rắn vô định hình không có nhiệt độ nóng chảy xác định. b) Đúng: ngưng tụ toả nhiệt. c) Đúng: hai cách làm tăng nội năng. d) Sai: nhiệt độ không đổi nên động năng trung bình không đổi.
+
+### gki14-tf2 | 12-2:B8 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần II câu 2
+Xét các phát biểu sau về mô hình động học phân tử chất khí:
+a) Mô hình khí lí tưởng coi các phân tử khí là các chất điểm.
+b) Khi va chạm với thành bình, các phân tử khí lí tưởng mất hoàn toàn động năng.
+c) Ở cùng nhiệt độ, khi giảm thể tích bình chứa một lượng khí thì khoảng cách trung bình giữa các phân tử khí giảm.
+d) Không khí có áp suất vì các phân tử không khí va chạm liên tục vào tường, sàn và mọi vật.
+LG: a) Đúng: bỏ qua kích thước phân tử. b) Sai: va chạm đàn hồi. c) Đúng: mật độ phân tử tăng. d) Đúng: áp suất do va chạm phân tử.
+
+### gki14-tf3 | 12-2:B9 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần II câu 3
+Đồ chơi “tên lửa nước” làm từ một chai nhựa 1,5 L chứa 0,5 L nước; phần không khí trong chai có thể tích 1,0 L ở áp suất $10^5$ Pa. Dùng bơm, mỗi lần bơm đưa thêm 0,1 L không khí ở áp suất $10^5$ Pa vào chai. Coi chai không biến dạng, nhiệt độ không đổi.
+a) Khi bơm thêm khí vào chai, áp suất khí trong chai tăng.
+b) Sau 15 lần bơm, lượng khí trong chai nếu ở áp suất $10^5$ Pa thì chiếm thể tích 2,5 L.
+c) Sau 15 lần bơm, áp suất khí trong chai là $2{,}5\cdot10^5$ Pa.
+d) Khi toàn bộ nước bị đẩy ra ngoài (khí chiếm cả 1,5 L), áp suất khí trong chai là $1{,}5\cdot10^5$ Pa.
+LG: a) Đúng: thêm phân tử khí vào cùng thể tích. b) Đúng: $1{,}0 + 15\cdot0{,}1 = 2{,}5$ L. c) Đúng: $p = \dfrac{10^5\cdot2{,}5}{1{,}0} = 2{,}5\cdot10^5$ Pa. d) Sai: $p' = \dfrac{2{,}5\cdot10^5\cdot1{,}0}{1{,}5} \approx 1{,}67\cdot10^5$ Pa.
+
+### gki14-tf4 | 12-1:B4 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần II câu 4
+anh: de/k12gki14-tf4.png@354,380,845,705
+Để đo nhiệt dung riêng của chì bằng cách chuyển hoá công cơ học thành nội năng, một nhóm học sinh dùng: ống nhựa cách nhiệt dài 1,0 m bịt kín hai đầu, bên trong chứa 0,5 kg hạt chì; nhiệt kế điện tử có đầu đo nhỏ. Bước 1: đo nhiệt độ ban đầu của các hạt chì. Bước 2: dựng ống thẳng đứng rồi lật ngược thật nhanh để toàn bộ hạt chì rơi từ đầu này xuống đầu kia (độ cao rơi 1,0 m); lặp lại nhiều lần. Bước 3: sau mỗi 50 lần lật, đo nhiệt độ của các hạt chì. Bước 4: vẽ đồ thị độ tăng nhiệt độ $\Delta t$ của chì theo số lần lật N (hình bên). Coi toàn bộ độ giảm thế năng của các hạt chì khi rơi chuyển hoá thành nội năng của chì; lấy g = 10 m/s².
+a) Nhiệt kế dùng để đo nhiệt độ của các hạt chì trước và sau khi lật ống.
+b) Nội năng của các hạt chì tăng chủ yếu do nhận nhiệt lượng từ tay người cầm ống.
+c) Sau 100 lần lật, công của trọng lực thực hiện lên các hạt chì là 500 J.
+d) Nhiệt dung riêng của chì đo được là 125 J/(kg·K).
+LG: a) Đúng: để xác định độ tăng nhiệt độ. b) Sai: ống cách nhiệt, nội năng tăng do trọng lực thực hiện công. c) Đúng: $A = Nmgh = 100\cdot0{,}5\cdot10\cdot1 = 500$ J. d) Đúng: N = 200 ứng với $\Delta t = 16$ °C; $c = \dfrac{Ngh}{\Delta t} = \dfrac{200\cdot10\cdot1}{16} = 125$ J/(kg·K).
+
+### gki14-sa1 | 12-1:B2 | tln | 270
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần III câu 1
+Một viên đạn chì khối lượng 10 g bay với tốc độ 300 m/s thì cắm vào một bao cát và dừng lại. Có 60% động năng của viên đạn chuyển hoá thành nội năng của nó. Nội năng của viên đạn tăng bao nhiêu jun?
+LG: $W_đ = \dfrac12\cdot0{,}01\cdot300^2 = 450$ J; $\Delta U = 0{,}6\cdot450 = 270$ J.
+
+### gki14-sa2 | 12-1:B4 | tln | 120
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần III câu 2
+Một bàn là điện có công suất 1 000 W, đế bàn là bằng thép khối lượng 1,2 kg. Có 92% điện năng tiêu thụ được dùng để làm nóng đế bàn là. Biết nhiệt dung riêng của thép là 460 J/(kg·K). Thời gian để đế bàn là nóng từ 25 °C lên 225 °C bằng bao nhiêu giây?
+LG: $Q = 1{,}2\cdot460\cdot200 = 110\,400$ J; $\tau = \dfrac{110400}{0{,}92\cdot1000} = 120$ s.
+
+### gki14-sa3 | 12-1:B5 | tln | 340
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần III câu 3
+anh: de/k12gki14-sa3.png@362,162,828,468
+Dùng một nguồn nhiệt có công suất không đổi 170 W để làm nóng chảy hoàn toàn các khối nước đá đang ở 0 °C có khối lượng khác nhau. Đồ thị thời gian nóng chảy hoàn toàn τ theo khối lượng nước đá m như hình bên. Bỏ qua mọi hao phí. Nhiệt nóng chảy riêng của nước đá bằng bao nhiêu kJ/kg?
+LG: m = 100 g ứng với τ = 200 s; $\lambda = \dfrac{P\tau}{m} = \dfrac{170\cdot200}{0{,}1} = 340\,000$ J/kg = 340 kJ/kg.
+
+### gki14-sa4 | 12-1:B6 | tln | 225
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần III câu 4
+Khi chạy bộ, cơ thể một vận động viên cần thải ra môi trường 900 kJ nhiệt lượng mỗi giờ, trong đó 60% được thải nhờ sự bay hơi của mồ hôi. Biết nhiệt hoá hơi riêng của mồ hôi là $2{,}4\cdot10^6$ J/kg. Khối lượng mồ hôi bay hơi trong mỗi giờ bằng bao nhiêu gam?
+LG: $Q = 0{,}6\cdot900 = 540$ kJ; $m = \dfrac{540000}{2{,}4\cdot10^6} = 0{,}225$ kg = 225 g.
+
+### gki14-sa5 | 12-2:B9 | tln | 18
+nhom: dothi-V-1p
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần III câu 5
+anh: de/k12gki14-sa5.png@370,87,828,386
+Đồ thị ở hình bên biểu diễn quá trình biến đổi đẳng nhiệt của một lượng khí trong một bơm tiêm bịt kín. Khi áp suất khí là 100 kPa thì thể tích khí bằng bao nhiêu mL?
+LG: $pV = 150\cdot12 = 1800$ kPa·mL; $V = \dfrac{1800}{100} = 18$ mL.
+
+### gki14-sa6 | 12-2:B9 | tln | 250
+nguon: K12 giữa kì I, đề ôn tập số 14, Phần III câu 6
+Thợ lặn dùng túi nâng (túi khí) để đưa vật từ đáy biển lên. Ở độ sâu 40 m, túi chứa 50 L khí ở áp suất bằng áp suất nước tại đó. Áp suất khí quyển là $10^5$ Pa, khối lượng riêng của nước là 1 000 kg/m³, lấy g = 10 m/s². Coi nhiệt độ không đổi và túi dãn nở tự do. Khi lên đến mặt nước, thể tích khí trong túi bằng bao nhiêu lít?
+LG: $p_1 = 10^5 + 1000\cdot10\cdot40 = 5\cdot10^5$ Pa; $V_2 = \dfrac{5\cdot10^5\cdot50}{10^5} = 250$ L.

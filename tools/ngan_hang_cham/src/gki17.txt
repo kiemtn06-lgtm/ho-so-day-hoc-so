@@ -1,0 +1,237 @@
+K12 giữa kì I, đề ôn tập số 17 (Chấm điểm: k12-gki20-17). Gõ lại từ ảnh Cham tu dong/de/k12gki17-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki17-mc1 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 1
+Phát biểu nào sau đây về chất lỏng là sai?
+A. Chất lỏng có hình dạng riêng xác định.
+B. Các phân tử chất lỏng có thể di chuyển.
+C. Chất lỏng có thể tích riêng xác định.
+D. Lực tương tác giữa các phân tử chất lỏng nhỏ hơn ở chất rắn.
+LG: Chất lỏng không có hình dạng riêng.
+
+### gki17-mc2 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 2
+Trường hợp nào sau đây là sự bay hơi?
+A. Nước trong ao hồ cạn dần vào mùa khô.
+B. Băng tan thành nước.
+C. Sương đọng trên lá cây.
+D. Nước trong ấm đang sôi sùng sục.
+LG: Bay hơi là sự hoá hơi xảy ra trên mặt thoáng; (D) là sự sôi.
+
+### gki17-mc3 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 3
+Để làm khô tóc nhanh, người ta dùng máy sấy thổi gió nóng vào tóc. Tác dụng của máy sấy là
+A. tăng nhiệt độ và tạo gió làm nước trên tóc bay hơi nhanh hơn.
+B. làm nước trên tóc đông đặc.
+C. làm nước trên tóc ngưng tụ nhanh hơn.
+D. giảm nhiệt độ của tóc.
+LG: Nhiệt độ cao và có gió thì bay hơi nhanh.
+
+### gki17-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 4
+Một vật chỉ truyền nhiệt lượng 20 J ra môi trường và không trao đổi công. Độ biến thiên nội năng của vật là
+A. $\Delta U = 20$ J.
+B. $\Delta U = 0$.
+C. $\Delta U = 40$ J.
+D. $\Delta U = -20$ J.
+LG: $\Delta U = A + Q = 0 - 20 = -20$ J.
+
+### gki17-mc5 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 5
+Phát biểu nào sau đây là nội dung của định luật 1 nhiệt động lực học?
+A. Nội năng của vật không bao giờ thay đổi.
+B. Nhiệt lượng tự truyền từ vật lạnh sang vật nóng.
+C. Độ biến thiên nội năng của vật bằng tổng công và nhiệt lượng mà vật nhận được.
+D. Nội năng của vật luôn bằng nhiệt lượng vật nhận được.
+LG: $\Delta U = A + Q$.
+
+### gki17-mc6 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 6
+Khi đóng một chiếc đinh vào tấm gỗ cứng, sau vài nhát búa thấy đinh nóng lên. Nội năng của đinh tăng chủ yếu là do
+A. tấm gỗ truyền nhiệt cho đinh vì gỗ nóng hơn.
+B. đinh nhận nhiệt lượng từ tay người.
+C. búa và lực ma sát giữa đinh với gỗ thực hiện công lên đinh.
+D. đinh nhận nhiệt lượng từ không khí.
+LG: Nội năng tăng do thực hiện công.
+
+### gki17-mc7 | 12-1:B3 | tn | B
+nhom: 0K
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 7
+Nhiệt độ 0 °C tương ứng với nhiệt độ nào trong thang Kelvin?
+A. −273 K.
+B. 273 K.
+C. 0 K.
+D. 100 K.
+LG: $T = t + 273$.
+
+### gki17-mc8 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 8
+Cho một chiếc thìa inox lạnh vào cốc trà nóng. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ của thìa và trà đều không đổi.
+B. Thìa nóng lên cho đến khi nóng hơn trà.
+C. Nhiệt độ của thìa giảm, của trà tăng.
+D. Nhiệt độ của thìa tăng, của trà giảm cho đến khi chúng bằng nhau.
+LG: Truyền nhiệt cho đến khi cân bằng nhiệt.
+
+### gki17-mc9 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 9
+Vật X có nhiệt độ 40 °C, vật Y có nhiệt độ 320 K. Kết luận nào sau đây là đúng?
+A. Hai vật có cùng nhiệt độ.
+B. Vật X nóng hơn vật Y là 7 K.
+C. Vật X nóng hơn vật Y là 280 K.
+D. Vật Y nóng hơn vật X là 7 K.
+LG: $T_X = 313$ K, nhỏ hơn $T_Y = 320$ K là 7 K.
+
+### gki17-mc10 | 12-1:B4 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 10
+Nhiệt dung riêng của nước lớn hơn nhiệt dung riêng của đồng. Điều này có nghĩa là
+A. nước có khối lượng riêng lớn hơn đồng.
+B. nước luôn nóng hơn đồng.
+C. với cùng khối lượng, để tăng cùng một nhiệt độ thì nước cần nhiều nhiệt lượng hơn đồng.
+D. với cùng khối lượng, nước nóng lên nhanh hơn đồng khi nhận cùng nhiệt lượng.
+LG: $Q = mc\Delta t$.
+
+### gki17-mc11 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 11
+Bộ pin của ô tô điện cần một hệ thống làm mát bằng chất lỏng chảy tuần hoàn. Để chất lỏng mang được nhiều nhiệt lượng ra khỏi pin mà nhiệt độ của nó không tăng quá nhiều, kĩ sư nên chọn chất lỏng có
+A. nhiệt nóng chảy riêng nhỏ.
+B. nhiệt dung riêng lớn.
+C. nhiệt dung riêng nhỏ.
+D. nhiệt độ sôi thấp.
+LG: $\Delta t = \dfrac{Q}{mc}$ nhỏ khi c lớn.
+
+### gki17-mc12 | 12-1:B5 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 12
+Biết nhiệt nóng chảy riêng của nước đá là $3{,}4\cdot10^5$ J/kg. Khi 1 kg nước ở 0 °C đông đặc hoàn toàn thành nước đá ở 0 °C thì
+A. toả ra nhiệt lượng 4 200 J.
+B. thu vào nhiệt lượng $3{,}4\cdot10^5$ J.
+C. toả ra nhiệt lượng $3{,}4\cdot10^5$ J.
+D. không trao đổi nhiệt lượng.
+LG: Đông đặc toả nhiệt: $Q = \lambda m$.
+
+### gki17-mc13 | 12-1:B6 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 13
+Cần cung cấp nhiệt lượng 85 kJ để làm 0,1 kg ethanol hoá hơi hoàn toàn ở nhiệt độ sôi. Nhiệt hoá hơi riêng của ethanol là
+A. $8{,}5\cdot10^4$ J/kg.
+B. $8{,}5\cdot10^6$ J/kg.
+C. $8{,}5\cdot10^3$ J/kg.
+D. $8{,}5\cdot10^5$ J/kg.
+LG: $L = \dfrac{Q}{m} = \dfrac{85000}{0{,}1} = 8{,}5\cdot10^5$ J/kg.
+
+### gki17-mc14 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 14
+anh: de/k12gki17-mc14.png@358,128,845,417
+Làm lạnh thật từ từ một cốc nước tinh khiết trong ngăn đá. Đồ thị nhiệt độ theo thời gian như hình bên: nước xuống tới −5 °C mà chưa đông đặc, rồi nhiệt độ đột ngột tăng lên 0 °C và giữ không đổi một thời gian. Nhiệt độ tăng đột ngột lên 0 °C là do
+A. nước bắt đầu bay hơi mạnh.
+B. nước bắt đầu đông đặc và toả ra nhiệt lượng.
+C. nước đá bắt đầu nóng chảy.
+D. nước nhận thêm nhiệt lượng từ ngăn đá.
+LG: Nước quá lạnh khi bắt đầu đông đặc toả nhiệt nóng chảy làm nhiệt độ tăng về 0 °C.
+
+### gki17-mc15 | 12-2:B8 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 15
+Chất khí không có thể tích riêng vì
+A. các phân tử khí luôn hút nhau rất mạnh.
+B. các phân tử khí đứng yên.
+C. lực tương tác giữa các phân tử khí rất yếu, chúng chuyển động hỗn loạn về mọi phía.
+D. các phân tử khí có kích thước rất lớn.
+LG: Phân tử khí gần như tự do nên khí chiếm toàn bộ bình chứa.
+
+### gki17-mc16 | 12-2:B8 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 16
+Dù quả sầu riêng được bọc trong túi ni lông buộc kín, người ở gần vẫn ngửi thấy mùi của nó sau một thời gian. Nguyên nhân là
+A. các phân tử chất tạo mùi rất lớn nên dễ nhận ra.
+B. các phân tử chất tạo mùi chuyển động hỗn loạn không ngừng, len qua khe hở giữa các phân tử ni lông và lan vào không khí.
+C. túi ni lông hút mùi rồi toả ra.
+D. các phân tử không khí đứng yên.
+LG: Đây là sự khuếch tán.
+
+### gki17-mc17 | 12-2:B9 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 17
+anh: de/k12gki17-mc17.png@350,86,848,270
+Nén thật chậm một lượng khí trong xi lanh ở nhiệt độ không đổi sao cho thể tích khí giảm đều theo thời gian. Đồ thị nào trong hình bên biểu diễn đúng sự thay đổi của áp suất khí theo thời gian?
+A. Hình A.
+B. Hình B.
+C. Hình C.
+D. Hình D.
+LG: $p = \dfrac{C}{V}$ với V giảm đều nên p tăng ngày càng nhanh.
+
+### gki17-mc18 | 12-2:B9 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần I câu 18
+Bơm hút chân không bằng tay hoạt động như sau: mỗi lần kéo pit-tông, khí trong bình dãn vào xi lanh của bơm, sau đó van đóng lại và khí trong xi lanh được đẩy ra ngoài. Coi nhiệt độ không đổi. Sau mỗi lần hút,
+A. lượng khí còn lại trong bình dãn ra chiếm toàn bộ thể tích bình nên áp suất trong bình giảm.
+B. áp suất trong bình không đổi.
+C. nhiệt độ khí trong bình tăng.
+D. áp suất trong bình tăng vì khí bị nén.
+LG: Số phân tử trong bình giảm sau mỗi lần hút.
+
+### gki17-tf1 | 12-1:B2 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần II câu 1
+Một nhóm leo núi nấu mì trên đỉnh núi cao khoảng 3 000 m, nhận thấy nước sôi ở khoảng 90 °C.
+a) Sự sôi là sự hoá hơi xảy ra cả trong lòng và trên bề mặt chất lỏng.
+b) Nước sôi ở 90 °C vì áp suất khí quyển trên đỉnh núi lớn hơn ở mặt đất.
+c) Đun nước làm nội năng của nước tăng bằng cách truyền nhiệt.
+d) Khi nước đang sôi, nếu tiếp tục đun thì nội năng của lượng nước không đổi vì nhiệt độ không đổi.
+LG: a) Đúng: đó là đặc điểm của sự sôi. b) Sai: áp suất trên núi nhỏ hơn. c) Đúng: nước nhận nhiệt từ bếp. d) Sai: nước vẫn nhận nhiệt để hoá hơi, nội năng của lượng chất tăng.
+
+### gki17-tf2 | 12-2:B8 | ds | DSDD
+nhom: brown
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần II câu 2
+Một nhóm học sinh dùng kính hiển vi gắn camera quan sát các hạt khói rất nhỏ trong một buồng kín chứa không khí. Một phần mềm có dùng trí tuệ nhân tạo nhận dạng một hạt khói và vẽ lại quỹ đạo của nó: đó là một đường gấp khúc hỗn độn.
+a) Các phân tử không khí trong buồng chuyển động hỗn loạn không ngừng.
+b) Phần mềm quan sát và vẽ được trực tiếp quỹ đạo của từng phân tử không khí.
+c) Quỹ đạo gấp khúc của hạt khói chứng tỏ hạt chịu các va chạm không cân bằng của các phân tử khí từ mọi phía.
+d) Khi làm nóng buồng, hạt khói chuyển động hỗn độn mạnh hơn.
+LG: a) Đúng: đó là chuyển động nhiệt. b) Sai: phần mềm chỉ theo dõi hạt khói; phân tử khí không nhìn thấy được qua kính hiển vi quang học. c) Đúng: đây là chuyển động Brown. d) Đúng: nhiệt độ cao, phân tử chuyển động nhanh hơn.
+
+### gki17-tf3 | 12-2:B9 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần II câu 3
+Một bơm hút chân không bằng tay được nối với một bình thể tích 2 L chứa không khí ở áp suất $10^5$ Pa. Xi lanh của bơm có thể tích 0,5 L. Mỗi lần kéo pit-tông, khí trong bình dãn ra chiếm cả bình và xi lanh; sau đó van đóng, khí trong xi lanh được đẩy ra ngoài. Coi nhiệt độ không đổi.
+a) Mỗi lần kéo pit-tông, khí trong bình dãn ra nên áp suất giảm.
+b) Sau lần hút thứ nhất, áp suất khí trong bình là $0{,}8\cdot10^5$ Pa.
+c) Sau 3 lần hút, áp suất khí trong bình là $0{,}512\cdot10^5$ Pa.
+d) Sau mỗi lần hút, áp suất trong bình giảm một lượng như nhau là $0{,}2\cdot10^5$ Pa.
+LG: a) Đúng: định luật Boyle. b) Đúng: $p_1 = 10^5\cdot\dfrac{2}{2{,}5} = 0{,}8\cdot10^5$ Pa. c) Đúng: $p_3 = 0{,}8^3\cdot10^5 = 0{,}512\cdot10^5$ Pa. d) Sai: lần 1 giảm $0{,}2\cdot10^5$ Pa, lần 2 chỉ giảm $0{,}16\cdot10^5$ Pa.
+
+### gki17-tf4 | 12-1:B4 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần II câu 4
+anh: de/k12gki17-tf4.png@354,309,845,633
+Để so sánh nhiệt dung riêng của dầu ăn với nước bằng phương pháp làm nguội, một nhóm học sinh dùng: hai cốc nhôm mỏng giống hệt nhau, hai cảm biến nhiệt độ nối với máy tính, cân điện tử. Bước 1: cho vào cốc 1 200 g nước nóng, vào cốc 2 200 g dầu ăn nóng. Bước 2: đặt hai cốc cạnh nhau trên tấm xốp trong phòng kín gió, cắm cảm biến vào giữa mỗi cốc. Bước 3: ghi nhiệt độ của hai cốc theo thời gian và vẽ đồ thị (hình bên). Biết khi hai cốc có cùng nhiệt độ thì nhiệt lượng chúng toả ra môi trường trong mỗi giây là như nhau. Bỏ qua nhiệt dung của cốc. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K).
+a) Cảm biến dùng để đo nhiệt độ của nước và dầu theo thời gian.
+b) Hai cốc phải giống hệt nhau và đặt trong cùng điều kiện để ở cùng nhiệt độ, tốc độ toả nhiệt của chúng như nhau.
+c) Nhiệt lượng nước toả ra khi nguội từ 70 °C xuống 50 °C là 16 800 J.
+d) Nhiệt dung riêng của dầu ăn đo được là 8 400 J/(kg·K).
+LG: a) Đúng: đúng chức năng của cảm biến. b) Đúng: để so sánh được nhiệt lượng toả ra. c) Đúng: $Q = 0{,}2\cdot4200\cdot20 = 16\,800$ J. d) Sai: cùng khoảng nhiệt độ, dầu nguội hết 200 s, nước hết 400 s nên $c_d = c_n\cdot\dfrac{200}{400} = 2100$ J/(kg·K).
+
+### gki17-sa1 | 12-1:B2 | tln | 200
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần III câu 1
+Mỗi lần ấn pit-tông bơm xe, người bơm thực hiện công 12 J lên khí, đồng thời khí truyền ra ngoài nhiệt lượng 4 J. Sau 25 lần bơm, nội năng của lượng khí đã bơm tăng bao nhiêu jun?
+LG: Mỗi lần $\Delta U = 12 - 4 = 8$ J; 25 lần: 200 J.
+
+### gki17-sa2 | 12-1:B4 | tln | 67
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần III câu 2
+Một người uống 0,5 lít nước đá lạnh ở 5 °C. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K), khối lượng riêng của nước là 1 kg/lít. Cơ thể phải cung cấp bao nhiêu kJ để làm ấm lượng nước này đến nhiệt độ cơ thể 37 °C? (làm tròn đến hàng đơn vị)
+LG: $Q = 0{,}5\cdot4200\cdot32 = 67\,200$ J ≈ 67 kJ.
+
+### gki17-sa3 | 12-1:B5 | tln | 400
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần III câu 3
+anh: de/k12gki17-sa3.png@370,126,828,413
+Một khối kim loại X có nhiệt nóng chảy riêng $2\cdot10^5$ J/kg được đun nóng. Đồ thị nhiệt độ của khối kim loại theo nhiệt lượng cung cấp như hình bên. Khối lượng của khối kim loại bằng bao nhiêu gam?
+LG: Nóng chảy cần $Q = 110 - 30 = 80$ kJ; $m = \dfrac{80000}{2\cdot10^5} = 0{,}4$ kg = 400 g.
+
+### gki17-sa4 | 12-1:B6 | tln | 828
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần III câu 4
+Khi chiên 0,5 kg khoai tây (chứa 80% khối lượng là nước), sau khi chiên giòn chỉ còn lại 10% lượng nước ban đầu, phần nước còn lại đã hoá hơi. Coi nước hoá hơi ở 100 °C, nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Nhiệt lượng dầu đã cung cấp để làm nước trong khoai hoá hơi bằng bao nhiêu kJ?
+LG: Khối lượng nước hoá hơi $0{,}5\cdot0{,}8\cdot0{,}9 = 0{,}36$ kg; $Q = Lm = 828$ kJ.
+
+### gki17-sa5 | 12-2:B9 | tln | 12,5
+nhom: dothi-cot-khi
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần III câu 5
+anh: de/k12gki17-sa5.png@370,131,828,430
+Một ống thuỷ tinh tiết diện đều chứa một cột khí. Đồ thị ở hình bên biểu diễn áp suất p của khí theo chiều dài ℓ của cột khí khi nhiệt độ không đổi. Khi áp suất khí là $1{,}6\cdot10^5$ Pa thì cột khí dài bao nhiêu cm?
+LG: $p\ell = 10^5\cdot20$; $\ell = \dfrac{20\cdot10^5}{1{,}6\cdot10^5} = 12{,}5$ cm.
+
+### gki17-sa6 | 12-2:B9 | tln | 0,5
+nguon: K12 giữa kì I, đề ôn tập số 17, Phần III câu 6
+Một quả bóng bay chứa 5 L khí ở mặt đất, nơi áp suất là $10^5$ Pa. Bóng sẽ bị nổ khi thể tích đạt 10 L. Coi nhiệt độ không đổi và áp suất khí trong bóng bằng áp suất khí quyển bên ngoài. Bóng nổ khi bay lên tới độ cao mà áp suất khí quyển bằng bao nhiêu $10^5$ Pa?
+LG: $p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{10^5\cdot5}{10} = 0{,}5\cdot10^5$ Pa.

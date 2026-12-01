@@ -1,0 +1,237 @@
+K12 giữa kì I, đề ôn tập số 13 (Chấm điểm: k12-gki20-13). Gõ lại từ ảnh Cham tu dong/de/k12gki13-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số, thiếu đồ thị đã gõ thêm vào đề.
+
+### gki13-mc1 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 1
+Theo mô hình động học phân tử, khi hầu hết các chất chuyển từ thể rắn sang thể lỏng thì khoảng cách trung bình giữa các phân tử
+A. giảm đi, liên kết giữa các phân tử mạnh lên.
+B. tăng lên, liên kết giữa các phân tử mạnh lên.
+C. không đổi, liên kết giữa các phân tử không đổi.
+D. tăng lên, liên kết giữa các phân tử yếu đi.
+LG: Khi nóng chảy, khoảng cách phân tử tăng và liên kết yếu đi.
+
+### gki13-mc2 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 2
+Phát biểu nào sau đây về sự sôi là đúng?
+A. Trong suốt quá trình sôi, nhiệt độ của chất lỏng không đổi.
+B. Sự sôi chỉ xảy ra trên bề mặt chất lỏng.
+C. Sự sôi xảy ra ở mọi nhiệt độ.
+D. Nhiệt độ sôi của chất lỏng không phụ thuộc vào áp suất.
+LG: Ở áp suất xác định, chất lỏng sôi ở nhiệt độ không đổi.
+
+### gki13-mc3 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 3
+Vì sao khi nấu cơm trên núi cao bằng nồi thông thường, cơm hay bị sống?
+A. Trên núi cao nước bay hơi chậm hơn.
+B. Áp suất khí quyển cao nên nước khó sôi.
+C. Áp suất khí quyển thấp nên nước sôi ở nhiệt độ thấp hơn 100 °C.
+D. Trên núi cao gạo có nhiệt dung riêng lớn hơn.
+LG: Áp suất giảm thì nhiệt độ sôi giảm.
+
+### gki13-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 4
+Phát biểu nào sau đây là đúng?
+A. Vật có nhiệt độ cao thì chứa nhiều nhiệt lượng.
+B. Đơn vị của nhiệt lượng là kelvin (K).
+C. Nhiệt lượng chính là nội năng của vật.
+D. Nhiệt lượng là phần nội năng mà vật nhận thêm được hay mất bớt đi trong quá trình truyền nhiệt.
+LG: Đó là định nghĩa nhiệt lượng.
+
+### gki13-mc5 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 5
+Quá trình nào sau đây ứng với $\Delta U = A$ với $A > 0$?
+A. Đun nóng khí trong một bình kín có thể tích không đổi.
+B. Khí dãn nở trong một xi lanh cách nhiệt.
+C. Làm lạnh khí trong một bình kín có thể tích không đổi.
+D. Nén khí trong một xi lanh cách nhiệt.
+LG: Cách nhiệt nên Q = 0; khí bị nén nên nhận công, A > 0.
+
+### gki13-mc6 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 6
+Cho các hiện tượng: (1) xoa hai bàn tay vào nhau thấy tay ấm lên; (2) để chai nước vào tủ lạnh, nước lạnh đi; (3) mài dao, lưỡi dao nóng lên; (4) phơi quần áo dưới nắng, quần áo nóng lên. Các hiện tượng mà nội năng thay đổi do thực hiện công là
+A. (3) và (4).
+B. (2) và (4).
+C. (1) và (3).
+D. (1) và (2).
+LG: Cọ xát là thực hiện công; (2), (4) là truyền nhiệt.
+
+### gki13-mc7 | 12-1:B3 | tn | B
+nhom: nhietke-long
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 7
+Nhiệt kế thuỷ ngân (hoặc nhiệt kế rượu) hoạt động dựa trên
+A. sự bay hơi của chất lỏng.
+B. sự nở vì nhiệt của chất lỏng.
+C. sự ngưng tụ của hơi.
+D. sự nóng chảy của chất rắn.
+LG: Chất lỏng trong nhiệt kế nở ra khi nóng lên.
+
+### gki13-mc8 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 8
+Trường hợp nào sau đây không có sự truyền nhiệt khi hai vật A và B tiếp xúc nhau?
+A. Vật A ở 0 °C, vật B ở 0 K.
+B. Vật A ở 273 °C, vật B ở 273 K.
+C. Vật A ở 30 °C, vật B ở 30 K.
+D. Vật A ở 30 °C, vật B ở 303 K.
+LG: 30 °C = 303 K nên hai vật cùng nhiệt độ.
+
+### gki13-mc9 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 9
+Một nhiệt kế điện tử trong phòng thí nghiệm hiển thị nhiệt độ 295 K. Nhiệt độ này bằng
+A. 568 °C.
+B. 32 °C.
+C. 22 °C.
+D. −22 °C.
+LG: $t = 295 - 273 = 22$ °C.
+
+### gki13-mc10 | 12-1:B4 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 10
+Để đo nhiệt dung riêng của nước bằng phương pháp dùng điện, cần đo các đại lượng nào sau đây?
+A. Khối lượng nước, năng lượng điện cung cấp cho nước và độ tăng nhiệt độ của nước.
+B. Khối lượng nước và thời gian nước sôi.
+C. Thể tích nước và áp suất khí quyển.
+D. Nhiệt độ sôi của nước và áp suất khí quyển.
+LG: $c = \dfrac{Q}{m\Delta t}$.
+
+### gki13-mc11 | 12-1:B4 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 11
+Hệ thống sưởi trong nhiều toà nhà ở xứ lạnh dùng nước nóng chảy trong các đường ống và lò sưởi. Nước được chọn làm chất truyền nhiệt chủ yếu vì
+A. nước có nhiệt dung riêng nhỏ nên nóng lên nhanh.
+B. nước có nhiệt độ sôi rất thấp.
+C. nước có nhiệt dung riêng lớn nên mỗi kilôgam nước khi nguội đi toả ra nhiều nhiệt lượng.
+D. nước không dẫn nhiệt.
+LG: $Q = mc\Delta t$ lớn khi c lớn.
+
+### gki13-mc12 | 12-1:B5 | tn | B
+nhom: donvi-Jkg
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 12
+Đơn vị J/kg là đơn vị của đại lượng nào sau đây?
+A. Nhiệt lượng.
+B. Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng.
+C. Nhiệt dung riêng.
+D. Nội năng.
+LG: $\lambda = \dfrac{Q}{m}$ và $L = \dfrac{Q}{m}$.
+
+### gki13-mc13 | 12-1:B6 | tn | B
+nhom: ngungtu-Lm
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 13
+Biết nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Khi 200 g hơi nước ở 100 °C ngưng tụ hoàn toàn thành nước ở 100 °C thì
+A. thu vào nhiệt lượng $4{,}6\cdot10^5$ J.
+B. toả ra nhiệt lượng $4{,}6\cdot10^5$ J.
+C. toả ra nhiệt lượng $4{,}6\cdot10^8$ J.
+D. toả ra nhiệt lượng $1{,}15\cdot10^7$ J.
+LG: Ngưng tụ toả nhiệt: $Q = Lm = 2{,}3\cdot10^6\cdot0{,}2 = 4{,}6\cdot10^5$ J.
+
+### gki13-mc14 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 14
+anh: de/k12gki13-mc14.png@358,89,845,412
+Đồ thị ở hình bên biểu diễn nhiệt lượng Q cần cung cấp theo độ tăng nhiệt độ $\Delta t$ của hai khối kim loại A và B có cùng khối lượng 1 kg. Kết luận nào sau đây là đúng?
+A. $c_A = 90$ J/(kg·K) và $c_A > c_B$.
+B. $c_A = 900$ J/(kg·K) và $c_A > c_B$.
+C. $c_A = 900$ J/(kg·K) và $c_A < c_B$.
+D. $c_B = 900$ J/(kg·K) và $c_B > c_A$.
+LG: $c_A = \dfrac{9000}{1\cdot10} = 900$ J/(kg·K); đường B thấp hơn nên $c_B < c_A$.
+
+### gki13-mc15 | 12-2:B8 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 15
+Theo mô hình động học phân tử chất khí, giữa hai lần va chạm liên tiếp, mỗi phân tử khí chuyển động
+A. đứng yên.
+B. tròn đều.
+C. dao động quanh một vị trí cố định.
+D. thẳng đều.
+LG: Giữa hai va chạm, phân tử không chịu lực nên chuyển động thẳng đều.
+
+### gki13-mc16 | 12-2:B12 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 16
+Phích nước nóng được đậy nút kín, sau một thời gian dài nước nguội đi thì rất khó mở nút. Theo thuyết động học phân tử, nguyên nhân là
+A. khí trong phích nguội đi, các phân tử chuyển động chậm và va chạm yếu hơn nên áp suất trong phích nhỏ hơn áp suất bên ngoài.
+B. số phân tử khí trong phích tăng lên khi nước nguội.
+C. nút bị nở ra do nhiệt.
+D. các phân tử khí trong phích hút nút vào trong.
+LG: Áp suất trong phích giảm khi nhiệt độ giảm.
+
+### gki13-mc17 | 12-2:B9 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 17
+anh: de/k12gki13-mc17.png@355,131,845,479
+Đồ thị ở hình bên biểu diễn một đường đẳng nhiệt của một lượng khí xác định. Từ hai điểm A và B trên đường đẳng nhiệt, kẻ các đường vuông góc xuống hai trục toạ độ tạo thành hai hình chữ nhật (phần tô đậm). Diện tích của hai hình chữ nhật
+A. hình ứng với điểm A lớn hơn.
+B. tỉ lệ thuận với thể tích.
+C. bằng nhau.
+D. hình ứng với điểm B lớn hơn.
+LG: Diện tích mỗi hình là tích pV, không đổi trên đường đẳng nhiệt.
+
+### gki13-mc18 | 12-2:B9 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần I câu 18
+Một ống hút bị thủng một lỗ nhỏ ở đoạn nằm phía trên mặt nước. Khi dùng ống này để hút nước thì rất khó hút được. Nguyên nhân là
+A. không khí lọt vào qua lỗ thủng nên áp suất khí trong ống không giảm được nhỏ hơn áp suất khí quyển.
+B. nước trong cốc bị bay hơi qua lỗ thủng.
+C. lỗ thủng làm nhiệt độ khí trong ống tăng.
+D. lỗ thủng làm áp suất khí trong ống giảm quá mạnh.
+LG: Cần chênh lệch áp suất mới đẩy được nước lên.
+
+### gki13-tf1 | 12-1:B2 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần II câu 1
+Xét các phát biểu sau về sự chuyển thể và nội năng:
+a) Ở áp suất tiêu chuẩn, nhiệt độ nóng chảy của nước đá là 0 °C.
+b) Khi chất lỏng bay hơi, động năng trung bình của các phân tử còn lại tăng nên chất lỏng nóng lên.
+c) Khi thực hiện công, có sự chuyển hoá từ dạng năng lượng khác (như cơ năng) sang nội năng hoặc ngược lại.
+d) Một khối khí nhận nhiệt lượng 100 J và đồng thời nhận công 50 J thì nội năng giảm 50 J.
+LG: a) Đúng: nước đá nóng chảy ở 0 °C. b) Sai: phân tử nhanh thoát ra nên chất lỏng còn lại lạnh đi. c) Đúng: thực hiện công kèm chuyển hoá năng lượng. d) Sai: $\Delta U = 100 + 50 = 150$ J, nội năng tăng.
+
+### gki13-tf2 | 12-2:B12 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần II câu 2
+Xét các phát biểu sau về mô hình động học phân tử chất khí:
+a) Khí lí tưởng là chất khí mà các phân tử chỉ tương tác với nhau khi va chạm.
+b) Ở nhiệt độ phòng, các phân tử khí chuyển động với tốc độ rất nhỏ, gần như đứng yên.
+c) Ở cùng nhiệt độ và thể tích, số phân tử khí trong bình càng nhiều thì áp suất khí càng lớn.
+d) Chất khí dễ nén hơn chất lỏng vì khoảng cách giữa các phân tử khí lớn hơn nhiều so với kích thước của chúng.
+LG: a) Đúng: đó là mô hình khí lí tưởng. b) Sai: tốc độ cỡ hàng trăm mét trên giây. c) Đúng: số va chạm lên thành bình nhiều hơn. d) Đúng: giữa các phân tử có nhiều khoảng trống.
+
+### gki13-tf3 | 12-2:B9 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần II câu 3
+Máy bơm nước gia đình thường gắn với một bình tích áp có thể tích 24 L. Khi chưa có nước, khí trong bình có áp suất $1{,}5\cdot10^5$ Pa. Khi bơm nước vào bình, khí bị nén lại; máy bơm tự ngắt khi áp suất khí đạt $3\cdot10^5$ Pa và tự bật lại khi áp suất khí giảm còn $2\cdot10^5$ Pa. Coi nhiệt độ khí không đổi.
+a) Khi nước được bơm vào bình, thể tích khí giảm nên áp suất khí tăng.
+b) Khi áp suất khí là $3\cdot10^5$ Pa, thể tích khí trong bình là 12 L.
+c) Khi máy bơm tự ngắt, trong bình có 8 L nước.
+d) Từ lúc máy bơm ngắt đến lúc máy bơm bật lại, bình đã cấp ra 6 L nước.
+LG: a) Đúng: định luật Boyle. b) Đúng: $V_2 = \dfrac{1{,}5\cdot10^5\cdot24}{3\cdot10^5} = 12$ L. c) Sai: nước trong bình $24 - 12 = 12$ L. d) Đúng: khi bật lại $V_3 = 18$ L, nước đã cấp ra $18 - 12 = 6$ L.
+
+### gki13-tf4 | 12-1:B6 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần II câu 4
+anh: de/k12gki13-tf4.png@355,342,845,667
+Để đo nhiệt hoá hơi riêng của nước bằng phương pháp ngưng tụ, một nhóm học sinh dùng: bình đun sinh hơi nước có ống dẫn, bẫy nước, nhiệt lượng kế chứa 0,20 kg nước ở 20 °C, nhiệt kế, cân điện tử. Bước 1: đun nước trong bình sinh hơi đến khi hơi nước thoát ra đều đặn. Bước 2: dẫn hơi nước ở 100 °C qua bẫy nước rồi sục vào nước trong nhiệt lượng kế, khuấy đều. Bước 3: sau mỗi lần ngừng dẫn hơi, đo nhiệt độ của nước và cân để xác định khối lượng hơi nước đã ngưng tụ $\Delta m$. Bước 4: vẽ đồ thị nhiệt độ t của nước theo $\Delta m$ (hình bên). Bỏ qua nhiệt lượng do nhiệt lượng kế hấp thụ và sự trao đổi nhiệt với môi trường. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K).
+a) Bẫy nước dùng để giữ lại các giọt nước đã ngưng tụ trong ống dẫn, chỉ cho hơi nước đi vào nhiệt lượng kế.
+b) Nhiệt lượng nước trong nhiệt lượng kế thu vào chỉ do hơi nước ngưng tụ thành nước ở 100 °C toả ra.
+c) Nhiệt lượng nước trong nhiệt lượng kế thu vào khi nhiệt độ tăng từ 20 °C lên 44 °C là 20 160 J.
+d) Nhiệt hoá hơi riêng của nước đo được xấp xỉ $2{,}3\cdot10^6$ J/kg.
+LG: a) Đúng: để khối lượng đo được chỉ là hơi ngưng tụ trong nhiệt lượng kế. b) Sai: còn nhiệt lượng do nước ngưng tụ nguội từ 100 °C xuống t. c) Đúng: $Q = 0{,}2\cdot4200\cdot24 = 20\,160$ J. d) Đúng: $20160 = 0{,}008\,[L + 4200\cdot56]$ → $L \approx 2{,}28\cdot10^6$ J/kg.
+
+### gki13-sa1 | 12-1:B2 | tln | -80
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần III câu 1
+Một lượng khí dãn nở đẩy pit-tông, thực hiện công 200 J; trong quá trình đó khí nhận nhiệt lượng 120 J. Độ biến thiên nội năng $\Delta U$ của khí bằng bao nhiêu jun?
+LG: $\Delta U = A + Q = -200 + 120 = -80$ J.
+
+### gki13-sa2 | 12-1:B4 | tln | 27,5
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần III câu 2
+Một người thợ thả đồng thời một chi tiết đồng 0,2 kg ở 150 °C và một chi tiết nhôm 0,1 kg ở 100 °C vào thùng chứa 0,5 kg nước ở 20 °C. Biết nhiệt dung riêng của đồng là 380 J/(kg·K), của nhôm là 880 J/(kg·K), của nước là 4 200 J/(kg·K). Bỏ qua trao đổi nhiệt với thùng và môi trường. Nhiệt độ khi cân bằng nhiệt bằng bao nhiêu °C? (làm tròn đến hàng phần mười)
+LG: $t = \dfrac{76\cdot150 + 88\cdot100 + 2100\cdot20}{76 + 88 + 2100} = \dfrac{62200}{2264} \approx 27{,}5$ °C.
+
+### gki13-sa3 | 12-1:B5 | tln | 400
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần III câu 3
+Để làm nóng chảy hoàn toàn 0,5 kg nhôm đang ở nhiệt độ nóng chảy cần cung cấp nhiệt lượng 200 kJ. Nhiệt nóng chảy riêng của nhôm bằng bao nhiêu kJ/kg?
+LG: $\lambda = \dfrac{Q}{m} = \dfrac{200}{0{,}5} = 400$ kJ/kg.
+
+### gki13-sa4 | 12-1:B7 | tln | 22
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần III câu 4
+Một nồi chứa 0,4 kg nước ở 25 °C bị bỏ quên trên bếp cho đến khi nước cạn hết. Bếp truyền nhiệt lượng cho nước với công suất hiệu dụng 800 W. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K), nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg, nước sôi ở 100 °C. Thời gian từ lúc bắt đầu đun đến lúc nước cạn hết bằng bao nhiêu phút? (làm tròn đến hàng đơn vị)
+LG: $Q = 0{,}4\cdot4200\cdot75 + 2{,}3\cdot10^6\cdot0{,}4 = 1\,046\,000$ J; $\tau = \dfrac{Q}{P} = 1307{,}5$ s ≈ 22 phút.
+
+### gki13-sa5 | 12-2:B9 | tln | 6
+nhom: dothi-V-1p
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần III câu 5
+anh: de/k12gki13-sa5.png@370,95,828,376
+Đồ thị ở hình bên biểu diễn sự phụ thuộc của tích pV vào áp suất p của một lượng khí trong quá trình đẳng nhiệt. Khi thể tích khí là 0,5 L thì áp suất khí bằng bao nhiêu $10^5$ Pa?
+LG: $pV = 3\cdot10^5$ Pa·L → $p = \dfrac{3\cdot10^5}{0{,}5} = 6\cdot10^5$ Pa.
+
+### gki13-sa6 | 12-2:B9 | tln | 0,8
+nguon: K12 giữa kì I, đề ôn tập số 13, Phần III câu 6
+Khi hít vào, cơ hoành hạ xuống làm thể tích lồng ngực tăng. Giả sử trong khoảng thời gian rất ngắn khi lồng ngực tăng thể tích từ 2,4 L lên 3,0 L, lượng khí trong phổi chưa kịp thay đổi và nhiệt độ không đổi. Áp suất ban đầu của khí trong phổi là $10^5$ Pa. Áp suất khí trong phổi lúc đó bằng bao nhiêu $10^5$ Pa?
+LG: $p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{10^5\cdot2{,}4}{3{,}0} = 0{,}8\cdot10^5$ Pa.

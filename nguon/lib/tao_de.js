@@ -141,7 +141,7 @@
   }
 
   /* phương án có nhắc tới phương án khác thì không đảo */
-  function daoPA(q) { return !q.tn.phuong_an.some(function (p) { return /(^|\s)(cả|tất cả|không có)\b|phương án|đáp án|\b[A-D]\s*(và|,|hoặc)\s*[A-D]\b|^\s*[A-D]\s*$/i.test(p); }); }
+  function daoPA(q) { return !q.tn.phuong_an.some(function (p) { return /(^|\s)(cả|tất cả|không có)\b|phương án|đáp án|\b[A-D]\s*(và|,|hoặc)\s*[A-D]\b|^\s*[A-D]\s*$|^\s*hình\s+[A-D1-4]\s*\.?\s*$/i.test(p); }); }
 
   /* các mã đề: đảo thứ tự nhóm câu trong mỗi phần, đảo phương án trắc nghiệm */
   function lamMa(de) {

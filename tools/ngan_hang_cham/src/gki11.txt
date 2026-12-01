@@ -1,0 +1,237 @@
+K12 giữa kì I, đề ôn tập số 11 (Chấm điểm: k12-gki20-11). Gõ lại từ ảnh Cham tu dong/de/k12gki11-*.png ngày 01/12/2026, đáp án đã dò (tính lại, xem đồ thị). Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki11-mc1 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 1
+Cho các đặc điểm: (1) có hình dạng riêng; (2) có thể tích riêng; (3) các phân tử chuyển động hoàn toàn tự do trong toàn bộ bình chứa; (4) lực tương tác giữa các phân tử rất yếu. Chất lỏng có (các) đặc điểm nào?
+A. (1) và (2).
+B. Chỉ (2).
+C. (2) và (3).
+D. (3) và (4).
+LG: Chất lỏng có thể tích riêng nhưng không có hình dạng riêng; (3), (4) là đặc điểm của chất khí.
+
+### gki11-mc2 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 2
+Trong các quá trình chuyển thể sau, cặp quá trình nào chất đều phải thu nhiệt lượng?
+A. Đông đặc và hoá hơi.
+B. Đông đặc và ngưng tụ.
+C. Nóng chảy và ngưng tụ.
+D. Nóng chảy và hoá hơi.
+LG: Nóng chảy và hoá hơi thu nhiệt; đông đặc và ngưng tụ toả nhiệt.
+
+### gki11-mc3 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 3
+Vào những ngày nồm ẩm ở miền Bắc, nền nhà lát gạch men thường bị ướt dù không có ai đổ nước. Hiện tượng này là do
+A. nước có sẵn trong gạch bay hơi ra ngoài.
+B. nước dưới lòng đất thấm qua gạch lên mặt sàn.
+C. hơi nước trong không khí ẩm gặp nền nhà lạnh hơn nên ngưng tụ thành nước.
+D. lớp men trên gạch bị nóng chảy.
+LG: Đây là sự ngưng tụ của hơi nước trên bề mặt lạnh.
+
+### gki11-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 4
+Phát biểu nào sau đây là đúng?
+A. Động năng của các phân tử gắn với khoảng cách giữa chúng, thế năng tương tác gắn với nhiệt độ.
+B. Nội năng của vật chỉ phụ thuộc vào khối lượng của vật.
+C. Nội năng của vật chỉ gồm động năng của các phân tử.
+D. Động năng của các phân tử gắn với nhiệt độ, thế năng tương tác của các phân tử gắn với khoảng cách giữa chúng.
+LG: Nội năng gồm động năng (phụ thuộc nhiệt độ) và thế năng tương tác (phụ thuộc khoảng cách) của các phân tử.
+
+### gki11-mc5 | 12-1:B2 | tn | D
+nhom: dauAQ
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 5
+Với quy ước dấu của định luật 1 nhiệt động lực học $\Delta U = A + Q$, trường hợp nào sau đây nội năng của vật chắc chắn tăng?
+A. $A < 0$ và $Q > 0$.
+B. $A < 0$ và $Q < 0$.
+C. $A > 0$ và $Q < 0$.
+D. $A > 0$ và $Q > 0$.
+LG: A > 0 và Q > 0 thì $\Delta U > 0$.
+
+### gki11-mc6 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 6
+Một người đi xe đạp xuống một con dốc dài và bóp phanh liên tục để giữ tốc độ không đổi; sau đó thấy vành xe nóng lên. Phát biểu nào sau đây là đúng?
+A. Động năng của xe chuyển hoá hoàn toàn thành thế năng trọng trường.
+B. Vành xe nóng lên chủ yếu do nhận nhiệt lượng từ mặt đường.
+C. Một phần cơ năng của người và xe chuyển hoá thành nội năng của má phanh và vành xe thông qua công của lực ma sát.
+D. Nội năng của vành xe chuyển hoá thành cơ năng của xe.
+LG: Lực ma sát thực hiện công làm tăng nội năng của má phanh và vành xe.
+
+### gki11-mc7 | 12-1:B3 | tn | A
+nhom: 0K
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 7
+Trong thang nhiệt độ Kelvin, nhiệt độ của một vật không thể
+A. nhỏ hơn 0 K.
+B. bằng 373 K.
+C. bằng 273 K.
+D. lớn hơn 273 K.
+LG: 0 K là độ không tuyệt đối, nhiệt độ thấp nhất.
+
+### gki11-mc8 | 12-1:B3 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 8
+Đặt một cốc nhôm đựng nước nóng vào trong một bình đựng nước lạnh, dùng hai nhiệt kế đo nhiệt độ nước trong cốc và trong bình theo thời gian. Khi số chỉ của hai nhiệt kế bằng nhau và không đổi thì
+A. không còn sự truyền nhiệt giữa nước trong cốc và nước trong bình.
+B. nhiệt lượng truyền từ nước trong bình sang nước trong cốc.
+C. nội năng của nước trong cốc và trong bình bằng nhau.
+D. nhiệt lượng vẫn tiếp tục truyền từ nước trong cốc sang nước trong bình.
+LG: Hai phần cùng nhiệt độ thì cân bằng nhiệt, không còn truyền nhiệt.
+
+### gki11-mc9 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 9
+Bản tin thời tiết cho biết nhiệt độ cao nhất trong ngày là 34 °C, thấp nhất là 24 °C. Độ chênh lệch nhiệt độ trong ngày theo thang Kelvin là
+A. 283 K.
+B. 297 K.
+C. 307 K.
+D. 10 K.
+LG: $\Delta T = \Delta t = 34 - 24 = 10$ K.
+
+### gki11-mc10 | 12-1:B4 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 10
+Nhiệt lượng cần truyền cho một vật để làm nóng vật phụ thuộc vào
+A. nhiệt độ ban đầu và hình dạng của vật.
+B. khối lượng, thể tích và hình dạng của vật.
+C. khối lượng của vật, độ tăng nhiệt độ và nhiệt dung riêng của chất làm vật.
+D. chỉ khối lượng của vật.
+LG: $Q = mc\Delta t$.
+
+### gki11-mc11 | 12-1:B4 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 11
+Vừa lấy khay bánh ra khỏi lò nướng, có thể chạm nhanh tay vào tấm giấy bạc (lá nhôm mỏng) lót khay mà không bị bỏng nặng, nhưng chạm vào khay sắt dày thì bị bỏng. Biết nhiệt dung riêng của nhôm (880 J/(kg·K)) lớn hơn của sắt (460 J/(kg·K)). Nguyên nhân chủ yếu là
+A. tấm giấy bạc có khối lượng rất nhỏ nên nhiệt lượng nó có thể toả ra cho tay khi nguội đi là rất ít.
+B. sắt có nhiệt dung riêng lớn hơn nhôm.
+C. tấm giấy bạc có nhiệt độ thấp hơn nhiều so với không khí trong lò.
+D. nhôm có nhiệt dung riêng nhỏ hơn sắt.
+LG: $Q = mc\Delta t$: khối lượng lá nhôm rất nhỏ nên Q rất nhỏ.
+
+### gki11-mc12 | 12-1:B5 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 12
+Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn một khối chất rắn kết tinh ở nhiệt độ nóng chảy tỉ lệ thuận với
+A. nhiệt độ ban đầu của khối chất.
+B. thời gian đun.
+C. thể tích bình chứa.
+D. khối lượng của khối chất.
+LG: $Q = \lambda m$.
+
+### gki11-mc13 | 12-1:B6 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 13
+Trong quá trình sôi của nước ở áp suất tiêu chuẩn, nhiệt lượng cung cấp cho nước được dùng để
+A. làm tăng động năng chuyển động nhiệt của các phân tử nước.
+B. làm nước đông đặc.
+C. chuyển nước từ thể lỏng sang thể khí, nhiệt độ của nước không đổi.
+D. làm tăng nhiệt độ của nước lên trên 100 °C.
+LG: Khi sôi, nhiệt độ không đổi; nhiệt lượng dùng để hoá hơi.
+
+### gki11-mc14 | 12-1:B5 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 14
+anh: de/k12gki11-mc14.png@352,92,846,396
+Biểu đồ ở hình bên cho biết nhiệt nóng chảy riêng của một số chất. Cung cấp nhiệt lượng 36 kJ cho 200 g mỗi chất, các chất đều đang ở nhiệt độ nóng chảy của nó. Những chất nóng chảy hoàn toàn là
+A. đồng và chì.
+B. cả bốn chất.
+C. nước đá và nhôm.
+D. chỉ có chì.
+LG: Mỗi kilôgam được cấp $\dfrac{36}{0{,}2} = 180$ kJ/kg nên chất có $\lambda \le 180$ kJ/kg (đồng, chì) nóng chảy hoàn toàn.
+
+### gki11-mc15 | 12-2:B12 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 15
+Theo thuyết động học phân tử chất khí, đại lượng nào sau đây phụ thuộc vào số lần và độ mạnh của các va chạm của phân tử khí lên thành bình?
+A. Nhiệt dung riêng của khí.
+B. Áp suất của khí.
+C. Thể tích của khí.
+D. Khối lượng của khí.
+LG: Áp suất khí do các phân tử va chạm vào thành bình gây ra.
+
+### gki11-mc16 | 12-2:B8 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 16
+Mang một quả bóng rổ đã bơm căng từ phòng lạnh ra sân nắng, sau một lúc bóng căng hơn. Xét các phát biểu: (a) tốc độ chuyển động nhiệt trung bình của các phân tử khí trong bóng tăng; (b) các phân tử khí va chạm vào vỏ bóng mạnh hơn; (c) số phân tử khí trong bóng tăng; (d) khoảng cách trung bình giữa các phân tử khí trong bóng giảm. Số phát biểu đúng là
+A. 1.
+B. 2.
+C. 3.
+D. 4.
+LG: (a), (b) đúng; số phân tử không đổi và thể tích bóng không giảm nên (c), (d) sai.
+
+### gki11-mc17 | 12-2:B9 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 17
+anh: de/k12gki11-mc17.png@0,272,494,600
+Đồ thị ở hình bên biểu diễn một quá trình biến đổi trạng thái của một lượng khí xác định từ trạng thái A sang trạng thái B. Phát biểu nào sau đây là đúng?
+A. Khí bị nén đẳng nhiệt, áp suất tăng 3 lần.
+B. Khí dãn đẳng nhiệt, áp suất giảm 3 lần.
+C. Khí dãn đẳng nhiệt, áp suất giảm 2 lần.
+D. Khí bị nén đẳng nhiệt, áp suất giảm 3 lần.
+LG: $p_AV_A = p_BV_B = 6\cdot10^5$ Pa·L: đẳng nhiệt, V tăng từ 1 L đến 3 L, p giảm 3 lần.
+
+### gki11-mc18 | 12-2:B9 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần I câu 18
+Trước khi rút thuốc từ một lọ thuốc tiêm đậy kín bằng nút cao su, nhân viên y tế thường bơm vào lọ một lượng không khí. Mục đích của việc này là
+A. làm giảm số phân tử khí trong lọ.
+B. làm thuốc trong lọ bay hơi nhanh hơn.
+C. giữ cho áp suất khí trong lọ không bị giảm quá nhỏ khi rút thuốc (thể tích khí tăng làm áp suất giảm, khó rút).
+D. làm nhiệt độ của thuốc tăng lên.
+LG: Khi rút thuốc, thể tích khí tăng nên áp suất giảm; bơm thêm khí giúp áp suất trong lọ không quá nhỏ.
+
+### gki11-tf1 | 12-1:B2 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần II câu 1
+Xét các phát biểu sau về sự chuyển thể và nội năng:
+a) Sự ngưng tụ là quá trình chuyển từ thể khí sang thể lỏng.
+b) Ở trên núi cao, nước sôi ở nhiệt độ thấp hơn 100 °C vì áp suất khí quyển ở đó nhỏ hơn.
+c) Theo định luật 1 nhiệt động lực học, nội năng của vật luôn tăng khi vật nhận nhiệt lượng.
+d) Khi khí trong xi lanh nhận công 50 J và đồng thời toả ra môi trường nhiệt lượng 50 J thì nội năng của khí không đổi.
+LG: a) Đúng: đó là định nghĩa sự ngưng tụ. b) Đúng: áp suất trên mặt thoáng giảm thì nhiệt độ sôi giảm. c) Sai: nếu vật đồng thời thực hiện công lớn hơn nhiệt lượng nhận thì nội năng giảm. d) Đúng: $\Delta U = A + Q = 50 - 50 = 0$.
+
+### gki11-tf2 | 12-2:B12 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần II câu 2
+Xét các phát biểu sau về mô hình động học phân tử chất khí:
+a) Các phân tử khí chuyển động hỗn loạn; nhiệt độ càng cao thì chúng chuyển động càng nhanh.
+b) Trong mô hình khí lí tưởng, thế năng tương tác giữa các phân tử được bỏ qua.
+c) Khi nén khí ở nhiệt độ không đổi, mật độ phân tử khí tăng, số va chạm lên thành bình trong một đơn vị thời gian tăng nên áp suất tăng.
+d) Khi một lượng khí được nén đẳng nhiệt, tốc độ chuyển động nhiệt trung bình của các phân tử khí tăng.
+LG: a) Đúng: nhiệt độ gắn với động năng chuyển động nhiệt. b) Đúng: khí lí tưởng chỉ tương tác khi va chạm. c) Đúng: giải thích định luật Boyle. d) Sai: nhiệt độ không đổi nên tốc độ trung bình không đổi.
+
+### gki11-tf3 | 12-1:B4 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần II câu 3
+Một bình nóng lạnh dùng điện trong gia đình có công suất 2,5 kW, hiệu suất 80%, chứa 40 lít nước ở 25 °C. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K), khối lượng riêng của nước là 1 kg/lít.
+a) Nhiệt lượng nước thu vào tỉ lệ thuận với độ tăng nhiệt độ của nước.
+b) Để đun nước lên 55 °C, nước cần thu nhiệt lượng 5,04 MJ.
+c) Thời gian đun nước từ 25 °C lên 55 °C là 42 phút.
+d) Trộn nước nóng 55 °C này với nước lạnh 25 °C để được 50 lít nước 40 °C thì cần 20 lít nước nóng.
+LG: a) Đúng: $Q = mc\Delta t$. b) Đúng: $Q = 40\cdot4200\cdot30 = 5{,}04\cdot10^6$ J. c) Đúng: $\tau = \dfrac{5{,}04\cdot10^6}{0{,}8\cdot2500} = 2520$ s = 42 phút. d) Sai: $m_n(55-40) = m_l(40-25)$ nên $m_n = m_l = 25$ kg, cần 25 lít nước nóng.
+
+### gki11-tf4 | 12-2:B9 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần II câu 4
+anh: de/k12gki11-tf4.png@600,132,1164,486
+Để khảo sát mối liên hệ giữa áp suất và thể tích của một lượng khí xác định khi nhiệt độ không đổi, một nhóm học sinh dùng: xi lanh trong suốt có vạch chia thể tích và pit-tông, áp kế nối kín với đầu xi lanh, giá đỡ. Bước 1: kéo pit-tông để xi lanh chứa 50 cm³ không khí ở áp suất khí quyển, nối đầu xi lanh với áp kế, bảo đảm kín khí. Bước 2: đẩy pit-tông thật chậm lần lượt đến các vạch 40 cm³, 30 cm³, 25 cm³, 20 cm³; ở mỗi vị trí chờ một lúc rồi mới đọc số chỉ của áp kế. Bước 3: ghi kết quả, tính $\dfrac1V$ và vẽ đồ thị p theo $\dfrac1V$ (hình bên; trục hoành tính theo đơn vị $10^{-2}$ cm⁻³).
+a) Áp kế dùng để đo áp suất của lượng khí trong xi lanh.
+b) Đẩy pit-tông thật nhanh rồi đọc ngay số chỉ của áp kế cũng không ảnh hưởng đến kết quả thí nghiệm.
+c) Từ đồ thị, khi thể tích khí là 25 cm³ thì áp suất khí là $2\cdot10^5$ Pa.
+d) Tích pV của lượng khí trong thí nghiệm bằng 5 Pa·m³.
+LG: a) Đúng: áp kế nối kín với xi lanh. b) Sai: nén nhanh làm nhiệt độ khí tăng, quá trình không còn đẳng nhiệt. c) Đúng: $V = 25$ cm³ ứng với $\dfrac1V = 4\cdot10^{-2}$ cm⁻³, đồ thị cho $p = 2\cdot10^5$ Pa. d) Đúng: $pV = 2\cdot10^5\cdot25\cdot10^{-6} = 5$ Pa·m³.
+
+### gki11-sa1 | 12-1:B2 | tln | 750
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần III câu 1
+Trong một lần dãn nở, khí trong xi lanh của động cơ nhận nhiệt lượng 1,2 kJ từ sự đốt cháy nhiên liệu và thực hiện công 0,45 kJ đẩy pit-tông. Nội năng của khí tăng bao nhiêu jun?
+LG: $\Delta U = A + Q = -450 + 1200 = 750$ J.
+
+### gki11-sa2 | 12-1:B4 | tln | 2,56
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần III câu 2
+Một nồi đồng khối lượng 0,5 kg chứa 3 lít nước ở 20 °C được đặt trên bếp gas. Chỉ có 40% nhiệt lượng do gas cháy toả ra được truyền cho nồi và nước. Biết nhiệt dung riêng của đồng là 380 J/(kg·K), của nước là 4 200 J/(kg·K), khối lượng riêng của nước là 1 kg/lít. Nhiệt lượng do gas toả ra để đun sôi nước (100 °C) bằng bao nhiêu MJ? (làm tròn đến hàng phần trăm)
+LG: $Q_{ci} = (0{,}5\cdot380 + 3\cdot4200)\cdot80 = 1\,023\,200$ J; $Q_{tp} = \dfrac{Q_{ci}}{0{,}4} = 2\,558\,000$ J ≈ 2,56 MJ.
+
+### gki11-sa3 | 12-1:B4 | tln | 2100
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần III câu 3
+anh: de/k12gki11-sa3.png@0,126,462,403
+Đồ thị ở hình bên biểu diễn sự thay đổi nhiệt độ của 0,2 kg nước đá theo nhiệt lượng cung cấp cho nó. Nhiệt dung riêng của nước đá bằng bao nhiêu J/(kg·K)?
+LG: Từ −20 °C đến 0 °C cần $Q_1 = 8{,}4$ kJ; $c = \dfrac{8400}{0{,}2\cdot20} = 2100$ J/(kg·K).
+
+### gki11-sa4 | 12-1:B6 | tln | 1,78
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần III câu 4
+Một người dùng nồi xông hơi: đun 2 lít nước từ 25 °C đến sôi rồi tiếp tục đun cho 0,5 kg nước hoá hơi. Bỏ qua mọi hao phí. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K), nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg, khối lượng riêng của nước là 1 kg/lít. Tổng nhiệt lượng cần cung cấp bằng bao nhiêu MJ? (làm tròn đến hàng phần trăm)
+LG: $Q = 2\cdot4200\cdot75 + 2{,}3\cdot10^6\cdot0{,}5 = 630\,000 + 1\,150\,000 = 1{,}78\cdot10^6$ J.
+
+### gki11-sa5 | 12-2:B9 | tln | 2,4
+nhom: dothi-V-1p
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần III câu 5
+anh: de/k12gki11-sa5.png@0,160,462,464
+Đồ thị ở hình bên biểu diễn sự phụ thuộc của thể tích V vào áp suất p của một lượng khí xác định ở nhiệt độ không đổi. Khi áp suất khí là $2{,}5\cdot10^5$ Pa thì thể tích khí bằng bao nhiêu lít?
+LG: $pV = 1{,}5\cdot10^5\cdot4 = 6\cdot10^5$ Pa·L; $V = \dfrac{6\cdot10^5}{2{,}5\cdot10^5} = 2{,}4$ L.
+
+### gki11-sa6 | 12-2:B9 | tln | 20
+nguon: K12 giữa kì I, đề ôn tập số 11, Phần III câu 6
+Một xi lanh đặt thẳng đứng, pit-tông nhẹ có tiết diện 20 cm² có thể trượt không ma sát. Ban đầu cột khí trong xi lanh cao 30 cm, áp suất khí quyển là $10^5$ Pa. Đặt nhẹ lên pit-tông một vật khối lượng 10 kg. Coi nhiệt độ khí không đổi, lấy g = 10 m/s². Khi cân bằng, cột khí cao bao nhiêu cm?
+LG: $p_2 = p_0 + \dfrac{mg}{S} = 10^5 + \dfrac{100}{20\cdot10^{-4}} = 1{,}5\cdot10^5$ Pa; $h_2 = \dfrac{p_0h_1}{p_2} = \dfrac{30}{1{,}5} = 20$ cm.

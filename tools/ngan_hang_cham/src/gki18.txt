@@ -1,0 +1,234 @@
+K12 giữa kì I, đề ôn tập số 18 (Chấm điểm: k12-gki20-18). Gõ lại từ ảnh Cham tu dong/de/k12gki18-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki18-mc1 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 1
+Chất nào sau đây có các phân tử sắp xếp có trật tự, tạo thành mạng tinh thể?
+A. Muối ăn.
+B. Cao su.
+C. Thuỷ tinh.
+D. Nhựa đường.
+LG: Muối ăn là chất rắn kết tinh.
+
+### gki18-mc2 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 2
+Ở cùng một áp suất, nhiệt độ nóng chảy của một chất rắn kết tinh
+A. luôn lớn hơn nhiệt độ đông đặc của chất đó.
+B. bằng nhiệt độ sôi của chất đó.
+C. luôn nhỏ hơn nhiệt độ đông đặc của chất đó.
+D. bằng nhiệt độ đông đặc của chính chất đó.
+LG: Chất nóng chảy và đông đặc ở cùng nhiệt độ.
+
+### gki18-mc3 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 3
+Khi xoa cồn sát khuẩn lên da tay, ta thấy tay mát lạnh. Nguyên nhân là
+A. cồn ngưng tụ trên da, thu nhiệt lượng.
+B. cồn bay hơi rất nhanh, thu nhiệt lượng từ da tay.
+C. cồn đông đặc trên da.
+D. cồn có nhiệt độ thấp hơn 0 °C.
+LG: Bay hơi thu nhiệt.
+
+### gki18-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 4
+Trong mô hình khí lí tưởng, thế năng tương tác giữa các phân tử được bỏ qua. Vì vậy, nội năng của khí lí tưởng
+A. luôn bằng không.
+B. bằng thế năng trọng trường của khối khí.
+C. chỉ phụ thuộc vào thể tích của khí.
+D. bằng tổng động năng chuyển động nhiệt của các phân tử khí.
+LG: Nội năng chỉ còn phần động năng.
+
+### gki18-mc5 | 12-1:B2 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 5
+Khi một lượng khí được đun nóng trong bình kín có thể tích không đổi thì khí không thực hiện công. Khi đó, định luật 1 nhiệt động lực học có dạng
+A. $\Delta U = A$.
+B. $\Delta U = Q$.
+C. $Q = -A$.
+D. $\Delta U = 0$.
+LG: A = 0 nên $\Delta U = Q$.
+
+### gki18-mc6 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 6
+Khi mở van xả của một bình khí nén cho khí phụt ra mạnh, phần van và đầu vòi có thể bị đọng sương giá. Nguyên nhân là
+A. khí bị nén mạnh khi phụt ra.
+B. khí nhận nhiệt lượng từ môi trường.
+C. khí dãn nở rất nhanh, thực hiện công nên nội năng và nhiệt độ của khí giảm mạnh.
+D. không khí xung quanh truyền hơi lạnh vào van.
+LG: $Q \approx 0$, A < 0 nên nội năng giảm.
+
+### gki18-mc7 | 12-1:B3 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 7
+Công thức chuyển đổi nhiệt độ từ thang Kelvin sang thang Celsius là
+A. $t = T - 273$.
+B. $t = \dfrac{T}{273}$.
+C. $t = T + 273$.
+D. $t = 273 - T$.
+LG: $T = t + 273$.
+
+### gki18-mc8 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 8
+Khi hai vật tiếp xúc nhau, vật có nhiệt độ cao hơn sẽ
+A. nhận nhiệt lượng từ vật có nhiệt độ thấp hơn.
+B. không trao đổi nhiệt với vật kia.
+C. truyền nhiệt lượng sang vật có nhiệt độ thấp hơn.
+D. truyền nhiệt sang vật kia chỉ khi có nội năng lớn hơn.
+LG: Nhiệt truyền từ nhiệt độ cao sang nhiệt độ thấp.
+
+### gki18-mc9 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 9
+Ethanol sôi ở 78 °C, nitrogen lỏng sôi ở 77 K. Hiệu hai nhiệt độ sôi này bằng
+A. 1 K.
+B. 155 K.
+C. 274 K.
+D. 351 K.
+LG: $78 + 273 - 77 = 274$ K.
+
+### gki18-mc10 | 12-1:B4 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 10
+Trong thí nghiệm đo nhiệt dung riêng của nước bằng oát kế (joulemeter), đại lượng nào sau đây không cần đo?
+A. Áp suất khí quyển.
+B. Khối lượng nước.
+C. Nhiệt độ của nước.
+D. Năng lượng điện cung cấp.
+LG: $c = \dfrac{Q}{m\Delta t}$.
+
+### gki18-mc11 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 11
+Hai chiếc nồi rỗng cùng khối lượng 0,5 kg, một bằng nhôm (c = 880 J/(kg·K)), một bằng đồng (c = 380 J/(kg·K)), được đặt trên hai bếp giống nhau. Nồi nóng lên nhanh hơn là
+A. hai nồi như nhau.
+B. nồi đồng.
+C. không xác định được.
+D. nồi nhôm.
+LG: Đồng có c nhỏ hơn nên tăng nhiệt độ nhanh hơn.
+
+### gki18-mc12 | 12-1:B5 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 12
+Biết nhiệt nóng chảy riêng của chì là $2{,}5\cdot10^4$ J/kg, của nước đá là $3{,}4\cdot10^5$ J/kg. Với cùng khối lượng ở nhiệt độ nóng chảy, nhiệt lượng cần để làm nóng chảy hoàn toàn nước đá lớn gấp bao nhiêu lần so với chì?
+A. 0,07 lần.
+B. 13,6 lần.
+C. 1 lần.
+D. 136 lần.
+LG: $\dfrac{3{,}4\cdot10^5}{2{,}5\cdot10^4} = 13{,}6$.
+
+### gki18-mc13 | 12-1:B6 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 13
+Trong công thức Q = Lm tính nhiệt lượng cần cung cấp cho chất lỏng hoá hơi ở nhiệt độ sôi, m là
+A. khối lượng chất lỏng đã hoá hơi.
+B. khối lượng của bình chứa.
+C. khối lượng chất lỏng còn lại.
+D. khối lượng chất lỏng ban đầu.
+LG: m là khối lượng chất đã chuyển thể.
+
+### gki18-mc14 | 12-1:B5 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 14
+anh: de/k12gki18-mc14.png@358,128,845,436
+Hai cốc giống nhau chứa cùng khối lượng nước đá đang tan ở 0 °C, đặt trong cùng một phòng. Cốc A được bọc giấy bạc và xốp, cốc B để trần. Đồ thị nhiệt độ theo thời gian của hai cốc như hình bên. Phát biểu nào sau đây là đúng?
+A. Nước đá trong cốc A có nhiệt nóng chảy riêng lớn hơn.
+B. Nước đá trong cốc B tan lâu hơn vì không được bọc.
+C. Trong khi tan, nước đá ở cốc B có nhiệt độ cao hơn ở cốc A.
+D. Nước đá trong cốc A tan lâu hơn vì cốc A nhận nhiệt lượng từ môi trường chậm hơn.
+LG: Lớp bọc làm giảm tốc độ truyền nhiệt từ môi trường.
+
+### gki18-mc15 | 12-2:B8 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 15
+Theo mô hình khí lí tưởng, giữa hai lần va chạm liên tiếp các phân tử khí chuyển động thẳng đều vì
+A. các phân tử khí không có khối lượng.
+B. lực tương tác giữa các phân tử khi ở xa nhau là không đáng kể.
+C. thành bình hút các phân tử khí.
+D. các phân tử khí luôn hút nhau mạnh.
+LG: Không chịu lực đáng kể nên chuyển động thẳng đều.
+
+### gki18-mc16 | 12-2:B12 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 16
+Khi xả bớt hơi, lốp xe đạp mềm đi. Theo thuyết động học phân tử, nguyên nhân là
+A. số phân tử khí trong lốp giảm nên số va chạm lên thành lốp trong mỗi giây ít đi, áp suất khí giảm.
+B. các phân tử khí trong lốp co nhỏ lại.
+C. các phân tử khí trong lốp chuyển động nhanh hơn.
+D. nhiệt độ khí trong lốp tăng mạnh.
+LG: Mật độ phân tử giảm thì áp suất giảm.
+
+### gki18-mc17 | 12-2:B9 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 17
+anh: de/k12gki18-mc17.png@364,126,844,482
+Một nhóm học sinh đo áp suất và thể tích của một lượng khí trong 5 lần đo ở cùng nhiệt độ, rồi biểu diễn tích pV của mỗi lần đo bằng biểu đồ cột như hình bên. Lần đo có khả năng mắc sai số lớn nhất là
+A. lần 1.
+B. lần 2.
+C. lần 3.
+D. lần 5.
+LG: Ở cùng nhiệt độ pV không đổi; lần 3 lệch xa các lần còn lại.
+
+### gki18-mc18 | 12-2:B9 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần I câu 18
+Khi lặn sâu xuống nước mà không cân bằng áp suất, người lặn bị đau tai do màng nhĩ bị ép vào trong. Coi nhiệt độ không đổi. Giải thích nào sau đây là đúng?
+A. Áp suất nước bên ngoài giảm, khí trong tai giữa dãn ra.
+B. Nhiệt độ khí trong tai giữa tăng.
+C. Khí trong tai giữa ngưng tụ thành nước.
+D. Áp suất nước bên ngoài tăng, khí trong tai giữa bị nén làm thể tích giảm, màng nhĩ bị đẩy vào trong.
+LG: Định luật Boyle.
+
+### gki18-tf1 | 12-1:B6 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần II câu 1
+Khi mở nắp một nồi nước đang sôi, một người bị hơi nước làm bỏng tay. Xét các phát biểu sau:
+a) Hơi nước bay ra khi mở nắp nồi được tạo thành do sự hoá hơi của nước.
+b) Khi gặp da tay lạnh hơn, hơi nước ngưng tụ và toả ra nhiệt lượng.
+c) Nội năng của da tay tăng do nhận nhiệt lượng từ hơi nước.
+d) 1 g hơi nước ở 100 °C ngưng tụ trên da toả ra nhiệt lượng ít hơn 1 g nước sôi ở 100 °C nguội đến 37 °C.
+LG: a) Đúng: nước sôi hoá hơi. b) Đúng: ngưng tụ toả nhiệt. c) Đúng: da nhận nhiệt. d) Sai: riêng nhiệt ngưng tụ của 1 g hơi (khoảng 2 300 J) đã lớn hơn nhiều so với nhiệt 1 g nước nguội đến 37 °C (khoảng 265 J).
+
+### gki18-tf2 | 12-2:B8 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần II câu 2
+Một nhóm học sinh làm mô hình chất khí: các viên bi nhựa nhỏ được đặt trong một hộp kín có nắp trong suốt, đáy hộp gắn một mô-tơ rung. Khi mô-tơ rung, các viên bi chuyển động hỗn độn, va vào nắp hộp; một cảm biến lực gắn ở nắp đo lực trung bình mà các viên bi tác dụng lên nắp.
+a) Các viên bi chuyển động hỗn độn mô phỏng chuyển động hỗn loạn của các phân tử khí.
+b) Trong mô hình, khi mô-tơ rung chậm thì các viên bi đứng yên hoàn toàn như phân tử khí ở nhiệt độ thấp.
+c) Tăng tần số rung (mô phỏng tăng nhiệt độ) thì các viên bi chuyển động nhanh hơn và cảm biến chỉ lực lớn hơn.
+d) Bớt đi một nửa số viên bi (giữ nguyên tần số rung) thì lực trung bình tác dụng lên nắp tăng lên.
+LG: a) Đúng: mô hình chuyển động nhiệt. b) Sai: phân tử khí ở nhiệt độ thấp vẫn chuyển động không ngừng. c) Đúng: va chạm mạnh và nhiều hơn. d) Sai: số va chạm giảm nên lực giảm.
+
+### gki18-tf3 | 12-2:B9 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần II câu 3
+Áo phao điều chỉnh sức nổi của một thợ lặn có túi khí chứa 6 L khí ở độ sâu 20 m. Khi lặn lên độ sâu 5 m, người thợ xả bớt khí ra ngoài để thể tích túi vẫn là 6 L. Áp suất khí quyển là $10^5$ Pa, khối lượng riêng của nước là 1 000 kg/m³, g = 10 m/s²; áp suất khí trong túi bằng áp suất nước ở độ sâu đó; coi nhiệt độ không đổi.
+a) Khi lặn lên, áp suất nước giảm nên khí trong túi có xu hướng dãn nở.
+b) Nếu không xả khí, ở độ sâu 5 m thể tích khí trong túi là 12 L.
+c) Để giữ thể tích 6 L ở độ sâu 5 m, người thợ phải xả bớt một nửa lượng khí trong túi.
+d) Lượng khí đã xả ra, nếu đưa về áp suất $10^5$ Pa, có thể tích 6 L.
+LG: a) Đúng: áp suất giảm thì khí dãn. b) Đúng: $p_{20} = 3\cdot10^5$ Pa, $p_5 = 1{,}5\cdot10^5$ Pa nên $V = 12$ L. c) Đúng: 12 L còn 6 L. d) Sai: 6 L ở $1{,}5\cdot10^5$ Pa ứng với 9 L ở $10^5$ Pa.
+
+### gki18-tf4 | 12-1:B5 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần II câu 4
+anh: de/k12gki18-tf4.png@354,356,845,682
+Để đo nhiệt nóng chảy riêng của nước đá và loại trừ ảnh hưởng của nhiệt lượng từ môi trường, một nhóm học sinh dùng hai phễu giống hệt nhau chứa nước đá vụn đang tan: phễu A có dây đun (công suất 34 W đo bằng oát kế), phễu B không có dây đun (phễu đối chứng); hai cốc hứng nước; cân điện tử. Bước 1: cho cùng lượng nước đá vụn đang tan vào hai phễu; chờ nước nhỏ giọt đều thì thay hai cốc hứng mới. Bước 2: bật dây đun ở phễu A, đồng thời bấm giờ. Bước 3: cứ 2 phút cân khối lượng nước hứng được ở mỗi cốc. Bước 4: vẽ đồ thị khối lượng nước hứng được theo thời gian cho hai phễu (hình bên).
+a) Oát kế dùng để đo công suất điện cung cấp cho dây đun ở phễu A.
+b) Phễu B dùng để xác định lượng nước đá tan do nhiệt lượng từ môi trường.
+c) Trong 10 phút, khối lượng nước đá ở phễu A tan do dây đun cung cấp nhiệt lượng là 70 g.
+d) Nhiệt nóng chảy riêng của nước đá đo được là $3{,}4\cdot10^5$ J/kg.
+LG: a) Đúng: đo công suất dây đun. b) Đúng: phễu đối chứng. c) Sai: do dây đun chỉ $70 - 10 = 60$ g. d) Đúng: $\lambda = \dfrac{34\cdot600}{0{,}06} = 3{,}4\cdot10^5$ J/kg.
+
+### gki18-sa1 | 12-1:B2 | tln | 70
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần III câu 1
+Một lượng khí trải qua ba giai đoạn: (1) nhận nhiệt lượng 200 J ở thể tích không đổi; (2) dãn nở, thực hiện công 150 J mà không trao đổi nhiệt; (3) bị nén, nhận công 80 J và toả ra nhiệt lượng 60 J. Tổng độ biến thiên nội năng của khí sau ba giai đoạn bằng bao nhiêu jun?
+LG: $\Delta U = 200 - 150 + (80 - 60) = 70$ J.
+
+### gki18-sa2 | 12-1:B4 | tln | 109
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần III câu 2
+Một người đi xe đạp (tổng khối lượng người và xe 80 kg) xuống một con dốc với tốc độ không đổi, độ cao giảm 50 m. Có 50% độ giảm thế năng chuyển thành nội năng của hai đĩa phanh bằng thép có tổng khối lượng 0,4 kg. Biết nhiệt dung riêng của thép là 460 J/(kg·K), lấy g = 10 m/s², bỏ qua sự toả nhiệt của đĩa phanh. Nhiệt độ của đĩa phanh tăng thêm bao nhiêu °C? (làm tròn đến hàng đơn vị)
+LG: $Q = 0{,}5\cdot80\cdot10\cdot50 = 20\,000$ J; $\Delta t = \dfrac{20000}{0{,}4\cdot460} \approx 108{,}7$ °C ≈ 109 °C.
+
+### gki18-sa3 | 12-1:B5 | tln | -20
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần III câu 3
+anh: de/k12gki18-sa3.png@370,120,828,419
+Một khối nước đá 0,4 kg được cung cấp nhiệt lượng. Đồ thị khối lượng nước đá còn lại theo nhiệt lượng cung cấp như hình bên. Biết nhiệt dung riêng của nước đá là 2 100 J/(kg·K). Nhiệt độ ban đầu của khối nước đá bằng bao nhiêu °C?
+LG: Trong 16,8 kJ đầu, nước đá nóng đến 0 °C: $\Delta t = \dfrac{16800}{0{,}4\cdot2100} = 20$ °C nên $t_0 = -20$ °C.
+
+### gki18-sa4 | 12-1:B6 | tln | 1000
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần III câu 4
+Một ấm điện có công suất 2 kW, hiệu suất 92%. Do hỏng rơ-le, ấm không tự ngắt khi nước sôi; lúc đó trong ấm còn 0,8 kg nước. Cho nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Sau bao nhiêu giây kể từ khi nước sôi thì ấm cạn hết nước?
+LG: $\tau = \dfrac{Lm}{HP} = \dfrac{2{,}3\cdot10^6\cdot0{,}8}{0{,}92\cdot2000} = 1000$ s.
+
+### gki18-sa5 | 12-2:B9 | tln | 5
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần III câu 5
+anh: de/k12gki18-sa5.png@370,129,828,430
+Đồ thị ở hình bên biểu diễn áp suất khí quyển theo độ cao h. Một bóng thám không chứa 3 m³ khí ở mặt đất được thả lên. Coi nhiệt độ khí trong bóng không đổi và áp suất khí trong bóng bằng áp suất khí quyển bên ngoài. Ở độ cao 4 km, thể tích của bóng bằng bao nhiêu m³?
+LG: Ở 4 km: $p = 0{,}6\cdot10^5$ Pa; $V = \dfrac{10^5\cdot3}{0{,}6\cdot10^5} = 5$ m³.
+
+### gki18-sa6 | 12-2:B9 | tln | 2,5
+nguon: K12 giữa kì I, đề ôn tập số 18, Phần III câu 6
+Một ống nghiệm dài 15 cm được úp ngược và ấn thẳng đứng xuống một bể nước sâu. Khi nước tràn vào trong ống một đoạn 3 cm thì miệng ống ở độ sâu bao nhiêu mét? Áp suất khí quyển là $10^5$ Pa, khối lượng riêng của nước là 1 000 kg/m³, g = 10 m/s², coi nhiệt độ không đổi và áp suất khí trong ống bằng áp suất nước ở miệng ống.
+LG: Cột khí còn 12 cm: $p = \dfrac{10^5\cdot15}{12} = 1{,}25\cdot10^5$ Pa; $h = \dfrac{p - p_0}{\rho g} = 2{,}5$ m.

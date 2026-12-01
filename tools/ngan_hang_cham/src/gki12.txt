@@ -1,0 +1,237 @@
+K12 giữa kì I, đề ôn tập số 12 (Chấm điểm: k12-gki20-12). Gõ lại từ ảnh Cham tu dong/de/k12gki12-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki12-mc1 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 1
+Phát biểu nào sau đây đúng khi so sánh chất rắn kết tinh và chất rắn vô định hình?
+A. Cả hai loại đều không có cấu trúc tinh thể.
+B. Chất rắn vô định hình có nhiệt độ nóng chảy xác định, chất rắn kết tinh thì không.
+C. Cả hai loại đều có nhiệt độ nóng chảy xác định.
+D. Chất rắn kết tinh có nhiệt độ nóng chảy xác định, chất rắn vô định hình thì không.
+LG: Chỉ chất rắn kết tinh có nhiệt độ nóng chảy xác định.
+
+### gki12-mc2 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 2
+Sự bay hơi và sự sôi giống nhau ở điểm nào sau đây?
+A. Đều xảy ra ở một nhiệt độ xác định.
+B. Đều là sự chuyển từ thể lỏng sang thể khí.
+C. Đều chỉ xảy ra trên bề mặt chất lỏng.
+D. Đều xảy ra trong lòng chất lỏng.
+LG: Bay hơi và sôi đều là sự hoá hơi.
+
+### gki12-mc3 | 12-1:B6 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 3
+Khi nồi cơm điện đang nấu, nhiệt độ đáy nồi giữ ở khoảng 100 °C; chỉ khi nước trong nồi cạn hết, nhiệt độ đáy nồi mới tăng vượt 100 °C và nồi tự chuyển sang chế độ ủ. Giải thích nào sau đây là đúng?
+A. Hơi nước ngưng tụ trên nắp nồi thu nhiệt từ đáy nồi.
+B. Khi còn nước, nước sôi ở nhiệt độ không đổi nên nhiệt lượng chủ yếu dùng để hoá hơi nước, đáy nồi không nóng quá 100 °C.
+C. Nước có nhiệt dung riêng nhỏ nên đáy nồi không nóng lên được.
+D. Khi còn nước, nhiệt lượng chỉ dùng để làm chín gạo.
+LG: Nhiệt độ sôi không đổi trong suốt quá trình sôi.
+
+### gki12-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 4
+Truyền nhiệt là quá trình
+A. chỉ xảy ra giữa các chất rắn.
+B. làm thay đổi khối lượng của vật.
+C. làm thay đổi nội năng của vật luôn kèm theo sự thực hiện công.
+D. làm thay đổi nội năng của vật mà không có sự thực hiện công.
+LG: Truyền nhiệt và thực hiện công là hai cách làm thay đổi nội năng.
+
+### gki12-mc5 | 12-1:B2 | tn | A
+nhom: dauAQ
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 5
+Truyền cho một khối khí nhiệt lượng 80 J, khí dãn nở và thực hiện công 30 J. Theo quy ước của định luật 1 nhiệt động lực học $\Delta U = A + Q$, giá trị của A và Q lần lượt là
+A. $A = -30$ J; $Q = 80$ J.
+B. $A = 30$ J; $Q = 80$ J.
+C. $A = 30$ J; $Q = -80$ J.
+D. $A = -30$ J; $Q = -80$ J.
+LG: Khí nhận nhiệt nên Q > 0; khí thực hiện công nên A < 0.
+
+### gki12-mc6 | 12-1:B2 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 6
+Thả một quả bóng tennis từ độ cao 1,5 m xuống sàn, bóng nảy lên rồi rơi xuống nhiều lần, mỗi lần nảy thấp dần rồi nằm yên trên sàn. Phát biểu nào sau đây là đúng?
+A. Cơ năng của bóng chuyển hoá dần thành nội năng của bóng, sàn và không khí xung quanh.
+B. Bóng nhận nhiệt lượng từ sàn nên nảy thấp dần.
+C. Nội năng của bóng chuyển hoá thành cơ năng làm bóng nảy lên.
+D. Cơ năng của bóng mất đi hoàn toàn, không chuyển hoá thành dạng năng lượng nào.
+LG: Năng lượng được bảo toàn: cơ năng chuyển dần thành nội năng.
+
+### gki12-mc7 | 12-1:B3 | tn | A
+nhom: 0K
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 7
+Trong thang nhiệt độ Celsius, độ không tuyệt đối có giá trị xấp xỉ bằng
+A. −273 °C.
+B. −100 °C.
+C. 273 °C.
+D. 0 °C.
+LG: $0$ K $\approx -273$ °C.
+
+### gki12-mc8 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 8
+Cho ba vật A, B, C. Vật A tiếp xúc nhiệt với B, vật B tiếp xúc nhiệt với C. Khi đạt cân bằng nhiệt, A và B có cùng nhiệt độ, B và C có cùng nhiệt độ. Kết luận nào sau đây là đúng?
+A. C có nhiệt độ cao hơn A.
+B. Chưa thể so sánh nhiệt độ của A và C.
+C. A có nhiệt độ cao hơn C.
+D. A và C có cùng nhiệt độ.
+LG: A, C cùng nhiệt độ với B nên cùng nhiệt độ với nhau.
+
+### gki12-mc9 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 9
+Một khối khí đang ở 27 °C được nung nóng đến khi nhiệt độ tuyệt đối của nó tăng gấp đôi. Nhiệt độ lúc sau của khối khí trong thang Celsius là
+A. 54 °C.
+B. 600 °C.
+C. 273 °C.
+D. 327 °C.
+LG: $T_2 = 2\cdot300 = 600$ K, tức 327 °C.
+
+### gki12-mc10 | 12-1:B4 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 10
+Phát biểu nào sau đây về nhiệt dung riêng là đúng?
+A. Nhiệt dung riêng của một chất tỉ lệ thuận với khối lượng của vật.
+B. Đơn vị của nhiệt dung riêng là J/kg.
+C. Nhiệt dung riêng là đại lượng đặc trưng cho chất, không phụ thuộc vào khối lượng của vật.
+D. Chất có nhiệt dung riêng càng lớn thì càng nhanh nóng lên.
+LG: Nhiệt dung riêng phụ thuộc bản chất của chất, đơn vị J/(kg·K).
+
+### gki12-mc11 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 11
+Ở các thành phố lớn, người ta xây dựng các hồ điều hoà và trồng nhiều cây xanh để giảm nắng nóng. Về phương diện nhiệt học, hồ nước giúp giảm nắng nóng chủ yếu vì
+A. nước có nhiệt dung riêng nhỏ nên nóng lên nhanh.
+B. nước có nhiệt dung riêng lớn nên hấp thụ nhiều nhiệt lượng mà nhiệt độ tăng ít, đồng thời sự bay hơi của nước thu nhiệt.
+C. nước không thể nhận nhiệt lượng từ không khí.
+D. nước phản xạ toàn bộ ánh sáng Mặt Trời.
+LG: Nhiệt dung riêng lớn và sự bay hơi giúp làm mát.
+
+### gki12-mc12 | 12-1:B5 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 12
+Cần cung cấp nhiệt lượng 50 kJ để làm nóng chảy hoàn toàn 2 kg chì ở nhiệt độ nóng chảy. Nhiệt nóng chảy riêng của chì là
+A. 100 kJ/kg.
+B. 25 kJ/kg.
+C. 0,04 kJ/kg.
+D. 50 kJ/kg.
+LG: $\lambda = \dfrac{Q}{m} = \dfrac{50}{2} = 25$ kJ/kg.
+
+### gki12-mc13 | 12-1:B6 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 13
+Khi nói về nhiệt hoá hơi riêng, phát biểu nào sau đây là sai?
+A. Đơn vị của nhiệt hoá hơi riêng là J/kg.
+B. Nhiệt lượng cần để hoá hơi hoàn toàn khối lượng m chất lỏng ở nhiệt độ sôi là Q = Lm.
+C. Nhiệt hoá hơi riêng của một chất lỏng không phụ thuộc vào bản chất của chất lỏng.
+D. Khi ngưng tụ hoàn toàn ở nhiệt độ sôi, khối hơi có khối lượng m toả ra nhiệt lượng Q = Lm.
+LG: L phụ thuộc bản chất của chất lỏng.
+
+### gki12-mc14 | 12-1:B4 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 14
+anh: de/k12gki12-mc14.png@358,127,845,434
+Hai lượng nước có khối lượng $m_1$ và $m_2$, cùng nhiệt độ ban đầu, được đun bằng hai bếp giống hệt nhau. Đồ thị nhiệt độ theo thời gian của chúng là đường (1) và (2) như hình bên. Kết luận nào sau đây là đúng?
+A. $m_1 = m_2$.
+B. $m_1 = 2m_2$.
+C. $m_2 = 4m_1$.
+D. $m_2 = 2m_1$.
+LG: Cùng độ tăng nhiệt độ, thời gian đun (2) gấp đôi (1) nên $m_2 = 2m_1$.
+
+### gki12-mc15 | 12-2:B8 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 15
+Phát biểu nào sau đây là một nội dung của thuyết động học phân tử chất khí?
+A. Chất khí được cấu tạo từ các phân tử chuyển động hỗn loạn không ngừng.
+B. Các phân tử khí đứng yên khi nhiệt độ thấp.
+C. Chất khí có hình dạng xác định.
+D. Các phân tử khí có kích thước lớn so với khoảng cách giữa chúng.
+LG: Phân tử khí chuyển động hỗn loạn không ngừng.
+
+### gki12-mc16 | 12-2:B8 | tn | A
+nhom: brown
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 16
+Thắp một nén nhang trong phòng kín gió, quan sát dưới ánh sáng mạnh thấy các hạt khói nhỏ chuyển động hỗn độn theo mọi hướng. Hiện tượng này chứng tỏ
+A. các phân tử không khí chuyển động hỗn loạn không ngừng và va chạm vào các hạt khói từ mọi phía.
+B. các phân tử không khí đứng yên, chỉ có hạt khói chuyển động.
+C. giữa các hạt khói có lực đẩy rất mạnh.
+D. các hạt khói tự chuyển động do chúng nhẹ hơn không khí.
+LG: Đây là chuyển động Brown.
+
+### gki12-mc17 | 12-2:B9 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 17
+anh: de/k12gki12-mc17.png@354,127,846,447
+Một học sinh nén thật chậm một lượng khí trong xi lanh (nhiệt độ khí được giữ không đổi), dùng cảm biến đo áp suất và thể tích, máy tính vẽ được đồ thị tích pV theo thời gian như hình bên. Kết luận hợp lí nhất là
+A. nhiệt độ của khí tăng dần.
+B. lượng khí tuân theo đúng định luật Boyle.
+C. khí trong xi lanh bị rò rỉ ra ngoài.
+D. áp suất khí giảm dần.
+LG: T không đổi mà pV = nRT giảm dần nên số mol khí giảm: khí bị rò rỉ.
+
+### gki12-mc18 | 12-2:B9 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần I câu 18
+Một hành khách đóng chặt nắp một chai nhựa rỗng khi máy bay đang bay ở độ cao ổn định. Khi máy bay hạ cánh, chai bị móp lại. Coi nhiệt độ không đổi. Giải thích nào sau đây là đúng?
+A. Số phân tử khí trong chai giảm khi hạ cánh.
+B. Khí trong chai bị ngưng tụ khi hạ cánh.
+C. Áp suất không khí trong khoang tăng khi hạ cánh, khí trong chai bị nén làm thể tích giảm.
+D. Áp suất không khí trong khoang giảm khi hạ cánh nên khí trong chai dãn ra.
+LG: Theo định luật Boyle, áp suất ngoài tăng thì thể tích khí trong chai giảm.
+
+### gki12-tf1 | 12-1:B2 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần II câu 1
+Xét các phát biểu sau về sự chuyển thể và nội năng:
+a) Chất lỏng có thể tích riêng xác định.
+b) Muốn chất lỏng bay hơi nhanh hơn, cần giảm diện tích mặt thoáng của chất lỏng.
+c) Khi vật chỉ nhận công mà không trao đổi nhiệt lượng thì $\Delta U = A$.
+d) Với cùng khối lượng, nước ở 0 °C có nội năng lớn hơn nước đá ở 0 °C.
+LG: a) Đúng: chất lỏng có thể tích riêng. b) Sai: phải tăng diện tích mặt thoáng. c) Đúng: Q = 0 nên $\Delta U = A$. d) Đúng: nước đá phải thu nhiệt nóng chảy mới thành nước.
+
+### gki12-tf2 | 12-2:B8 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần II câu 2
+Xét các phát biểu sau về mô hình động học phân tử chất khí:
+a) Các phân tử khí có kích thước rất nhỏ và chuyển động hỗn loạn.
+b) Giữa các phân tử khí lí tưởng có lực hút mạnh làm khí tự co lại.
+c) Chất khí gây áp suất lên mọi phía của thành bình vì các phân tử chuyển động hỗn loạn theo mọi hướng.
+d) Khi tăng nhiệt độ khí trong bình kín, động năng chuyển động nhiệt trung bình của các phân tử khí giảm.
+LG: a) Đúng: theo mô hình động học phân tử. b) Sai: khí lí tưởng bỏ qua lực tương tác khi chưa va chạm. c) Đúng: các phân tử va chạm vào thành bình theo mọi hướng. d) Sai: nhiệt độ tăng thì động năng trung bình tăng.
+
+### gki12-tf3 | 12-2:B9 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần II câu 3
+Đồng hồ đo áp suất lốp của một ô tô cho biết áp suất khí trong lốp là $2{,}4\cdot10^5$ Pa. Thể tích của lốp là 25 L (coi như không đổi). Coi nhiệt độ không đổi, áp suất khí quyển là $10^5$ Pa.
+a) Nếu khí trong lốp thoát dần ra ngoài thì áp suất khí trong lốp giảm.
+b) Lượng khí trong lốp nếu ở áp suất $10^5$ Pa thì chiếm thể tích 60 L.
+c) Khi áp suất trong lốp giảm còn $1{,}8\cdot10^5$ Pa, lượng khí đã thoát ra nếu đo ở áp suất $10^5$ Pa có thể tích 15 L.
+d) Để bơm lốp trở lại áp suất $2{,}4\cdot10^5$ Pa bằng một bơm mà mỗi lần đưa 0,5 L khí ở áp suất $10^5$ Pa vào lốp thì cần bơm 20 lần.
+LG: a) Đúng: số phân tử khí giảm trong cùng thể tích. b) Đúng: $V = \dfrac{2{,}4\cdot10^5\cdot25}{10^5} = 60$ L. c) Đúng: khí còn lại ứng với 45 L, đã thoát $60 - 45 = 15$ L. d) Sai: $n = \dfrac{15}{0{,}5} = 30$ lần.
+
+### gki12-tf4 | 12-1:B4 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần II câu 4
+anh: de/k12gki12-tf4.png@354,307,846,631
+Để đo nhiệt dung riêng của một hợp kim bằng phương pháp cân bằng nhiệt, một nhóm học sinh dùng: nhiệt lượng kế có nắp và que khuấy, hai cảm biến nhiệt độ nối với bộ ghi dữ liệu, cân điện tử, cốc nước đang sôi trên bếp, dây treo. Bước 1: cân khối hợp kim (0,40 kg) và cho 0,30 kg nước vào nhiệt lượng kế. Bước 2: treo khối hợp kim ngập trong cốc nước đang sôi (100 °C) một thời gian đủ lâu. Bước 3: nhanh chóng chuyển khối hợp kim vào nhiệt lượng kế, đậy nắp và khuấy đều; hai cảm biến ghi nhiệt độ của khối hợp kim và của nước theo thời gian (đồ thị ở hình bên). Bỏ qua nhiệt lượng do nhiệt lượng kế hấp thụ và sự trao đổi nhiệt với môi trường. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K).
+a) Cân dùng để đo khối lượng của khối hợp kim và của nước.
+b) Nếu chuyển khối hợp kim vào nhiệt lượng kế quá chậm thì nhiệt độ ban đầu thực tế của nó thấp hơn 100 °C, gây sai số cho kết quả.
+c) Nhiệt lượng do khối hợp kim toả ra lớn hơn nhiệt lượng do nước thu vào.
+d) Nhiệt dung riêng của hợp kim đo được là 450 J/(kg·K).
+LG: a) Đúng: cần biết hai khối lượng. b) Đúng: hợp kim đã nguội bớt trong lúc chuyển. c) Sai: bỏ qua hao phí nên hai nhiệt lượng bằng nhau. d) Đúng: $c = \dfrac{0{,}3\cdot4200\cdot(30-20)}{0{,}4\cdot(100-30)} = 450$ J/(kg·K).
+
+### gki12-sa1 | 12-1:B2 | tln | 15
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần III câu 1
+Người ta dùng một lực không đổi 200 N đẩy pit-tông nén khí trong xi lanh, pit-tông dịch chuyển 10 cm theo phương của lực. Trong quá trình nén, khí truyền ra môi trường nhiệt lượng 5 J. Nội năng của khí tăng bao nhiêu jun?
+LG: $A = Fs = 200\cdot0{,}1 = 20$ J; $\Delta U = A + Q = 20 - 5 = 15$ J.
+
+### gki12-sa2 | 12-1:B4 | tln | 83
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần III câu 2
+Rót 0,2 kg nước sôi (100 °C) vào một chiếc cốc sứ khối lượng 0,3 kg đang ở 25 °C. Biết nhiệt dung riêng của sứ là 800 J/(kg·K), của nước là 4 200 J/(kg·K). Bỏ qua trao đổi nhiệt với môi trường. Nhiệt độ của nước khi cân bằng nhiệt bằng bao nhiêu °C? (làm tròn đến hàng đơn vị)
+LG: $0{,}2\cdot4200(100-t) = 0{,}3\cdot800(t-25)$ → $t \approx 83{,}3$ °C ≈ 83 °C.
+
+### gki12-sa3 | 12-1:B5 | tln | 80
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần III câu 3
+anh: de/k12gki12-sa3.png@370,125,828,431
+Một mẫu gallium khối lượng 50 g được đặt trên một bếp ổn nhiệt truyền cho nó nhiệt lượng đều đặn 5 J mỗi giây. Đồ thị nhiệt độ của mẫu theo thời gian như hình bên. Bỏ qua mọi hao phí. Nhiệt nóng chảy riêng của gallium bằng bao nhiêu kJ/kg?
+LG: Nóng chảy trong $840 - 40 = 800$ s: $Q = 5\cdot800 = 4000$ J; $\lambda = \dfrac{4000}{0{,}05} = 80\,000$ J/kg = 80 kJ/kg.
+
+### gki12-sa4 | 12-1:B7 | tln | 306
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần III câu 4
+Đun một cục nước đá khối lượng 100 g ở 0 °C trong nồi cho đến khi toàn bộ lượng nước hoá hơi ở 100 °C. Bỏ qua mọi hao phí. Cho nhiệt nóng chảy riêng của nước đá là $3{,}4\cdot10^5$ J/kg, nhiệt dung riêng của nước là 4 200 J/(kg·K), nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Tổng nhiệt lượng cần cung cấp bằng bao nhiêu kJ?
+LG: $Q = m(\lambda + c\cdot100 + L) = 0{,}1\,(3{,}4\cdot10^5 + 4{,}2\cdot10^5 + 2{,}3\cdot10^6) = 3{,}06\cdot10^5$ J = 306 kJ.
+
+### gki12-sa5 | 12-2:B9 | tln | 20
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần III câu 5
+anh: de/k12gki12-sa5.png@374,128,828,443
+Đồ thị ở hình bên biểu diễn sự thay đổi thể tích của một bọt khí theo độ sâu h khi bọt khí nổi lên trong một hồ nước. Áp suất khí quyển là $10^5$ Pa, khối lượng riêng của nước là 1 000 kg/m³, lấy g = 10 m/s², coi nhiệt độ không đổi. Khi bọt khí có thể tích 2 cm³ thì nó đang ở độ sâu bao nhiêu mét?
+LG: Ở mặt nước $V_0 = 6$ cm³, $p_0 = 10^5$ Pa. Khi V = 2 cm³: $p = \dfrac{p_0V_0}{V} = 3\cdot10^5$ Pa; $h = \dfrac{p-p_0}{\rho g} = 20$ m.
+
+### gki12-sa6 | 12-2:B9 | tln | 0,25
+nguon: K12 giữa kì I, đề ôn tập số 12, Phần III câu 6
+Một bình thuỷ tinh 1 L chứa không khí ở áp suất $10^5$ Pa được nối với một bình 3 L đã hút chân không qua một ống có khoá (thể tích ống không đáng kể). Mở khoá, coi nhiệt độ không đổi. Áp suất khí trong hai bình khi cân bằng bằng bao nhiêu $10^5$ Pa?
+LG: $p_1V_1 = p_2(V_1+V_2)$ → $p_2 = \dfrac{10^5\cdot1}{4} = 0{,}25\cdot10^5$ Pa.

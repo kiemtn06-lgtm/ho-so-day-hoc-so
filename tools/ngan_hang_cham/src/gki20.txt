@@ -1,0 +1,234 @@
+K12 giữa kì I, đề ôn tập số 20 (Chấm điểm: k12-gki20-20). Gõ lại từ ảnh Cham tu dong/de/k12gki20-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số, thiếu đồ thị đã gõ thêm vào đề.
+
+### gki20-mc1 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 1
+Theo mô hình động học phân tử, điểm khác nhau cơ bản giữa chất lỏng và chất khí là
+A. các phân tử chất lỏng đứng yên còn phân tử khí chuyển động.
+B. các phân tử chất lỏng ở gần nhau hơn, lực tương tác mạnh hơn nên chất lỏng có thể tích riêng.
+C. các phân tử chất khí lớn hơn các phân tử chất lỏng.
+D. chất lỏng có hình dạng riêng còn chất khí thì không.
+LG: Khoảng cách và lực tương tác phân tử quyết định chất có thể tích riêng hay không.
+
+### gki20-mc2 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 2
+Quá trình chuyển thể nào sau đây chất cần thu nhiệt lượng?
+A. Sự đông đặc.
+B. Sự sôi.
+C. Sự tạo thành giọt sương.
+D. Sự ngưng tụ.
+LG: Sôi là sự hoá hơi, thu nhiệt.
+
+### gki20-mc3 | 12-1:B5 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 3
+Vắc-xin thường được vận chuyển trong thùng có các túi nước đá đang tan để giữ nhiệt độ ở khoảng 2 °C đến 8 °C. Túi nước đá giữ lạnh tốt vì
+A. nước đá ngăn không cho nhiệt truyền vào thùng.
+B. nước đá có nhiệt dung riêng bằng không.
+C. khi tan, nước đá thu nhiệt lượng lớn trong khi nhiệt độ vẫn ở khoảng 0 °C.
+D. nước đá toả nhiệt lượng khi tan.
+LG: Nhiệt nóng chảy riêng của nước đá lớn.
+
+### gki20-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 4
+Phát biểu nào sau đây là đúng?
+A. Mỗi vật chứa một lượng nhiệt lượng xác định.
+B. Công là một dạng năng lượng chứa trong vật.
+C. Nhiệt lượng chỉ truyền từ vật có nội năng lớn sang vật có nội năng nhỏ.
+D. Công và nhiệt lượng là số đo phần năng lượng được trao đổi trong một quá trình, không phải dạng năng lượng chứa trong vật.
+LG: Công và nhiệt lượng gắn với quá trình.
+
+### gki20-mc5 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 5
+Khi một lượng khí lí tưởng dãn nở mà nhiệt độ không đổi thì nội năng của nó không đổi. Theo định luật 1 nhiệt động lực học, khi đó
+A. $A = 0$.
+B. $Q = 0$.
+C. $Q = -A$.
+D. $Q = A$.
+LG: $\Delta U = A + Q = 0$ nên $Q = -A$.
+
+### gki20-mc6 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 6
+Đánh trứng bằng máy đánh trứng trong thời gian dài, hỗn hợp trứng ấm lên một chút. Nguyên nhân là
+A. hỗn hợp nhận nhiệt lượng từ không khí lạnh.
+B. trứng toả nhiệt khi bị đánh.
+C. máy đánh trứng làm hỗn hợp bay hơi.
+D. cánh đánh trứng thực hiện công lên hỗn hợp, làm nội năng của hỗn hợp tăng.
+LG: Nội năng tăng do thực hiện công.
+
+### gki20-mc7 | 12-1:B3 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 7
+Thang nhiệt độ nào sau đây chỉ có các giá trị không âm?
+A. Cả ba thang Kelvin, Celsius và Fahrenheit.
+B. Thang Kelvin.
+C. Thang Celsius.
+D. Thang Fahrenheit.
+LG: 0 K là nhiệt độ thấp nhất.
+
+### gki20-mc8 | 12-1:B3 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 8
+Hai cốc nước ở 80 °C và 20 °C được nối với nhau bằng một thanh đồng. Phát biểu nào sau đây là đúng?
+A. Nhiệt lượng truyền qua thanh đồng từ cốc nước nóng sang cốc nước lạnh.
+B. Hai cốc trao đổi nước qua thanh đồng.
+C. Không có sự truyền nhiệt vì hai cốc không tiếp xúc trực tiếp.
+D. Nhiệt lượng truyền qua thanh đồng từ cốc nước lạnh sang cốc nước nóng.
+LG: Nhiệt truyền từ nơi nhiệt độ cao sang nơi nhiệt độ thấp.
+
+### gki20-mc9 | 12-1:B3 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 9
+Nhiệt độ của một vật là 47 °C. Nhiệt độ tuyệt đối của vật là
+A. 320 K.
+B. 300 K.
+C. 47 K.
+D. 226 K.
+LG: $T = 47 + 273 = 320$ K.
+
+### gki20-mc10 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 10
+Để 2 kg nước và 2 kg dầu ăn (nhiệt dung riêng 2 000 J/(kg·K)) cùng tăng thêm 10 °C, nhiệt lượng cần cung cấp cho nước gấp bao nhiêu lần cho dầu? Cho nhiệt dung riêng của nước là 4 200 J/(kg·K).
+A. 0,48 lần.
+B. 2,1 lần.
+C. 4,2 lần.
+D. 1 lần.
+LG: $\dfrac{Q_n}{Q_d} = \dfrac{c_n}{c_d} = \dfrac{4200}{2000} = 2{,}1$.
+
+### gki20-mc11 | 12-1:B4 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 11
+Trong bệnh viện, bệnh nhân sốt cao có thể được cho nằm trên đệm chứa nước mát chảy tuần hoàn. Nước được dùng vì
+A. nước không dẫn nhiệt.
+B. nước có nhiệt độ sôi thấp.
+C. nước có nhiệt dung riêng nhỏ nên nóng lên nhanh.
+D. nước có nhiệt dung riêng lớn, hấp thụ được nhiều nhiệt lượng từ cơ thể mà nhiệt độ tăng ít.
+LG: Nhiệt dung riêng của nước lớn.
+
+### gki20-mc12 | 12-1:B5 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 12
+Một chất rắn kết tinh đang nóng chảy dở dang. Nếu ngừng cung cấp nhiệt lượng và cách nhiệt hoàn toàn thì
+A. chất bắt đầu sôi.
+B. chất vẫn tiếp tục nóng chảy hết.
+C. sự nóng chảy dừng lại, nhiệt độ giữ không đổi.
+D. nhiệt độ của chất tăng lên.
+LG: Nóng chảy cần được cung cấp nhiệt.
+
+### gki20-mc13 | 12-1:B6 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 13
+Phát biểu nào sau đây về sự ngưng tụ là đúng?
+A. 1 kg hơi ngưng tụ hoàn toàn toả ra nhiệt lượng bằng nhiệt lượng cần để hoá hơi 1 kg chất lỏng đó ở cùng nhiệt độ.
+B. Sự ngưng tụ chỉ xảy ra ở 100 °C.
+C. Khi ngưng tụ, hơi thu vào nhiệt lượng.
+D. Sự ngưng tụ là quá trình chuyển từ thể rắn sang thể khí.
+LG: Ngưng tụ là quá trình ngược của hoá hơi.
+
+### gki20-mc14 | 12-1:B6 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 14
+anh: de/k12gki20-mc14.png@358,91,845,399
+Đun nước trong một chiếc cốc giấy đặt trên ngọn lửa nến, cốc giấy không bị cháy. Đồ thị nhiệt độ của nước theo thời gian như hình bên. Cốc giấy không cháy chủ yếu vì
+A. nước làm tắt ngọn nến.
+B. giấy có nhiệt dung riêng rất lớn.
+C. nước sôi ở 100 °C và nhiệt độ không tăng thêm trong khi sôi, giữ cho giấy luôn ở dưới nhiệt độ bốc cháy.
+D. ngọn nến không truyền nhiệt cho cốc.
+LG: Nước thu nhiệt từ giấy, giữ nhiệt độ giấy gần 100 °C.
+
+### gki20-mc15 | 12-2:B12 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 15
+Các phân tử khí trong một bình ở cùng một nhiệt độ chuyển động với tốc độ
+A. như nhau và không đổi.
+B. bằng không.
+C. khác nhau và luôn thay đổi do va chạm.
+D. chỉ theo một phương xác định.
+LG: Va chạm làm tốc độ từng phân tử thay đổi liên tục.
+
+### gki20-mc16 | 12-2:B12 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 16
+Dụng cụ mở nút chai bằng khí nén có một kim rỗng xuyên qua nút; bơm thêm không khí qua kim vào chai thì nút bị đẩy bật ra. Theo thuyết động học phân tử, nguyên nhân là
+A. nhiệt độ khí trong chai giảm mạnh.
+B. số phân tử khí trong chai tăng, số va chạm lên nút trong mỗi giây tăng nên áp suất tăng, đẩy nút ra.
+C. các phân tử khí trong chai nở to ra.
+D. kim rỗng hút nút ra.
+LG: Mật độ phân tử tăng thì áp suất tăng.
+
+### gki20-mc17 | 12-2:B9 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 17
+anh: de/k12gki20-mc17.png@355,112,845,449
+Đồ thị ở hình bên biểu diễn một đường đẳng nhiệt của một lượng khí, trên đó có hai trạng thái M và N. Tỉ số áp suất $\dfrac{p_N}{p_M}$ bằng
+A. 2,5.
+B. 1.
+C. 0,16.
+D. 0,4.
+LG: $p_MV_M = p_NV_N$ → $\dfrac{p_N}{p_M} = \dfrac{2}{5} = 0{,}4$.
+
+### gki20-mc18 | 12-2:B9 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần I câu 18
+Khi đi máy bay, một chiếc bút máy còn ít mực trong ống mực thường bị chảy mực lúc máy bay lên cao. Coi nhiệt độ không đổi. Nguyên nhân là
+A. áp suất trong khoang giảm, khí trong ống mực dãn nở đẩy mực ra ngoài.
+B. mực bị bay hơi mạnh khi lên cao.
+C. mực bị đông đặc khi lên cao.
+D. áp suất trong khoang tăng, ép mực chảy ra.
+LG: Định luật Boyle: áp suất ngoài giảm, khí trong ống dãn ra.
+
+### gki20-tf1 | 12-1:B2 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần II câu 1
+Lấy một lon nước ngọt lạnh từ tủ lạnh ra để trên bàn, một lúc sau vỏ lon “đổ mồ hôi” (đọng nhiều giọt nước). Xét các phát biểu sau:
+a) Các giọt nước bám ngoài vỏ lon là do hơi nước trong không khí ngưng tụ.
+b) Sự ngưng tụ trên vỏ lon làm nước ngọt ấm lên nhanh hơn vì hơi nước toả nhiệt lượng khi ngưng tụ.
+c) Nội năng của nước ngọt trong lon tăng do nhận nhiệt lượng.
+d) Nếu bọc lon bằng vỏ xốp giữ lạnh thì nội năng của nước ngọt tăng nhanh hơn.
+LG: a) Đúng: hơi nước gặp vỏ lon lạnh thì ngưng tụ. b) Đúng: ngưng tụ toả nhiệt cho lon. c) Đúng: nước ngọt nhận nhiệt từ môi trường. d) Sai: vỏ xốp cách nhiệt nên nội năng tăng chậm hơn.
+
+### gki20-tf2 | 12-2:B12 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần II câu 2
+Khí quyển Sao Hoả có áp suất bề mặt chỉ khoảng 0,6 kPa và nhiệt độ trung bình khoảng −60 °C; khí quyển Trái Đất ở mặt đất có áp suất khoảng 101 kPa và nhiệt độ trung bình khoảng 15 °C.
+a) Ở cả hai hành tinh, áp suất khí quyển đều do các phân tử khí va chạm vào bề mặt và các vật.
+b) Ở nhiệt độ −60 °C, các phân tử khí trên Sao Hoả ngừng chuyển động.
+c) Áp suất khí quyển Sao Hoả nhỏ chủ yếu vì mật độ phân tử khí rất nhỏ, số va chạm lên một đơn vị diện tích trong một đơn vị thời gian rất ít.
+d) Ở cùng mật độ phân tử, khí ở nhiệt độ thấp hơn gây ra áp suất lớn hơn.
+LG: a) Đúng: áp suất khí do va chạm phân tử. b) Sai: ở −60 °C (213 K) phân tử vẫn chuyển động. c) Đúng: áp suất tỉ lệ với mật độ phân tử. d) Sai: nhiệt độ thấp hơn thì áp suất nhỏ hơn.
+
+### gki20-tf3 | 12-2:B9 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần II câu 3
+Một bình oxygen dung tích 4 L được nạp khí ở áp suất $2\cdot10^7$ Pa để dùng khi leo núi cao. Trên đỉnh núi, áp suất khí quyển khoảng $0{,}33\cdot10^5$ Pa; mặt nạ cấp khí cho người leo núi với tốc độ 2 L/phút (thể tích đo ở áp suất trên đỉnh núi). Bình chỉ còn cấp được khí khi áp suất trong bình lớn hơn áp suất bên ngoài. Coi nhiệt độ không đổi.
+a) Khi khí ra khỏi bình và giảm áp suất, thể tích của lượng khí đó tăng lên.
+b) Toàn bộ khí trong bình nếu ở áp suất $10^5$ Pa thì chiếm thể tích 800 L.
+c) Ở áp suất trên đỉnh núi, toàn bộ khí trong bình chiếm thể tích khoảng 2 424 L.
+d) Với tốc độ 2 L/phút, bình cấp khí được khoảng 10 giờ.
+LG: a) Đúng: định luật Boyle. b) Đúng: $V = \dfrac{2\cdot10^7\cdot4}{10^5} = 800$ L. c) Đúng: $V = \dfrac{2\cdot10^7\cdot4}{0{,}33\cdot10^5} \approx 2424$ L. d) Sai: dùng được khoảng $2424 - 4 = 2420$ L, trong 1 210 phút, khoảng 20 giờ.
+
+### gki20-tf4 | 12-1:B4 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần II câu 4
+anh: de/k12gki20-tf4.png@354,345,845,672
+Để đo nhiệt dung riêng của dầu ăn bằng nhiệt lượng kế có dây đun mà không bỏ qua nhiệt lượng do bình nhiệt lượng kế thu vào, một nhóm học sinh dùng: bình nhiệt lượng kế có dây điện trở và que khuấy, oát kế (joulemeter), nhiệt kế, cân. Bước 1: cho 0,20 kg nước vào bình, đun bằng dây điện trở, khuấy đều; ghi nhiệt lượng Q và nhiệt độ t. Bước 2: đổ nước ra, lau khô bình, chờ bình trở về nhiệt độ ban đầu; cho 0,20 kg dầu ăn vào bình và lặp lại như bước 1. Bước 3: vẽ đồ thị t theo Q cho hai lần đo (hình bên). Bỏ qua nhiệt lượng hao phí ra môi trường. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K).
+a) Oát kế (joulemeter) dùng để đo nhiệt lượng do dây điện trở cung cấp.
+b) Lần đo với nước (bước 1) giúp xác định nhiệt lượng mà bình nhiệt lượng kế thu vào khi nóng thêm 1 K.
+c) Bình nhiệt lượng kế thu nhiệt lượng 160 J khi nóng thêm 1 K.
+d) Nếu bỏ qua nhiệt lượng bình thu vào thì nhiệt dung riêng của dầu tính được là 2 200 J/(kg·K).
+LG: a) Đúng: đúng chức năng của oát kế. b) Đúng: đã biết nhiệt dung riêng của nước nên tính được phần của bình. c) Đúng: $C = \dfrac{12000}{12} - 0{,}2\cdot4200 = 160$ J/K. d) Sai: nếu bỏ qua bình thì $c = \dfrac{12000}{0{,}2\cdot20} = 3000$ J/(kg·K); giá trị đúng (có kể bình) là 2 200 J/(kg·K).
+
+### gki20-sa1 | 12-1:B2 | tln | 450
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần III câu 1
+Trong động cơ diesel, không khí trong xi lanh bị nén rất nhanh, nhận công 600 J, đồng thời truyền cho thành xi lanh nhiệt lượng 150 J. Nội năng của khí tăng bao nhiêu jun?
+LG: $\Delta U = A + Q = 600 - 150 = 450$ J.
+
+### gki20-sa2 | 12-1:B4 | tln | 5,7
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần III câu 2
+Tấm thu của một máy nước nóng năng lượng mặt trời có diện tích 2 m², nhận năng lượng ánh sáng với công suất 800 W trên mỗi mét vuông; hiệu suất chuyển hoá thành nhiệt của nước là 50%. Bồn chứa 120 lít nước. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K), khối lượng riêng của nước là 1 kg/lít. Sau 1 giờ, nhiệt độ của nước tăng thêm bao nhiêu °C? (làm tròn đến hàng phần mười)
+LG: $Q = 0{,}5\cdot800\cdot2\cdot3600 = 2{,}88\cdot10^6$ J; $\Delta t = \dfrac{Q}{120\cdot4200} \approx 5{,}7$ °C.
+
+### gki20-sa3 | 12-1:B5 | tln | 100
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần III câu 3
+Đun 100 g nước đá ở 0 °C và 100 g chất rắn kết tinh X (đang ở nhiệt độ nóng chảy) bằng hai bếp giống nhau, bỏ qua hao phí. Thời gian để mẫu X nóng chảy hoàn toàn bằng $\dfrac{5}{17}$ thời gian để mẫu nước đá nóng chảy hoàn toàn. Biết nhiệt nóng chảy riêng của nước đá là $3{,}4\cdot10^5$ J/kg. Nhiệt nóng chảy riêng của chất X bằng bao nhiêu kJ/kg?
+LG: Cùng bếp, cùng khối lượng nên $\dfrac{\lambda_X}{\lambda_{đá}} = \dfrac{\tau_X}{\tau_{đá}} = \dfrac{5}{17}$ → $\lambda_X = 340\cdot\dfrac{5}{17} = 100$ kJ/kg.
+
+### gki20-sa4 | 12-1:B6 | tln | 720
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần III câu 4
+Khi nằm nghỉ, cơ thể một người toả nhiệt với công suất trung bình 80 W, trong đó 25% được thải ra nhờ sự bay hơi nước qua da và đường hô hấp. Biết nhiệt hoá hơi riêng của nước ở nhiệt độ cơ thể là $2{,}4\cdot10^6$ J/kg. Khối lượng nước mất đi do bay hơi trong một ngày đêm bằng bao nhiêu gam?
+LG: $Q = 0{,}25\cdot80\cdot86400 = 1{,}728\cdot10^6$ J; $m = \dfrac{Q}{L} = 0{,}72$ kg = 720 g.
+
+### gki20-sa5 | 12-2:B9 | tln | 15
+nhom: dothi-cot-khi
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần III câu 5
+anh: de/k12gki20-sa5.png@370,128,830,422
+Một xi lanh tiết diện đều chứa khí, pit-tông di chuyển được. Đồ thị ở hình bên biểu diễn chiều cao h của cột khí theo áp suất p khi nhiệt độ không đổi. Khi áp suất khí là $1{,}6\cdot10^5$ Pa thì cột khí cao bao nhiêu cm?
+LG: $ph = 1\cdot10^5\cdot24$; $h = \dfrac{24\cdot10^5}{1{,}6\cdot10^5} = 15$ cm.
+
+### gki20-sa6 | 12-2:B9 | tln | 16
+nguon: K12 giữa kì I, đề ôn tập số 20, Phần III câu 6
+Một quả bóng đá có thể tích 5 L (coi như không đổi), ban đầu chứa không khí ở áp suất $10^5$ Pa. Mỗi lần bơm đưa vào bóng 0,25 L không khí ở áp suất $10^5$ Pa. Coi nhiệt độ không đổi. Cần bơm bao nhiêu lần để áp suất khí trong bóng đạt $1{,}8\cdot10^5$ Pa?
+LG: $10^5(5 + 0{,}25n) = 1{,}8\cdot10^5\cdot5$ → n = 16.

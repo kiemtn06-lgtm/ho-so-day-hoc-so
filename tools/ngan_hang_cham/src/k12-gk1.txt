@@ -83,6 +83,7 @@ C. ΔU = 0.
 D. ΔU = A + Q.
 
 ### k12-gk1-1-mc-10 | 12-1:B3 | tn | C
+nhom: nhietke-long
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 10
 Nhiệt kế thuỷ ngân hoạt động dựa trên hiện tượng
 A. nóng chảy của chất rắn.
@@ -509,6 +510,7 @@ D. 0 °C.
 LG: Nhiệt độ nước đá đang tan ở áp suất chuẩn là 0 °C (mốc dưới của thang Celsius).
 
 ### k12-gk1-1-mc-103-13 | 12-1:B5 | tn | B
+nhom: donvi-Jkg
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 13 (mã 103)
 Đại lượng nào sau đây có đơn vị là J/kg?
 A. Nhiệt dung riêng.
@@ -703,6 +705,7 @@ D. 1 g chất đó ở nhiệt độ bất kì.
 LG: Nhiệt nóng chảy riêng là nhiệt lượng cần để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
 
 ### k12-gk1-1-mc-104-14 | 12-1:B6 | tn | A
+nhom: nhietdosoi-apsuat
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần I câu 14 (mã 104)
 Nhiệt độ sôi của một chất lỏng phụ thuộc vào
 A. bản chất chất lỏng và áp suất trên mặt thoáng.

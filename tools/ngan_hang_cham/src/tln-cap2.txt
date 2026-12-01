@@ -146,16 +146,14 @@ LG: $\Delta t = \dfrac{Q}{mc} = \dfrac{4400}{0{,}5\cdot 880} = 10$ K.
 ### tln-cap-12-1 | 12-1:B4 | tln | 500
 nguon: K12- Trả lời ngắn — Cấp 12, câu 1
 anh: de/cap12-n1.png@243,222,846,624
-pv: Hai đường "vật A", "vật B" trong hình là hai sắc xám gần nhau; cô xem hình khi in có phân biệt được không.
-Hai vật A và B cùng khối lượng 0,500 kg, cùng nhiệt độ ban đầu 20 °C, được đun bằng hai nguồn nhiệt giống nhau, mỗi nguồn có công suất 100 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho vật (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ của hai vật theo thời gian đun.
+Hai vật A và B cùng khối lượng 0,500 kg, cùng nhiệt độ ban đầu 20 °C, được đun bằng hai nguồn nhiệt giống nhau, mỗi nguồn có công suất 100 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho vật (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ của hai vật theo thời gian đun. Trong hình, đường dốc hơn là của vật A.
 Nhiệt dung riêng của chất làm vật A là bao nhiêu J/(kg·K)? (làm tròn kết quả đến chữ số hàng đơn vị)
 LG: Sau 100 s: $Q = 100\cdot 100 = 10000$ J; vật A tăng $60 - 20 = 40$ K → $c = \dfrac{10000}{0{,}5\cdot 40} = 500$ J/(kg·K).
 
 ### tln-cap-12-2 | 12-1:B4 | tln | 2
 nguon: K12- Trả lời ngắn — Cấp 12, câu 2
 anh: de/cap12-n1.png@243,222,846,624
-pv: Hai đường "vật A", "vật B" trong hình là hai sắc xám gần nhau; cô xem hình khi in có phân biệt được không.
-Hai vật A và B cùng khối lượng 0,500 kg, cùng nhiệt độ ban đầu 20 °C, được đun bằng hai nguồn nhiệt giống nhau, mỗi nguồn có công suất 100 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho vật (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ của hai vật theo thời gian đun.
+Hai vật A và B cùng khối lượng 0,500 kg, cùng nhiệt độ ban đầu 20 °C, được đun bằng hai nguồn nhiệt giống nhau, mỗi nguồn có công suất 100 W; coi toàn bộ nhiệt lượng nguồn tỏa ra đều truyền cho vật (chưa xảy ra sự chuyển thể). Hình bên là đồ thị nhiệt độ của hai vật theo thời gian đun. Trong hình, đường dốc hơn là của vật A.
 Nhiệt dung riêng của chất làm vật B gấp bao nhiêu lần của chất làm vật A?
 LG: Cùng m, cùng Q nên c tỉ lệ nghịch với $\Delta t$: $\dfrac{c_B}{c_A} = \dfrac{40}{20} = 2$.
 

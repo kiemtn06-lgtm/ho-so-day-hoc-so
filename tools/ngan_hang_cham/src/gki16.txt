@@ -1,0 +1,235 @@
+K12 giữa kì I, đề ôn tập số 16 (Chấm điểm: k12-gki20-16). Gõ lại từ ảnh Cham tu dong/de/k12gki16-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số, thiếu đồ thị đã gõ thêm vào đề.
+
+### gki16-mc1 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 1
+Chất có các phân tử sắp xếp theo một trật tự xác định, tạo thành mạng tinh thể là
+A. chất rắn kết tinh.
+B. chất khí.
+C. chất rắn vô định hình.
+D. chất lỏng.
+LG: Chất rắn kết tinh có cấu trúc tinh thể.
+
+### gki16-mc2 | 12-1:B1 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 2
+Hiện tượng nào sau đây không phải là sự nóng chảy?
+A. Ngọn nến đang cháy bị chảy lỏng.
+B. Sương mù tan dần khi nắng lên.
+C. Thiếc hàn chảy lỏng dưới mũi mỏ hàn.
+D. Băng ở hai cực Trái Đất tan dần.
+LG: Sương mù tan là sự bay hơi.
+
+### gki16-mc3 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 3
+“Tủ lạnh không dùng điện” gồm hai chiếc nồi đất lồng vào nhau, khoảng giữa đổ đầy cát ướt và thường xuyên được tưới thêm nước; thực phẩm đặt trong nồi nhỏ được giữ mát lâu. Nguyên tắc hoạt động là
+A. hơi nước trong không khí ngưng tụ trên nồi, thu nhiệt lượng từ thực phẩm.
+B. cát ướt có nhiệt dung riêng nhỏ nên hấp thụ hơi lạnh.
+C. nồi đất toả ra hơi lạnh.
+D. nước trong cát thấm ra mặt ngoài nồi lớn rồi bay hơi, thu nhiệt lượng từ nồi nhỏ và thực phẩm.
+LG: Bay hơi thu nhiệt.
+
+### gki16-mc4 | 12-1:B2 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 4
+Động năng chuyển động nhiệt trung bình của các phân tử cấu tạo nên vật gắn liền với đại lượng nào sau đây?
+A. Khối lượng của vật.
+B. Thể tích của vật.
+C. Nhiệt độ của vật.
+D. Độ cao của vật.
+LG: Nhiệt độ càng cao, động năng trung bình càng lớn.
+
+### gki16-mc5 | 12-1:B2 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 5
+Trong định luật 1 của nhiệt động lực học, công A và nhiệt lượng Q có cùng đơn vị với
+A. áp suất.
+B. nội năng.
+C. công suất.
+D. nhiệt độ.
+LG: Đều có đơn vị jun.
+
+### gki16-mc6 | 12-1:B2 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 6
+Trong thí nghiệm của Joule, các vật nặng rơi xuống làm quay cánh khuấy đặt trong một bình nước cách nhiệt, nhiệt độ của nước tăng lên. Thí nghiệm này chứng tỏ
+A. nội năng có thể tự chuyển hoá hoàn toàn thành cơ năng.
+B. công cơ học có thể chuyển hoá thành nội năng.
+C. nhiệt lượng không phải là một dạng truyền năng lượng.
+D. nước nhận nhiệt lượng từ các vật nặng.
+LG: Công làm tăng nội năng của nước.
+
+### gki16-mc7 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 7
+Trong hệ SI, đơn vị và kí hiệu của nhiệt độ là
+A. jun, J.
+B. độ Celsius, °C.
+C. độ Fahrenheit, °F.
+D. kelvin, K.
+LG: Đơn vị SI của nhiệt độ là kelvin.
+
+### gki16-mc8 | 12-1:B3 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 8
+Thả một chai nước ngọt lạnh vào chậu nước ấm. Nhiệt lượng được truyền
+A. từ nước trong chậu sang chai nước ngọt.
+B. từ chai nước ngọt sang nước trong chậu.
+C. từ chai nước ngọt ra không khí.
+D. qua lại như nhau giữa chai và chậu.
+LG: Nhiệt truyền từ vật nóng hơn sang vật lạnh hơn.
+
+### gki16-mc9 | 12-1:B3 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 9
+Nhiệt độ của một vật tăng từ 300 K lên 350 K. Trong thang Celsius, nhiệt độ của vật tăng thêm
+A. 50 °C.
+B. 77 °C.
+C. 623 °C.
+D. 323 °C.
+LG: $\Delta t = \Delta T = 50$.
+
+### gki16-mc10 | 12-1:B4 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 10
+J/(kg·K) là đơn vị của
+A. nhiệt nóng chảy riêng.
+B. nhiệt hoá hơi riêng.
+C. nhiệt lượng.
+D. nhiệt dung riêng.
+LG: $c = \dfrac{Q}{m\Delta t}$.
+
+### gki16-mc11 | 12-1:B4 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 11
+Đầu bếp thường dùng chảo gang dày, nặng để áp chảo thịt bò: khi đặt miếng thịt lạnh vào, nhiệt độ mặt chảo hầu như không giảm. Nguyên nhân chủ yếu là
+A. miếng thịt truyền nhiệt lượng cho chảo.
+B. chảo gang không truyền nhiệt cho thịt.
+C. gang có nhiệt dung riêng bằng không.
+D. chảo có khối lượng lớn nên khi truyền một nhiệt lượng cho miếng thịt, nhiệt độ của chảo giảm rất ít.
+LG: $\Delta t = \dfrac{Q}{mc}$ nhỏ khi m lớn.
+
+### gki16-mc12 | 12-1:B5 | tn | A
+nhom: lamda-tinhQ
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 12
+Biết nhiệt nóng chảy riêng của đồng là $1{,}8\cdot10^5$ J/kg. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 0,2 kg đồng ở nhiệt độ nóng chảy là
+A. $3{,}6\cdot10^4$ J.
+B. $3{,}6\cdot10^5$ J.
+C. $9\cdot10^5$ J.
+D. $1{,}8\cdot10^4$ J.
+LG: $Q = \lambda m = 3{,}6\cdot10^4$ J.
+
+### gki16-mc13 | 12-1:B6 | tn | C
+nhom: ngungtu-Lm
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 13
+Biết nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Nhiệt lượng mà 2 kg hơi nước ở 100 °C toả ra khi ngưng tụ hoàn toàn thành nước ở 100 °C là
+A. $2{,}3\cdot10^6$ J.
+B. $4{,}6\cdot10^5$ J.
+C. $4{,}6\cdot10^6$ J.
+D. $1{,}15\cdot10^6$ J.
+LG: $Q = Lm = 4{,}6\cdot10^6$ J.
+
+### gki16-mc14 | 12-1:B1 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 14
+anh: de/k12gki16-mc14.png@354,89,845,396
+Đun nóng một mẫu thiếc và một mẫu thuỷ tinh. Đồ thị nhiệt độ theo thời gian của hai mẫu là các đường (1) và (2) như hình bên. Phát biểu nào sau đây là đúng?
+A. Đường (2) ứng với thuỷ tinh vì chất rắn vô định hình không có nhiệt độ nóng chảy xác định.
+B. Đoạn nằm ngang của đường (1) cho thấy mẫu không nhận nhiệt lượng.
+C. Đường (1) ứng với thuỷ tinh vì có đoạn nằm ngang.
+D. Cả hai mẫu đều có nhiệt độ nóng chảy xác định.
+LG: Thiếc (kết tinh) có đoạn nằm ngang; thuỷ tinh thì không.
+
+### gki16-mc15 | 12-2:B8 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 15
+Trong mô hình khí lí tưởng, va chạm giữa các phân tử khí với nhau và với thành bình được coi là
+A. va chạm mềm, các phân tử dính vào nhau.
+B. va chạm đàn hồi.
+C. làm các phân tử dừng lại.
+D. không bao giờ xảy ra.
+LG: Các va chạm là đàn hồi.
+
+### gki16-mc16 | 12-2:B12 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 16
+Ở độ cao lớn, không khí “loãng” hơn (số phân tử trong một đơn vị thể tích nhỏ hơn) nên áp suất khí quyển nhỏ hơn. Theo thuyết động học phân tử, áp suất nhỏ hơn là do
+A. các phân tử khí ở trên cao có kích thước lớn hơn.
+B. các phân tử khí ở trên cao không chuyển động.
+C. số va chạm của các phân tử khí lên một đơn vị diện tích trong một đơn vị thời gian ít hơn.
+D. các phân tử khí ở trên cao hút nhau mạnh hơn.
+LG: Mật độ phân tử nhỏ thì số va chạm ít.
+
+### gki16-mc17 | 12-2:B9 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 17
+anh: de/k12gki16-mc17.png@354,107,845,483
+Đồ thị ở hình bên biểu diễn áp suất p theo $\dfrac1V$ của một lượng khí thực ở nhiệt độ không đổi, đo trong một dải áp suất rất rộng. Ở vùng áp suất rất cao, đồ thị lệch khỏi đường thẳng. Điều này chứng tỏ
+A. định luật Boyle sai ở mọi áp suất.
+B. nhiệt độ của khí đã tăng mạnh.
+C. ở áp suất rất cao, khí thực không còn coi được là khí lí tưởng nên không tuân theo đúng định luật Boyle.
+D. khí đã bị rò rỉ ra ngoài.
+LG: Mô hình khí lí tưởng chỉ đúng gần đúng khi áp suất không quá cao.
+
+### gki16-mc18 | 12-2:B9 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần I câu 18
+“Người nộm lặn” là một ống nhỏ giọt úp ngược chứa một bọt khí, thả nổi trong chai nhựa đầy nước đậy kín. Bóp mạnh chai thì ống chìm xuống, thả tay thì ống nổi lên. Khi bóp chai,
+A. nước trong chai bay hơi vào ống.
+B. áp suất trong chai tăng, bọt khí trong ống bị nén, thể tích giảm làm lực đẩy Archimedes lên ống giảm nên ống chìm.
+C. áp suất trong chai giảm, bọt khí dãn ra làm ống nặng hơn.
+D. nhiệt độ bọt khí tăng làm ống chìm.
+LG: Theo định luật Boyle, áp suất tăng thì thể tích bọt khí giảm.
+
+### gki16-tf1 | 12-1:B2 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần II câu 1
+Bỏ vài viên nước đá ở 0 °C vào một ly nước chanh rồi khuấy đều; sau một lúc thấy mặt ngoài ly đọng nhiều giọt nước.
+a) Các giọt nước đọng ở mặt ngoài ly là do hơi nước trong không khí ngưng tụ.
+b) Trong khi nước đá đang tan (được khuấy đều), nhiệt độ của hỗn hợp trong ly giữ ở khoảng 0 °C.
+c) Nước chanh lạnh đi vì đã truyền nhiệt cho nước đá; đây là cách làm thay đổi nội năng bằng thực hiện công.
+d) Nội năng của khối nước đá tăng khi nó tan, dù nhiệt độ của nó không đổi.
+LG: a) Đúng: hơi nước gặp thành ly lạnh thì ngưng tụ. b) Đúng: khi còn đá đang tan, nhiệt độ hỗn hợp giữ gần 0 °C. c) Sai: đó là truyền nhiệt. d) Đúng: nước đá thu nhiệt nóng chảy.
+
+### gki16-tf2 | 12-2:B8 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần II câu 2
+Một nhóm học sinh dùng phần mềm mô phỏng “Tính chất chất khí”: các hạt khí chuyển động trong một hộp kín có pit-tông, kèm nhiệt kế và áp kế. Ban đầu hộp chứa 100 hạt ở 300 K.
+a) Trong mô phỏng, các hạt chuyển động hỗn loạn theo mọi hướng và va chạm với thành hộp.
+b) Phần mềm coi các hạt là chất điểm, chỉ tương tác với nhau khi va chạm, đúng như mô hình khí lí tưởng.
+c) Bơm thêm 100 hạt (giữ nguyên thể tích và nhiệt độ) thì số va chạm lên thành hộp trong mỗi giây tăng nên áp kế chỉ giá trị lớn hơn.
+d) Tăng nhiệt độ lên 600 K (giữ nguyên thể tích) thì các hạt chuyển động chậm lại nên áp suất giảm.
+LG: a) Đúng: đó là chuyển động nhiệt. b) Đúng: đúng với mô hình khí lí tưởng. c) Đúng: mật độ hạt tăng gấp đôi. d) Sai: nhiệt độ tăng, hạt chuyển động nhanh hơn, áp suất tăng.
+
+### gki16-tf3 | 12-2:B9 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần II câu 3
+Ống nhỏ giọt của “người nộm lặn” chứa 2,0 cm³ không khí khi chai chưa bị bóp (áp suất khí trong ống $10^5$ Pa). Ống bắt đầu chìm khi thể tích khí trong ống giảm còn 1,6 cm³. Coi nhiệt độ không đổi, bỏ qua áp suất do cột nước trong chai gây ra.
+a) Khi bóp chai, áp suất của nước trong chai tăng và truyền đến bọt khí trong ống.
+b) Ống bắt đầu chìm khi áp suất trong chai đạt $1{,}25\cdot10^5$ Pa.
+c) Nếu bóp chai đến khi áp suất là $1{,}6\cdot10^5$ Pa thì thể tích khí trong ống là 1,5 cm³.
+d) Thả tay để áp suất trở về $10^5$ Pa thì thể tích khí trong ống trở lại 2,0 cm³ và ống nổi lên.
+LG: a) Đúng: chất lỏng truyền áp suất. b) Đúng: $p_2 = \dfrac{10^5\cdot2{,}0}{1{,}6} = 1{,}25\cdot10^5$ Pa. c) Sai: $V = \dfrac{10^5\cdot2{,}0}{1{,}6\cdot10^5} = 1{,}25$ cm³. d) Đúng: thể tích khí trở lại 2,0 cm³, lớn hơn 1,6 cm³.
+
+### gki16-tf4 | 12-1:B4 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần II câu 4
+anh: de/k12gki16-tf4.png@354,306,845,621
+Một nhóm học sinh muốn kiểm tra thông tin “hiệu suất trên 85%” ghi trên một ấm siêu tốc, đồng thời tìm hiểu ảnh hưởng của việc đậy nắp ấm. Dụng cụ: ấm siêu tốc, ổ cắm điện thông minh hiển thị điện năng tiêu thụ (Wh), cảm biến nhiệt độ nối với điện thoại, cân. Bước 1: cân 1,0 kg nước, đổ vào ấm, đậy nắp và đo nhiệt độ ban đầu. Bước 2: bật ấm, cứ 30 s đọc đồng thời điện năng tiêu thụ E và nhiệt độ t của nước; tắt ấm trước khi nước sôi. Bước 3: thay nước mới cùng khối lượng và nhiệt độ ban đầu, lặp lại nhưng để mở nắp ấm. Bước 4: vẽ đồ thị t theo E cho hai lần đo (hình bên). Biết 1 Wh = 3 600 J, nhiệt dung riêng của nước là 4 200 J/(kg·K).
+a) Ổ cắm thông minh dùng để đo điện năng ấm tiêu thụ, cảm biến dùng để đo nhiệt độ của nước.
+b) Tắt ấm trước khi nước sôi giúp nhiệt lượng nước thu vào chỉ làm tăng nhiệt độ, không bị hơi nước mang đi.
+c) Ở lần đo đậy nắp, hiệu suất của ấm là 90%.
+d) Mở nắp ấm làm hiệu suất của ấm giảm còn 75%.
+LG: a) Đúng: đúng chức năng của từng dụng cụ. b) Đúng: chưa sôi thì hơi mang đi không đáng kể. c) Đúng: $H = \dfrac{1\cdot4200\cdot54}{70\cdot3600} = 90\%$. d) Sai: $H = \dfrac{1\cdot4200\cdot48}{70\cdot3600} = 80\%$.
+
+### gki16-sa1 | 12-1:B2 | tln | 6000
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần III câu 1
+Trong một thí nghiệm kiểu Joule, hai vật nặng có tổng khối lượng 20 kg rơi từ độ cao 1,5 m, lặp lại 20 lần, làm quay cánh khuấy trong một bình nước cách nhiệt. Coi toàn bộ công của trọng lực chuyển hoá thành nội năng của nước, lấy g = 10 m/s². Nội năng của nước tăng bao nhiêu jun?
+LG: $\Delta U = 20\cdot Mgh = 20\cdot20\cdot10\cdot1{,}5 = 6000$ J.
+
+### gki16-sa2 | 12-1:B4 | tln | 88,2
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần III câu 2
+Một học sinh dùng dây đun công suất 1 kW đun 2 kg nước, cảm biến ghi nhiệt độ theo thời gian, rồi dùng phần mềm hồi quy tuyến tính thu được phương trình $t = 22 + 0{,}105\tau$ (t tính bằng °C, τ tính bằng s). Cho nhiệt dung riêng của nước là 4 200 J/(kg·K). Hiệu suất của dây đun bằng bao nhiêu phần trăm? (làm tròn đến hàng phần mười)
+LG: Công suất có ích $mc\cdot0{,}105 = 2\cdot4200\cdot0{,}105 = 882$ W; $H = \dfrac{882}{1000} = 88{,}2\%$.
+
+### gki16-sa3 | 12-1:B5 | tln | 336
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần III câu 3
+Thả 50 g nước đá ở 0 °C vào 200 g nước ấm ở 35 °C trong một bình cách nhiệt, khuấy đều. Khi cân bằng nhiệt, nước đá tan hết và nhiệt độ của nước trong bình là 12 °C. Bỏ qua nhiệt dung của bình. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K). Nhiệt nóng chảy riêng của nước đá tính từ thí nghiệm này bằng bao nhiêu kJ/kg?
+LG: $0{,}2\cdot4200\,(35-12) = 0{,}05\lambda + 0{,}05\cdot4200\cdot12$ → $\lambda = \dfrac{19320 - 2520}{0{,}05} = 336\,000$ J/kg = 336 kJ/kg.
+
+### gki16-sa4 | 12-1:B6 | tln | 20
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần III câu 4
+Một máy sấy quần áo có công suất 2 kW làm bay hơi 0,6 kg nước khỏi quần áo ướt. Biết nhiệt hoá hơi riêng của nước ở nhiệt độ trong lồng sấy là $2{,}4\cdot10^6$ J/kg và chỉ 60% điện năng tiêu thụ được dùng để làm nước bay hơi. Thời gian sấy bằng bao nhiêu phút?
+LG: $Q = Lm = 1{,}44\cdot10^6$ J; điện năng $\dfrac{Q}{0{,}6} = 2{,}4\cdot10^6$ J; $\tau = \dfrac{2{,}4\cdot10^6}{2000} = 1200$ s = 20 phút.
+
+### gki16-sa5 | 12-2:B9 | tln | 4
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần III câu 5
+anh: de/k12gki16-sa5.png@352,167,848,492
+Một lọ thuốc kín có dung tích 10 mL chứa 6 mL thuốc nước, phần còn lại là không khí ở áp suất $10^5$ Pa. Dùng bơm tiêm rút dần thuốc ra (không bơm khí vào). Đồ thị áp suất khí trong lọ theo thể tích thuốc đã rút x như hình bên. Coi nhiệt độ không đổi. Khi áp suất khí trong lọ còn $0{,}5\cdot10^5$ Pa thì đã rút được bao nhiêu mL thuốc?
+LG: Ban đầu khí chiếm 4 mL ở $10^5$ Pa. Khi $p = 0{,}5\cdot10^5$ Pa: V = 8 mL, nên đã rút $x = 8 - 4 = 4$ mL.
+
+### gki16-sa6 | 12-2:B9 | tln | 20
+nguon: K12 giữa kì I, đề ôn tập số 16, Phần III câu 6
+Một “đồng hồ đo độ sâu” đơn giản của thợ lặn là một ống nhựa trong, tiết diện đều, một đầu kín, đầu hở hướng xuống dưới. Ở mặt nước, cột khí trong ống dài 12 cm. Khi người thợ lặn ở độ sâu h, cột khí trong ống chỉ còn dài 4 cm. Áp suất khí quyển là $10^5$ Pa, khối lượng riêng của nước là 1 000 kg/m³, lấy g = 10 m/s², coi nhiệt độ không đổi. Độ sâu h bằng bao nhiêu mét?
+LG: $p = \dfrac{10^5\cdot12}{4} = 3\cdot10^5$ Pa; $h = \dfrac{p - p_0}{\rho g} = 20$ m.

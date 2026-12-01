@@ -1,0 +1,238 @@
+K12 giữa kì I, đề ôn tập số 15 (Chấm điểm: k12-gki20-15). Gõ lại từ ảnh Cham tu dong/de/k12gki15-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki15-mc1 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 1
+So với các phân tử chất rắn, các phân tử chất lỏng
+A. ở rất xa nhau và không tương tác với nhau.
+B. đứng yên tại các vị trí cố định.
+C. liên kết yếu hơn và có thể di chuyển nên chất lỏng có tính chảy.
+D. liên kết mạnh hơn nên chất lỏng có hình dạng xác định.
+LG: Liên kết trong chất lỏng yếu hơn trong chất rắn.
+
+### gki15-mc2 | 12-1:B1 | tn | C
+nhom: nhietdosoi-apsuat
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 2
+Nhiệt độ sôi của một chất lỏng phụ thuộc vào
+A. khối lượng chất lỏng.
+B. nhiệt độ ban đầu của chất lỏng.
+C. áp suất khí trên mặt thoáng chất lỏng.
+D. thể tích bình chứa.
+LG: Áp suất trên mặt thoáng càng lớn, nhiệt độ sôi càng cao.
+
+### gki15-mc3 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 3
+Sau cơn mưa, trời nắng và có gió, mặt đường nhanh khô; nhưng các vũng nước nằm trong bóng râm, kín gió thì rất lâu khô. Nguyên nhân là
+A. ở bóng râm, hơi nước bị ngưng tụ liên tục nên nước tăng thêm.
+B. ở bóng râm, nước có nhiệt dung riêng lớn hơn.
+C. ở bóng râm, kín gió, nhiệt độ thấp hơn và không có gió nên nước bay hơi chậm hơn.
+D. ở bóng râm, nước có nhiệt độ sôi cao hơn.
+LG: Tốc độ bay hơi tăng theo nhiệt độ và gió.
+
+### gki15-mc4 | 12-1:B2 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 4
+Một hòn đá rơi tự do (bỏ qua sức cản của không khí). Phát biểu nào sau đây là đúng?
+A. Động năng của hòn đá tăng nhưng nội năng của nó không đổi.
+B. Nội năng của hòn đá giảm vì thế năng của nó giảm.
+C. Nội năng của hòn đá tăng vì động năng của nó tăng.
+D. Nhiệt độ của hòn đá tăng dần khi rơi.
+LG: Động năng của cả vật không thuộc nội năng.
+
+### gki15-mc5 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 5
+Trong một quá trình, một lượng khí nhận công 40 J và nội năng của nó tăng 40 J. Lượng khí đó
+A. nhận nhiệt lượng 80 J.
+B. nhận nhiệt lượng 40 J.
+C. toả ra nhiệt lượng 40 J.
+D. không trao đổi nhiệt lượng với môi trường.
+LG: $Q = \Delta U - A = 40 - 40 = 0$.
+
+### gki15-mc6 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 6
+Đổ nước vào một bình giữ nhiệt (bình cách nhiệt tốt), đậy kín rồi lắc mạnh liên tục trong nhiều phút thì nước ấm lên một chút. Nguyên nhân là
+A. nước nhận nhiệt lượng từ tay qua thành bình.
+B. nước nhận nhiệt lượng từ không khí bên ngoài.
+C. nước bay hơi rồi ngưng tụ lại.
+D. công của tay khi lắc bình chuyển hoá thành nội năng của nước.
+LG: Bình cách nhiệt nên nội năng tăng do thực hiện công.
+
+### gki15-mc7 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 7
+Phát biểu nào sau đây về thang nhiệt độ Kelvin là đúng?
+A. 0 K tương ứng với 0 °C.
+B. Nhiệt độ trong thang Kelvin có thể âm.
+C. 1 K tương ứng với 273 °C.
+D. Độ chênh lệch 1 K bằng độ chênh lệch 1 °C, và 0 K là độ không tuyệt đối.
+LG: $T = t + 273$.
+
+### gki15-mc8 | 12-1:B3 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 8
+Khi đo nhiệt độ cơ thể, phải để nhiệt kế tiếp xúc với cơ thể một thời gian rồi mới đọc kết quả vì
+A. nhiệt kế cần thời gian để nóng chảy.
+B. cần có thời gian để nhiệt kế và cơ thể đạt trạng thái cân bằng nhiệt.
+C. cần có thời gian để nhiệt kế truyền nhiệt cho cơ thể.
+D. nhiệt độ cơ thể luôn thay đổi rất nhanh.
+LG: Số chỉ đúng khi đã cân bằng nhiệt.
+
+### gki15-mc9 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 9
+Nhiệt độ của một vật tăng thêm 50 K. Nếu nhiệt độ ban đầu của vật là 20 °C thì nhiệt độ lúc sau của vật là
+A. 30 °C.
+B. 323 °C.
+C. 343 °C.
+D. 70 °C.
+LG: Độ tăng 50 K bằng 50 °C: $t = 20 + 50 = 70$ °C.
+
+### gki15-mc10 | 12-1:B4 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 10
+Biết nhiệt dung riêng của đồng là 380 J/(kg·K). Nhiệt lượng cần cung cấp để 500 g đồng tăng nhiệt độ thêm 20 °C là
+A. 3 800 J.
+B. 7 600 J.
+C. $3{,}8\cdot10^6$ J.
+D. 190 000 J.
+LG: $Q = mc\Delta t = 0{,}5\cdot380\cdot20 = 3800$ J.
+
+### gki15-mc11 | 12-1:B4 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 11
+Tắt bếp đã lâu, nồi canh vẫn còn nóng, trong khi chiếc chảo rỗng đặt bên cạnh đã nguội. Nguyên nhân chủ yếu là
+A. chảo rỗng có nhiệt dung riêng lớn nên nguội nhanh.
+B. nồi canh chứa nhiều nước, có khối lượng và nhiệt dung riêng lớn nên phải toả nhiều nhiệt lượng mới nguội đi được.
+C. nước có nhiệt dung riêng nhỏ nên giữ nhiệt lâu.
+D. nồi canh liên tục nhận nhiệt lượng từ không khí.
+LG: Nhiệt lượng cần toả $Q = mc\Delta t$ lớn.
+
+### gki15-mc12 | 12-1:B5 | tn | A
+nhom: lamda-tinhQ
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 12
+Một chất rắn kết tinh có nhiệt nóng chảy riêng $2\cdot10^5$ J/kg. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 0,3 kg chất này ở nhiệt độ nóng chảy là
+A. $6\cdot10^4$ J.
+B. $6\cdot10^5$ J.
+C. $6{,}7\cdot10^5$ J.
+D. $1{,}5\cdot10^{-6}$ J.
+LG: $Q = \lambda m = 6\cdot10^4$ J.
+
+### gki15-mc13 | 12-1:B6 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 13
+Muốn xác định nhiệt hoá hơi riêng của nước bằng thí nghiệm, cần đo
+A. nhiệt lượng cung cấp cho nước khi nước đang sôi và khối lượng nước đã hoá hơi.
+B. khối lượng nước ban đầu và nhiệt độ ban đầu.
+C. nhiệt độ sôi của nước và thời gian đun.
+D. thể tích hơi nước tạo thành.
+LG: $L = \dfrac{Q}{m}$.
+
+### gki15-mc14 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 14
+anh: de/k12gki15-mc14.png@358,125,845,433
+Đun hai lượng nước như nhau, cùng nhiệt độ ban đầu, bằng hai bếp giống nhau ở hai nơi khác nhau. Đồ thị nhiệt độ theo thời gian là các đường (1) và (2) như hình bên. Đường (2) ứng với lượng nước được đun ở
+A. vùng đồng bằng ven biển.
+B. trong nồi áp suất.
+C. trên núi cao, nơi áp suất khí quyển thấp hơn.
+D. dưới đáy một hầm mỏ sâu.
+LG: Đường (2) sôi ở 90 °C nên áp suất ở đó thấp hơn.
+
+### gki15-mc15 | 12-2:B8 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 15
+Tính chất nào sau đây không phải là tính chất của các phân tử khí theo thuyết động học phân tử?
+A. Chuyển động hỗn loạn không ngừng.
+B. Có kích thước rất nhỏ so với khoảng cách giữa chúng.
+C. Chuyển động theo một hướng xác định.
+D. Va chạm với nhau và với thành bình.
+LG: Phân tử khí chuyển động theo mọi hướng.
+
+### gki15-mc16 | 12-2:B12 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 16
+Bịt kín đầu một bơm tiêm có chứa không khí rồi nhúng bơm tiêm vào cốc nước nóng, thấy pit-tông tự dịch chuyển ra ngoài. Giải thích nào sau đây là đúng?
+A. Nước nóng hút pit-tông ra ngoài.
+B. Khí nóng lên, các phân tử chuyển động nhanh và va chạm mạnh hơn vào pit-tông làm áp suất tăng, đẩy pit-tông ra.
+C. Các phân tử khí nở to ra đẩy pit-tông.
+D. Số phân tử khí trong bơm tiêm tăng lên.
+LG: Nhiệt độ tăng làm áp suất khí tăng.
+
+### gki15-mc17 | 12-2:B9 | tn | A
+nhom: dt-hinh-1p
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 17
+anh: de/k12gki15-mc17.png@130,109,1075,419
+Đồ thị nào trong hình bên biểu diễn đúng quá trình đẳng nhiệt của một lượng khí xác định trong hệ toạ độ $(\dfrac1p, V)$?
+A. Hình A.
+B. Hình B.
+C. Hình C.
+D. Hình D.
+LG: $V = C\cdot\dfrac1p$: đường thẳng qua gốc toạ độ.
+
+### gki15-mc18 | 12-2:B9 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần I câu 18
+Bịt kín đầu một bơm tiêm có chứa không khí rồi kéo pit-tông ra, ta thấy pit-tông bị “hút” ngược trở lại. Coi nhiệt độ không đổi. Giải thích nào sau đây là đúng?
+A. Các phân tử khí trong bơm tiêm hút pit-tông.
+B. Thể tích khí tăng nên áp suất khí trong bơm tiêm giảm, nhỏ hơn áp suất khí quyển; khí quyển đẩy pit-tông vào.
+C. Nhiệt độ khí trong bơm tiêm tăng mạnh.
+D. Thể tích khí tăng nên áp suất khí trong bơm tiêm tăng, kéo pit-tông vào.
+LG: Định luật Boyle: V tăng thì p giảm.
+
+### gki15-tf1 | 12-1:B2 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần II câu 1
+Xét các phát biểu sau về sự chuyển thể và nội năng:
+a) Sự đông đặc là quá trình ngược với sự nóng chảy.
+b) Ở cùng nhiệt độ, nước trong đĩa rộng bay hơi nhanh hơn cùng lượng nước đó trong cốc hẹp.
+c) Trong biểu thức $\Delta U = A + Q$, nếu vật toả nhiệt lượng thì $Q > 0$.
+d) Khi khí dãn nở mà không trao đổi nhiệt với môi trường, nội năng của khí giảm.
+LG: a) Đúng: lỏng → rắn. b) Đúng: diện tích mặt thoáng lớn hơn. c) Sai: toả nhiệt thì Q < 0. d) Đúng: Q = 0, A < 0 nên $\Delta U < 0$.
+
+### gki15-tf2 | 12-2:B8 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần II câu 2
+Xét các phát biểu sau về mô hình động học phân tử chất khí:
+a) Chuyển động hỗn loạn không ngừng của các phân tử khí được gọi là chuyển động nhiệt.
+b) Khí thực ở áp suất rất cao vẫn tuân theo chính xác mô hình khí lí tưởng.
+c) Khi nhiệt độ khí tăng, các phân tử khí va chạm vào thành bình mạnh hơn và thường xuyên hơn.
+d) Mùi nước hoa lan toả khắp phòng chứng tỏ các phân tử khí đứng yên.
+LG: a) Đúng: đó là chuyển động nhiệt. b) Sai: ở áp suất rất cao không bỏ qua được kích thước và tương tác phân tử. c) Đúng: tốc độ phân tử tăng (với bình có thể tích không đổi). d) Sai: chứng tỏ phân tử chuyển động không ngừng.
+
+### gki15-tf3 | 12-2:B9 | ds | DSDD
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần II câu 3
+Một bình dưỡng khí y tế có dung tích 10 L được nạp khí đến áp suất $2\cdot10^7$ Pa. Khí từ bình được đưa tới người bệnh ở áp suất $10^5$ Pa với tốc độ 15 L/phút (thể tích đo ở áp suất $10^5$ Pa). Coi nhiệt độ không đổi.
+a) Khi khí đi ra khỏi bình ở áp suất $10^5$ Pa, thể tích của lượng khí đó lớn hơn nhiều so với khi còn ở trong bình.
+b) Toàn bộ khí trong bình nếu ở áp suất $10^5$ Pa thì chiếm thể tích 200 L.
+c) Khi áp suất trong bình giảm còn $2\cdot10^6$ Pa thì lượng khí đã sử dụng (đo ở áp suất $10^5$ Pa) là 1 800 L.
+d) Thời gian sử dụng bình cho đến khi áp suất trong bình còn $2\cdot10^6$ Pa là 2 giờ.
+LG: a) Đúng: áp suất giảm thì thể tích tăng. b) Sai: $V = \dfrac{2\cdot10^7\cdot10}{10^5} = 2000$ L. c) Đúng: khí còn lại ứng với 200 L, đã dùng $2000 - 200 = 1800$ L. d) Đúng: $\tau = \dfrac{1800}{15} = 120$ phút = 2 giờ.
+
+### gki15-tf4 | 12-1:B5 | ds | DDSD
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần II câu 4
+anh: de/k12gki15-tf4.png@334,341,866,683
+Để khảo sát sự nóng chảy, sự đông đặc của băng phiến (naphtalen) và ước lượng nhiệt nóng chảy riêng của nó, một nhóm học sinh dùng: ống nghiệm chứa 50 g băng phiến tán nhỏ, cốc nước, bếp điện có công suất ổn định, nhiệt kế, đồng hồ. Bước 1: đặt ống nghiệm vào cốc nước, đun nóng cốc nước (đun cách thuỷ) và khuấy nhẹ. Bước 2: khi băng phiến đạt 60 °C, cứ mỗi phút ghi nhiệt độ một lần cho đến khi băng phiến đạt 90 °C. Bước 3: tắt bếp, tiếp tục ghi nhiệt độ mỗi phút khi băng phiến nguội dần đến 60 °C. Bước 4: vẽ đồ thị nhiệt độ của băng phiến theo thời gian (hình bên). Biết trong giai đoạn đun, băng phiến nhận nhiệt lượng đều đặn 15 J mỗi giây.
+a) Đun cách thuỷ giúp băng phiến nóng lên từ từ và đều.
+b) Trong giai đoạn đông đặc, băng phiến toả nhiệt lượng ra môi trường nhưng nhiệt độ không đổi.
+c) Nhiệt lượng băng phiến nhận được trong suốt quá trình nóng chảy là 4,8 kJ.
+d) Nhiệt nóng chảy riêng của băng phiến ước lượng được là $1{,}44\cdot10^5$ J/kg.
+LG: a) Đúng: nhiệt độ nước truyền đều cho ống nghiệm. b) Đúng: đoạn nằm ngang ở 80 °C khi nguội. c) Sai: nóng chảy từ phút 2 đến phút 10 (480 s), $Q = 15\cdot480 = 7200$ J = 7,2 kJ. d) Đúng: $\lambda = \dfrac{7200}{0{,}05} = 1{,}44\cdot10^5$ J/kg.
+
+### gki15-sa1 | 12-1:B2 | tln | 60
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần III câu 1
+Khí trong một xi lanh nằm ngang được nung nóng và dãn nở, tác dụng lên pit-tông một lực không đổi 800 N làm pit-tông dịch chuyển 5 cm. Trong quá trình đó khí nhận nhiệt lượng 100 J. Nội năng của khí tăng bao nhiêu jun?
+LG: $A = -Fs = -800\cdot0{,}05 = -40$ J; $\Delta U = -40 + 100 = 60$ J.
+
+### gki15-sa2 | 12-1:B4 | tln | 6
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần III câu 2
+Để có 20 lít nước ở 35 °C để tắm, người ta pha nước nóng ở 70 °C với nước lạnh ở 20 °C. Bỏ qua trao đổi nhiệt với môi trường. Thể tích nước nóng cần dùng bằng bao nhiêu lít?
+LG: $m_n(70-35) = m_l(35-20)$ và $m_n + m_l = 20$ → $m_n = 6$ kg, tức 6 lít.
+
+### gki15-sa3 | 12-1:B7 | tln | 119
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần III câu 3
+anh: de/k12gki15-sa3.png@374,161,828,430
+Một cốc chứa hỗn hợp nước và nước đá có tổng khối lượng 0,5 kg, ban đầu ở 0 °C, được để trong phòng và nhận nhiệt lượng từ môi trường đều đặn theo thời gian. Đồ thị nhiệt độ của hỗn hợp theo thời gian như hình bên. Bỏ qua nhiệt dung của cốc. Cho nhiệt dung riêng của nước là 4 200 J/(kg·K), nhiệt nóng chảy riêng của nước đá là $3{,}4\cdot10^5$ J/kg. Khối lượng nước đá có trong cốc lúc đầu bằng bao nhiêu gam? (làm tròn đến hàng đơn vị)
+LG: Sau khi đá tan hết, nhiệt độ tăng 0,6 °C mỗi phút nên $P = \dfrac{0{,}5\cdot4200\cdot0{,}6}{60} = 21$ W. Trong 32 phút nóng chảy: $Q = 21\cdot1920 = 40\,320$ J; $m = \dfrac{Q}{\lambda} \approx 0{,}119$ kg = 119 g.
+
+### gki15-sa4 | 12-1:B6 | tln | 1,84
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần III câu 4
+Trong nhà máy đường, để cô đặc một mẻ nước mía đã được đun nóng tới 100 °C, cần làm bay hơi 600 kg nước ở 100 °C. Lò hơi có hiệu suất 75%. Cho nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Nhiệt lượng nhiên liệu cần toả ra bằng bao nhiêu GJ? (làm tròn đến hàng phần trăm)
+LG: $Q_{ci} = Lm = 1{,}38\cdot10^9$ J; $Q = \dfrac{Q_{ci}}{0{,}75} = 1{,}84\cdot10^9$ J.
+
+### gki15-sa5 | 12-2:B9 | tln | 1,2
+nhom: dothi-V-1p
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần III câu 5
+anh: de/k12gki15-sa5.png@370,95,828,400
+Đồ thị ở hình bên biểu diễn quá trình biến đổi đẳng nhiệt của một lượng khí xác định. Cần nén khí đến thể tích bằng bao nhiêu lít để áp suất khí bằng $5\cdot10^5$ Pa?
+LG: $p_AV_A = 2\cdot10^5\cdot3 = 6\cdot10^5$ Pa·L; $V = \dfrac{6\cdot10^5}{5\cdot10^5} = 1{,}2$ L.
+
+### gki15-sa6 | 12-2:B9 | tln | 1,05
+nguon: K12 giữa kì I, đề ôn tập số 15, Phần III câu 6
+Một chai nhựa rỗng thể tích 1,5 L được đóng kín nắp trên đỉnh núi, nơi áp suất khí quyển là $0{,}7\cdot10^5$ Pa. Mang chai xuống chân núi, nơi áp suất khí quyển là $10^5$ Pa, chai bị bóp méo đến khi áp suất khí trong chai bằng áp suất bên ngoài. Coi nhiệt độ không đổi. Thể tích khí trong chai khi đó bằng bao nhiêu lít? (làm tròn đến hàng phần trăm)
+LG: $V_2 = \dfrac{p_1V_1}{p_2} = \dfrac{0{,}7\cdot10^5\cdot1{,}5}{10^5} = 1{,}05$ L.

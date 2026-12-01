@@ -1,0 +1,237 @@
+K12 giữa kì I, đề ôn tập số 19 (Chấm điểm: k12-gki20-19). Gõ lại từ ảnh Cham tu dong/de/k12gki19-*.png ngày 01/12/2026, đáp án đã dò. Câu thiếu hằng số đã gõ thêm vào đề.
+
+### gki19-mc1 | 12-1:B1 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 1
+Chất nào sau đây dễ bị nén nhất?
+A. Chất rắn vô định hình.
+B. Chất rắn kết tinh.
+C. Chất lỏng.
+D. Chất khí.
+LG: Khoảng cách giữa các phân tử khí rất lớn nên khí dễ nén.
+
+### gki19-mc2 | 12-1:B1 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 2
+Quá trình chuyển thể nào sau đây làm các phân tử liên kết chặt chẽ hơn?
+A. Sôi.
+B. Bay hơi.
+C. Đông đặc.
+D. Nóng chảy.
+LG: Đông đặc chuyển chất từ lỏng sang rắn.
+
+### gki19-mc3 | 12-1:B6 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 3
+Vào trưa hè nắng gắt, nhiều gia đình tưới nước lên mái tôn để làm mát nhà. Tác dụng chủ yếu của việc này là
+A. nước có nhiệt dung riêng nhỏ nên làm mái nguội nhanh.
+B. nước bay hơi, thu nhiệt lượng từ mái tôn.
+C. nước phản xạ hết ánh sáng Mặt Trời.
+D. nước ngưng tụ trên mái, thu nhiệt lượng.
+LG: Bay hơi thu nhiệt.
+
+### gki19-mc4 | 12-1:B2 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 4
+Phát biểu nào sau đây về nội năng là sai?
+A. Nội năng có thể thay đổi bằng cách truyền nhiệt.
+B. Nội năng có thể thay đổi bằng cách thực hiện công.
+C. Nội năng là tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+D. Nội năng của vật không phụ thuộc vào nhiệt độ của vật.
+LG: Nhiệt độ ảnh hưởng đến động năng phân tử.
+
+### gki19-mc5 | 12-1:B2 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 5
+Một khối khí bị nén trong một xi lanh cách nhiệt, nhận công 60 J. Độ biến thiên nội năng của khí là
+A. 120 J.
+B. 60 J.
+C. 0 J.
+D. −60 J.
+LG: Q = 0 nên $\Delta U = A = 60$ J.
+
+### gki19-mc6 | 12-1:B2 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 6
+Bơm thật nhanh không khí vào một bình kín có gắn nhiệt kế, thấy số chỉ nhiệt kế tăng lên. Nguyên nhân là
+A. khí trong bình bị nén nhanh, nhận công nên nội năng và nhiệt độ tăng.
+B. khí trong bình dãn nở nhanh.
+C. nhiệt kế bị ma sát với khí.
+D. khí trong bình nhận nhiệt lượng từ tay người bơm.
+LG: Nén nhanh, khí nhận công.
+
+### gki19-mc7 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 7
+Trong các nhiệt độ sau, nhiệt độ nào cao nhất?
+A. 350 K.
+B. 300 K.
+C. 100 °C.
+D. 50 °C.
+LG: 100 °C = 373 K.
+
+### gki19-mc8 | 12-1:B3 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 8
+Một chiếc thìa đồng và một chiếc thìa nhựa được để rất lâu trong tủ lạnh. Lấy ra cầm thử, ta thấy thìa đồng có vẻ lạnh hơn. Phát biểu nào sau đây là đúng?
+A. Thìa đồng có nội năng lớn hơn nên lạnh hơn.
+B. Thìa nhựa có nhiệt độ thấp hơn thìa đồng.
+C. Thìa đồng có nhiệt độ thấp hơn thìa nhựa.
+D. Hai thìa có cùng nhiệt độ; cảm giác lạnh hơn là do đồng truyền nhiệt từ tay nhanh hơn.
+LG: Để lâu trong tủ lạnh, hai thìa cân bằng nhiệt với tủ.
+
+### gki19-mc9 | 12-1:B3 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 9
+Nhiệt độ −40 °C tương ứng với nhiệt độ nào trong thang Kelvin?
+A. 313 K.
+B. 40 K.
+C. 233 K.
+D. −233 K.
+LG: $T = -40 + 273 = 233$ K.
+
+### gki19-mc10 | 12-1:B4 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 10
+Nhiệt dung riêng của một vật phụ thuộc vào
+A. thể tích của vật.
+B. khối lượng của vật.
+C. chất cấu tạo nên vật.
+D. hình dạng của vật.
+LG: Nhiệt dung riêng đặc trưng cho chất.
+
+### gki19-mc11 | 12-1:B4 | tn | C
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 11
+Đi tắm biển vào buổi tối, ta thấy nước biển ấm hơn không khí trên bờ. Nguyên nhân chủ yếu là
+A. nước biển có nhiệt dung riêng nhỏ nên giữ nhiệt lâu.
+B. nước biển luôn nhận nhiệt từ đáy biển.
+C. nước biển có nhiệt dung riêng lớn nên nguội đi chậm hơn đất và không khí.
+D. không khí trên bờ có nhiệt dung riêng lớn.
+LG: Nhiệt dung riêng lớn thì nhiệt độ biến đổi chậm.
+
+### gki19-mc12 | 12-1:B5 | tn | B
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 12
+Ở nhiệt độ nóng chảy, để làm nóng chảy hoàn toàn 1 kg nhôm cần $4{,}0\cdot10^5$ J, 1 kg sắt cần $2{,}7\cdot10^5$ J. Kết luận nào sau đây là đúng?
+A. Nhôm có nhiệt độ nóng chảy cao hơn sắt.
+B. Nhiệt nóng chảy riêng của nhôm lớn hơn của sắt.
+C. Sắt có nhiệt dung riêng lớn hơn nhôm.
+D. Nhiệt nóng chảy riêng của sắt lớn hơn của nhôm.
+LG: $\lambda = \dfrac{Q}{m}$.
+
+### gki19-mc13 | 12-1:B6 | tn | B
+nhom: ngungtu-Lm
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 13
+Biết nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg. Nhiệt lượng cần để làm 1,5 kg nước ở 100 °C hoá hơi hoàn toàn là
+A. $1{,}53\cdot10^6$ J.
+B. $3{,}45\cdot10^6$ J.
+C. $3{,}45\cdot10^5$ J.
+D. $2{,}3\cdot10^6$ J.
+LG: $Q = Lm = 3{,}45\cdot10^6$ J.
+
+### gki19-mc14 | 12-1:B4 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 14
+anh: de/k12gki19-mc14.png@358,90,845,395
+Đun một ấm nước trên bếp, đến phút thứ 4 thì người nấu điều chỉnh bếp. Đồ thị nhiệt độ của nước theo thời gian như hình bên. Bỏ qua hao phí. Từ phút thứ 4, công suất nhiệt bếp truyền cho nước
+A. tăng gấp đôi.
+B. tăng gấp bốn.
+C. không đổi.
+D. giảm một nửa.
+LG: Tốc độ tăng nhiệt độ từ 5 °C/phút lên 10 °C/phút nên công suất tăng gấp đôi.
+
+### gki19-mc15 | 12-2:B8 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 15
+Phát biểu nào sau đây không đúng với mô hình khí lí tưởng?
+A. Các phân tử khí chuyển động hỗn loạn không ngừng.
+B. Các phân tử khí chỉ tương tác khi va chạm.
+C. Các phân tử khí được coi là chất điểm.
+D. Các phân tử khí hút nhau mạnh khi ở xa nhau.
+LG: Khí lí tưởng bỏ qua tương tác khi chưa va chạm.
+
+### gki19-mc16 | 12-2:B12 | tn | D
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 16
+Khí trơ trong bóng đèn sợi đốt được bơm ở áp suất thấp hơn áp suất khí quyển. Mục đích chủ yếu là
+A. để các phân tử khí không chuyển động.
+B. để đèn sáng hơn khi khí lạnh.
+C. để khí không dẫn điện.
+D. khi đèn sáng, khí nóng lên làm áp suất tăng; bơm ở áp suất thấp để bóng không bị vỡ.
+LG: Nhiệt độ tăng làm áp suất khí trong bóng tăng.
+
+### gki19-mc17 | 12-2:B9 | tn | A
+nhom: dt-hinh-1p
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 17
+anh: de/k12gki19-mc17.png@350,106,848,307
+Đồ thị nào trong hình bên biểu diễn đúng quá trình đẳng nhiệt của một lượng khí xác định trong hệ toạ độ $(V, \dfrac1p)$?
+A. Hình A.
+B. Hình B.
+C. Hình C.
+D. Hình D.
+LG: $\dfrac1p = \dfrac{V}{C}$: đường thẳng qua gốc toạ độ.
+
+### gki19-mc18 | 12-2:B9 | tn | A
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần I câu 18
+Một xe tải chở các túi bánh đóng gói kín từ Đà Lạt (độ cao khoảng 1 500 m) xuống Thành phố Hồ Chí Minh. Coi nhiệt độ không đổi. Khi đến nơi, các túi bánh
+A. xẹp bớt vì áp suất bên ngoài lớn hơn nên khí trong túi bị nén.
+B. phồng lên vì số phân tử khí trong túi tăng.
+C. không thay đổi vì túi đóng kín.
+D. phồng lên vì áp suất bên ngoài nhỏ hơn.
+LG: Áp suất ngoài tăng, thể tích khí trong túi giảm.
+
+### gki19-tf1 | 12-1:B2 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần II câu 1
+Một học sinh dùng camera nhiệt quan sát một cốc nước nóng 80 °C đặt trên bàn và một cốc nước đá đang tan bên cạnh. Xét các phát biểu sau:
+a) Ở áp suất thường, nước đá đang tan có nhiệt độ khoảng 0 °C.
+b) Làn “khói trắng” nhìn thấy phía trên cốc nước nóng là các giọt nước nhỏ do hơi nước ngưng tụ khi gặp không khí lạnh hơn.
+c) Cốc nước nóng nguội dần do nội năng giảm bằng cách truyền nhiệt cho môi trường.
+d) Nội năng của cốc nước đá không đổi trong khi đá tan vì nhiệt độ không đổi.
+LG: a) Đúng: nhiệt độ nóng chảy của nước đá. b) Đúng: hơi nước không nhìn thấy được, “khói” là giọt nước ngưng tụ. c) Đúng: truyền nhiệt cho môi trường. d) Sai: đá thu nhiệt nóng chảy nên nội năng tăng.
+
+### gki19-tf2 | 12-2:B8 | ds | DSDS
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần II câu 2
+Ở góc lớp học, cô giáo mở nắp một lọ tinh dầu sả. Học sinh ở bàn đầu ngửi thấy mùi sau khoảng 20 s, học sinh cuối lớp ngửi thấy sau khoảng 1 phút.
+a) Các phân tử tinh dầu và các phân tử không khí đều chuyển động hỗn loạn không ngừng.
+b) Phân tử tinh dầu chuyển động thẳng một mạch từ lọ đến mũi học sinh mà không va chạm với phân tử nào.
+c) Mùi lan chậm hơn nhiều so với tốc độ chuyển động của phân tử vì các phân tử liên tục va chạm và đổi hướng.
+d) Nếu phòng lạnh hơn thì mùi tinh dầu lan ra nhanh hơn.
+LG: a) Đúng: chuyển động nhiệt. b) Sai: phân tử va chạm liên tục. c) Đúng: quỹ đạo gấp khúc nên dịch chuyển chậm. d) Sai: lạnh hơn thì phân tử chuyển động chậm hơn.
+
+### gki19-tf3 | 12-2:B9 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần II câu 3
+Xi lanh khí nén của một ghế văn phòng có pit-tông tiết diện 4 cm². Khi không có người ngồi, khí trong xi lanh có áp suất $5\cdot10^5$ Pa và cột khí cao 20 cm. Một người ngồi lên ghế tác dụng thêm lên pit-tông một lực 600 N. Bỏ qua khối lượng pit-tông và ma sát, coi nhiệt độ không đổi.
+a) Khi có người ngồi, khí trong xi lanh bị nén nên áp suất tăng.
+b) Lực do người tác dụng làm áp suất khí tăng thêm $1{,}5\cdot10^6$ Pa.
+c) Khi cân bằng, cột khí trong xi lanh cao 5 cm.
+d) Nếu một người khác tác dụng lực gấp đôi (1 200 N) thì cột khí còn cao 2,5 cm.
+LG: a) Đúng: thể tích giảm, áp suất tăng. b) Đúng: $\Delta p = \dfrac{600}{4\cdot10^{-4}} = 1{,}5\cdot10^6$ Pa. c) Đúng: $h = \dfrac{5\cdot10^5\cdot20}{2\cdot10^6} = 5$ cm. d) Sai: $p = 3{,}5\cdot10^6$ Pa nên $h \approx 2{,}86$ cm.
+
+### gki19-tf4 | 12-1:B6 | ds | DDDS
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần II câu 4
+anh: de/k12gki19-tf4.png@354,272,845,594
+Để đo nhiệt hoá hơi riêng của nước mà không cần biết công suất hao phí, một nhóm học sinh dùng ấm đun có thể điều chỉnh công suất đặt trên cân điện tử. Bước 1: đun nước trong ấm đến khi sôi. Bước 2: giữ công suất $P_1 = 1000$ W, ghi khối lượng nước đã hoá hơi theo thời gian trong 5 phút. Bước 3: chuyển sang công suất $P_2 = 540$ W, tiếp tục ghi trong 5 phút. Bước 4: vẽ đồ thị khối lượng nước đã hoá hơi $\Delta m$ theo thời gian (hình bên). Coi công suất hao phí ra môi trường ở hai giai đoạn là như nhau vì nước luôn ở 100 °C.
+a) Cân điện tử dùng để xác định khối lượng nước đã hoá hơi.
+b) Trong mỗi giai đoạn, công suất thực sự dùng để làm nước hoá hơi bằng công suất của ấm trừ đi công suất hao phí.
+c) Tốc độ hoá hơi ở giai đoạn 1 lớn gấp đôi ở giai đoạn 2.
+d) Nhiệt hoá hơi riêng của nước đo được là $2{,}3\cdot10^6$ J/kg và công suất hao phí là 120 W.
+LG: a) Đúng: số chỉ cân giảm bằng khối lượng đã hoá hơi. b) Đúng: bảo toàn năng lượng. c) Đúng: 0,4 g/s so với 0,2 g/s. d) Sai: $L = \dfrac{1000 - 540}{0{,}2\cdot10^{-3}} = 2{,}3\cdot10^6$ J/kg nhưng $P_{hp} = 1000 - 920 = 80$ W.
+
+### gki19-sa1 | 12-1:B2 | tln | 100
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần III câu 1
+Một quả cầu chì khối lượng 2 kg rơi từ độ cao 10 m xuống sàn cứng và không nảy lên. Có 50% cơ năng của quả cầu chuyển hoá thành nội năng của nó, lấy g = 10 m/s². Nội năng của quả cầu tăng bao nhiêu jun?
+LG: $\Delta U = 0{,}5\,mgh = 0{,}5\cdot2\cdot10\cdot10 = 100$ J.
+
+### gki19-sa2 | 12-1:B4 | tln | 28,8
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần III câu 2
+Một túi chườm chứa 0,8 kg nước ở 70 °C nguội đến 40 °C. Nếu thay nước bằng gel có nhiệt dung riêng 3 000 J/(kg·K) với cùng khối lượng và cùng nhiệt độ đầu, cuối thì nhiệt lượng toả ra ít hơn bao nhiêu kJ? Cho nhiệt dung riêng của nước là 4 200 J/(kg·K). (làm tròn đến hàng phần mười)
+LG: $\Delta Q = m(c_n - c_g)\Delta t = 0{,}8\cdot1200\cdot30 = 28\,800$ J = 28,8 kJ.
+
+### gki19-sa3 | 12-1:B5 | tln | 340
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần III câu 3
+anh: de/k12gki19-sa3.png@372,162,830,440
+Một khối nước đá 0,5 kg đặt trong hộp xốp dưới một đèn sưởi, nhận nhiệt lượng đều đặn (công suất chưa biết). Cảm biến ghi được đồ thị nhiệt độ theo thời gian như hình bên. Biết nhiệt dung riêng của nước đá là 2 100 J/(kg·K), bỏ qua hao phí. Nhiệt nóng chảy riêng của nước đá tính từ đồ thị bằng bao nhiêu kJ/kg?
+LG: Từ −20 °C đến 0 °C trong 210 s: $P = \dfrac{0{,}5\cdot2100\cdot20}{210} = 100$ W. Nóng chảy trong 1 700 s: $\lambda = \dfrac{100\cdot1700}{0{,}5} = 340\,000$ J/kg.
+
+### gki19-sa4 | 12-1:B6 | tln | 0,38
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần III câu 4
+Sau khi nước lẩu sôi, nồi lẩu điện vẫn hoạt động với công suất 1 200 W trong 30 phút, trong đó 40% nhiệt lượng làm nước hoá hơi. Coi nước trong nồi luôn ở 100 °C, nhiệt hoá hơi riêng của nước là $2{,}3\cdot10^6$ J/kg, khối lượng riêng của nước là 1 kg/lít. Để giữ mực nước lẩu như cũ, cần thêm bao nhiêu lít nước? (làm tròn đến hàng phần trăm)
+LG: $Q = 0{,}4\cdot1200\cdot1800 = 864\,000$ J; $m = \dfrac{Q}{L} \approx 0{,}376$ kg, cần thêm khoảng 0,38 lít.
+
+### gki19-sa5 | 12-2:B9 | tln | 3
+nhom: dothi-V-1p
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần III câu 5
+anh: de/k12gki19-sa5.png@370,102,830,418
+Đồ thị ở hình bên biểu diễn áp suất p theo $\dfrac1V$ của một lượng khí ở nhiệt độ không đổi. Khi áp suất khí là $2\cdot10^5$ Pa thì thể tích khí bằng bao nhiêu lít?
+LG: $pV = \dfrac{1{,}5\cdot10^5}{0{,}25} = 6\cdot10^5$ Pa·L; $V = 3$ L.
+
+### gki19-sa6 | 12-2:B9 | tln | 0,4
+nguon: K12 giữa kì I, đề ôn tập số 19, Phần III câu 6
+Một bình xịt khử khuẩn dung tích 1 L chứa 0,6 L dung dịch; phần khí phía trên có thể tích 0,4 L ở áp suất $3\cdot10^5$ Pa. Xịt dung dịch ra cho đến khi áp suất khí trong bình còn $1{,}5\cdot10^5$ Pa. Coi nhiệt độ không đổi. Thể tích dung dịch đã xịt ra bằng bao nhiêu lít?
+LG: $V_2 = \dfrac{3\cdot10^5\cdot0{,}4}{1{,}5\cdot10^5} = 0{,}8$ L, nên đã xịt ra $0{,}8 - 0{,}4 = 0{,}4$ L.
