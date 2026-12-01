@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" translate="no">
 <head><script>window.__hsdhHash=location.hash;</script>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="google" content="notranslate"><meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bài 12 – Chuyển động ném ngang</title>
 <style>
@@ -426,7 +426,7 @@ function chonVi(vs){var v=(vs||[]).filter(function(x){return /^vi([-_]|$)/i.test
 var _au=null,_aq=[];
 function stopSpeak(){_aq=[];try{if(_au){_au.onended=_au.onerror=null;_au.pause()}}catch(e){}_au=null;try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
 function onlineSay(t){/* máy không có giọng tiếng Việt: đọc bằng giọng Việt trực tuyến (cần mạng), cắt đoạn ngắn */
-  _aq=(t.match(/.{1,160}(?:s|$)/g)||[t]).map(function(s){return s.trim()}).filter(Boolean);
+  _aq=(t.match(/.{1,160}(?:\s|$)/g)||[t]).map(function(s){return s.trim()}).filter(Boolean);
   (function nxt(){var s=_aq.shift();if(!s){_au=null;return}try{_au=new Audio("https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=vi&q="+encodeURIComponent(s));_au.onended=nxt;_au.onerror=function(){_aq=[]};_au.play().catch(function(){_aq=[]})}catch(e){_aq=[]}})();}
 function speakQ(txt){try{const ss=window.speechSynthesis;
   const t=txt.replace(/<[^>]+>/g,' ').replace(/\$[^$]*\$/g,' ').replace(/&nbsp;/g,' ').replace(/v[eé]c[\s-]*tơ/gi,'véc tơ').replace(/\bSI\b/g,'ét i').replace(/\bNewton\b/g,'Niu tơn').replace(/m\/s²/g,' mét trên giây bình phương').replace(/m\/s/g,' mét trên giây').replace(/\bkg\b/g,' ki lô gam').replace(/°/g,' độ ').replace(/\s+/g,' ');
