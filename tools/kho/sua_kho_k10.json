@@ -200,11 +200,9 @@
   "p-gk10:q142": 11,
   "p-gk10:q144": 11
  },
- "ghi_chu": "Sửa tay khi gom kho khối 10 (không chứa đáp án, không chứa chữ của đề). bai: xếp bài do Niu theo nội dung, cô xem lại được. nhom_bai: bài mặc định theo nhóm của phòng. phan_van: câu cần cô xem lại. loai: câu giữ trong kho nhưng Tạo đề không rút. cat: câu cắt khỏi kho.",
- "phan_van": {
-  "p-gk10:mr255": "câu hỏi mục tiêu bài thực hành đo tốc độ: hai phương án có thể tranh cãi, cô đối chiếu SGK",
-  "p-gk10:mr285": "có hai đồ thị đường thẳng xiên, chỉ một đồ thị đi qua gốc: cô xem cách hỏi",
-  "hoso:MR-B9-D1-I-07": "lời đề trong bản scan diễn đạt lủng củng, cô nên viết lại trước khi dùng",
-  "hoso:MR-B12-D1-I-05": "đề không nói rõ có xét lực cản không khí hay không"
+ "ghi_chu": "Sửa tay khi gom kho khối 10 (không chứa đáp án, không chứa chữ của đề). bai: xếp bài do Niu theo nội dung, cô xem lại được. nhom_bai: bài mặc định theo nhóm của phòng. phan_van: câu cần cô xem lại. loai: câu giữ trong kho nhưng Tạo đề không rút. cat: câu cắt khỏi kho. 02/12/2026: đã sửa lời đề các câu lủng củng hoặc thiếu điều kiện; câu mr255 không sửa được cho chắc đúng nên đã cắt; không còn câu gắn nhãn.",
+ "phan_van": {},
+ "cat": {
+  "p-gk10:mr255": "mục tiêu bài thực hành: hai phương án (tốc độ tức thời / trung bình) có thể tranh cãi, loại bỏ"
  }
 }

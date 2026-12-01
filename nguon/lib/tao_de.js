@@ -25,13 +25,11 @@
   /* ---------- kết quả dò đáp án ngân hàng (26/11, 30/11/2026): mọi đáp án đã tính lại, đối chiếu hình, khớp; các câu dưới đây cần cô xem.
      Mã câu đổi (gộp câu trùng, thêm câu Word) thì sửa theo; tools/kiem_tao_de.js báo lỗi khi có mã không còn trong dữ liệu. ---------- */
   var LOAI = { /* không rút tự động */
-    "10-3:B14-TN10": "chỉ có 2 phương án A, B: không hợp phiếu 4 phương án"
+    "10-3:B14-TN10": "chỉ có 2 phương án A, B: không hợp phiếu 4 phương án",
+    "10-3:B15-W-DS2": "ý a) và ý d) dễ gây tranh luận (tiến trình thực nghiệm có đúng không khi số liệu chưa đủ kết luận): không dùng ra đề",
+    "10-3:B17-TLN5": "Hình 17.6 ghi sẵn T₁ = T₁' = T₂ = T₂' nên gần như lộ đáp án: không dùng ra đề"
   };
-  var PHAN_VAN = {
-    "10-3:B13-W-DS1": "ý d) \"Nếu vật đứng yên thì hai lực là hai lực cân bằng\" (Đúng): hiểu là vật đứng yên lâu dài; nếu chỉ đứng yên tức thời thì chưa chắc",
-    "10-3:B15-W-DS2": "ý a) \"thực hiện đúng tiến trình phương pháp thực nghiệm\" (Đúng) dễ gây tranh luận vì ý d) cho rằng số liệu chưa đủ để kết luận",
-    "10-3:B17-TLN5": "Hình 17.6 ghi sẵn T₁ = T₁' = T₂ = T₂' nên gần như lộ đáp án"
-  };
+  var PHAN_VAN = {};
   var DI_KEM = {}; /* câu con → câu mẹ phải in ngay trước: { "10-3:B1-TLN2": "B1-TLN1" } */
 
   /* ---------- tiện ích ---------- */

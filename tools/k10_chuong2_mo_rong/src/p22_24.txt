@@ -109,7 +109,7 @@ D. $x=2-5t-t^2$.
 =: $s=2t-3t^2$: $v_0=2$ m/s, $a=-6$ m/s², $a.v_0<0$ nên chậm dần đều. B và D nhanh dần đều; C là phương trình vận tốc.
 
 #q B9 I 23
-Một người bắt đầu chuyển động thẳng biến đổi đều từ trung tâm Tô Hoàng ra Cầu Giấy. Đến Cầu Giấy học sinh có vận tốc 2 m/s. Hỏi khi về đến nhà học sinh có vận tốc bao nhiêu? Biết rằng Cầu Giấy về đến nhà bằng ba lần từ trung tâm Tô Hoàng ra Cầu Giấy.
+Một học sinh bắt đầu chuyển động thẳng nhanh dần đều (từ trạng thái nghỉ) từ trung tâm Tô Hoàng ra Cầu Giấy. Đến Cầu Giấy học sinh có vận tốc 2 m/s. Học sinh tiếp tục chuyển động với gia tốc không đổi từ Cầu Giấy về nhà, quãng đường từ Cầu Giấy về nhà dài gấp ba lần quãng đường từ trung tâm Tô Hoàng ra Cầu Giấy. Hỏi khi về đến nhà học sinh có vận tốc bao nhiêu?
 A. 3 m/s
 B. 4 m/s
 C. 1 m/s

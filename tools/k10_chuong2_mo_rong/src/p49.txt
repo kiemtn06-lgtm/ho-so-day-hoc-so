@@ -16,7 +16,7 @@ D. phương trình chuyển động $x=v_0t+\dfrac{gt^2}{2}$.
 =: Trên Ox không có lực tác dụng (bỏ qua lực cản): chuyển động thẳng đều với $v_x=v_0$.
 
 #q B12 I 49
-Một vật ném theo phương ngang. Khi đang chuyển động sẽ chịu tác dụng của các lực.
+Một vật được ném theo phương ngang trong không khí. Sau khi rời tay, khi đang chuyển động vật chịu tác dụng của các lực nào sau đây?
 A. lực ném và trọng lực.
 B. lực cản của không khí và trọng lực.
 C. lực ném và lực ma sát.
@@ -34,7 +34,7 @@ D. vận tốc ban đầu và độ cao ban đầu lớn hơn thì bay xa hơn.
 =: $L=v_0\sqrt{\dfrac{2h}{g}}$: phụ thuộc vận tốc ban đầu và độ cao, không phụ thuộc khối lượng.
 
 #q B12 I 49
-Một vật ném theo phương ngang. Khi đang chuyển động sẽ chịu tác dụng của các lực:
+Một vật được ném theo phương ngang trong không khí. Sau khi rời tay, khi đang chuyển động vật chịu tác dụng của các lực nào sau đây?
 A. lực ném và trọng lực.
 B. lực cản của không khí và trọng lực.
 C. lực ném và lực ma sát.
