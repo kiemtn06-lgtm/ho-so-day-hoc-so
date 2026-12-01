@@ -68,7 +68,7 @@
         if (kin) kin.bai.forEach(gop);
         bai.sort(function (a, b) { return (parseInt(a.ma.slice(1), 10) || 0) - (parseInt(b.ma.slice(1), 10) || 0); });
         bai.forEach(function (b) { b.cau_hoi.forEach(function (q) { IDX[dl + ":" + q.id] = q; }); });
-        KHO.push({ dl: dl, ten: "Khối " + k + " · Chương " + (i + 1) + ". " + ch.ten, bai: bai });
+        KHO.push({ dl: dl, khoi: k, ten: "Khối " + k + " · Chương " + (i + 1) + ". " + ch.ten, bai: bai });
       });
     });
     /* câu công khai gần giống câu trong kho khóa: cùng nhóm, để một đề không rút cả hai (nhóm cũ của câu công khai đổi theo) */
@@ -682,15 +682,19 @@
   }
 
   var daThuMo = false;
+  function tuMo() { /* máy đã nhớ mật khẩu kho thì tự mở, mỗi lần vào trang chỉ thử một lần */
+    if (daThuMo || window.HSDH_MO) return; daThuMo = true;
+    var mk = ""; try { mk = localStorage.getItem(KHOA_NHO) || ""; } catch (e) {}
+    if (mk) setTimeout(function () { moKho(mk, false); }, 0);
+  }
   window.TaoDe = {
     init: function (api) {
       A = api; KHO = null;
       if (window.NhapDe) NhapDe.init({ cfg: A.cfg, kho: nguon, T: T, omml: omml, lamMoi: function () { KHO = null; if (document.getElementById("tdGoc")) A.ve(); } });
     },
-    html: function () {
-      if (!daThuMo && !window.HSDH_MO) { daThuMo = true; var mk = ""; try { mk = localStorage.getItem(KHOA_NHO) || ""; } catch (e) {} if (mk) setTimeout(function () { moKho(mk, false); }, 0); }
-      return '<div id="tdGoc">' + html() + "</div>";
-    },
+    html: function () { tuMo(); return '<div id="tdGoc">' + html() + "</div>"; },
+    /* nơi khác trong hồ sơ (lib/kho_xem.js) lấy câu qua đây: cùng một kho với Tạo đề */
+    api: { kho: nguon, T: T, hinhCua: hinhCua, theKhoa: theKhoa, tuMo: tuMo, daMo: function () { return !!window.HSDH_MO; }, ve: function () { A.ve(); } },
     /* cho tools/kiem_tao_de.js */
     _: { dsPhong: dsPhong, giaiKho: giaiKho, hinhCua: hinhCua, diKem: diKem, datLaiKho: function () { KHO = null; }, nguon: nguon, LOAI: LOAI, PHAN_VAN: PHAN_VAN, DI_KEM: DI_KEM, boNguon: boNguon, BYTES: BYTES, canAnh: canAnh, khoCua: khoCua, omml: omml, docxDe: docxDe, docxDapAn: docxDapAn, lamMa: lamMa, dapAnMa: dapAnMa, nhomCau: nhomCau, demCo: demCo, rut: rut, rng: rng, baiCham: baiCham, hopLe: hopLe, cau: cau, S: S, taoDe: taoDe }
   };

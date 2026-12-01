@@ -226,3 +226,15 @@ table.key{border-collapse:collapse}table.key td{border:1px solid var(--bd);paddi
 .ndOk{color:#1e8449;font-size:14px;margin-top:6px}
 .ndNgoai{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
 .ndNgoai img{max-width:220px;max-height:140px;background:#fff;border:1px solid #bbb}
+/* kho câu hỏi: trình chiếu từng câu (lib/kho_xem.js) */
+.kxTrang{justify-content:center;align-items:center}
+.kxChieu{position:fixed;inset:0;z-index:2000;background:var(--card);color:var(--tx);display:flex;flex-direction:column}
+.kxThanh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 190px 8px 16px;border-bottom:1px solid var(--bd);font-size:15px}
+.kxNoi{flex:1;overflow:auto;padding:20px 4vw 40px;line-height:1.55}
+.kxNoi .opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr));gap:.35em 1.2em;margin-top:.6em}
+.kxNoi .opts div{padding:.15em .35em;border-radius:6px}
+.kxNoi .qimg img{width:min(100%,1000px);height:auto;max-width:100%;max-height:52vh;object-fit:contain;object-position:left center;border:0}
+@media (max-width:640px){.kxThanh{padding:48px 10px 8px}}
+.kxNoi .ans{font-size:.82em;margin-top:.8em}
+.kxNoi .tdBang table{font-size:.85em}
+@media print{.kxChieu{display:none}}

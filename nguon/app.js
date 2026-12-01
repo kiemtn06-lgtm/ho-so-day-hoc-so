@@ -57,6 +57,7 @@
     h += '<button data-a="page" data-p="lop" class="' + (V.page === "lop" ? "on" : "") + '">Lớp học</button>';
     if (window.SoDiem) h += '<button data-a="page" data-p="sd" class="' + (V.page === "sd" ? "on" : "") + '">Sổ điểm</button>';
     if (CFG.soChuNhiem) h += '<button data-a="page" data-p="scn" class="' + (V.page === "scn" ? "on" : "") + '">' + esc(CFG.soChuNhiem.ten) + "</button>";
+    if (window.KhoXem) h += '<button data-a="page" data-p="kc" class="' + (V.page === "kc" ? "on" : "") + '">Kho câu hỏi</button>';
     if (window.TaoDe) h += '<button data-a="page" data-p="td" class="' + (V.page === "td" ? "on" : "") + '">Tạo đề kiểm tra</button>';
     if (CFG.chamDiem) h += '<button data-a="page" data-p="cd" class="' + (V.page === "cd" ? "on" : "") + '">' + esc(CFG.chamDiem.ten) + "</button>";
     h += '<button data-a="page" data-p="kho" class="' + (V.page === "kho" ? "on" : "") + '">Liên kết lưu trữ</button>';
@@ -153,13 +154,20 @@
     return h;
   }
   function sel(id, val, opts) { return '<select data-c="' + id + '">' + opts.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (String(o[0]) === String(val) ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select>"; }
+  /* hai cách xem trong tab Bài tập: câu của bài học (như trước) hoặc toàn bộ kho dùng chung của bài (lib/kho_xem.js) */
+  function chonNguonBT(b) {
+    if (!window.KhoXem) return "";
+    var n = KhoXem.dem(curCh().duLieu, b.ma);
+    return '<div class="row noprint"><button data-a="btNguon" data-v="" class="chip' + (V.btKho ? "" : " on") + '">Câu bài học (' + b.cau_hoi.length + ')</button><button data-a="btNguon" data-v="1" class="chip' + (V.btKho ? " on" : "") + '">Toàn bộ kho của bài (' + n + ")</button></div>";
+  }
   function tabBaiTap(b) {
+    if (V.btKho && window.KhoXem) return chonNguonBT(b) + KhoXem.bang(curCh().duLieu, b.ma, V.khoi);
     var qs = b.cau_hoi.filter(function (q) { return (!V.fd || q.dang === V.fd) && (!V.fm || q.muc === V.fm); });
     var h = '<div class="row noprint">' + sel("fd", V.fd, [["", "Mọi dạng"]].concat(Object.keys(DANG).map(function (k) { return [k, DANG[k]]; }))) +
       sel("fm", V.fm, [["", "Mọi mức độ"]].concat(Object.keys(MUC).map(function (k) { return [k, MUC[k]]; }))) +
       '<label><input type="checkbox" data-c="ans"' + (V.ans ? " checked" : "") + "> Hiện đáp án</label><span class=\"sp\"></span><button data-a=\"print\">In phiếu bài tập</button></div>";
     h += '<p class="muted">' + qs.length + " / " + b.cau_hoi.length + " câu</p>";
-    return h + dsCau(qs, V.ans);
+    return chonNguonBT(b) + h + dsCau(qs, V.ans);
   }
   /* câu trong tài liệu in của trường (trường w = phần I…IV) đứng trước, đánh số theo từng phần như trong tài liệu; câu thêm, mở rộng xếp sau */
   var PHAN = { I: "Phần I. Trắc nghiệm nhiều phương án", II: "Phần II. Đúng sai", III: "Phần III. Trả lời ngắn", IV: "Phần IV. Tự luận" };
@@ -584,6 +592,7 @@
     if (V.page === "lop") { w.innerHTML = pageLop(); return; }
     if (V.page === "cc") { w.innerHTML = pageCC(); return; }
     if (V.page === "kho") { w.innerHTML = pageKho(); return; }
+    if (V.page === "kc") { w.innerHTML = window.KhoXem ? KhoXem.trang(V.khoi) : ""; return; }
     if (V.page === "td") { w.innerHTML = window.TaoDe ? TaoDe.html() : ""; return; }
     if (V.page === "scn") { w.innerHTML = pageSCN(); return; }
     if (V.page === "cd") { w.innerHTML = pageCD(); return; }
@@ -602,7 +611,7 @@
   /* vị trí đang xem, ghi vào phiếu của nút Sửa (lib/nut_sua.js), kèm mã dữ liệu để biết tệp cần sửa */
   window.HSDH_VITRI = function () {
     var p = ["Hồ sơ", CFG.khoi[V.khoi].ten], ch = chs()[V.ch], b = V.page === "bai" ? curBai() : null;
-    var TEN = { tq: "Tổng quan khối", ph: "Làm bài trực tuyến", hd: "Hỏi đáp", lop: "Lớp học", cc: "Sao lưu dữ liệu", scn: "Sổ chủ nhiệm số", cd: "Chấm điểm tự động", sd: "Sổ điểm", kho: "Liên kết lưu trữ", td: "Tạo đề kiểm tra" };
+    var TEN = { tq: "Tổng quan khối", ph: "Làm bài trực tuyến", hd: "Hỏi đáp", lop: "Lớp học", cc: "Sao lưu dữ liệu", kc: "Kho câu hỏi", scn: "Sổ chủ nhiệm số", cd: "Chấm điểm tự động", sd: "Sổ điểm", kho: "Liên kết lưu trữ", td: "Tạo đề kiểm tra" };
     if (b) p.push("Chương " + (V.ch + 1) + ". " + ch.ten, "Bài: " + b.ten, "Tab: " + TABS[V.tab], "(dữ liệu nguon/data/k" + ch.duLieu + ".js, mã bài " + b.ma + ")");
     else if (V.page === "lt" && ch && ch.luyenTap && ch.luyenTap[V.lt]) p.push("Chương " + (V.ch + 1) + ". " + ch.ten, "Luyện tập: " + ch.luyenTap[V.lt].ten);
     else p.push(TEN[V.page] || V.page);
@@ -804,6 +813,7 @@
     else if (a === "cdMo") cdMo();
     else if (a === "cdNho") cdNho();
     else if (a === "cdQuen") cdQuen();
+    else if (a === "btNguon") { V.btKho = !!t.getAttribute("data-v"); renderWork(); }
     else if (a === "lt") { V.page = "lt"; V.ch = +t.getAttribute("data-ch"); V.lt = +t.getAttribute("data-i"); render(); window.scrollTo(0, 0); }
     else if (a === "tab") { V.tab = +t.getAttribute("data-i"); if (t.getAttribute("data-ot")) V.ot = t.getAttribute("data-ot"); renderWork(); window.scrollTo(0, 0); }
     else if (a === "goOT") { if (firstOT()) { V.page = "bai"; V.tab = 4; V.ot = ""; render(); window.scrollTo(0, 0); } }

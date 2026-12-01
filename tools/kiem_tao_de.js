@@ -131,6 +131,20 @@ async function khoKhoa() {
   }
   if (dem !== cau.length) sai('kho khóa: gộp vào Tạo đề được ' + dem + '/' + cau.length + ' câu');
   console.log('Kho khóa: ' + cau.length + ' câu, rút được ' + dung + ', không rút: ' + JSON.stringify(loaiRa));
+  /* xem kho khi dạy (lib/kho_xem.js): cùng kho với Tạo đề, và khi ẩn đáp án thì không được lộ ở bất cứ câu nào */
+  eval(fs.readFileSync(path.join(R, 'nguon/lib/kho_xem.js'), 'utf8'));
+  let soAn = 0; const loiKX = [];
+  for (const c of TaoDe.api.kho()) for (const b of c.bai) {
+    if (KhoXem.dem(c.dl, b.ma) !== b.cau_hoi.length) sai('xem kho: ' + c.dl + ' ' + b.ma + ' đếm khác Tạo đề');
+    for (const q of b.cau_hoi) {
+      soAn++;
+      const an = KhoXem._.than(q, 1, false), hien = KhoXem._.than(q, 1, true);
+      if (/class="(ans|tdDung|tdD|tdS)"|Đáp án [A-D]\.|Đáp số:/.test(an)) loiKX.push(c.dl + ':' + q.id + ' lộ đáp án khi đang ẩn');
+      if (!/class="ans"/.test(hien)) loiKX.push(c.dl + ':' + q.id + ' bấm hiện mà không có đáp án');
+    }
+  }
+  loiKX.slice(0, 10).forEach(sai);
+  console.log('Xem kho khi dạy: ' + soAn + ' câu, ẩn đáp án kín ' + (soAn - loiKX.length) + '/' + soAn);
   const deKho = {};
   for (const dl of ['12-1', '12-2']) {
     const c = X.khoCua(dl), chon = {}; c.bai.forEach(b => chon[dl + ':' + b.ma] = 1);
