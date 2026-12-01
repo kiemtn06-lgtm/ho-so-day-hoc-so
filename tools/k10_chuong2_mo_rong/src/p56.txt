@@ -53,4 +53,4 @@ d) Thời gian vật bay trong không khí là 2 s.
 =: Gốc O ở mặt đất ngay dưới M, Oy hướng lên: $y=45+x-\dfrac{x^2}{40}$. Sau 1 s: $x=20\cos 45^\circ\cdot 1=10\sqrt2\approx 14{,}14$ m (không phải $5\sqrt2$), $y\approx 54{,}14$ m. $h_{\max}=45+\dfrac{20^2\cdot 0{,}5}{20}=55$ m. Chạm đất: $45+10\sqrt2\,t-5t^2=0$ ⇒ $t\approx 4{,}73$ s.
 
 #q B12 II 56
-Một vận động viên ném đĩa cao đang luyện tập. Vận động viên ném đĩa với vận tốc ban đầu $v_0$ lên trên theo phương hợp với phương nằm ngang một góc 45°, đĩa rời tay vận động viên ở độ cao 1,7 m. Đĩa rơi cách vận động viên 60 m. Thời gian từ lúc ném đến lúc đĩa chạm đất là $3\sqrt{2}$ (s). Lấy g = 10 m/s², bỏ qua lực cản của không khí.
+Một vận động viên ném đĩa cao đang luyện tập. Vận động viên ném đĩa với vận tốc ban đầu $v_0$ lên trên theo phương hợp với phương nằm ngang một góc 45°, đĩa rời tay vận động viên ở độ cao 1,7 m. Đĩa đạt độ cao cực đại sau $\sqrt{2}$ (s) kể từ lúc rời tay. Lấy g = 10 m/s², bỏ qua lực cản của không khí.

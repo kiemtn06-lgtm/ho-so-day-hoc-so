@@ -304,7 +304,7 @@
 
   /* ---------- kho khóa: câu của phòng làm bài (đề, hình, đáp án đã mã hóa AES-GCM, tạo bằng tools/kho/xuat_ho_so.js) ---------- */
   /* mỗi khối một tệp, chung một mật khẩu: mở một lần là mở hết */
-  var KHO_KHOA = [{ khoi: "11", tep: "ngan-hang/kho-khoa-11.js", bien: "HSDH_KHOA_11" }, { khoi: "12", tep: "ngan-hang/kho-khoa-12.js", bien: "HSDH_KHOA" }], KHOA_NHO = "hsdh_kho_mk";
+  var KHO_KHOA = [{ khoi: "10", tep: "ngan-hang/kho-khoa-10.js", bien: "HSDH_KHOA_10" }, { khoi: "11", tep: "ngan-hang/kho-khoa-11.js", bien: "HSDH_KHOA_11" }, { khoi: "12", tep: "ngan-hang/kho-khoa-12.js", bien: "HSDH_KHOA" }], KHOA_NHO = "hsdh_kho_mk";
   function b2u(s) { var t = atob(s), b = new Uint8Array(t.length); for (var i = 0; i < t.length; i++) b[i] = t.charCodeAt(i); return b; }
   function giaiKho(mk, k) { /* trả về { chuong, anh, nhomThem }; sai mật khẩu thì lỗi */
     var cr = window.crypto || (typeof crypto !== "undefined" ? crypto : null);
@@ -345,7 +345,7 @@
     if (mo) for (var c in mo.chuong) mo.chuong[c].bai.forEach(function (b) { n[mo.chuong[c].khoi] = (n[mo.chuong[c].khoi] || 0) + b.cau_hoi.length; });
     return '<div class="card noprint"><div class="row" style="margin:0">' + (mo
       ? "<span>🔓 Đã mở câu của phòng làm bài: " + Object.keys(n).sort().map(function (k) { return "khối " + k + " <b>" + n[k] + "</b> câu"; }).join(", ") + ".</span><button data-td=\"khoalai\">Khóa lại và quên mật khẩu</button>"
-      : "<span>🔒 Câu khối 11, 12 của phòng làm bài đang khóa.</span><button data-td=\"mokhoa\"" + (dangMo ? " disabled" : "") + ">" + (dangMo ? "Đang mở…" : "Mở khóa") + "</button>") +
+      : "<span>🔒 Câu khối 10, 11, 12 của phòng làm bài đang khóa.</span><button data-td=\"mokhoa\"" + (dangMo ? " disabled" : "") + ">" + (dangMo ? "Đang mở…" : "Mở khóa") + "</button>") +
       (loiMo ? ' <span class="warn" role="status">' + esc(loiMo) + "</span>" : "") + "</div></div>";
   }
 
@@ -370,7 +370,7 @@
     var a = t.getAttribute("data-td");
     if (a === "tao") { if (!Object.keys(S.chon).length) { thongBao = "Cô chọn ít nhất một bài để lấy câu."; A.ve(); return; } if (S.de && !confirm("Tạo lại sẽ rút bộ câu mới, bỏ đề đang có. Tiếp tục?")) return; taoDe(); A.ve(); }
     else if (a === "doi") { doiCau(t.getAttribute("data-d"), +t.getAttribute("data-i")); A.ve(); }
-    else if (a === "mokhoa") { var mk = prompt("Mật khẩu kho câu hỏi (khối 11, 12):"); if (mk) moKho(mk, true); }
+    else if (a === "mokhoa") { var mk = prompt("Mật khẩu kho câu hỏi (khối 10, 11, 12):"); if (mk) moKho(mk, true); }
     else if (a === "khoalai") { try { localStorage.removeItem(KHOA_NHO); } catch (x) {} location.reload(); }
     else if (a === "word") taiWord(false);
     else if (a === "wordDA") taiWord(true);
@@ -379,11 +379,11 @@
   });
   function bao(s) { var e = $("tdMsg2"); if (e) e.textContent = s; }
   function dsPhong(de) { var cau_ = []; DANG.forEach(function (d) { de.cau[d].forEach(function (g) { cau_ = cau_.concat(g); }); }); return { ten: de.ten || "Luyện tập Vật lí " + String(cau_[0] || "12").slice(0, 2), cau: cau_ }; } /* chỉ mã câu, không có đáp án */
-  function taiDsPhong() { /* cho tools/kho/tao_phong.js (đã có kho khối 11, 12) */
+  function taiDsPhong() { /* cho tools/kho/tao_phong.js (đã có kho khối 10, 11, 12) */
     if (!S.de) return;
     var d = dsPhong(S.de);
     var khoi = String(d.cau[0] || "").slice(0, 2);
-    if (!/^1[12]$/.test(khoi) || d.cau.some(function (k) { return k.indexOf(khoi + "-") !== 0 || /:N/.test(k); })) { bao("Phòng lấy câu từ kho hiện mới làm được với đề thuần khối 11 hoặc thuần khối 12; đề này có câu khối khác hoặc câu cô tự nhập."); return; }
+    if (!/^1[012]$/.test(khoi) || d.cau.some(function (k) { return k.indexOf(khoi + "-") !== 0 || /:N/.test(k); })) { bao("Phòng lấy câu từ kho hiện mới làm được với đề thuần một khối (10, 11 hoặc 12); đề này có câu khối khác hoặc câu cô tự nhập."); return; }
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: "application/json" }));
     a.download = tenTep(d.ten) + "-cau-cho-phong.json"; document.body.appendChild(a); a.click(); a.remove();
     bao("Đã tải danh sách " + d.cau.length + " câu. Dựng phòng trên máy bằng tools/kho/tao_phong.js (nhờ Niu).");

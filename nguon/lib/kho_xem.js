@@ -53,7 +53,7 @@
     if (!api()) return '<p class="muted">Chưa nạp được kho câu hỏi.</p>';
     api().tuMo();
     if (K.o !== dl + ":" + ma) { K.o = dl + ":" + ma; K.trang = 0; K.lo = {}; K.chon = {}; K.dang = K.muc = K.ng = ""; }
-    var coKhoa = /^1[12]$/.test(String(khoi)); /* khối có câu của phòng làm bài nằm trong kho khóa */
+    var coKhoa = /^1[012]$/.test(String(khoi)); /* khối có câu của phòng làm bài nằm trong kho khóa */
     var b = baiCua(dl, ma), h = coKhoa ? api().theKhoa() : "";
     if (!b) return h + '<p class="muted">Bài này chưa có câu trong kho' + (coKhoa && !api().daMo() ? " (câu của phòng làm bài đang khóa)" : "") + ".</p>";
     var qs = loc(b.cau_hoi), coNg = {};

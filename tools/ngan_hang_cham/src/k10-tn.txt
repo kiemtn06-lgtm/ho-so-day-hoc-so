@@ -13,7 +13,7 @@ LG: $v_{tb} = \dfrac{s}{t}$ nên cần thước đo quãng đường s và đồ
 nhom: tn-tocdo-tb
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 2
 anh: de/k10tn-001-2.png@470,40,634,130
-Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh **vận tốc trung bình** trong các giai đoạn 1, 2, 3.
+Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh vận tốc trung bình trong các giai đoạn 1, 2, 3.
 A. $v_2 < v_3 < v_1$.
 B. $v_1 < v_2 < v_3$.
 C. $v_3 < v_2 < v_1$.
@@ -34,7 +34,7 @@ LG: Sai số tỉ đối của một tích hay thương bằng tổng sai số t
 nhom: tn-tocdo-tb
 nguon: K10 - Trắc nghiệm 32 câu, mã 001, câu 4
 anh: de/k10tn-001-2.png@470,40,634,130
-Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh **tốc độ trung bình** trong các giai đoạn 1, 2, 3.
+Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh tốc độ trung bình trong các giai đoạn 1, 2, 3.
 A. $v_1 < v_2 < v_3$.
 B. $v_3 < v_1 < v_2$.
 C. $v_2 < v_3 < v_1$.

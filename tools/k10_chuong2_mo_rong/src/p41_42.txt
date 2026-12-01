@@ -21,7 +21,7 @@ Một vật được thả rơi từ độ cao 1280 m so với mặt đất. L�
 A. 15 s
 B. 16 s
 C. 51 s
-D. 15 s
+D. 18 s
 => B
 =: $t=\sqrt{\dfrac{2h}{g}}=\sqrt{\dfrac{2\cdot 1280}{10}}=16$ s.
 
@@ -63,7 +63,7 @@ d) Độ lớn gia tốc của quả bóng khi nó tiếp xúc với mặt đấ
 =: $v_1=\sqrt{2\cdot 9{,}8\cdot 1{,}2}\approx 4{,}85$ m/s; $t=\sqrt{\dfrac{2\cdot 1{,}2}{9{,}8}}\approx 0{,}495$ s; $v_2=\sqrt{2\cdot 9{,}8\cdot 0{,}8}\approx 3{,}96$ m/s; $a=\dfrac{v_2-(-v_1)}{\Delta t}=\dfrac{3{,}96+4{,}85}{0{,}16}\approx 55$ m/s².
 
 #q B10 III 42
-Thả một hòn đá từ độ cao h = 5 m xuống mặt đất, hòn đá rơi trong 0,5 s. Nếu thả hòn đá từ độ cao h' xuống đất mất 1,5 s thì h' bằng bao nhiêu? (kết quả lấy đến 0 chữ số thập phân, theo đơn vị m)
+Thả một hòn đá từ độ cao h = 5 m xuống mặt đất, hòn đá rơi trong 1,0 s. Nếu thả hòn đá từ độ cao h' xuống đất mất 3,0 s thì h' bằng bao nhiêu? (kết quả lấy đến 0 chữ số thập phân, theo đơn vị m)
 => 45
 =: $h\sim t^2$: $h'=5\cdot\left(\dfrac{1{,}5}{0{,}5}\right)^2=45$ m.
 
@@ -79,7 +79,7 @@ Thả một hòn đá từ mép một vách núi dựng đứng xuống vực s�
 =: $t_1+\dfrac{h}{330}=3{,}96$ với $h=4{,}9t_1^2$ ⇒ $t_1\approx 3{,}75$ s ⇒ $h\approx 69$ m.
 
 #q B10 III 42
-Một trái banh được ném từ mặt đất thẳng đứng với vận tốc 20 m/s. Thời gian từ lúc ném banh đến lúc chạm đất là bao nhiêu? (kết quả lấy đến 0 chữ số thập phân, theo đơn vị s)
+Một trái banh được ném từ mặt đất thẳng đứng lên cao với vận tốc 20 m/s. Lấy g = 10 m/s² và bỏ qua lực cản của không khí. Thời gian từ lúc ném banh đến lúc chạm đất là bao nhiêu? (kết quả lấy đến 0 chữ số thập phân, theo đơn vị s)
 => 4
 =: Lấy $g=10$ m/s². Thời gian lên bằng thời gian xuống: $t=\dfrac{2v_0}{g}=\dfrac{2\cdot 20}{10}=4$ s.
 

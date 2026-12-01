@@ -20,10 +20,10 @@ Cho một máng nghiêng, lấy một viên bi lăn nhanh dần đều từ đ�
 =: $\ell=\dfrac{v^2}{2a}=\dfrac{4^2}{2\cdot 1}=8$ m $=800$ cm.
 
 #q B9 III 26
-Một người đứng ở sân ga nhìn thấy đoàn tàu bắt đầu chuyển động. Người này nhìn thấy toa thứ nhất chạy qua trước mắt mình trong 10 s. Hãy tính thời gian toa thứ chín chạy qua người này, theo đơn vị phút? Giả sử chuyển động của tàu hỏa là nhanh dần đều và xem khoảng cách giữa các toa tàu là không đáng kể. (kết quả lấy 1 chữ số sau dấu phẩy thập phân)
+Một người đứng ở sân ga nhìn thấy đoàn tàu bắt đầu chuyển động. Người này nhìn thấy toa thứ nhất chạy qua trước mắt mình trong 10 s. Hãy tính thời gian chín toa đầu tiên chạy qua hết trước mặt người này, theo đơn vị phút? Giả sử chuyển động của tàu hỏa là nhanh dần đều và xem khoảng cách giữa các toa tàu là không đáng kể. (kết quả lấy 1 chữ số sau dấu phẩy thập phân)
 [[IMG 26 1225 1895 1975 2275]]
 => 0,5
-=: Mỗi toa dài $\ell=\dfrac{1}{2}a\cdot 10^2$. Hết toa thứ $n$ sau $t_n=10\sqrt n$ s: hết toa thứ chín sau $t_9=30$ s $=0{,}5$ phút. (Riêng toa thứ chín đi qua mất $10(\sqrt9-\sqrt8)\approx 1{,}72$ s.)
+=: Mỗi toa dài $\ell=\dfrac{1}{2}a\cdot 10^2$. Hết toa thứ $n$ sau $t_n=10\sqrt n$ s: hết chín toa sau $t_9=30$ s $=0{,}5$ phút. (Riêng toa thứ chín đi qua mất $10(\sqrt9-\sqrt8)\approx 1{,}72$ s.)
 
 #q B8 I 26
 Gia tốc là một đại lượng

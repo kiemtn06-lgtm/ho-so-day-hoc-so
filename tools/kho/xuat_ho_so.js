@@ -2,16 +2,17 @@
    Câu đã công khai sẵn trong hồ sơ (nguon/data) giữ nguyên, không xuất lại.
    Đề, hình, đáp án, lời giải mã hóa AES-256-GCM, khóa suy từ mật khẩu (PBKDF2-SHA256). Trên trang công khai không đọc được gì
    nếu không có mật khẩu. Mật khẩu ở kho-cau-hoi/MAT_KHAU_KHO.txt (chỉ trên máy; chưa có thì tự tạo; sửa tệp rồi chạy lại để đổi).
-   Chạy: node tools/kho/gom.js <khối>  &&  node tools/kho/xuat_ho_so.js <khối>      (khối = 11 hoặc 12; hai khối chung mật khẩu)
+   Chạy: node tools/kho/gom.js <khối>  &&  node tools/kho/xuat_ho_so.js <khối>      (khối = 10, 11 hoặc 12; ba khối chung mật khẩu)
    Ra: ngan-hang/kho-khoa-<khối>.js (đưa lên mạng được) và kho-cau-hoi/xuat-<khối>.json (bản chưa mã hóa, chỉ trên máy, để kiểm thử). */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.join(__dirname, '..', '..'), RA = path.join(R, 'kho-cau-hoi');
 const KHOI = process.argv[2];
-if (KHOI !== '11' && KHOI !== '12') { console.error('Cách dùng: node tools/kho/xuat_ho_so.js 11|12'); process.exit(1); }
+if (!['10', '11', '12'].includes(KHOI)) { console.error('Cách dùng: node tools/kho/xuat_ho_so.js 10|11|12'); process.exit(1); }
 const KHO = JSON.parse(fs.readFileSync(path.join(RA, 'kho-' + KHOI + '.json'), 'utf8')).cau;
 const NGHI = JSON.parse(fs.readFileSync(path.join(RA, 'nghi-trung-' + KHOI + '.json'), 'utf8'));
 global.window = {};
-for (const f of KHOI === '12' ? ['k12-2.js', 'ngan_hang.js'] : ['ngan_hang.js', 'k11_bt.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+const TEP_DL = { 10: ['k10-3.js', 'ngan_hang.js', 'k10_mr.js'], 11: ['ngan_hang.js', 'k11_bt.js'], 12: ['k12-2.js', 'ngan_hang.js'] };
+for (const f of TEP_DL[KHOI]) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 eval(fs.readFileSync(path.join(R, 'nguon/data/../config.js'), 'utf8'));
 const SUA = JSON.parse(fs.readFileSync(path.join(__dirname, 'sua_kho_k' + KHOI + '.json'), 'utf8'));
 const katex = require(path.join(R, 'nguon/lib/katex.js'));
@@ -19,10 +20,12 @@ const NH = window.HSDH_NH;
 
 const CAC_CHUONG = [KHOI + '-1', KHOI + '-2'];
 const CHUONG = {}; CAC_CHUONG.forEach(k => { CHUONG[k] = NH.chuong[k].chuong; });
+if (KHOI === '10') CHUONG['10-3'] = window.HO_SO.khoi[10].chuong[2].ten;   // chương III nằm ở dữ liệu bài học, không ở ngân hàng
 const TEN_BAI = {};
-if (KHOI === '12') window.HSDH_DATA['12-2'].bai.forEach(b => { TEN_BAI[b.ma] = b.ten; });
+const DL_BAI_HOC = { 10: '10-3', 12: '12-2' }[KHOI];
+if (DL_BAI_HOC) window.HSDH_DATA[DL_BAI_HOC].bai.forEach(b => { TEN_BAI[b.ma] = b.ten; });
 for (const k of CAC_CHUONG) NH.chuong[k].bai.forEach(b => { if (!TEN_BAI[b.ma]) TEN_BAI[b.ma] = b.ten; });
-const TIEN = { 'p-chatkhi': 'CK', 'p-khilituong': 'KLT', 'p-ontap': 'OT', 'p-nhiet': 'VLN', 'p-song': 'S11', 'p-gk1': 'G11' };
+const TIEN = { 'p-chatkhi': 'CK', 'p-khilituong': 'KLT', 'p-ontap': 'OT', 'p-nhiet': 'VLN', 'p-song': 'S11', 'p-gk1': 'G11', 'p-mr10': 'MR10', 'p-gk10': 'G10' };
 const laRieng = r => /^p-/.test(r.noi[0]);
 const idMoi = r => { const [n, id] = r.noi[0].split(':'); return TIEN[n] + '-' + id; };
 

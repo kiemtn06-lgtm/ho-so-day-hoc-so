@@ -22,9 +22,9 @@ D. là chuyển động thẳng có gia tốc thay đổi theo thời gian.
 A. Sự rơi tự do là sự rơi của một vật chỉ dưới tác dụng của trọng lực.
 B. Các vật rơi tự do ở cùng một nơi trên Trái Đất và ở gần mặt đất đều có cùng một gia tốc.
 C. Trong quá trình rơi tự do, gia tốc của vật không đổi cả về hướng và độ lớn.
-D. Trong quá trình rơi tự do, gia tốc của vật không đổi cả về hướng và độ lớn.
+D. Chuyển động rơi tự do là chuyển động thẳng chậm dần đều.
 => D
-=: Bản gốc in phương án D trùng C (lỗi in). A, B, C đều đúng; theo đề gốc phương án D là "Chuyển động rơi tự do là chuyển động thẳng chậm dần đều" nên D không đúng.
+=: A, B, C đều đúng. Rơi tự do là chuyển động thẳng nhanh dần đều nên D không đúng.
 
 #q B10 I 39
 (SBT-KNTT) Chuyển động của vật nào dưới đây sẽ được coi là rơi tự do nếu được thả rơi?

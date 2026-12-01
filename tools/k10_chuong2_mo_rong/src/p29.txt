@@ -37,16 +37,16 @@ d) Quãng đường xe đi sau 2,5 s là 18,5 m.
 #q B9 II 29
 Một xe đang chuyển động với vận tốc 7,2 km/h thì tăng tốc. Sau 4 s, xe đi thêm được 40 m.
 a) Gia tốc của xe là 4 m/s².
-b) Vận tốc của xe sau 6 s là 26 m.
-c) Cuối giây thứ 6, xe tắt máy. Sau 13 s thì ngừng hẳn lại. Gia tốc của xe sau khi tắt máy là 2 m/s².
-d) Quãng đường đi được cho đến khi dừng lại là 169 m.
+b) Vận tốc của xe sau 6 s là 26 m/s.
+c) Cuối giây thứ 6, xe tắt máy. Sau 13 s thì ngừng hẳn lại. Độ lớn gia tốc của xe sau khi tắt máy là 2 m/s².
+d) Quãng đường xe đi được từ lúc tắt máy đến khi dừng lại là 169 m.
 => Đ Đ Đ Đ
 =: $v_0=2$ m/s: $40=2\cdot 4+\dfrac{a}{2}\cdot 4^2$ ⇒ $a=4$ m/s². $v_6=2+4\cdot 6=26$ m/s (ý b ghi nhầm đơn vị "m"). Tắt máy: $a'=\dfrac{0-26}{13}=-2$ m/s², độ lớn 2 m/s². Kể từ lúc tắt máy xe đi thêm $\dfrac{26^2}{2\cdot 2}=169$ m (cả quá trình từ lúc tăng tốc: $84+169=253$ m).
 
 #q B9 II 29
 Một chiếc xe đang chạy với tốc độ 36 km/h thì tài xế hãm phanh, xe chuyển động thẳng chậm dần đều rồi dừng lại sau 5 s.
-a) Gia tốc của xe là 2 m/s².
-b) Quãng đường xe chạy đến lúc dừng hẳn là 25.
+a) Độ lớn gia tốc của xe là 2 m/s².
+b) Quãng đường xe chạy đến lúc dừng hẳn là 25 m.
 c) Quãng đường xe chạy sau 4 s là 20 m.
 d) Quãng đường xe chạy trong giây cuối cùng là 5 m.
 => Đ Đ S S

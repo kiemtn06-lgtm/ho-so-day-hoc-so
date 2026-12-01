@@ -11,7 +11,7 @@ global.localStorage = { getItem: () => null, setItem: () => {} };
 global.document = { addEventListener: () => {}, getElementById: () => null };
 global.atob = global.atob || (s => Buffer.from(s, 'base64').toString('binary'));
 window.katex = require(path.join(R, 'nguon/lib/katex.js'));
-for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', 'k11_bt.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', 'k11_bt.js', 'k10_mr.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 eval(fs.readFileSync(path.join(R, 'nguon/lib/tao_de.js'), 'utf8'));
 TaoDe.init({ cfg: window.HO_SO, data: window.HSDH_DATA, ve: () => {} });
 const X = TaoDe._;
@@ -104,8 +104,8 @@ if (Buffer.from(X.docxDe(de2)).toString('utf8').indexOf('(SGK tr') >= 0) sai('đ
 if (/<w:br\/>/.test(Buffer.from(X.docxDe(deNH['12-1'])).toString('utf8'))) sai('đề in còn xuống dòng mềm (chữ bị giãn)');
 /* 4. kho khóa (câu của phòng làm bài, mỗi khối một tệp): chỉ kiểm được trên máy có tệp mật khẩu kho-cau-hoi/MAT_KHAU_KHO.txt */
 function thuIm(ten, chon, n, soMa, im) { const cu = console.log; if (im) console.log = () => {}; try { return thu(ten, chon, n, soMa); } finally { console.log = cu; } }
-const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1' };
-const MA_PHONG = /^(CK|KLT|OT|VLN|S11|G11)-/;
+const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1', MR10: 'p-mr10', G10: 'p-gk10' };
+const MA_PHONG = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10)-/;
 async function khoKhoa() {
   const fMK = path.join(R, 'kho-cau-hoi/MAT_KHAU_KHO.txt');
   const thieu = X.KHO_KHOA.filter(t => !fs.existsSync(path.join(R, t.tep)));
@@ -131,7 +131,7 @@ async function khoKhoa() {
     return g;
   });
   const cau = Object.values(mo.chuong).flatMap(c => c.bai.flatMap(b => b.cau_hoi));
-  if (cau.length !== tongCau) sai('kho khóa: gộp hai khối bị mất câu ' + cau.length + '/' + tongCau);
+  if (cau.length !== tongCau) sai('kho khóa: gộp các khối bị mất câu ' + cau.length + '/' + tongCau);
   window.HSDH_MO = mo; X.datLaiKho(); TaoDe.init({ cfg: window.HO_SO, data: window.HSDH_DATA, ve: () => {} });
   let dung = 0, dem = 0; const loaiRa = {};
   for (const c of X.nguon()) for (const b of c.bai) for (const q of b.cau_hoi) {
@@ -161,21 +161,21 @@ async function khoKhoa() {
   loiKX.slice(0, 10).forEach(sai);
   console.log('Xem kho khi dạy: ' + soAn + ' câu, ẩn đáp án kín ' + (soAn - loiKX.length) + '/' + soAn);
   const deKho = {};
-  for (const dl of ['11-1', '11-2', '12-1', '12-2']) {
+  for (const dl of ['10-1', '10-2', '10-3', '11-1', '11-2', '12-1', '12-2']) {
     const c = X.khoCua(dl), chon = {}; c.bai.forEach(b => chon[dl + ':' + b.ma] = 1);
     const co = X.demCo(chon), n = { tn: Math.min(18, co.tn), ds: Math.min(4, co.ds), tln: Math.min(6, co.tln) };
     for (let lan = 0; lan < 15; lan++) deKho[dl] = thuIm('Kho đã mở ' + dl, chon, n, 2, lan > 0);
   }
   /* danh sách cho phòng làm bài: mọi mã phải tìm được trong kho (theo cách tools/kho/tao_phong.js tra) */
-  for (const khoi of ['11', '12']) {
+  for (const khoi of ['10', '11', '12']) {
     const KHO = JSON.parse(fs.readFileSync(path.join(R, 'kho-cau-hoi/kho-' + khoi + '.json'), 'utf8')).cau, ten = new Set(KHO.flatMap(r => r.noi));
     for (const c of X.nguon().filter(c => c.dl.startsWith(khoi + '-'))) for (const b of c.bai) for (const q of b.cau_hoi) {
       if (/^N/.test(q.id)) continue;
-      const m = /^(CK|KLT|OT|VLN|S11|G11)-(.+)$/.exec(q.id), k = m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(q.id) ? 'chamdiem:' : 'hoso:') + q.id;
+      const m = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10)-(.+)$/.exec(q.id), k = m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(q.id) ? 'chamdiem:' : 'hoso:') + q.id;
       if (!ten.has(k)) sai('mã câu Tạo đề không tra được trong kho (tạo phòng sẽ thiếu): ' + c.dl + ':' + q.id);
     }
   }
-  for (const dl of ['11-2', '12-2']) {
+  for (const dl of ['10-2', '11-2', '12-2']) {
     const d = X.dsPhong(deKho[dl]), tong = ['tn', 'ds', 'tln'].reduce((t, k) => t + deKho[dl].cau[k].flat().length, 0);
     if (d.cau.length !== tong || !tong || /dap/.test(JSON.stringify(d))) sai('danh sách cho phòng sai ' + dl);
   }

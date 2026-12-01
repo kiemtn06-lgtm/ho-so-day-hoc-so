@@ -11,7 +11,7 @@ d) Thời gian quả cầu lăn trên mặt ngang 5 s.
 #q B9 II 25
 Một ô tô chạy với tốc độ 54 km/h trên đoạn đường thẳng thì người lái xe hãm phanh cho ô tô chạy thẳng chậm dần đều. Sau khi chạy thêm 250 m thì tốc độ của ô tô chỉ còn 5 m/s.
 a) Vận tốc ban đầu của ô tô trước khi hãm phanh là 20 m/s.
-b) Gia tốc của ô tô là 0,4 m/s².
+b) Độ lớn gia tốc của ô tô là 0,4 m/s².
 c) Sau 25 s kể từ khi hãm phanh, xe đi được 250 m.
 d) Sau 37,5 s kể từ lúc hãm phanh, xe dừng hẳn.
 => S Đ Đ Đ

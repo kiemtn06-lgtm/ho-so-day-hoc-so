@@ -9,7 +9,7 @@ Một vật chuyển động thẳng nhanh dần đều từ trạng thái đứ
 =: $s\sim t^2$: $\dfrac14$ đoạn đầu mất $4\sqrt{\tfrac14}=2$ s ⇒ $\dfrac34$ đoạn cuối mất $4-2=2$ s.
 
 #q B9 III 30
-Một ô tô chuyển động biến đổi đều, trong giây cuối cùng (trước lúc dừng hẳn) đi được 0,5 m. Tính gia tốc của ô tô theo đơn vị m/s²? (kết quả lấy 0 chữ số sau dấu phẩy thập phân)
+Một ô tô chuyển động biến đổi đều, trong giây cuối cùng (trước lúc dừng hẳn) đi được 0,5 m. Chọn chiều dương là chiều chuyển động, tính gia tốc của ô tô theo đơn vị m/s²? (kết quả lấy 0 chữ số sau dấu phẩy thập phân)
 => −1 (độ lớn 1)
 =: Xét ngược thời gian, giây cuối giống giây đầu của chuyển động nhanh dần từ nghỉ: $0{,}5=\dfrac{1}{2}|a|\cdot 1^2$ ⇒ $|a|=1$ m/s²; chọn chiều dương là chiều chuyển động thì $a=-1$ m/s².
 

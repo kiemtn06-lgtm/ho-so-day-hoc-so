@@ -5,6 +5,7 @@ Trên máy giáo viên: dòng nào cột cuối là `chưa` thì phải áp bả
 
 | Ngày | Phiếu | Tệp đã sửa | Cũ → mới | Đã áp vào nguồn trên máy |
 |---|---|---|---|---|
+| 2026-12-02 | (làm trên máy) | tools/k10_chuong2_mo_rong/src, bai-giang/k10-c2-mr, tools/ngan_hang_cham/src, phòng K10 Mở rộng và Giữa kì I | Giải lại câu khối 10: sửa số liệu rơi tự do (3 chỗ), B10 câu tr.39/40/41 (phương án trùng, không có phương án đúng), B9 (hai phương án cùng đúng, câu toa tàu, đơn vị cm/s², ý đúng sai thiếu đơn vị), B12 (đề ném đĩa mâu thuẫn, "cm" → "m" kèm đổi đáp án, "chữ số có nghĩa"); bỏ dấu ** thừa ở 4 câu | không cần |
 | 2026-11-24 | #19 | bai-giang/k10-B14.html | Slide 13 "Quán tính trong đời sống": hoàn tác phiếu #12, trả về 2 ảnh tĩnh ban đầu (Hình 14.4 đầu búa, 14.5 giật giấy), bỏ mô phỏng SVG và hàm `svgRun` | chưa |
 | 2026-11-23 | #16 | bai-giang/k11-B11.html, tools/k11_bai_giang/mo_phong/B11.js | Slide 11 (@10) mô phỏng lò vi sóng: thêm nút "▶ Video tham khảo 2" mở https://www.youtube.com/watch?v=D9_2qtD8flo (nút video cũ giữ nguyên) | chưa |
 | 2026-11-22 | #15 | bai-giang/k11-B11.html, tools/k11_bai_giang/mo_phong/B11.js | Slide 11 (@10) "Tổng hợp và so sánh thang sóng điện từ": thêm mô phỏng mới "Lò vi sóng nấu gà" (phân tử nước H₂O quay theo điện trường vi sóng 2,45 GHz, gà nóng lên và chuyển màu chín; thanh công suất, bật/tắt sóng) | chưa |

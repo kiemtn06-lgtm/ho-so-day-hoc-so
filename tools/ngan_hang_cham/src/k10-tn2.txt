@@ -26,7 +26,7 @@ LG: Đó là định nghĩa sai số hệ thống.
 nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 3
 nhom: tn-dothi-3gd
 anh: k10-dothi-3gd.png
-Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh **vận tốc trung bình** trong các giai đoạn 1, 2, 3.
+Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh vận tốc trung bình trong các giai đoạn 1, 2, 3.
 A. $v_2 < v_3 < v_1$.
 B. $v_1 = v_2 < v_3$.
 C. $v_3 < v_1 < v_2$.
@@ -37,7 +37,7 @@ LG: $v_1 = \dfrac{6}{3} = 2$ m/s; $v_2 = \dfrac{4-6}{1} = -2$ m/s; $v_3 = 0$. V�
 nguon: K10 - Trắc nghiệm 32 câu, mã 002, câu 13
 nhom: tn-dothi-3gd
 anh: k10-dothi-3gd.png
-Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh **tốc độ trung bình** trong các giai đoạn 1, 2, 3.
+Một chất điểm chuyển động được mô tả bằng đồ thị như hình bên. So sánh tốc độ trung bình trong các giai đoạn 1, 2, 3.
 A. $v_3 < v_2 = v_1$.
 B. $v_3 < v_1 < v_2$.
 C. $v_1 = v_2 < v_3$.

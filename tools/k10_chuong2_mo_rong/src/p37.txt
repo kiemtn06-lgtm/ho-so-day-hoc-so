@@ -1,5 +1,5 @@
 #q B9 III 37
-Cho đồ thị của chuyển động như hình, tính gia tốc của vật trong 40 s kể từ khi bắt đầu chuyển động, lấy đơn vị m/s²? (kết quả lấy đến 0 chữ số phần thập phân)
+Cho đồ thị của chuyển động như hình, tính gia tốc của vật trong 40 s kể từ khi bắt đầu chuyển động, lấy đơn vị cm/s²? (kết quả lấy đến 0 chữ số phần thập phân)
 [[IMG 37 1125 265 1815 830]]
 => 2
 =: $a=\dfrac{120-40}{40}=2$ m/s² (đọc trục vận tốc theo m/s; nếu trục ghi cm/s thì $a=2$ cm/s² $=0{,}02$ m/s²).

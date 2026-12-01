@@ -9,9 +9,9 @@ Một vật được ném theo phương ngang từ độ cao h so với mặt đ
 =: $t=\dfrac{L}{v_0}=\dfrac{120}{20}=6$ s ⇒ $h=\dfrac12\cdot 10\cdot 6^2=180$ m.
 
 #q B12 III 52
-Một diễn viên đóng thế phải thực hiện một pha hành động khi điều khiển chiếc mô tô nhảy khỏi vách đá cao 50 m. Xe máy phải rời khỏi vách đá với tốc độ bao nhiêu m/s để tiếp đất tại vị trí cách chân vách đá 90 m. Lấy g = 9,8 m/s², bỏ qua lực cản của không khí và xem chuyển động của mô tô khi rời vách đá là chuyển động ném ngang? (Kết quả lấy đến 1 chữ số có nghĩa).
+Một diễn viên đóng thế phải thực hiện một pha hành động khi điều khiển chiếc mô tô nhảy khỏi vách đá cao 50 m. Xe máy phải rời khỏi vách đá với tốc độ bao nhiêu m/s để tiếp đất tại vị trí cách chân vách đá 90 m. Lấy g = 9,8 m/s², bỏ qua lực cản của không khí và xem chuyển động của mô tô khi rời vách đá là chuyển động ném ngang? (Kết quả lấy đến 1 chữ số sau dấu phẩy thập phân).
 => 28,2
-=: $t=\sqrt{\dfrac{2\cdot 50}{9{,}8}}\approx 3{,}19$ s ⇒ $v_0=\dfrac{90}{3{,}19}\approx 28{,}2$ m/s (đề ghi "1 chữ số có nghĩa", hiểu là lấy 1 chữ số sau dấu phẩy).
+=: $t=\sqrt{\dfrac{2\cdot 50}{9{,}8}}\approx 3{,}19$ s ⇒ $v_0=\dfrac{90}{3{,}19}\approx 28{,}2$ m/s.
 
 #nhom B12 Chuyển động ném xiên
 #t B12 52

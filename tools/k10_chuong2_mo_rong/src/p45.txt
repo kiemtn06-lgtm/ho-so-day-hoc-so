@@ -1,5 +1,5 @@
 #q+ B11 I 45
-~ c. Bố trí thí nghiệm như hình.
+~ c. Bố trí thí nghiệm.
 ~ d. Đặt vật rơi vào vị trí nam châm điện, dùng ê ke vuông ba chiều để xác định vị trí ban đầu của vật. Ấn nút RESET trên mặt đồng hồ để đưa chỉ thị số về 0.000. Nhấn công tắc điện để kích thích vật rơi và khởi động đồng hồ đo thời gian hiện số.
 ~ e. Khi vật rơi và chắn các tia hồng ngoại của cổng quang điện, đồng hồ sẽ dừng. Đọc thời gian rơi trên đồng hồ và ghi số liệu vào bảng.
 A. c – a – d – e – b.

@@ -45,12 +45,12 @@ D. $4\sqrt{2}$ s.
 
 #q B10 I 40
 (SBT-KNTT) Thả vật rơi tự do từ độ cao h xuống đất. Công thức tính vận tốc của vật khi chạm đất là:
-A. $v=2\sqrt{gh}$
+A. $v=\sqrt{2gh}$
 B. $v=gh$
 C. $v=2gh$
 D. $v=\sqrt{gh}$
-=> Không có
-=: Công thức đúng là $v=\sqrt{2gh}$, không có trong bốn phương án (bản gốc in sai; SBT-KNTT có phương án $v=\sqrt{2gh}$). Giáo viên nên sửa một phương án thành $v=\sqrt{2gh}$.
+=> A
+=: $v^2=2gh$ ⇒ $v=\sqrt{2gh}$.
 
 #q B10 I 40
 (SBT-KNTT) Một vật được thả rơi tự do từ độ cao 9,8 m xuống đất. Bỏ qua lực cản của không khí. Lấy gia tốc rơi tự do g = 9,8 m/s². Vận tốc v của vật trước khi chạm đất bằng

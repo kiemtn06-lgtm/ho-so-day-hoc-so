@@ -4,7 +4,7 @@ b) Vận tốc ban đầu của đĩa ném là $v_0=20$ m/s.
 c) Độ cao cực đại mà đĩa đạt được so với mặt đất là 11,7 m.
 d) Vận tốc lúc chạm đất của đĩa là 40 m/s.
 => S Đ Đ S
-=: Quỹ đạo là một nhánh parabol. $v_0\cos 45^\circ=\dfrac{60}{3\sqrt2}=10\sqrt2$ ⇒ $v_0=20$ m/s. $h_{\max}=1{,}7+\dfrac{20^2\cdot 0{,}5}{20}=11{,}7$ m. Khi chạm đất $v=\sqrt{v_0^2+2gh_0}=\sqrt{400+34}\approx 20{,}8$ m/s, không phải 40 m/s. (Lưu ý: số liệu của đề chưa khớp nhau; với $v_0=20$ m/s thì đĩa chỉ bay khoảng 2,94 s và xa khoảng 41,6 m.)
+=: Quỹ đạo là một nhánh parabol. Ở điểm cao nhất $v_y=0$ ⇒ $v_0\sin 45^\circ=g\cdot\sqrt2=10\sqrt2$ ⇒ $v_0=20$ m/s. $h_{\max}=1{,}7+\dfrac{20^2\cdot 0{,}5}{20}=11{,}7$ m. Khi chạm đất $v=\sqrt{v_0^2+2gh_0}=\sqrt{400+34}\approx 20{,}8$ m/s, không phải 40 m/s.
 
 #q B12 II 57
 Một vật được ném từ một điểm M ở độ cao h = 45 m với vận tốc ban đầu $v_0=20$ m/s xiên lên theo phương hợp với phương nằm ngang một góc 45°. Lấy g = 10 m/s², bỏ qua lực cản của không khí.
@@ -17,12 +17,12 @@ d) Độ dịch chuyển của vật từ lúc ném đến lúc chạm đất l�
 
 #q B12 II 57
 Từ mặt đất một quả cầu được ném theo phương hướng lên hợp với phương ngang một góc 60° với vận tốc 20 m/s.
-a) Phương trình quỹ đạo của quả cầu là $y=\sqrt{3}x-\dfrac{x^2}{20}$ (cm).
+a) Phương trình quỹ đạo của quả cầu là $y=\sqrt{3}x-\dfrac{x^2}{20}$ (m).
 b) Độ cao cực đại vật đạt được so với mặt đất là 10 m.
-c) Tầm bay xa của vật là $20\sqrt{3}$ (cm).
+c) Tầm bay xa của vật là $20\sqrt{3}$ (m).
 d) Vận tốc của vật lúc chạm đất là 10 m/s.
-=> S S S S
-=: $y=\sqrt3x-\dfrac{10}{2\cdot 400\cdot 0{,}25}x^2=\sqrt3x-\dfrac{x^2}{20}$ với x, y tính bằng **m** (ý a, c ghi cm nên sai). $H=\dfrac{400\cdot 0{,}75}{20}=15$ m. $L=\dfrac{400\sin 120^\circ}{10}=20\sqrt3$ m. Chạm đất cùng độ cao nên $v=20$ m/s.
+=> Đ S Đ S
+=: $y=\sqrt3x-\dfrac{10}{2\cdot 400\cdot 0{,}25}x^2=\sqrt3x-\dfrac{x^2}{20}$ với x, y tính bằng m. $H=\dfrac{400\cdot 0{,}75}{20}=15$ m. $L=\dfrac{400\sin 120^\circ}{10}=20\sqrt3$ m. Chạm đất cùng độ cao nên $v=20$ m/s.
 
 #q B12 III 57
 Một vật được ném xiên từ mặt đất với vận tốc ban đầu có độ lớn $v_0=50$ m/s. Khi lên tới điểm cao nhất, vận tốc của vật có độ lớn là 40 m/s. Bỏ qua sức cản của không khí, lấy $g=10\ \text{m/s}^2$. Góc ném α so với phương ngang bằng bao nhiêu độ? (Kết quả lấy sau dấu phẩy 1 chữ số thập phân)

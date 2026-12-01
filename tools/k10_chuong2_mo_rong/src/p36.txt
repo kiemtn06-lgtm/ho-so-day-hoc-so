@@ -3,7 +3,7 @@ Cho đồ thị (v – t) vẽ ở Hình bên. Biết mỗi cạnh của ô vuô
 [[IMG 36 935 245 1640 930]]
 a) Vật chuyển thẳng chậm dần đều với vận tốc ban đầu là 4 m/s.
 b) Vận tốc của vật tại thời điểm $t_A$ là 20 m/s.
-c) Độ dịch chuyển của chuyển động là 60 m.
+c) Độ dịch chuyển của vật trong 6 s đầu là 60 m.
 d) Giá trị của gia tốc là 2 m/s².
 => S S Đ Đ
 =: Mỗi ô: 2 m/s và 1 s. $v_0=4$ m/s, sau 6 s đạt 16 m/s: $a=2$ m/s², nhanh dần đều. $t_A=3$ s ⇒ $v_A=4+2\cdot 3=10$ m/s. Độ dịch chuyển trong 6 s: $\dfrac{(4+16)\cdot 6}{2}=60$ m.

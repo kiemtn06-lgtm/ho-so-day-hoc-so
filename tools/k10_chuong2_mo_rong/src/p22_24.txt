@@ -45,7 +45,7 @@ D. Chuyển động tròn đều.
 =: Độ dịch chuyển tăng/giảm đều là chuyển động thẳng đều. Chuyển động tròn đều có vận tốc đổi hướng nên là chuyển động biến đổi.
 
 #q B8 I 23
-(SBT-KNTT) Chuyển động nào sau đây không phải là chuyển động biến đổi đều?
+(SBT-KNTT) Chuyển động nào sau đây không phải là chuyển động thẳng biến đổi đều?
 A. Viên bi lăn xuống trên máng nghiêng.
 B. Vật rơi từ trên cao xuống đất.
 C. Hòn đá bị ném theo phương nằm ngang.
@@ -102,11 +102,11 @@ D. Lúc vận tốc bằng 4 m/s thì sau 2 s vận tốc của nó bằng 12 m/
 #q B9 I 23
 Phương trình nào sau đây là phương trình độ dịch chuyển của một vật chuyển động thẳng chậm dần đều dọc theo trục Ox?
 A. $s=2t-3t^2$.
-B. $d=5t^2-2t$.
+B. $d=5t^2+2t$.
 C. $v=4-t$.
 D. $x=2-5t-t^2$.
 => A
-=: $s=2t-3t^2$: $v_0=2$ m/s, $a=-6$ m/s², $a.v_0<0$ nên chậm dần đều. (Ghi chú: ở B, $v_0=-2$ m/s, $a=10$ m/s² cũng trái dấu nên vật chậm dần trong 0,2 s đầu rồi nhanh dần; D nhanh dần; C là phương trình vận tốc.)
+=: $s=2t-3t^2$: $v_0=2$ m/s, $a=-6$ m/s², $a.v_0<0$ nên chậm dần đều. B và D nhanh dần đều; C là phương trình vận tốc.
 
 #q B9 I 23
 Một người bắt đầu chuyển động thẳng biến đổi đều từ trung tâm Tô Hoàng ra Cầu Giấy. Đến Cầu Giấy học sinh có vận tốc 2 m/s. Hỏi khi về đến nhà học sinh có vận tốc bao nhiêu? Biết rằng Cầu Giấy về đến nhà bằng ba lần từ trung tâm Tô Hoàng ra Cầu Giấy.

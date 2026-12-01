@@ -1,7 +1,7 @@
-/* Kho câu hỏi dùng chung, BƯỚC 3: dựng PHÒNG LÀM BÀI từ kho (khối 11 hoặc 12).
+/* Kho câu hỏi dùng chung, BƯỚC 3: dựng PHÒNG LÀM BÀI từ kho (khối 10, 11 hoặc 12).
    Chọn câu bằng một trong hai cách:
      --de <tệp.json>     tệp "Danh sách câu cho phòng" tải từ Tạo đề kiểm tra của hồ sơ
-     --bai B9,B10        mọi câu dùng được của các bài (khối 12; khối 11 thì thêm --khoi 11)
+     --bai B9,B10        mọi câu dùng được của các bài (khối 12; khối 10, 11 thì thêm --khoi 10 hoặc --khoi 11)
    Chạy: node tools/kho/gom.js <khối>
          node tools/kho/tao_phong.js <thư mục phòng MỚI> --de de.json [--ten "Tên phòng"] [--mau D:/phong-chuong-2-chat-khi]
    Phần chạy máy chủ (server.js, public/, qua_trinh.js) chép từ phòng mẫu; câu hỏi, đáp án, hình lấy từ kho.
@@ -15,16 +15,16 @@ const co = k => { const i = a.indexOf(k); return i >= 0 ? a[i + 1] : ''; };
 const RAP = a[0] && !a[0].startsWith('--') ? path.resolve(a[0]) : '';
 /* khối: đọc từ mã câu của tệp --de ("11-2:..."), hoặc --khoi */
 const KHOI = co('--de') ? String((JSON.parse(fs.readFileSync(co('--de'), 'utf8')).cau || [''])[0]).slice(0, 2) : (co('--khoi') || '12');
-if (KHOI !== '11' && KHOI !== '12') { console.error('Chỉ dựng được phòng khối 11 hoặc 12.'); process.exit(1); }
-const MAU = path.resolve(co('--mau') || (KHOI === '11' ? 'D:/phong-tuong-tac-k11-chuong-2' : 'D:/phong-chuong-2-chat-khi'));
+if (!['10', '11', '12'].includes(KHOI)) { console.error('Chỉ dựng được phòng khối 10, 11 hoặc 12.'); process.exit(1); }
+const MAU = path.resolve(co('--mau') || { 10: 'D:/phong-k10-chuong2-mo-rong', 11: 'D:/phong-tuong-tac-k11-chuong-2', 12: 'D:/phong-chuong-2-chat-khi' }[KHOI]);
 if (!RAP || (!co('--de') && !co('--bai'))) { console.error('Cách dùng: node tools/kho/tao_phong.js <thư mục phòng mới> (--de tệp.json | --bai B9,B10) [--ten "Tên"]'); process.exit(1); }
 if (fs.existsSync(RAP) && fs.readdirSync(RAP).length && !fs.existsSync(path.join(RAP, 'tao_tu_kho.json'))) { console.error('Thư mục này đã có nội dung không phải do công cụ tạo. Chọn thư mục mới.'); process.exit(1); }
 
 const KHO = JSON.parse(fs.readFileSync(path.join(RA, 'kho-' + KHOI + '.json'), 'utf8')).cau;
 const theoTen = new Map(); KHO.forEach(r => r.noi.forEach(n => theoTen.set(n, r)));
-const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1' };
+const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1', MR10: 'p-mr10', G10: 'p-gk10' };
 function timMa(k) { /* mã trong Tạo đề "12-2:CK-B9-TH-I-04" -> câu trong kho */
-  const id = k.slice(k.indexOf(':') + 1), m = /^(CK|KLT|OT|VLN|S11|G11)-(.+)$/.exec(id);
+  const id = k.slice(k.indexOf(':') + 1), m = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10)-(.+)$/.exec(id);
   return theoTen.get(m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(id) ? 'chamdiem:' : 'hoso:') + id);
 }
 let chon = [], ten = co('--ten');
