@@ -5,6 +5,7 @@ Trên máy giáo viên: dòng nào cột cuối là `chưa` thì phải áp bả
 
 | Ngày | Phiếu | Tệp đã sửa | Cũ → mới | Đã áp vào nguồn trên máy |
 |---|---|---|---|---|
+| 2026-12-02 | (làm trên máy) | on-tap/k12-chuong2.html, bai-giang/k12-chuong2.html | Bài 12 K12, ảnh slide 12 "Ý nghĩa Vật lí & Khái niệm mới" (khối `pp12`, khoá "12"): tiêu đề "Tốc độ căn quần phương (v_rms)" → "Tốc độ căn quân phương" (xóa dấu huyền thừa trên ảnh, không đổi chữ khác) | chưa |
 | 2026-12-02 | (làm trên máy) | tools/k10_chuong2_mo_rong/src/p22_24.txt, p49.txt, bai-giang/k10-c2-mr, nguon/lib/tao_de.js, phòng K10 Mở rộng và Giữa kì I | Soát nốt câu còn nghi: viết lại lời đề B9 (học sinh đi từ Tô Hoàng về nhà) và B12 (vật ném ngang trong không khí), gộp bản trùng; bỏ câu mục tiêu bài thực hành đo tốc độ (hai phương án có thể tranh cãi) khỏi kho và phòng Giữa kì I; hai câu Chương III (B15-W-DS2, B17-TLN5) không rút ra đề | không cần |
 | 2026-12-02 | (làm trên máy) | tools/k10_chuong2_mo_rong/src, bai-giang/k10-c2-mr, tools/ngan_hang_cham/src, phòng K10 Mở rộng và Giữa kì I | Giải lại câu khối 10: sửa số liệu rơi tự do (3 chỗ), B10 câu tr.39/40/41 (phương án trùng, không có phương án đúng), B9 (hai phương án cùng đúng, câu toa tàu, đơn vị cm/s², ý đúng sai thiếu đơn vị), B12 (đề ném đĩa mâu thuẫn, "cm" → "m" kèm đổi đáp án, "chữ số có nghĩa"); bỏ dấu ** thừa ở 4 câu | không cần |
 | 2026-11-24 | #19 | bai-giang/k10-B14.html | Slide 13 "Quán tính trong đời sống": hoàn tác phiếu #12, trả về 2 ảnh tĩnh ban đầu (Hình 14.4 đầu búa, 14.5 giật giấy), bỏ mô phỏng SVG và hàm `svgRun` | chưa |
