@@ -142,8 +142,8 @@ d) Phương trình dao động của vật (1) là $x_{1} = \sqrt{3}.\cos \left(
 Một vật dao động điều hoà với biên độ $6\ \text{cm}$, tần số góc $\omega =10\pi\ \text{rad}/s$. Chọn gốc tọa độ $O$ trùng với vị trí cân bằng của vật, gốc thời gian lúc vật bắt đầu chuyển động từ vị trí biên dương.
 a) Quỹ đạo chuyển động của vật là một đường hình sin.
 b) Ngay sau thời điểm t = 0, vật chuyển động cùng chiều dương.
-c) Phương trình dao động của vật là $x=6\cos \left(10\pi t-\dfrac{\pi}{6}\right)$ cm.
-d) Cho π = 3,14 thì độ lớn của độ lệch pha dao động tại hai thời điểm $t_{1}$ = 0 và $t_{2}$ = 0,05s là 1,59 rad.
+c) Phương trình dao động của vật là $x=6\cos \left(10\pi t-\dfrac{\pi}{6}\right)$ cm.
+d) Cho π = 3,14 thì độ lớn của độ lệch pha dao động tại hai thời điểm $t_{1}$ = 0 và $t_{2}$ = 0,05s là 1,57 rad.
 => S S S Đ
 
 #q B2 III
@@ -177,10 +177,10 @@ Hình bên là đồ thị li độ x theo thời gian t của một vật dao �
 Pit-tông bên trong động cơ đốt trong dao động lên và xuống khi động cơ hoạt động. Dao động này được coi là dao động điều hòa với phương trình li độ x = 4cos(4πt) (x tính bằng cm, t tính bằng s).
 **a)** Tính pha dao động của pit-tông tại thời điểm 0,5 s.
 **b)** Tính tốc độ trung bình của pit-tông trong khoảng thời gian 6,0 giây (kể từ lúc t = 0).
-=> a) π/2 rad. b) 32 cm/s.
+=> a) 2π rad. b) 32 cm/s.
 
 #q B2 TL
-Thực hiện thí nghiệm với thiết bị ghi đồ thị dao động điều hoà của một con lắc lò xo được kết quả như hình vẽ bên. Biết quả nặng có khối lượngS 100g, lò xo nhẹ có độ cứng k = 100N/m và chu kỳ dao động tự do của con lắc lò xo tính bằng công thức T = 2π$\sqrt{\dfrac{m}{k}}$. Lấy π $\approx \sqrt{10}$.
+Thực hiện thí nghiệm với thiết bị ghi đồ thị dao động điều hoà của một con lắc lò xo được kết quả như hình vẽ bên. Biết quả nặng có khối lượng 100 g, lò xo nhẹ có độ cứng k = 100N/m và chu kỳ dao động tự do của con lắc lò xo tính bằng công thức T = 2π$\sqrt{\dfrac{m}{k}}$. Lấy π $\approx \sqrt{10}$.
 [[IMG image13.png 16.5]]
 **a)** Tính tần số góc của dao động.
 **b)** Xác định pha của dao động tại thời điểm t = $\dfrac{1}{30}$ s.

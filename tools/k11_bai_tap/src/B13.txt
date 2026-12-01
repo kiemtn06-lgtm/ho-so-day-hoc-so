@@ -108,7 +108,7 @@ Một dây đàn hồi dài 0,6 m hai đầu cố định dao động tạo són
 => 0,4
 
 #q B13 III
-Trên sợi dây đàn hồi có chiều dài L = 1,2 m (hai đầu cố định), người ta tạo ra sóng dừng có hình dạng như Hình 3 (3 bụng sóng). Biết tần số rung của sợi dây là f = 13,3 Hz. Tốc độ truyền sóng trên dây là bao nhiêu m/s? Kết quả làm tròn đến hàng phần mười.
+Trên sợi dây đàn hồi có chiều dài L = 1,2 m (hai đầu cố định), người ta tạo ra sóng dừng có 3 bụng sóng. Biết tần số rung của sợi dây là f = 13,3 Hz. Tốc độ truyền sóng trên dây là bao nhiêu m/s? Kết quả làm tròn đến hàng phần mười.
 => 10,6
 
 #q B13 III

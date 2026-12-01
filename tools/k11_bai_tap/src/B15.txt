@@ -13,7 +13,7 @@ Hình bên là bộ thí nghiệm đo tốc độ truyền âm dụng cụ số 
 [[IMG image132c0.png 3.8]]
 A. máy phát tần số phát ra tín hiệu có dạng sin.
 B. loa phát ra sóng âm.
-C. ống trụ làm bằng thủy tinh trong suất.
+C. ống trụ làm bằng thủy tinh trong suốt.
 D. pittông làm bằng thép bọc nhựa.
 => A
 
@@ -22,7 +22,7 @@ Trong thí nghiệm đo tốc độ truyền âm trong không khí, dụng cụ 
 A. loa.
 B. pittông làm bằng thép bọc nhựa.
 C. máy phát tần số phát ra tín hiệu có dạng sin.
-D. ống trụ làm bằng thủy tinh trong suất.
+D. ống trụ làm bằng thủy tinh trong suốt.
 => A
 
 #q B15 I
@@ -43,19 +43,19 @@ D. bằng không.
 
 #q B15 I
 Trong thí nghiệm đo tốc độ truyền âm bằng ống cộng hưởng, gọi chiều cao của cột không khí trong ống là $l_{1}$ và $l_{2}$ khi tai ta nghe liên tiếp hai lần âm to nhất. Liên hệ giữa bước sóng λ và $l_{1}$, $l_{2}$ là
-A. $l_{2}$ - $l_{1}$ = $\dfrac{}{2}$.
-B. $l_{2}$ - $l_{1}$ = $\dfrac{}{4}$.
-C. $l_{2}$ - $l_{1}$ =.
-D. $l_{2}$ - $l_{1}$ = 2.
+A. $l_{2}-l_{1}=\dfrac{\lambda}{2}$.
+B. $l_{2}-l_{1}=\dfrac{\lambda}{4}$.
+C. $l_{2}-l_{1}=\lambda$.
+D. $l_{2}-l_{1}=2\lambda$.
 => A
 
 #q B15 II
 Trong thí nghiệm đo tốc độ truyền âm bằng bộ dụng cụ thực hành như hình. Phát biểu sau đây là đúng hay sai?
 [[IMG image132c0.png 3.8]]
-a) Âm truyền trong không khí có dạng hình sin.
+a) Khi máy phát tần số phát tín hiệu hình sin, sóng âm do loa phát ra là sóng hình sin.
 b) Để xác định tốc độ truyền âm, cần xác định được thời gian âm truyền từ nguồn đến máy thu.
-c) Đo tốc độ truyền âm là phép đo gián tiếp.
-d) Đo tốc độ truyền âm là một trong những ứng dụng của hiện tượng sóng dừng
+c) Đo tốc độ truyền âm là phép đo gián tiếp.
+d) Đo tốc độ truyền âm là một trong những ứng dụng của hiện tượng sóng dừng
 => Đ S Đ Đ
 
 #q B15 II

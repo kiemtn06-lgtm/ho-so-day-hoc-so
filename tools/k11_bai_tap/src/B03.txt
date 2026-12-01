@@ -17,7 +17,7 @@ D. đường elip.
 => C
 
 #q B3 I
-Một vật dao động điều hòa có có phương trình li độ là $x=A\cos \left(\omega t+\varphi \right)$ với A > 0. Vận tốc cực đại của dao động là
+Một vật dao động điều hòa có phương trình li độ là $x=A\cos \left(\omega t+\varphi \right)$ với A > 0. Vận tốc cực đại của dao động là
 A. $v_{\max}=\omega^{2}A$.
 B. $v_{\max}=-\omega^{2}A$.
 C. $v_{\max}=\omega A$.
@@ -33,7 +33,7 @@ D. $a=\omega^{2}A\sin \left(\omega t+\varphi \right)$.
 => B
 
 #q B3 I
-Một vật dao động điều hòa có có phương trình li độ là $x=A\cos \left(\omega t+\varphi \right)$ với A > 0. Giá trị cực đại của gia tốc là
+Một vật dao động điều hòa có phương trình li độ là $x=A\cos \left(\omega t+\varphi \right)$ với A > 0. Giá trị cực đại của gia tốc là
 A. $a_{\max}=\omega^{2}A$.
 B. $a_{\max}=-\omega^{2}A$.
 C. $a_{\max}=\omega A$.
@@ -87,7 +87,7 @@ a) Vận tốc biến đổi cùng pha với li độ.
 b) Theo đồ thị, vận tốc của vật có độ lớn cực đại lần đầu tiên ở thời điểm t = 0,4 s.
 c) Tại thời điểm t = 0,1 s, vật ở vị trí cân bằng.
 d) Biên độ dao động của vật là 20 cm.
-=> S Đ Đ S
+=> S Đ S S
 
 #q B3 II
 Cho đồ thị biểu diễn gia tốc a theo thời gian t của một vật dao động điều hòa như hình. Trong đó A là biên độ dao động, ω là tần số góc. Các phát biểu sau đây đúng hay sai?
@@ -100,13 +100,14 @@ d) Đồ thị biểu diễn li độ x theo thời gian t tương ứng dao đ�
 => Đ Đ S S
 
 #q B3 III
-Một vật dao động điều hòa trên trục Ox. Quan sát đồ thị vận tốc – thời gian của một vật dao động điều hòa dưới đây. Tính gia tốc cực đại của vật theo đơn vị cm/s² (Kết quả làm tròn đến hàng đơn vị)
+Một vật dao động điều hòa trên trục Ox. Quan sát đồ thị vận tốc – thời gian của một vật dao động điều hòa dưới đây. Tính gia tốc cực đại của vật theo đơn vị cm/s² (Kết quả làm tròn đến hàng đơn vị)
 [[IMG image34.png 7.9]]
 => 40
 
 #q B3 III
 Một vật dao động điều hòa với phương trình x = 4cos(2πt) (x tính bằng cm, t tính bằng s). Vận tốc cực tiểu của vật là y.π (cm/s). Tìm y.
-=> -3
+=> -8
+=: $v=-8\pi\sin(2\pi t)$ (cm/s) nên vận tốc cực tiểu là $-8\pi$ cm/s, suy ra y = −8.
 
 #q B3 III
 Một chất điểm dao động điều hòa trên trục Ox với chu kì T. Vị trí cân bằng của chất điểm trùng với gốc tọa độ. Khoảng thời gian ngắn nhất để chất điểm đi từ vị trí vận tốc cực đại đến vị trí vận tốc cực tiểu là $\dfrac{T}{a}$. Hãy tìm a.
@@ -130,12 +131,14 @@ Một vật dao động điều hòa trên trục Ox. Quan sát đồ thị gia 
 Trong kĩ thuật cơ khí, pit-tông của một động cơ đốt trong khi hoạt động sẽ tạo ra những dao động được xem gần đúng là dao động điều hòa với phương trình $x=2\cos (180\pi t)$ mm.
 a) Viết phương trình vận tốc của một điểm trên pit-tông.
 b) Tại sao không thể nói "Pit-tông chuyển động nhanh dần đều từ điểm biên về vị trí cân bằng"?
+=> a) $v=-360\pi \sin \left(180\pi t\right)$ mm/s.
+=: **b)** Gia tốc $a=-\omega^{2}x$ thay đổi theo li độ: càng gần vị trí cân bằng, độ lớn gia tốc càng giảm. Vật chuyển động nhanh dần nhưng gia tốc không phải hằng số nên không phải nhanh dần đều.
 
 #q B3 TL
 Một vật dao động điều hòa trên trục Ox. Hình bên là đồ thị biểu diễn sự phụ thuộc của vận tốc v vào thời gian t.
 [[IMG image40c0.png 7.4]]
 a) Tính chu kì dao động của vật.
-b) Tính gia tốc của vật khi vật có li độ là -4 cm.
+b) Tính độ lớn gia tốc cực đại của vật.
 => a) 4/3 s; b) 6π cm/s².
 
 #q B3 TL
@@ -143,5 +146,5 @@ Một con lắc lò xo dao động điều hòa có đồ thị biểu diễn đ
 [[IMG image41.png 9.5]]
 a) Tính tần số góc của con lắc đó.
 b) Chọn mốc thời gian lúc con lắc tại vị trí cân bằng theo chiều dương. Hãy viết phương trình vận tốc theo thời gian của con lắc trên.
-=> a) 10 rad/s
-=: **b)** $x=-0{,}4\sin \left(5t-\dfrac{\pi}{2}\right)$ m/s.
+=> a) 5 rad/s
+=: **b)** $v=-0{,}4\sin \left(5t-\dfrac{\pi}{2}\right)$ m/s.

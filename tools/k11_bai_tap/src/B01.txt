@@ -76,7 +76,7 @@ D. 14 cm.
 => B
 
 #q B1 II
-Tại nơi có lực ma sát không đáng kể, người ta cho một con lắc đơn dao động với góc lệch nhỏ $(\le$ 10°). Vị trí của vật xác định bằng một cảm biến khoảng cách kết nối với máy tính. Trên màn hình máy tính hiển thị đồ thị li độ - thời gian. Nhận xét tính đúng hoặc sai của các thông tin sau
+Tại nơi có lực ma sát không đáng kể, người ta cho một con lắc đơn dao động với góc lệch nhỏ (α ≤ 10°). Vị trí của vật xác định bằng một cảm biến khoảng cách kết nối với máy tính. Trên màn hình máy tính hiển thị đồ thị li độ - thời gian. Nhận xét tính đúng hoặc sai của các thông tin sau
 [[IMG image4.png 11.3]]
 a) Dao động của con lắc đơn là dao động điều hòa.
 b) Biên độ dao động là 1,0 cm.
@@ -108,7 +108,7 @@ Một vật nhỏ dao động điều hòa có đồ thị li độ - thời gia
 [[IMG image6c0.png 8.4]]
 **a)** Tính độ dịch chuyển của vật từ thời điểm ban đầu (t = 0) đến thời điểm t = 0,5 s.
 **b)** Tính tốc độ trung bình của vật trong khoảng thời gian 0,75 s kể từ lúc bắt đầu dao động.
-=> a) 20 cm. b) 22,2 cm/s.
+=> a) 20 cm. b) 40 cm/s.
 
 #q B1 TL
 Một vật nhỏ dao động điều hòa có đồ thị li độ - thời gian như hình vẽ

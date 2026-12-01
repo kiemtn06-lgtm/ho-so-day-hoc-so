@@ -83,11 +83,11 @@ d) Tốc độ truyền sóng là 16 cm/s.
 => Đ S Đ Đ
 
 #q B8 II
-Nhận định nào sau đây là đúng hay sai về tốc độ truyền sóng?
+Nhận định nào sau đây là đúng hay sai về tốc độ truyền sóng?
 a) Tốc độ truyền sóng không thay đổi khi sóng truyền từ không khí vào nước.
 b) Tốc độ truyền sóng luôn bằng tốc độ dao động của phân tử có sóng truyền qua.
-c) Tốc độ truyền sóng được xác định bằng công thức v = λf với λ là bước sóng, f là tần số sóng.
-d) Tốc độ truyền sóng cơ học phụ thuộc vào đặc tính của môi trường truyền như mật độ vật chất, độ đàn hồi và nhiệt độ,….. của môi trường.
+c) Tốc độ truyền sóng được xác định bằng công thức v = λf với λ là bước sóng, f là tần số sóng.
+d) Tốc độ truyền sóng cơ học phụ thuộc vào đặc tính của môi trường truyền như mật độ vật chất, độ đàn hồi và nhiệt độ,….. của môi trường.
 => S S Đ Đ
 
 #q B8 III
@@ -103,7 +103,7 @@ Tại một điểm O trên mặt nước có một nguồn dao động điều 
 => 40
 
 #q B8 III
-Năm 2011 tại Nhật Bản, một trận động đất khởi phát ngoài khơi hòn đảo Honshu tạo nên sóng thần đổ xô từng đợt với tốc độ tiếp cận khoảng 800 km/h cách bờ biển khoảng 150 km. Tính thời gian (theo đơn vị phút) đợt sóng đầu tiên truyền tâm chấn đến bờ biển. Làm tròn kết quả đến chữ số hàng phần mười.
+Năm 2011 tại Nhật Bản, một trận động đất khởi phát ngoài khơi hòn đảo Honshu tạo nên sóng thần đổ xô từng đợt với tốc độ tiếp cận khoảng 800 km/h cách bờ biển khoảng 150 km. Tính thời gian (theo đơn vị phút) đợt sóng đầu tiên truyền từ tâm chấn đến bờ biển. Làm tròn kết quả đến chữ số hàng phần mười.
 => 11,3
 
 #q B8 III

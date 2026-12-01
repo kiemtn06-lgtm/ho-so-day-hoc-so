@@ -28,3 +28,6 @@ goi-da-soat*.json
 
 # Kho câu hỏi dùng chung (bản gom trên máy, có đáp án của phòng thi): KHÔNG đưa lên kho công khai
 kho-cau-hoi/
+
+# danh sách sửa câu của phòng K11 (có đáp án phòng): chỉ trên máy
+tools/k11_bai_tap/hk1/sua_sau.py

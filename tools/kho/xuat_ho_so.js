@@ -1,25 +1,28 @@
 /* Kho câu hỏi dùng chung, BƯỚC 2: đưa những câu CHỈ CÓ Ở PHÒNG LÀM BÀI vào Tạo đề của hồ sơ, ở dạng MÃ HÓA.
-   Câu đã công khai sẵn trong hồ sơ (nguon/data/k12-2.js, ngan_hang.js) giữ nguyên, không xuất lại.
+   Câu đã công khai sẵn trong hồ sơ (nguon/data) giữ nguyên, không xuất lại.
    Đề, hình, đáp án, lời giải mã hóa AES-256-GCM, khóa suy từ mật khẩu (PBKDF2-SHA256). Trên trang công khai không đọc được gì
    nếu không có mật khẩu. Mật khẩu ở kho-cau-hoi/MAT_KHAU_KHO.txt (chỉ trên máy; chưa có thì tự tạo; sửa tệp rồi chạy lại để đổi).
-   Chạy: node tools/kho/gom_k12.js  &&  node tools/kho/xuat_ho_so.js
-   Ra: ngan-hang/kho-khoa-12.js (đưa lên mạng được) và kho-cau-hoi/xuat-12.json (bản chưa mã hóa, chỉ trên máy, để kiểm thử). */
+   Chạy: node tools/kho/gom.js <khối>  &&  node tools/kho/xuat_ho_so.js <khối>      (khối = 11 hoặc 12; hai khối chung mật khẩu)
+   Ra: ngan-hang/kho-khoa-<khối>.js (đưa lên mạng được) và kho-cau-hoi/xuat-<khối>.json (bản chưa mã hóa, chỉ trên máy, để kiểm thử). */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.join(__dirname, '..', '..'), RA = path.join(R, 'kho-cau-hoi');
-const KHO = JSON.parse(fs.readFileSync(path.join(RA, 'kho-12.json'), 'utf8')).cau;
-const NGHI = JSON.parse(fs.readFileSync(path.join(RA, 'nghi-trung-12.json'), 'utf8'));
+const KHOI = process.argv[2];
+if (KHOI !== '11' && KHOI !== '12') { console.error('Cách dùng: node tools/kho/xuat_ho_so.js 11|12'); process.exit(1); }
+const KHO = JSON.parse(fs.readFileSync(path.join(RA, 'kho-' + KHOI + '.json'), 'utf8')).cau;
+const NGHI = JSON.parse(fs.readFileSync(path.join(RA, 'nghi-trung-' + KHOI + '.json'), 'utf8'));
 global.window = {};
-for (const f of ['k12-2.js', 'ngan_hang.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+for (const f of KHOI === '12' ? ['k12-2.js', 'ngan_hang.js'] : ['ngan_hang.js', 'k11_bt.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 eval(fs.readFileSync(path.join(R, 'nguon/data/../config.js'), 'utf8'));
-const SUA = JSON.parse(fs.readFileSync(path.join(__dirname, 'sua_kho_k12.json'), 'utf8'));
+const SUA = JSON.parse(fs.readFileSync(path.join(__dirname, 'sua_kho_k' + KHOI + '.json'), 'utf8'));
 const katex = require(path.join(R, 'nguon/lib/katex.js'));
 const NH = window.HSDH_NH;
 
-const CHUONG = { '12-1': NH.chuong['12-1'].chuong, '12-2': NH.chuong['12-2'].chuong };
+const CAC_CHUONG = [KHOI + '-1', KHOI + '-2'];
+const CHUONG = {}; CAC_CHUONG.forEach(k => { CHUONG[k] = NH.chuong[k].chuong; });
 const TEN_BAI = {};
-window.HSDH_DATA['12-2'].bai.forEach(b => { TEN_BAI[b.ma] = b.ten; });
-for (const k of ['12-1', '12-2']) NH.chuong[k].bai.forEach(b => { if (!TEN_BAI[b.ma]) TEN_BAI[b.ma] = b.ten; });
-const TIEN = { 'p-chatkhi': 'CK', 'p-khilituong': 'KLT', 'p-ontap': 'OT', 'p-nhiet': 'VLN' };
+if (KHOI === '12') window.HSDH_DATA['12-2'].bai.forEach(b => { TEN_BAI[b.ma] = b.ten; });
+for (const k of CAC_CHUONG) NH.chuong[k].bai.forEach(b => { if (!TEN_BAI[b.ma]) TEN_BAI[b.ma] = b.ten; });
+const TIEN = { 'p-chatkhi': 'CK', 'p-khilituong': 'KLT', 'p-ontap': 'OT', 'p-nhiet': 'VLN', 'p-song': 'S11', 'p-gk1': 'G11' };
 const laRieng = r => /^p-/.test(r.noi[0]);
 const idMoi = r => { const [n, id] = r.noi[0].split(':'); return TIEN[n] + '-' + id; };
 
@@ -110,12 +113,13 @@ for (const r of KHO) {
   else if (r.dang === 'ds') { q.ds = { dan: de, y: r.muc.map((m, j) => ({ nhan: 'abcd'[j], noi_dung: chuyen(m), dung: r.dap[j] === 'D' })) }; if (giai) q.ds.y[0].giai_thich = ''; q.giai_chung = giai; }
   else q.tln = { dap_so: r.dap.replace(',', '.'), don_vi: r.rieng.don_vi || '', dung_sai: Number(r.rieng.dung_sai) || 0, cach_giai: giai };
   if (r.rieng.dap_do_niu_giai) q.phan_van = 'nguồn không có đáp án, Niu giải và điền: cô xem lại';
+  const pv = r.noi.map(n => (SUA.phan_van || {})[n]).find(Boolean); if (pv) q.phan_van = q.phan_van ? q.phan_van + '; ' + pv : pv;
   /* mọi công thức phải dựng được */
   JSON.stringify([q.de, q.bang, q.tn, q.ds, q.tln], (k, v) => {
     if (typeof v === 'string') { if ((v.split('$').length % 2) === 0) loiCT.push(id + ': dấu $ lẻ: ' + v.slice(0, 100)); (v.match(/\$[^$]+\$/g) || []).forEach(t => { try { katex.renderToString(t.slice(1, -1), { throwOnError: true, strict: false }); } catch (e) { if (k !== 'cach_giai' && k !== 'giai_thich') loiCT.push(id + ': ' + t + ' → ' + e.message.slice(0, 80)); } }); }
     return v;
   });
-  const c = ra.chuong[dl] = ra.chuong[dl] || { khoi: '12', chuong: CHUONG[dl], bai: [] };
+  const c = ra.chuong[dl] = ra.chuong[dl] || { khoi: KHOI, chuong: CHUONG[dl], bai: [] };
   let b = c.bai.find(x => x.ma === maBai); if (!b) c.bai.push(b = { ma: maBai, ten: TEN_BAI[maBai] || maBai, cau_hoi: [] });
   b.cau_hoi.push(q);
 }
@@ -124,7 +128,7 @@ noiTiep.forEach(([a, b]) => { const x = theoId.get(a), y = theoId.get(b); if (!x
 for (const c of Object.values(ra.chuong)) c.bai.sort((a, b) => +a.ma.slice(1) - +b.ma.slice(1));
 const soCau = Object.values(ra.chuong).flatMap(c => c.bai.flatMap(b => b.cau_hoi)).length;
 if (loiCT.length) { console.log('CÔNG THỨC LỖI (' + loiCT.length + '):\n  ' + loiCT.slice(0, 40).join('\n  ')); process.exitCode = 1; }
-fs.writeFileSync(path.join(RA, 'xuat-12.json'), JSON.stringify(ra));
+fs.writeFileSync(path.join(RA, 'xuat-' + KHOI + '.json'), JSON.stringify(ra));
 
 /* ---------- mã hóa ---------- */
 const fMK = path.join(RA, 'MAT_KHAU_KHO.txt');
@@ -140,8 +144,8 @@ const khoa = crypto.pbkdf2Sync(Buffer.from(mk.normalize('NFC'), 'utf8'), salt, V
 const mh = crypto.createCipheriv('aes-256-gcm', khoa, iv);
 const du = Buffer.concat([mh.update(JSON.stringify(ra), 'utf8'), mh.final(), mh.getAuthTag()]);
 fs.mkdirSync(path.join(R, 'ngan-hang'), { recursive: true });
-fs.writeFileSync(path.join(R, 'ngan-hang', 'kho-khoa-12.js'), '/* Câu hỏi khối 12 của phòng làm bài, ĐÃ MÃ HÓA. Tạo bằng tools/kho/xuat_ho_so.js, không sửa tay. */\nwindow.HSDH_KHOA=' +
+fs.writeFileSync(path.join(R, 'ngan-hang', 'kho-khoa-' + KHOI + '.js'), '/* Câu hỏi khối ' + KHOI + ' của phòng làm bài, ĐÃ MÃ HÓA. Tạo bằng tools/kho/xuat_ho_so.js, không sửa tay. */\nwindow.HSDH_KHOA' + (KHOI === '12' ? '' : '_' + KHOI) + '=' +
   JSON.stringify({ v: 1, vong: VONG, so_cau: soCau, salt: salt.toString('base64'), iv: iv.toString('base64'), du: du.toString('base64') }) + ';\n');
-console.log('Xuất', soCau, 'câu vào ngan-hang/kho-khoa-12.js', (du.length * 4 / 3 / 1048576).toFixed(1), 'MB |', Object.entries(ra.chuong).map(([k, c]) => k + ': ' + c.bai.map(b => b.ma + ' ' + b.cau_hoi.length).join(', ')).join(' | '));
+console.log('Xuất', soCau, 'câu vào ngan-hang/kho-khoa-' + KHOI + '.js', (du.length * 4 / 3 / 1048576).toFixed(1), 'MB |', Object.entries(ra.chuong).map(([k, c]) => k + ': ' + c.bai.map(b => b.ma + ' ' + b.cau_hoi.length).join(', ')).join(' | '));
 console.log('Câu công khai được gắn nhóm câu giống nhau:', Object.keys(ra.nhomThem).length, '| bỏ qua:', boQua.length, boQua.join('; '));
 console.log('Mật khẩu: xem tệp kho-cau-hoi/MAT_KHAU_KHO.txt (không in ra đây).');

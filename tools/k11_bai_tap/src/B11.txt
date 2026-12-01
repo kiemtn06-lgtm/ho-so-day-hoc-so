@@ -118,4 +118,4 @@ Một anten phát sóng vô tuyến đặt tại mặt đất phát ra một só
 **a)** Tính tần số f của sóng vô tuyến này và cho biết nó thuộc dải sóng vô tuyến nào?
 **b)** Tính thời gian Δt để tín hiệu đi từ anten mặt đất lên tới vệ tinh.
 [[IMG image123.png 14.9]]
-=> a) $2.{10}^{9}$ Hz; b) 0,12 s.
+=> a) $2.{10}^{9}$ Hz, thuộc vùng vi ba (sóng vô tuyến cực ngắn); b) 0,12 s.

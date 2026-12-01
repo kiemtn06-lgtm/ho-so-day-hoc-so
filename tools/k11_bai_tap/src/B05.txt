@@ -41,10 +41,10 @@ D. tần số dao động.
 => C
 
 #q B5 I
-Chọn câu **sai**. Một vật dao động điều hòa có chu kì dao động là T. Năng lượng của một vật dao động điều hòa
+Chọn câu **sai**. Một vật dao động điều hòa có chu kì dao động là T. Năng lượng của một vật dao động điều hòa
 A. luôn luôn là một hằng số.
 B. bằng động năng của vật khi qua vị trí cân bằng.
-C. bằng thế năng của vật khi qua vị trí cân biên.
+C. bằng thế năng của vật khi qua vị trí biên.
 D. biến thiên tuần hoàn theo thời gian với chu kì T.
 => D
 
@@ -97,7 +97,7 @@ Cho một vật dao động điều hòa với biên độ A dọc theo trục O
 [[IMG image93.png 7.2]]
 A. Tại thời điểm ban đầu thế năng cực đại.
 B. Trong 0,6 s đầu tiên, động năng chuyển hóa thành thế năng.
-C. Trong 1,2 s đầu tiên, cơ năng không đổi.
+C. Trong 1,2 s đầu tiên, cơ năng biến thiên tuần hoàn.
 D. Trong một chu kì dao động của vật, thế năng cực tiểu hai lần.
 => D
 
@@ -134,7 +134,7 @@ a) Khi vật đi từ vị trí biên về vị trí cân bằng thì thế năn
 b) Trong quá trình dao động, cơ năng biến thiên tuần hoàn.
 c) Một con lắc đơn góc lệch nhỏ (α ≤ 10°) thì chu kì T không phụ thuộc vào biên độ dao động.
 d) Khi vật di chuyển từ vị trí biên về vị trí cân bằng, thế năng giảm từ cực đại về 0.
-=> Đ S Đ S
+=> Đ S Đ Đ
 
 #q B5 III
 Một chất điểm có khối lượng $m$, dao động điều hòa quanh vị trí cân bằng O với phương trình li độ có dạng $x=A\cos \left(\omega t+\varphi \right)$. Sau những khoảng thời gian bằng nhau $\Delta t=nT$ động năng và thế năng bằng nhau. Hãy tìm n.

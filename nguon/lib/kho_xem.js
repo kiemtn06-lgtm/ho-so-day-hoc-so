@@ -53,8 +53,9 @@
     if (!api()) return '<p class="muted">Chưa nạp được kho câu hỏi.</p>';
     api().tuMo();
     if (K.o !== dl + ":" + ma) { K.o = dl + ":" + ma; K.trang = 0; K.lo = {}; K.chon = {}; K.dang = K.muc = K.ng = ""; }
-    var b = baiCua(dl, ma), h = String(khoi) === "12" ? api().theKhoa() : "";
-    if (!b) return h + '<p class="muted">Bài này chưa có câu trong kho' + (String(khoi) === "12" && !api().daMo() ? " (câu của phòng làm bài đang khóa)" : "") + ".</p>";
+    var coKhoa = /^1[12]$/.test(String(khoi)); /* khối có câu của phòng làm bài nằm trong kho khóa */
+    var b = baiCua(dl, ma), h = coKhoa ? api().theKhoa() : "";
+    if (!b) return h + '<p class="muted">Bài này chưa có câu trong kho' + (coKhoa && !api().daMo() ? " (câu của phòng làm bài đang khóa)" : "") + ".</p>";
     var qs = loc(b.cau_hoi), coNg = {};
     b.cau_hoi.forEach(function (q) { coNg[loaiNguon(q)] = (coNg[loaiNguon(q)] || 0) + 1; });
     var soTrang = Math.max(1, Math.ceil(qs.length / MOI_TRANG)); if (K.trang >= soTrang) K.trang = soTrang - 1;

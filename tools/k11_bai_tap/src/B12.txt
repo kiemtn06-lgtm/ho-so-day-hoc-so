@@ -58,11 +58,11 @@ D. $i=\dfrac{\lambda}{aD}$.
 => B
 
 #q B12 I
-Giao thoa ánh sáng đơn sắc là hiện tượng
-A. xuất hiện các vạch sáng xen kẽ với các vạch tối khi hai sóng ánh sáng kết hợp gặp nhau.
-B. xuất hiện các vạch sáng xen kẽ với các vạch tối khi hai sóng ánh sáng gặp nhau.
-C. chỉ xảy ra với ánh sáng đỏ.
-D. xuất hiện các vạch sáng trắng xen kẽ với các vạch tối khi hai sóng ánh sáng kết hợp gặp nhau.
+Giao thoa ánh sáng đơn sắc là hiện tượng
+A. xuất hiện các vạch sáng xen kẽ với các vạch tối khi hai sóng ánh sáng kết hợp gặp nhau.
+B. xuất hiện các vạch sáng xen kẽ với các vạch tối khi hai sóng ánh sáng gặp nhau.
+C. chỉ xảy ra với ánh sáng đỏ.
+D. xuất hiện các vạch sáng trắng xen kẽ với các vạch tối khi hai sóng ánh sáng kết hợp gặp nhau.
 => A
 
 #q B12 I

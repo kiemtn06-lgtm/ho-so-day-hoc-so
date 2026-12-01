@@ -87,7 +87,7 @@ D. dao động tự do.
 Hiện tượng cộng hưởng xảy ra khi
 A. tần số của lực cưỡng bức tiến đến bằng tần số riêng của hệ dao động.
 B. tần số của lực cưỡng bức nhỏ hơn tần số riêng của hệ dao động.
-C. tần số của lực cưỡng bức nhỏ hơn tần số riêng của hệ dao động.
+C. tần số của lực cưỡng bức bằng không.
 D. tần số của lực cưỡng bức lớn hơn tần số riêng của hệ dao động.
 => A
 
@@ -116,7 +116,7 @@ D. dao động cưỡng bức.
 => C
 
 #q B6 I
-Một cây cầu bắc ngang qua sông Fontanka ở Saint Petersburg (nước Nga) được thiết kế đủ vững chắc cho 300 người đi qua. Nhưng nó đã bị sập khi một trung đội bộ binh gồm 36 người đi đều qua vào năm 1960. Hiện tượng trên xảy ra là do
+Một cây cầu bắc ngang qua sông Fontanka ở Saint Petersburg (nước Nga) được thiết kế đủ vững chắc cho 300 người đi qua. Nhưng nó đã bị sập khi một trung đội bộ binh gồm 36 người đi đều qua. Hiện tượng trên xảy ra là do
 A. cây cầu dao động tắt dần.
 B. cầu không chịu được tải trọng.
 C. dao động tự do của cây cầu.
@@ -126,7 +126,7 @@ D. hiện tượng cộng hưởng.
 #q B6 I
 Hiện tượng cộng hưởng nào sau đây là có **hại**?
 A. Khi máy bay di chuyển với tốc độ rất cao, cánh máy bay rung lắc mạnh vì cộng hưởng với các xoáy của dòng không khí.
-B. Các phân tử nước trong thực phẩm dao động cộng hưởng với tần số lò vi sóng hoạt động.
+B. Người ta đẩy xích đu đúng nhịp để xích đu lên cao.
 C. Bầu đàn đóng vai trò của hộp cộng hưởng có khả năng cộng hưởng với nhiều tần số khác nhau và tăng cường độ âm với có các tần số đó.
 D. Không khí trong hộp đàn violon dao động cộng hưởng với tần số dao động của dây đàn.
 => A
@@ -142,7 +142,7 @@ D. sẽ giảm vì pha ban đầu của lực giảm.
 #q B6 I
 Một con lắc đang dao động với tần số góc riêng 20 rad/s. Tác dụng một ngoại lực điều hòa cưỡng bức biên độ F và tần số $f_{1}$ = 4 Hz theo phương trùng với trục của lò xo thì biên độ dao động ổn định $A_{1}$. Nếu giữ nguyên biên độ F và tăng tần số ngoại lực đến giá trị $f_{2}$ = 5 Hz thì biên độ dao động ổn định $A_{2}$. So sánh $A_{1}$ và $A_{2}$.
 A. $A_{1}$ = 2$A_{2}$.
-B. $A_{1}$ ≥ $A_{2}$.
+B. $A_{1}$ = $A_{2}$.
 C. $A_{1}$ < $A_{2}$.
 D. $A_{1}$ > $A_{2}$.
 => D
@@ -169,7 +169,7 @@ Một vật có tần số riêng 20 Hz đang thực hiện dao động cưỡng
 => 30
 
 #q B6 III
-Một con lắc lò xo có chu kì dao động riêng là $T_{0}$ = 1 s. Tác dụng lên con lắc ngoại lực cưỡng bức biến đổi điều hòa theo phương trùng với trục của lò xo. Lực cưỡng bức có tần số góc bao nhiêu rad/s sẽ làm con lắc dao động mạnh nhất? Làm tròn kết quả đến chữ số hàng phần trăm.
+Một con lắc lò xo có chu kì dao động riêng là $T_{0}$ = 1 s. Tác dụng lên con lắc ngoại lực cưỡng bức biến đổi điều hòa theo phương trùng với trục của lò xo. Lực cưỡng bức có tần số góc bao nhiêu rad/s sẽ làm con lắc dao động mạnh nhất? Làm tròn kết quả đến chữ số hàng phần trăm.
 => 6,28
 
 #q B6 III

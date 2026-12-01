@@ -291,14 +291,20 @@
       return "<tr><td><b>" + c + "</b></td><td>" + a.tn.join("") + "</td><td>" + a.ds.map(function (x) { return x.join("").replace(/D/g, "Đ"); }).join(" ") + "</td><td>" + a.tln.join("; ") + "</td></tr>";
     }).join("") + "</table></div>";
     var hpv = '<div class="card"><b>Câu em phân vân, cô xem lại giúp:</b> ' + (pv.length ? "<ul>" + pv.map(function (x) { return "<li>" + TEN_PHAN[x.d] + " câu " + x.n + " (" + esc(x.k.split(":")[1]) + "): " + esc(x.note) + "</li>"; }).join("") + "</ul>" : '<span class="muted">không có câu nào trong đề này.</span>') +
-      '<div class="muted">' + (DANG.some(function (d) { return de.cau[d].some(function (g) { return g.some(function (k) { return (cau(k) || {}).nguon === "Phòng làm bài"; }); }); })
-        ? "Đề có câu lấy từ phòng làm bài: đáp án giữ theo phòng, đã so giữa các bản nhưng <b>chưa giải lại từng câu</b>. Cô xem lại trước khi in."
-        : "Đáp án của các câu công khai trong ngân hàng đã được dò lại (tính lại các câu tính toán, đối chiếu hình), đều khớp.") + "</div></div>";
+      '<div class="muted">' + ghiChuDapAn(de) + "</div></div>";
     return hpv + h + bang;
   }
 
+  function ghiChuDapAn(de) {
+    /* khối 11: đã giải lại toàn bộ (01/12/2026). Còn câu phòng làm bài khối 12 là chưa */
+    var chua = DANG.some(function (d) { return de.cau[d].some(function (g) { return g.some(function (k) { return /^12-/.test(k) && (cau(k) || {}).nguon === "Phòng làm bài"; }); }); });
+    return chua ? "Đề có câu lấy từ phòng làm bài khối 12: đáp án giữ theo phòng, đã so giữa các bản nhưng <b>chưa giải lại từng câu</b>. Cô xem lại trước khi in."
+      : "Đáp án các câu trong đề đã được dò lại (tính lại các câu tính toán, đối chiếu hình).";
+  }
+
   /* ---------- kho khóa: câu của phòng làm bài (đề, hình, đáp án đã mã hóa AES-GCM, tạo bằng tools/kho/xuat_ho_so.js) ---------- */
-  var TEP_KHOA = "ngan-hang/kho-khoa-12.js", KHOA_NHO = "hsdh_kho_mk";
+  /* mỗi khối một tệp, chung một mật khẩu: mở một lần là mở hết */
+  var KHO_KHOA = [{ khoi: "11", tep: "ngan-hang/kho-khoa-11.js", bien: "HSDH_KHOA_11" }, { khoi: "12", tep: "ngan-hang/kho-khoa-12.js", bien: "HSDH_KHOA" }], KHOA_NHO = "hsdh_kho_mk";
   function b2u(s) { var t = atob(s), b = new Uint8Array(t.length); for (var i = 0; i < t.length; i++) b[i] = t.charCodeAt(i); return b; }
   function giaiKho(mk, k) { /* trả về { chuong, anh, nhomThem }; sai mật khẩu thì lỗi */
     var cr = window.crypto || (typeof crypto !== "undefined" ? crypto : null);
@@ -308,30 +314,38 @@
       .then(function (key) { return cr.subtle.decrypt({ name: "AES-GCM", iv: b2u(k.iv) }, key, b2u(k.du)); })
       .then(function (r) { return JSON.parse(new TextDecoder().decode(r)); }, function () { throw new Error("Mật khẩu không đúng."); });
   }
-  function napTepKhoa() {
-    if (window.HSDH_KHOA) return Promise.resolve(window.HSDH_KHOA);
+  function napTepKhoa(t) {
+    if (window[t.bien]) return Promise.resolve(window[t.bien]);
     return new Promise(function (ok, loi) {
-      var s = document.createElement("script"); s.src = TEP_KHOA;
-      s.onload = function () { if (window.HSDH_KHOA) ok(window.HSDH_KHOA); else loi(new Error("Tệp kho khóa bị hỏng.")); };
-      s.onerror = function () { loi(new Error("Không tải được " + TEP_KHOA + ".")); };
+      var s = document.createElement("script"); s.src = t.tep;
+      s.onload = function () { if (window[t.bien]) ok(window[t.bien]); else loi(new Error("Tệp kho khóa " + t.tep + " bị hỏng.")); };
+      s.onerror = function () { s.remove(); loi(new Error("Không tải được " + t.tep + ".")); };
       document.head.appendChild(s);
     });
+  }
+  function moHet(mk) { /* giải lần lượt từng tệp rồi gộp: { chuong, anh, nhomThem } */
+    var gop = { chuong: {}, anh: {}, nhomThem: {} };
+    return KHO_KHOA.reduce(function (p, t) {
+      return p.then(function () { return napTepKhoa(t); }).then(function (k) { return giaiKho(mk, k); }).then(function (d) {
+        ["chuong", "anh", "nhomThem"].forEach(function (x) { for (var y in d[x]) gop[x][y] = d[x][y]; });
+      });
+    }, Promise.resolve()).then(function () { return gop; });
   }
   var dangMo = false, loiMo = "";
   function moKho(mk, hoiNho) {
     dangMo = true; loiMo = ""; A.ve();
-    napTepKhoa().then(function (k) { return giaiKho(mk, k); }).then(function (d) {
+    moHet(mk).then(function (d) {
       window.HSDH_MO = d; KHO = null; dangMo = false;
       if (hoiNho && confirm("Nhớ mật khẩu kho trên máy này để lần sau tự mở?\n(Chỉ bấm OK nếu đây là máy riêng của cô.)")) { try { localStorage.setItem(KHOA_NHO, String(mk).trim()); } catch (e) {} }
       A.ve();
     }).catch(function (x) { dangMo = false; loiMo = x.message; try { if (/không đúng/.test(x.message)) localStorage.removeItem(KHOA_NHO); } catch (e) {} A.ve(); });
   }
   function theKhoa() {
-    var mo = window.HSDH_MO, n = 0;
-    if (mo) for (var c in mo.chuong) mo.chuong[c].bai.forEach(function (b) { n += b.cau_hoi.length; });
+    var mo = window.HSDH_MO, n = {};
+    if (mo) for (var c in mo.chuong) mo.chuong[c].bai.forEach(function (b) { n[mo.chuong[c].khoi] = (n[mo.chuong[c].khoi] || 0) + b.cau_hoi.length; });
     return '<div class="card noprint"><div class="row" style="margin:0">' + (mo
-      ? "<span>🔓 Đã mở <b>" + n + "</b> câu khối 12 của phòng làm bài.</span><button data-td=\"khoalai\">Khóa lại và quên mật khẩu</button>"
-      : "<span>🔒 Câu khối 12 của phòng làm bài đang khóa.</span><button data-td=\"mokhoa\"" + (dangMo ? " disabled" : "") + ">" + (dangMo ? "Đang mở…" : "Mở khóa") + "</button>") +
+      ? "<span>🔓 Đã mở câu của phòng làm bài: " + Object.keys(n).sort().map(function (k) { return "khối " + k + " <b>" + n[k] + "</b> câu"; }).join(", ") + ".</span><button data-td=\"khoalai\">Khóa lại và quên mật khẩu</button>"
+      : "<span>🔒 Câu khối 11, 12 của phòng làm bài đang khóa.</span><button data-td=\"mokhoa\"" + (dangMo ? " disabled" : "") + ">" + (dangMo ? "Đang mở…" : "Mở khóa") + "</button>") +
       (loiMo ? ' <span class="warn" role="status">' + esc(loiMo) + "</span>" : "") + "</div></div>";
   }
 
@@ -356,7 +370,7 @@
     var a = t.getAttribute("data-td");
     if (a === "tao") { if (!Object.keys(S.chon).length) { thongBao = "Cô chọn ít nhất một bài để lấy câu."; A.ve(); return; } if (S.de && !confirm("Tạo lại sẽ rút bộ câu mới, bỏ đề đang có. Tiếp tục?")) return; taoDe(); A.ve(); }
     else if (a === "doi") { doiCau(t.getAttribute("data-d"), +t.getAttribute("data-i")); A.ve(); }
-    else if (a === "mokhoa") { var mk = prompt("Mật khẩu kho câu hỏi (khối 12):"); if (mk) moKho(mk, true); }
+    else if (a === "mokhoa") { var mk = prompt("Mật khẩu kho câu hỏi (khối 11, 12):"); if (mk) moKho(mk, true); }
     else if (a === "khoalai") { try { localStorage.removeItem(KHOA_NHO); } catch (x) {} location.reload(); }
     else if (a === "word") taiWord(false);
     else if (a === "wordDA") taiWord(true);
@@ -364,11 +378,12 @@
     else if (a === "phong") taiDsPhong();
   });
   function bao(s) { var e = $("tdMsg2"); if (e) e.textContent = s; }
-  function dsPhong(de) { var cau_ = []; DANG.forEach(function (d) { de.cau[d].forEach(function (g) { cau_ = cau_.concat(g); }); }); return { ten: de.ten || "Luyện tập Vật lí 12", cau: cau_ }; } /* chỉ mã câu, không có đáp án */
-  function taiDsPhong() { /* cho tools/kho/tao_phong.js (hiện mới có kho khối 12) */
+  function dsPhong(de) { var cau_ = []; DANG.forEach(function (d) { de.cau[d].forEach(function (g) { cau_ = cau_.concat(g); }); }); return { ten: de.ten || "Luyện tập Vật lí " + String(cau_[0] || "12").slice(0, 2), cau: cau_ }; } /* chỉ mã câu, không có đáp án */
+  function taiDsPhong() { /* cho tools/kho/tao_phong.js (đã có kho khối 11, 12) */
     if (!S.de) return;
     var d = dsPhong(S.de);
-    if (d.cau.some(function (k) { return !/^12-/.test(k) || /:N/.test(k); })) { bao("Phòng lấy câu từ kho hiện mới làm được với câu khối 12 của hồ sơ và của phòng; đề này có câu khối khác hoặc câu cô tự nhập."); return; }
+    var khoi = String(d.cau[0] || "").slice(0, 2);
+    if (!/^1[12]$/.test(khoi) || d.cau.some(function (k) { return k.indexOf(khoi + "-") !== 0 || /:N/.test(k); })) { bao("Phòng lấy câu từ kho hiện mới làm được với đề thuần khối 11 hoặc thuần khối 12; đề này có câu khối khác hoặc câu cô tự nhập."); return; }
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: "application/json" }));
     a.download = tenTep(d.ten) + "-cau-cho-phong.json"; document.body.appendChild(a); a.click(); a.remove();
     bao("Đã tải danh sách " + d.cau.length + " câu. Dựng phòng trên máy bằng tools/kho/tao_phong.js (nhờ Niu).");
@@ -696,6 +711,6 @@
     /* nơi khác trong hồ sơ (lib/kho_xem.js) lấy câu qua đây: cùng một kho với Tạo đề */
     api: { kho: nguon, T: T, hinhCua: hinhCua, theKhoa: theKhoa, tuMo: tuMo, daMo: function () { return !!window.HSDH_MO; }, ve: function () { A.ve(); } },
     /* cho tools/kiem_tao_de.js */
-    _: { dsPhong: dsPhong, giaiKho: giaiKho, hinhCua: hinhCua, diKem: diKem, datLaiKho: function () { KHO = null; }, nguon: nguon, LOAI: LOAI, PHAN_VAN: PHAN_VAN, DI_KEM: DI_KEM, boNguon: boNguon, BYTES: BYTES, canAnh: canAnh, khoCua: khoCua, omml: omml, docxDe: docxDe, docxDapAn: docxDapAn, lamMa: lamMa, dapAnMa: dapAnMa, nhomCau: nhomCau, demCo: demCo, rut: rut, rng: rng, baiCham: baiCham, hopLe: hopLe, cau: cau, S: S, taoDe: taoDe }
+    _: { dsPhong: dsPhong, giaiKho: giaiKho, moHet: moHet, KHO_KHOA: KHO_KHOA, hinhCua: hinhCua, diKem: diKem, datLaiKho: function () { KHO = null; }, nguon: nguon, LOAI: LOAI, PHAN_VAN: PHAN_VAN, DI_KEM: DI_KEM, boNguon: boNguon, BYTES: BYTES, canAnh: canAnh, khoCua: khoCua, omml: omml, docxDe: docxDe, docxDapAn: docxDapAn, lamMa: lamMa, dapAnMa: dapAnMa, nhomCau: nhomCau, demCo: demCo, rut: rut, rng: rng, baiCham: baiCham, hopLe: hopLe, cau: cau, S: S, taoDe: taoDe }
   };
 })();

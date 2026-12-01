@@ -102,7 +102,14 @@ def om(el):
     t = ln(el)
     g = lambda name: om(el.find(M + name)) if el.find(M + name) is not None else ''
     if t == 'r':
-        return mtext(''.join(x.text or '' for x in el.iter(M + 't')))
+        chu = []   # gồm cả kí hiệu phông Symbol (w:sym) chèn trong công thức, trước đây bị bỏ mất (vd λ ở Bài 15)
+        for x in el.iter(M + 't', W + 'sym'):
+            if x.tag == M + 't': chu.append(x.text or '')
+            else:
+                o = int(x.get(W + 'char'), 16) & 0xFF
+                if o not in SYM: raise SystemExit('Kí tự Symbol chưa biết trong công thức: ' + x.get(W + 'char'))
+                chu.append(SYM[o])
+        return mtext(''.join(chu))
     if t == 'f':
         return BS + 'dfrac{%s}{%s}' % (g('num'), g('den'))
     if t == 'rad':

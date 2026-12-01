@@ -2,6 +2,15 @@
 
 Cập nhật: 16/11/2026. Ghi chú này để lần sau làm tiếp không phải dò lại từ đầu.
 
+## 01/12/2026: giải lại toàn bộ 211 câu bài tập, sửa câu sai hoặc thiếu
+- Sửa ở `tools/k11_bai_tap/src/B*.txt` rồi dựng lại trang, Word, `nguon/data/k11_bt.js`. Danh sách đầy đủ ở `kho-cau-hoi/CAU_DA_SUA_K11_01-12.md` (chỉ trên máy).
+- 6 câu phần I gạch chân từ hai phương án trong mục "Cần giáo viên duyệt" đã giải lại: đáp án đang dùng đúng.
+
+## 30/11/2026: sửa 2 lỗi dữ liệu bài tập (CHƯA đẩy lên mạng)
+- Bài 15 phần I câu 6: bốn phương án mất chữ λ (do `tools/k11_bai_tap/tach_docx.py` bỏ kí hiệu phông Symbol nằm trong công thức; đã sửa công cụ).
+- Bài 3 phần III câu 2: đáp án −3 trong bản Word gốc là sai, đúng là −8.
+- Đã sửa `src/B03.txt`, `src/B15.txt`, `bai-giang/k11-bt/du-lieu.js`, Word Bài 3 (đáp án), Bài 15, Chương I (đáp án), Chương II; kho phòng làm bài `D:\phong-tuong-tac-k11-chuong-2` sửa 1 dòng `data/cfg.json`. Muốn học sinh thấy bản đúng phải commit và đẩy cả hai kho (hỏi cô trước).
+
 ## Bài 13 Sóng dừng, bản mới NotebookLM (24/11/2026)
 - Trang `bai-giang/k11-B13b.html` (19 slide ảnh) thêm CẠNH bản cũ `k11-B13.html` (15 slide), không thay bản cũ. Nguồn: `K11/VL11_Bai13_Song_dung_NotebookLM_24-11.pptx` (Niu làm bằng NotebookLM từ chữ SGK tr. 52–54 dán vào sổ "Vật Lí 11: Hiện Tượng Sóng Dừng", kiểu "Trang trình bày"). Khai báo `BAI['B13b']` trong `tools/k11_bai_giang/dung.py`; dựng: `python -I -X utf8 tools/k11_bai_giang/dung.py B13b` (tham số mã bài: chỉ dựng bài đó). Nút "Bài tập cuối bài" mở bài tập Bài 13 (#B13). Mục menu: chương Sóng, ngay dưới bài giảng Bài 13 cũ.
 - Mô phỏng sóng dừng dùng lại của bản cũ, gắn lại theo thứ tự slide mới: `tools/k11_bai_giang/mo_phong/B13b.js` (slide 6–13, 15–17, phím M).
@@ -27,7 +36,7 @@ Công cụ: `tools/k11_bai_tap/mtef.py` chuyển công thức MathType sang LaTe
 
 ## Cần giáo viên duyệt
 - [ ] 6 câu phần I mà bản Word gạch chân từ hai phương án trở lên, đáp án đã xác định lại theo kiến thức (danh sách `SUA_DA` trong `tach_docx.py`): Bài 3 câu 2 (C), câu 3 (C), câu 4 (B), câu 8 (C); Bài 5 câu 10 (C); Bài 11 câu 2 (B).
-- [x] Bài 3 phần I câu 4: phương án D trong bản Word trùng A; đã sửa D thành $a=\omega^2A\sin(\omega t+arphi)$ trong `src/B03.txt` (đáp án vẫn là B).
+- [x] Bài 3 phần I câu 4: phương án D trong bản Word trùng A; đã sửa D thành $a=\omega^2A\sin(\omega t+\varphi)$ trong `src/B03.txt` (đáp án vẫn là B).
 - [ ] Hai hình trôi nổi trong Word được chuyển sang câu kế tiếp vì câu trước không nhắc tới hình: Bài 13 phần I (hình bộ thí nghiệm sóng dừng, câu "dây PQ hình"), Bài 15 phần I câu 2 (hình bộ thí nghiệm đo tốc độ truyền âm). Nên lướt lại vị trí hình ở các bài.
 - [x] Bài 9 slide 8: hàng nhãn trên bị lỗi chữ ("Thờu gian", "Thờn gian") đã thay bằng chữ "Thời gian 1/2/3" chép từ hàng nhãn dưới. Sửa trên ảnh khi dựng (`SUA_ANH` trong `tools/k11_bai_giang/dung.py`), file .pptx gốc không đổi.
 - [ ] Bài 8 (bản mới) có vài chữ lỗi trên ảnh do NotebookLM: slide 5 dòng t = 3T/4 ("công ʰthể trạng lực ... các trử trị P"), slide 10 đề bài ("bờ l̀"). Chưa sửa trên ảnh.

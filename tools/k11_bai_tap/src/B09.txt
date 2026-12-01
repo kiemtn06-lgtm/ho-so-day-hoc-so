@@ -25,12 +25,12 @@ D. theo phương thẳng đứng.
 => A
 
 #q B9 I
-Sóng cơ truyền trên lò xo như hình a) và hình b). Nhận xét nào sau đây là đúng?
+Sóng cơ truyền trên lò xo như hình a) và hình b). Nhận xét nào sau đây là đúng?
 [[IMG image116.png 7.6]]
 A. Hình a) mô tả sóng dọc, b) mô tả sóng ngang.
 B. Hình a) mô tả sóng ngang, b) mô tả sóng dọc.
-C. Hình a) và b) mô tả sóng ngang.
-D. Hình a) và b) mô tả sóng dọc.
+C. Hình a) và b) mô tả sóng ngang.
+D. Hình a) và b) mô tả sóng dọc.
 => A
 
 #q B9 I
@@ -76,7 +76,7 @@ D. hiện tượng phản xạ toàn phần.
 => B
 
 #q B9 I
-Mũi tên nào trong hình vẽ mô tả đúng hướng truyền dao động của các phần tử môi trường?
+Mũi tên nào trong hình vẽ mô tả đúng phương dao động của các phần tử môi trường?
 [[IMG image119.png 12.3]]
 A. ↔.
 B. →.
@@ -93,11 +93,11 @@ D. lan truyền các phần tử vật chất trong không gian theo thời gian
 => D
 
 #q B9 II
-Hình bên mô tả quá trình lan truyền của sóng cơ trên một sợi dây đàn hồi tại thời điểm t. Biết rằng sóng lan truyền từ trái sang phải.
+Hình bên mô tả quá trình lan truyền của sóng cơ trên một sợi dây đàn hồi tại thời điểm t. Biết rằng sóng lan truyền từ trái sang phải.
 [[IMG image120.png 5.7]]
-a) Sóng truyền trên dây là sóng ngang.
+a) Sóng truyền trên dây là sóng ngang.
 b) Phương dao động của M là phương ngang.
-c) Điểm M dao động sớm pha hơn điểm N.
+c) Điểm M dao động sớm pha hơn điểm N.
 d) Điểm M sau 1 chu kì dao động sẽ di chuyển theo phương ngang.
 => Đ S Đ S
 

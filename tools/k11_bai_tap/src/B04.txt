@@ -58,5 +58,5 @@ Hai dao động điều hòa có đồ thị li độ - thời gian như hình v
 => 2
 
 #q B4 III
-Khi ca sĩ hát, dây thanh quản của người ca sĩ sẽ dao động với tần số bằng tần số của âm do người đó phát ra. Giả sử người ca sĩ hát tone nhạc “Si giáng trưởng” có tần số khoảng 466 Hz thì trong 2 s dây thanh quản của người đó thực hiện được số dao động là bao nhiêu?
+Khi ca sĩ hát, dây thanh quản của người ca sĩ sẽ dao động với tần số bằng tần số của âm do người đó phát ra. Giả sử người ca sĩ hát tone nhạc “Si giáng trưởng” có tần số khoảng 466 Hz thì trong 2 s dây thanh quản của người đó thực hiện được số dao động là bao nhiêu?
 => 932

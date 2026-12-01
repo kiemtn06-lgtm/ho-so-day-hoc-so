@@ -11,7 +11,7 @@ global.localStorage = { getItem: () => null, setItem: () => {} };
 global.document = { addEventListener: () => {}, getElementById: () => null };
 global.atob = global.atob || (s => Buffer.from(s, 'base64').toString('binary'));
 window.katex = require(path.join(R, 'nguon/lib/katex.js'));
-for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', 'k11_bt.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 eval(fs.readFileSync(path.join(R, 'nguon/lib/tao_de.js'), 'utf8'));
 TaoDe.init({ cfg: window.HO_SO, data: window.HSDH_DATA, ve: () => {} });
 const X = TaoDe._;
@@ -102,25 +102,40 @@ if (out) {
 } else { X.docxDe(de1); X.docxDapAn(de1); }
 if (Buffer.from(X.docxDe(de2)).toString('utf8').indexOf('(SGK tr') >= 0) sai('đề in còn ghi nguồn (SGK tr...)');
 if (/<w:br\/>/.test(Buffer.from(X.docxDe(deNH['12-1'])).toString('utf8'))) sai('đề in còn xuống dòng mềm (chữ bị giãn)');
-/* 4. kho khóa (câu của phòng làm bài): chỉ kiểm được trên máy có tệp mật khẩu kho-cau-hoi/MAT_KHAU_KHO.txt */
+/* 4. kho khóa (câu của phòng làm bài, mỗi khối một tệp): chỉ kiểm được trên máy có tệp mật khẩu kho-cau-hoi/MAT_KHAU_KHO.txt */
 function thuIm(ten, chon, n, soMa, im) { const cu = console.log; if (im) console.log = () => {}; try { return thu(ten, chon, n, soMa); } finally { console.log = cu; } }
+const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1' };
+const MA_PHONG = /^(CK|KLT|OT|VLN|S11|G11)-/;
 async function khoKhoa() {
-  const fK = path.join(R, 'ngan-hang/kho-khoa-12.js'), fMK = path.join(R, 'kho-cau-hoi/MAT_KHAU_KHO.txt');
-  if (!fs.existsSync(fK) || !fs.existsSync(fMK)) { console.log('(bỏ qua kho khóa: không có tệp kho hoặc mật khẩu trên máy này)'); return; }
-  const tep = fs.readFileSync(fK, 'utf8'); eval(tep);
+  const fMK = path.join(R, 'kho-cau-hoi/MAT_KHAU_KHO.txt');
+  const thieu = X.KHO_KHOA.filter(t => !fs.existsSync(path.join(R, t.tep)));
+  if (thieu.length || !fs.existsSync(fMK)) { console.log('(bỏ qua kho khóa: không có tệp kho hoặc mật khẩu trên máy này)'); return; }
   const mk = fs.readFileSync(fMK, 'utf8').split(/\r?\n/)[0].trim();
-  let loiSai = ''; await X.giaiKho(mk + 'x', window.HSDH_KHOA).catch(e => { loiSai = e.message; });
-  if (!/không đúng/.test(loiSai)) sai('kho khóa: mật khẩu sai mà không bị từ chối');
-  const mo = await X.giaiKho(mk, window.HSDH_KHOA);
+  let tongCau = 0;
+  for (const t of X.KHO_KHOA) {
+    const tep = fs.readFileSync(path.join(R, t.tep), 'utf8'); eval(tep);
+    let loiSai = ''; await X.giaiKho(mk + 'x', window[t.bien]).catch(e => { loiSai = e.message; });
+    if (!/không đúng/.test(loiSai)) sai(t.tep + ': mật khẩu sai mà không bị từ chối');
+    const m = await X.giaiKho(mk, window[t.bien]);
+    const ds_ = Object.values(m.chuong).flatMap(c => c.bai.flatMap(b => b.cau_hoi));
+    if (ds_.length !== window[t.bien].so_cau) sai(t.tep + ': số câu không khớp');
+    if (Object.values(m.chuong).some(c => c.khoi !== t.khoi)) sai(t.tep + ': lẫn câu khối khác');
+    /* tệp đưa lên mạng không được lộ chữ nào của đề */
+    const lo = ds_.filter(q => { const c = String(q.de).split('$')[0].slice(0, 40); return c.length >= 25 && tep.indexOf(c) >= 0; });
+    if (lo.length || tep.indexOf(mk) >= 0 || /dap_an|phuong_an/.test(tep.slice(0, 600))) sai(t.tep + ': tệp công khai lộ nội dung');
+    tongCau += ds_.length;
+  }
+  const mo = await X.moHet(mk).catch(async () => { /* không có trình duyệt: gộp tay như moHet */
+    const g = { chuong: {}, anh: {}, nhomThem: {} };
+    for (const t of X.KHO_KHOA) { const d = await X.giaiKho(mk, window[t.bien]); for (const x in g) Object.assign(g[x], d[x]); }
+    return g;
+  });
   const cau = Object.values(mo.chuong).flatMap(c => c.bai.flatMap(b => b.cau_hoi));
-  if (cau.length !== window.HSDH_KHOA.so_cau) sai('kho khóa: số câu không khớp');
-  /* tệp đưa lên mạng không được lộ chữ nào của đề */
-  const lo = cau.filter(q => { const t = String(q.de).split('$')[0].slice(0, 40); return t.length >= 25 && tep.indexOf(t) >= 0; });
-  if (lo.length || tep.indexOf(mk) >= 0 || /dap_an|phuong_an/.test(tep.slice(0, 600))) sai('kho khóa: tệp công khai lộ nội dung');
+  if (cau.length !== tongCau) sai('kho khóa: gộp hai khối bị mất câu ' + cau.length + '/' + tongCau);
   window.HSDH_MO = mo; X.datLaiKho(); TaoDe.init({ cfg: window.HO_SO, data: window.HSDH_DATA, ve: () => {} });
   let dung = 0, dem = 0; const loaiRa = {};
   for (const c of X.nguon()) for (const b of c.bai) for (const q of b.cau_hoi) {
-    if (!/^(CK|KLT|OT|VLN)-/.test(q.id)) continue;
+    if (!MA_PHONG.test(q.id)) continue;
     dem++;
     const l = X.hopLe(c.dl, q); if (l) loaiRa[l] = (loaiRa[l] || 0) + 1; else dung++;
     if (X.hinhCua(q).length !== (q.anh ? 1 + (q.anhThem || []).length : 0)) sai(q.id + ': thiếu hình');
@@ -146,24 +161,36 @@ async function khoKhoa() {
   loiKX.slice(0, 10).forEach(sai);
   console.log('Xem kho khi dạy: ' + soAn + ' câu, ẩn đáp án kín ' + (soAn - loiKX.length) + '/' + soAn);
   const deKho = {};
-  for (const dl of ['12-1', '12-2']) {
+  for (const dl of ['11-1', '11-2', '12-1', '12-2']) {
     const c = X.khoCua(dl), chon = {}; c.bai.forEach(b => chon[dl + ':' + b.ma] = 1);
-    for (let lan = 0; lan < 15; lan++) deKho[dl] = thuIm('Kho đã mở ' + dl, chon, { tn: 18, ds: 4, tln: 6 }, 2, lan > 0);
+    const co = X.demCo(chon), n = { tn: Math.min(18, co.tn), ds: Math.min(4, co.ds), tln: Math.min(6, co.tln) };
+    for (let lan = 0; lan < 15; lan++) deKho[dl] = thuIm('Kho đã mở ' + dl, chon, n, 2, lan > 0);
   }
   /* danh sách cho phòng làm bài: mọi mã phải tìm được trong kho (theo cách tools/kho/tao_phong.js tra) */
-  const KHO = JSON.parse(fs.readFileSync(path.join(R, 'kho-cau-hoi/kho-12.json'), 'utf8')).cau, ten = new Set(KHO.flatMap(r => r.noi)), TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet' };
-  for (const c of X.nguon().filter(c => /^12-/.test(c.dl))) for (const b of c.bai) for (const q of b.cau_hoi) {
-    if (/^N/.test(q.id)) continue;
-    const m = /^(CK|KLT|OT|VLN)-(.+)$/.exec(q.id), k = m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(q.id) ? 'chamdiem:' : 'hoso:') + q.id;
-    if (!ten.has(k)) sai('mã câu Tạo đề không tra được trong kho (tạo phòng sẽ thiếu): ' + c.dl + ':' + q.id);
+  for (const khoi of ['11', '12']) {
+    const KHO = JSON.parse(fs.readFileSync(path.join(R, 'kho-cau-hoi/kho-' + khoi + '.json'), 'utf8')).cau, ten = new Set(KHO.flatMap(r => r.noi));
+    for (const c of X.nguon().filter(c => c.dl.startsWith(khoi + '-'))) for (const b of c.bai) for (const q of b.cau_hoi) {
+      if (/^N/.test(q.id)) continue;
+      const m = /^(CK|KLT|OT|VLN|S11|G11)-(.+)$/.exec(q.id), k = m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(q.id) ? 'chamdiem:' : 'hoso:') + q.id;
+      if (!ten.has(k)) sai('mã câu Tạo đề không tra được trong kho (tạo phòng sẽ thiếu): ' + c.dl + ':' + q.id);
+    }
   }
-  const ds = X.dsPhong(deKho['12-2']); if (ds.cau.length !== 28 || /dap/.test(JSON.stringify(ds))) sai('danh sách cho phòng sai');
+  for (const dl of ['11-2', '12-2']) {
+    const d = X.dsPhong(deKho[dl]), tong = ['tn', 'ds', 'tln'].reduce((t, k) => t + deKho[dl].cau[k].flat().length, 0);
+    if (d.cau.length !== tong || !tong || /dap/.test(JSON.stringify(d))) sai('danh sách cho phòng sai ' + dl);
+  }
   /* đề chỉ gồm câu có bảng và câu nhiều hình, để mở bằng Word xem */
   const dacBiet = { tn: [], ds: [], tln: [] };
   for (const c of X.nguon()) for (const b of c.bai) for (const q of b.cau_hoi) if ((q.bang || q.anhThem) && !X.hopLe(c.dl, q) && dacBiet[q.dang].length < 5) dacBiet[q.dang].push([c.dl + ':' + q.id]);
   const deDB = { ten: 'Thử bảng và nhiều hình', hat: 7, cau: dacBiet, soMa: 1, maDau: 101, daoPA: false, giuMa1: true };
   const w1 = X.docxDe(deDB), w2 = X.docxDapAn(deDB);
-  if (out) { fs.writeFileSync(path.join(out, 'de-kho-12-1.docx'), X.docxDe(deKho['12-1'])); fs.writeFileSync(path.join(out, 'de-kho-12-2.docx'), X.docxDe(deKho['12-2'])); fs.writeFileSync(path.join(out, 'de-kho-bang.docx'), w1); fs.writeFileSync(path.join(out, 'dap-an-kho-bang.docx'), w2); }
+  if (out) {
+    for (const dl in deKho) {
+      X.canAnh(deKho[dl]).forEach(u => { X.BYTES[u] = new Uint8Array(fs.readFileSync(path.join(R, u))); });
+      fs.writeFileSync(path.join(out, 'de-kho-' + dl + '.docx'), X.docxDe(deKho[dl]));
+    }
+    fs.writeFileSync(path.join(out, 'de-kho-bang.docx'), w1); fs.writeFileSync(path.join(out, 'dap-an-kho-bang.docx'), w2);
+  }
 }
 khoKhoa().catch(e => sai('kho khóa: ' + e.stack)).then(() => {
   console.log(loi ? '\nCÓ ' + loi + ' LỖI' : '\nĐúng hết.');

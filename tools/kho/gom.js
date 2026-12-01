@@ -1,17 +1,21 @@
-/* Kho câu hỏi dùng chung, BƯỚC 1: gom câu khối 12 từ mọi nơi đang giữ câu, đưa về một mẫu, lọc trùng.
+/* Kho câu hỏi dùng chung, BƯỚC 1: gom câu của một khối (11 hoặc 12) từ mọi nơi đang giữ câu, đưa về một mẫu, lọc trùng.
    Chỉ ĐỌC các nguồn. Ghi vào kho-cau-hoi/ (có đáp án của phòng thi nên đã .gitignore, KHÔNG đưa lên kho công khai).
    Chỉ tự gộp: (1) chữ, phương án, hình, bảng giống hệt và đáp án không mâu thuẫn (luật của nguon/lib/nhap_loi.js);
    (2) phòng Khí lí tưởng (bản cũ của phòng Chất khí): cùng mã câu, cùng đáp án (đã soi 01/12/2026: khác chữ chỉ do cách gõ,
    trừ các câu chùm bị lệch đề ở phòng cũ, bản đúng là phòng Chất khí);
-   (3) cặp đã xem tận mắt ghi trong tools/kho/quyet_dinh_k12.json.
-   Mọi trường hợp còn lại giữ cả hai và ghi vào kho-cau-hoi/nghi-trung-12.json.
-   Chạy: node tools/kho/gom_k12.js */
+   (3) cặp đã xem tận mắt ghi trong tools/kho/quyet_dinh_k<khối>.json;
+   (4) khối 11: câu phòng Sóng chép từ trang Bài tập theo bài (cùng mã, đề và phương án gần như y hệt, cùng đáp án).
+   Mọi trường hợp còn lại giữ cả hai và ghi vào kho-cau-hoi/nghi-trung-<khối>.json.
+   Chạy: node tools/kho/gom.js 12   |   node tools/kho/gom.js 11
+   (khối 11 chạy trước: node tools/kho/k11_bai_tap_vao_kho.js ; node tools/kho/chup_hinh_gk11.js) */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.join(__dirname, '..', '..'), RA = path.join(R, 'kho-cau-hoi');
 const NL = require(path.join(R, 'nguon/lib/nhap_loi.js'));
+const KHOI = process.argv[2];
+if (KHOI !== '11' && KHOI !== '12') { console.error('Cách dùng: node tools/kho/gom.js 11|12'); process.exit(1); }
 global.window = {};
-for (const f of ['k12-2.js', 'ngan_hang.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
-const HS = window.HSDH_DATA['12-2'], NH = window.HSDH_NH;
+for (const f of KHOI === '12' ? ['k12-2.js', 'ngan_hang.js'] : ['ngan_hang.js', 'k11_bt.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+const NH = window.HSDH_NH;
 const bam = b => crypto.createHash('md5').update(b).digest('hex').slice(0, 10);
 const docJson = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 
@@ -43,13 +47,13 @@ function thuan(s) {
 
 /* ---------- đọc các nguồn về một mẫu ---------- */
 const tat = [], daCat = [];
-const chuong = b => b == null ? null : (b <= 7 ? '12-1' : '12-2');
+const chuong = b => b == null ? null : KHOI + (b <= 7 ? '-1' : '-2');
 const so = v => v == null || v === '' ? '' : String(v).trim().replace(/[−–]/g, '-');
 const dsDung = a => a.map(x => x === true ? 'D' : x === false ? 'S' : '?').join('');
 /* sửa tay: công thức ảnh đã gõ lại thành LaTeX, xếp bài, đề dẫn nằm trong bảng; đáp án bổ sung chỉ để trên máy */
 const docNeu = (f, mac) => fs.existsSync(f) ? docJson(f) : mac;
-const CT = docNeu(path.join(__dirname, 'cong_thuc_k12.json'), {});
-const SUA = docNeu(path.join(__dirname, 'sua_kho_k12.json'), { bai: {} });
+const CT = docNeu(path.join(__dirname, 'cong_thuc_k' + KHOI + '.json'), {});
+const SUA = docNeu(path.join(__dirname, 'sua_kho_k' + KHOI + '.json'), { bai: {} });
 const DA_BS = docNeu(path.join(RA, 'dap-an-bo-sung.json'), {});
 const goCT = t => t == null ? t : String(t).replace(/\[\[img:([^\]|]+)(\|[^\]]*)?\]\]/g, (m, a) => CT[a] || m);
 /* r = { nguon, id, bai, dang, de, muc, dap, giai, hinh, thieuHinh, rieng } */
@@ -101,12 +105,27 @@ function tuHoSo(nguon, cacBai, anh) {
     them(chung);
   }));
 }
-tuHoSo('hoso', HS.bai, m => HS.anh && HS.anh[m]);
-for (const k of Object.keys(NH.chuong)) if (NH.chuong[k].khoi === '12') tuHoSo('chamdiem', NH.chuong[k].bai, m => NH.anh[m]);
+const cuaKhoi = Object.keys(NH.chuong).filter(k => NH.chuong[k].khoi === KHOI);
+if (KHOI === '12') {
+  const HS = window.HSDH_DATA['12-2'];
+  tuHoSo('hoso', HS.bai, m => HS.anh && HS.anh[m]);
+  for (const k of cuaKhoi) tuHoSo('chamdiem', NH.chuong[k].bai, m => NH.anh[m]);
+} else {
+  /* khối 11: trang Bài tập theo bài (mã BT-, do k11_bai_tap_vao_kho.js nối vào cùng ngân hàng) đứng trước câu từ Chấm điểm */
+  for (const [nguon, la] of [['hoso', q => /^BT-/.test(q.id)], ['chamdiem', q => !/^BT-/.test(q.id)]])
+    for (const k of cuaKhoi) tuHoSo(nguon, NH.chuong[k].bai.map(b => ({ ma: b.ma, cau_hoi: b.cau_hoi.filter(la) })), m => NH.anh[m]);
+}
 
 /* 3. các phòng làm bài */
-const PHONG = [['p-chatkhi', 'phong-chuong-2-chat-khi'], ['p-khilituong', 'phong-luyen-khi-li-tuong'], ['p-ontap', 'phong-on-tap-k12-chuong2'], ['p-nhiet', 'phong-luyen-vat-li-nhiet']];
+const PHONG = KHOI === '12'
+  ? [['p-chatkhi', 'phong-chuong-2-chat-khi'], ['p-khilituong', 'phong-luyen-khi-li-tuong'], ['p-ontap', 'phong-on-tap-k12-chuong2'], ['p-nhiet', 'phong-luyen-vat-li-nhiet']]
+  : [['p-song', 'phong-tuong-tac-k11-chuong-2'], ['p-gk1', 'phong-lam-bai-11/GKI_Li11_phong_lam_bai']];
+/* phòng ôn giữa kì I khối 11 tự vẽ hình: dùng ảnh đã chụp bằng tools/kho/chup_hinh_gk11.js */
+const HINH_CHUP = path.join(RA, 'hinh-gk11');
 const LOAI_PHONG = { mc: 'tn', tf: 'ds', short: 'tln' };
+/* bảng số liệu dạng { head: [...], rows: [[...]] } (phòng ôn giữa kì I khối 11): thiếu bảng là câu mất dữ kiện */
+const o = v => '<td>' + String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</td>';
+const bangSoLieu = t => !t ? '' : '<table class="data">' + [t.head].concat(t.rows).map(h => '<tr>' + h.map(o).join('') + '</tr>').join('') + '</table>';
 for (const [nguon, thu] of PHONG) {
   const goc = path.join('d:/', thu);
   if (!fs.existsSync(goc)) { console.log('KHÔNG có phòng', goc); continue; }
@@ -114,62 +133,17 @@ for (const [nguon, thu] of PHONG) {
   C.questions.forEach(q => {
     const hinh = []; let thieuHinh = '';
     ((q.fig && q.fig.img) || []).forEach(t => { const f = path.join(goc, 'public/img', t); if (fs.existsSync(f)) hinh.push(tuTep(f)); else thieuHinh = t; });
+    if (nguon === 'p-gk1' && q.fig) { const f = path.join(HINH_CHUP, q.id + '.png'); if (fs.existsSync(f)) hinh.push(tuTep(f)); else thieuHinh = q.id + '.png (chạy tools/kho/chup_hinh_gk11.js)'; }
     const a = K.answers[q.id], giai = (K.explain || {})[q.id], dang = LOAI_PHONG[q.type] || 'tl';
-    const rieng = { muc: String(q.level || '').toLowerCase(), don_vi: q.unit || '', dung_sai: a && typeof a === 'object' && !Array.isArray(a) ? a.tol : undefined, bang: (q.fig && q.fig.html) ? [].concat(q.fig.html).join('') : '', chum: q.pair || '', bo: q.set };
+    const rieng = { muc: String(q.level || '').toLowerCase(), don_vi: q.unit || '', dung_sai: a && typeof a === 'object' && !Array.isArray(a) ? a.tol : undefined, bang: (q.fig && q.fig.html) ? [].concat(q.fig.html).join('') : bangSoLieu(q.table), chum: q.pair || '', bo: q.set };
     let dap = '';
     if (dang === 'tn') dap = typeof a === 'string' ? a : '';
     else if (dang === 'ds') dap = Array.isArray(a) ? dsDung(a) : '';
     else if (dang === 'tln') dap = so(a && typeof a === 'object' ? a.v : a);
-    them({ nguon, id: q.id, bai: nguon === 'p-nhiet' ? null : +q.topic, dang, de: q.text, muc: q.options || null, dap, giai: typeof giai === 'string' ? giai : giai ? JSON.stringify(giai) : '', hinh, thieuHinh, rieng });
+    const nb = ((SUA.nhom_bai || {})[nguon] || {})[nguon === 'p-gk1' ? q.group : q.topic];
+    them({ nguon, id: q.id, bai: nguon === 'p-nhiet' ? null : nb || +q.topic, dang, de: q.text, muc: q.options || null, dap, giai: typeof giai === 'string' ? giai : giai ? JSON.stringify(giai) : '', hinh, thieuHinh, rieng });
   });
 }
-
-/* ---------- lọc trùng ---------- */
-const kq = NL.locTrung(tat, []);
-const nguonCua = new Map(tat.map(c => [c.ten, c]));
-const demGop = { 'giống hệt': kq.filter(k => k.trung).length };
-/* gộp câu thứ i vào câu o (hoặc vào câu mà o đã gộp vào) */
-function gop(i, o, ly) {
-  const cu = tat[i], dich = kq[tat.indexOf(o)].trung || o;
-  if (dich === cu || kq[i].trung === dich) return;
-  kq.forEach(k => { if (k.trung === cu) k.trung = dich; });
-  kq[i].trung = dich; kq[i].nghi = []; demGop[ly] = (demGop[ly] || 0) + 1;
-}
-tat.forEach((c, i) => {
-  if (c.nguon !== 'p-khilituong' || kq[i].trung) return;
-  const o = nguonCua.get('p-chatkhi:' + c.id);
-  if (o && o.dang === c.dang && o.dap === c.dap) gop(i, o, 'bản cũ cùng mã');
-});
-const fQD = path.join(__dirname, 'quyet_dinh_k12.json');
-(fs.existsSync(fQD) ? docJson(fQD).gop : []).forEach(d => {
-  const o = nguonCua.get(d.giu), i = tat.findIndex(c => c.ten === d.bo);
-  if (!o || i < 0) { console.log('Quyết định không còn khớp mã:', d.giu, d.bo); return; }
-  gop(i, o, 'đã xem tận mắt');
-  if (d.lay_hinh) { const dich = kq[i].trung; dich.hinh = tat[i].hinh.slice(); dich.loi = dich.loi.filter(l => !/tệp hình/.test(l)); }
-});
-
-const kho = [], cua = new Map();
-tat.forEach((c, i) => {
-  if (kq[i].trung) return;
-  const r = { ma: 'L12-' + bam(NL.khoa(c) + '#' + c.hinh.slice().sort().join() + '#' + c.dap), chuong: chuong(c.bai), bai: c.bai, dang: c.dang, de: c.goc_de, muc: c.goc_muc, dap: c.dap, giai: c.giai, hinh: c.hinh, rieng: c.rieng, noi: [c.ten], loi: c.loi, nghi: kq[i].nghi };
-  cua.set(c, r); kho.push(r);
-});
-tat.forEach((c, i) => {
-  const t = kq[i].trung; if (!t) return;
-  const r = cua.get(t); r.noi.push(c.ten);
-  if (!r.bai && c.bai) { r.bai = c.bai; r.chuong = chuong(c.bai); }
-  if (!r.giai && c.giai) r.giai = c.giai;
-});
-const theoTen = new Map(); kho.forEach(r => r.noi.forEach(n => theoTen.set(n, r)));
-/* soát sau khi gộp: bản giữ lại có đủ hình, đủ đề dẫn chưa */
-const NOI_HINH = /(hình (bên|vẽ|dưới|sau)|như hình|đồ thị (bên|sau|dưới)|ở hình|trong hình)/i;
-kho.forEach(r => {
-  const chu = r.de.replace(/<[^>]+>/g, ' ').trim();
-  const coHinh = r.hinh.some(h => !h.startsWith('bang-')) || /<img/.test(r.rieng.bang || '') || /\[\[img:|<img/.test(r.de + (r.muc || []).join(' '));
-  if (NOI_HINH.test(chu) && !coHinh && !r.loi.some(l => /tệp hình/.test(l))) r.loi.push('đề nói tới hình nhưng không có hình');
-  if (!chu && r.rieng.bang) r.loi.push('đề dẫn đang nằm trong bảng, cần chuyển ra');
-});
-const trungMa = kho.length - new Set(kho.map(r => r.ma)).size;
 
 /* đáp án trong cùng một câu đã gộp có khác nhau không (kiểm lại độc lập với locTrung) */
 function dapNoiDung(c) {
@@ -194,6 +168,58 @@ function coVeKhacDap(a, b) {
   if (a.dang === 'tln') return dapNoiDung(a) !== dapNoiDung(b);
   return false;
 }
+/* ---------- lọc trùng ---------- */
+const kq = NL.locTrung(tat, []);
+const nguonCua = new Map(tat.map(c => [c.ten, c]));
+const demGop = { 'giống hệt': kq.filter(k => k.trung).length };
+/* gộp câu thứ i vào câu o (hoặc vào câu mà o đã gộp vào) */
+function gop(i, o, ly) {
+  const cu = tat[i], dich = kq[tat.indexOf(o)].trung || o;
+  if (dich === cu || kq[i].trung === dich) return;
+  kq.forEach(k => { if (k.trung === cu) k.trung = dich; });
+  kq[i].trung = dich; kq[i].nghi = []; demGop[ly] = (demGop[ly] || 0) + 1;
+}
+tat.forEach((c, i) => {
+  if (c.nguon !== 'p-khilituong' || kq[i].trung) return;
+  const o = nguonCua.get('p-chatkhi:' + c.id);
+  if (o && o.dang === c.dang && o.dap === c.dap) gop(i, o, 'bản cũ cùng mã');
+});
+tat.forEach((c, i) => {
+  if (c.nguon !== 'p-song' || kq[i].trung || /^HK1-/.test(c.id)) return;
+  const o = nguonCua.get('hoso:BT-' + c.id);
+  if (o && o.dang === c.dang && giong(o.de, c.de) > 0.9 && !coVeKhacDap(o, c) && !coVeKhacDap(c, o) && (c.dang !== 'tn' || c.pa.every((p, j) => giong(p, o.pa[j]) > 0.85)) && (c.dang !== 'ds' || c.dap === o.dap)) gop(i, o, 'phòng chép từ trang bài tập');
+});
+const fQD = path.join(__dirname, 'quyet_dinh_k' + KHOI + '.json');
+(fs.existsSync(fQD) ? docJson(fQD).gop : []).forEach(d => {
+  const o = nguonCua.get(d.giu), i = tat.findIndex(c => c.ten === d.bo);
+  if (!o || i < 0) { console.log('Quyết định không còn khớp mã:', d.giu, d.bo); return; }
+  gop(i, o, 'đã xem tận mắt');
+  if (d.lay_hinh) { const dich = kq[i].trung; dich.hinh = tat[i].hinh.slice(); dich.loi = dich.loi.filter(l => !/tệp hình/.test(l)); }
+});
+
+const kho = [], cua = new Map();
+tat.forEach((c, i) => {
+  if (kq[i].trung) return;
+  const r = { ma: 'L' + KHOI + '-' + bam(NL.khoa(c) + '#' + c.hinh.slice().sort().join() + '#' + c.dap), chuong: chuong(c.bai), bai: c.bai, dang: c.dang, de: c.goc_de, muc: c.goc_muc, dap: c.dap, giai: c.giai, hinh: c.hinh, rieng: c.rieng, noi: [c.ten], loi: c.loi, nghi: kq[i].nghi };
+  cua.set(c, r); kho.push(r);
+});
+tat.forEach((c, i) => {
+  const t = kq[i].trung; if (!t) return;
+  const r = cua.get(t); r.noi.push(c.ten);
+  if (!r.bai && c.bai) { r.bai = c.bai; r.chuong = chuong(c.bai); }
+  if (!r.giai && c.giai) r.giai = c.giai;
+});
+const theoTen = new Map(); kho.forEach(r => r.noi.forEach(n => theoTen.set(n, r)));
+/* soát sau khi gộp: bản giữ lại có đủ hình, đủ đề dẫn chưa */
+const NOI_HINH = /(hình (bên|vẽ|dưới|sau)|như hình|đồ thị (bên|sau|dưới)|ở hình|trong hình)/i;
+kho.forEach(r => {
+  const chu = r.de.replace(/<[^>]+>/g, ' ').trim();
+  const coHinh = r.hinh.some(h => !h.startsWith('bang-')) || /<img/.test(r.rieng.bang || '') || /\[\[img:|<img/.test(r.de + (r.muc || []).join(' '));
+  if (NOI_HINH.test(chu) && !coHinh && !r.loi.some(l => /tệp hình/.test(l))) r.loi.push('đề nói tới hình nhưng không có hình');
+  if (!chu && r.rieng.bang) r.loi.push('đề dẫn đang nằm trong bảng, cần chuyển ra');
+});
+const trungMa = kho.length - new Set(kho.map(r => r.ma)).size;
+
 /* các bản đã gộp: so đáp án theo nội dung; riêng phép gộp theo mã đã bắt buộc cùng đáp án */
 const lechTrongNhom = kho.filter(r => { const ds = r.noi.map(n => nguonCua.get(n)); return ds.slice(1).some(c => c.dang === 'tn' ? c.dap && ds[0].dap && coVeKhacDap(ds[0], c) : c.dap && ds[0].dap && coVeKhacDap(ds[0], c)); });
 
@@ -207,9 +233,9 @@ kho.forEach(r => (r.nghi || []).forEach(n => {
 nhom.soatDap = nhom.ganGiong.filter(p => coVeKhacDap(nguonCua.get(p.tenA), nguonCua.get(p.tenB)));
 
 const tenHinh = ds => ds.map(h => TEP[h] || h);
-fs.writeFileSync(path.join(RA, 'kho-12.json'), JSON.stringify({ tao: new Date().toISOString(), cau: kho.map(r => Object.assign({}, r, { hinh: tenHinh(r.hinh), nghi: (r.nghi || []).length ? r.nghi : undefined })) }, null, 1));
+fs.writeFileSync(path.join(RA, 'kho-' + KHOI + '.json'), JSON.stringify({ tao: new Date().toISOString(), cau: kho.map(r => Object.assign({}, r, { hinh: tenHinh(r.hinh), nghi: (r.nghi || []).length ? r.nghi : undefined })) }, null, 1));
 const mot = (r, ten) => { const c = nguonCua.get(ten); return { ten, ma: r.ma, de: c.goc_de, muc: c.goc_muc, dap: c.dap, hinh: tenHinh(c.hinh), bang: c.rieng.bang || undefined }; };
-fs.writeFileSync(path.join(RA, 'nghi-trung-12.json'), JSON.stringify(Object.fromEntries(Object.entries(nhom).map(([k, v]) => [k, v.map(p => ({ ly: p.ly, A: mot(p.a, p.tenA), B: mot(p.b, p.tenB) }))])), null, 1));
+fs.writeFileSync(path.join(RA, 'nghi-trung-' + KHOI + '.json'), JSON.stringify(Object.fromEntries(Object.entries(nhom).map(([k, v]) => [k, v.map(p => ({ ly: p.ly, A: mot(p.a, p.tenA), B: mot(p.b, p.tenB) }))])), null, 1));
 
 /* ---------- tóm tắt ---------- */
 const bang = (ds, f) => ds.reduce((m, x) => { const k = f(x); m[k] = (m[k] || 0) + 1; return m; }, {});
