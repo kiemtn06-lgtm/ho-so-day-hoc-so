@@ -91,7 +91,7 @@
         tr.doiChieu.push({ ten: "Ảnh", tep: W.tho.anh, doc: W.dem.anh, trongCau: trong("anh") });
         tr.doiChieu.push({ ten: "Công thức MathType (phải gõ lại)", tep: W.tho.mathtype, doc: W.dem.mathtype });
         if (W.dem.hinh_ve) tr.doiChieu.push({ ten: "Hình vẽ Shapes (không lấy tự động được)", tep: W.dem.hinh_ve, doc: W.dem.hinh_ve });
-        if (R.dapAnCuoi) tr.ghiChu = "Phần đáp án cuối tệp: " + R.dapAnCuoi.so + " câu, ghép được đáp án " + R.dapAnCuoi.ghep + (R.dapAnCuoi.khop ? "" : " (số câu hai phần lệch nhau, cô kiểm lại)");
+        if (R.dapAnCuoi) tr.ghiChu = R.dapAnCuoi.phan + " phần đáp án riêng: " + R.dapAnCuoi.so + " câu, ghép được đáp án " + R.dapAnCuoi.ghep + (R.dapAnCuoi.khop ? "" : " (số câu hai phần lệch nhau, cô kiểm lại)");
         return Promise.all(R.ngoai.anh.map(function (x) { return anhThu(x.i).then(function (r) { return { gan: x.gan, u: r.u || "", ghi: r.hong || "ảnh nằm ngoài các câu" }; }); })).then(function (ds) {
           tr.ngoai = ds.concat(R.ngoai.thieu.map(function (x) { return { gan: x.gan, u: "", ghi: W.thieu[x.i].ghi }; }));
           return { tep: tr, cau: ra };
@@ -380,7 +380,7 @@
     h += '<div class="card"><div class="tdLuoi"><label>Đưa vào khối<select id="ndKhoi">' + Object.keys(TD.cfg.khoi).map(function (k) { return opt(k, "Khối " + k, N.khoi); }).join("") + "</select></label>" +
       '<label>Chương<select id="ndChuong">' + chuongCua(N.khoi).map(function (c, i) { return opt(i, (i + 1) + ". " + c.ten, N.chuong); }).join("") + "</select></label>" +
       '<label>Bài số (cho câu không ghi bài)<input id="ndBai" type="number" min="1" max="60" value="' + N.bai + '"></label></div>' +
-      '<div class="row" style="margin:0"><button class="go" data-nd="vaoHet"' + (dem.dat ? "" : " disabled") + ">Đưa " + dem.dat + " câu đạt vào ngân hàng</button></div></div>";
+      '<div class="row" style="margin:0"><button class="go" data-nd="vaoHet"' + (dem.dat ? "" : " disabled") + ">Đưa " + dem.dat + ' câu đạt vào ngân hàng</button><span class="sp"></span><button data-nd="xoaLuot">🗑 Xóa lượt nhập này, nạp tệp khác</button></div></div>';
     h += '<div class="row">' + [["loi", "Cần sửa"], ["canh", "Cần đối chiếu"], ["dat", "Đạt"], ["vao", "Đã vào ngân hàng"], ["bo", "Đã bỏ"]].map(function (x) { return '<button data-nd="loc" data-k="' + x[0] + '"' + (N.loc === x[0] ? ' class="go"' : "") + ">" + x[1] + " (" + dem[x[0]] + ")</button>"; }).join("") + "</div>";
     var ds = []; N.cau.forEach(function (c, i) { if (nhomCua(c) === N.loc || N.giu === i) ds.push(i); });
     var soTrang = Math.max(1, Math.ceil(ds.length / MOI)); if (N.trang >= soTrang) N.trang = soTrang - 1;
@@ -448,6 +448,10 @@
     if (a === "mo") { MO = !MO; daNap.then(ve); }
     else if (a === "dong") { MO = false; ve(); }
     else if (a === "goi") taiGoi();
+    else if (a === "xoaLuot") {
+      if (!confirm("Xóa lượt nhập đang duyệt, kể cả những chỗ cô đã sửa mà chưa đưa vào ngân hàng? Câu đã vào ngân hàng vẫn còn.")) return;
+      clearTimeout(hen); N = null; ghi("nhap", null); bao_ = "Đã xóa lượt nhập. Cô bấm \"Chọn tệp đề\" để nạp tệp khác."; ve(); var k = $("ndGoc"); if (k) k.scrollIntoView();
+    }
     else if (a === "loc") { N.loc = t.getAttribute("data-k"); N.trang = 0; N.giu = null; ve(); }
     else if (a === "trang") { N.trang += +t.getAttribute("data-k"); N.giu = null; ve(); var el = document.querySelector("#ndGoc .ndCau"); if (el) el.scrollIntoView(); }
     else if (a === "boCau" || a === "lay") { x = cauCua(t); x.c.bo = a === "boCau"; N.giu = null; luuNhap(); ve(); }

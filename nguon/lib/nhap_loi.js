@@ -299,7 +299,7 @@
   /* ---------- tách câu ---------- */
   var RE_CAU = /^[\s\u0001\u0002\d]*?(?:Câu|CÂU)\s*(\d+)\s*(?:\([^)]{0,40}\)\s*)?[.:)\]\/-]?\s*/;
   var RE_PHAN = /^\s*(?:[A-Z]\.\s*)?PHẦN\s+(IV|III|II|I|[1-4])\b|^\s*(?:[IVX]+\s*[.\-]\s*)?(TRẮC NGHIỆM|TỰ LUẬN|CÂU (?:HỎI )?TRẮC NGHIỆM|BÀI TẬP TỰ LUẬN)/i;
-  var RE_BAI = /^\s*(?:BÀI|Bài|CHỦ ĐỀ)\s+(\d{1,2})\s*[.:\-–]\s*\S/;
+  var RE_BAI = /^\s*(?:(?:BUỔI|Buổi)\s+\d{1,2}\s*[.:\-–]\s*)?(?:BÀI|Bài|CHỦ ĐỀ)\s+(\d{1,2})\s*[.:\-–]\s*\S/;
   var RE_GIAI = /^\s*(?:[-–•*]\s*)?(?:Hướng dẫn giải|HƯỚNG DẪN GIẢI|Lời giải|LỜI GIẢI|Giải\s*[:.]|Giải\s*$|HD\s*[:.]|HDG|Giải thích\s*:)/;
   var RE_CHON = /(?:^|[\s.;(])(?:Chọn(?:\s+đáp\s+án)?|Đáp án(?:\s+đúng)?(?:\s+là)?|ĐA)\s*[:\-]?\s*\$?([ABCD])(?![A-Za-zÀ-ỹ])/;
   var RE_DAPSO = /(?:^|\n)\s*(?:[-–•*]\s*)?(?:Đáp án|Đáp số|ĐÁP ÁN|ĐS|ĐA|Trả lời|KQ)\s*[:=]\s*\$?\s*([-−]?\d+(?:[.,]\d+)?)/;
@@ -411,9 +411,20 @@
   /* doan = [{s,m,trang?,y?}] → { cau:[...], boQua:{...} } */
   function tachCau(doan) {
     var ra = [], cur = null, phan = 0, bai = 0, ngoai = { anh: [], thieu: [] };
-    var cuoi = tachBangDapAn(doan), dau = doan; if (cuoi) doan = doan.slice(0, cuoi.tu);
-    function dong() { if (!cur) return; var k = noiDoan(cur.doan, "\n"); var q = phanTich(k, cur.phan); q.so = cur.so; q.bai = cur.bai; q.tu = cur.tu; q.den = cur.tu + cur.doan.length - 1; ra.push(q); cur = null; }
+    var phanDA = cacPhanDapAn(doan), kDA = 0, boDen = 0, dauKhuc = 0, ghep = null;
+    function dong() { if (!cur) return; var k = noiDoan(cur.doan, "\n"); var q = phanTich(k, cur.phan); q.so = cur.so; q.phan = cur.phan; q.bai = cur.bai; q.tu = cur.tu; q.den = cur.tu + cur.doan.length - 1; ra.push(q); cur = null; }
     doan.forEach(function (d, i) {
+      if (i < boDen) return;
+      var P = phanDA[kDA];
+      if (P && i === P.tu) { /* ghép đáp án cho các câu của khúc đề ngay trước */
+        dong();
+        var g = ghepDapAn(ra.slice(dauKhuc), P, ngoai);
+        ghep = ghep || { so: 0, ghep: 0, hong: 0, khop: true, phan: 0 };
+        ghep.so += g.so; ghep.ghep += g.ghep; ghep.hong += g.hong; ghep.khop = ghep.khop && g.khop; ghep.phan++;
+        dauKhuc = ra.length; boDen = P.het; kDA++; phan = 0;
+        return;
+      }
+      if (RE_MUC_LUC.test(d.s) && RE_TIEU_DE_ML.test(d.s)) return;
       var tron = d.s.replace(/[\u0001\u0002]\d+[\u0001\u0002]/g, "");
       var p = RE_PHAN.exec(tron), b = RE_BAI.exec(tron), c = RE_CAU.exec(d.s);
       if (p && tron.length < 250) { dong(); var v = (p[1] || "").toUpperCase(); phan = p[1] ? ({ I: 1, II: 2, III: 3, IV: 4, 1: 1, 2: 2, 3: 3, 4: 4 })[v] : /TỰ LUẬN/i.test(p[2]) ? 4 : 0; if (/đúng\s*(hoặc|\/|,|-)?\s*sai/i.test(tron)) phan = 2; else if (/trả lời ngắn/i.test(tron)) phan = 3; else if (/tự luận/i.test(tron)) phan = 4; else if (/nhiều (phương án|lựa chọn)/i.test(tron)) phan = 1; }
@@ -430,26 +441,31 @@
       maTrong(d.s, RE_THIEU).forEach(function (x) { ngoai.thieu.push({ i: x, gan: tron.slice(0, 80) }); });
     });
     dong();
-    var ghep = null;
-    if (cuoi) ghep = ghepDapAn(ra, cuoi, ngoai);
     return { cau: ra, ngoai: ngoai, dapAnCuoi: ghep };
   }
 
-  /* phần "ĐÁP ÁN VÀ HƯỚNG DẪN" đặt cuối tệp, đánh số lại Câu 1, 2...: chỉ nhận khi số câu sau tiêu đề là số đã gặp */
-  var RE_PHAN_DA = /^\s*(?:PHẦN\s+)?(?:BẢNG\s+)?(?:ĐÁP ÁN|HƯỚNG DẪN GIẢI|LỜI GIẢI)(?:\s+(?:VÀ|&|-|–)\s+(?:HƯỚNG DẪN(?: GIẢI)?|LỜI GIẢI(?: CHI TIẾT)?)|\s+CHI TIẾT)?\s*:?\s*$/i;
-  function tachBangDapAn(doan) {
-    var daCo = {}, n = 0;
+  /* phần "Đáp án và hướng dẫn" đánh số lại Câu 1, 2...: đặt cuối tệp, hoặc sau đề của từng buổi / từng đề.
+     Phần này kéo dài tới tiêu đề buổi/đề mới (hoặc hết tệp). Chỉ nhận khi số câu trong đó là số vừa gặp và không còn câu nào đủ 4 phương án. */
+  var RE_PHAN_DA = /^\s*(?:PHẦN\s+)?(?:BẢNG\s+)?(?:ĐÁP ÁN|HƯỚNG DẪN GIẢI|LỜI GIẢI)(?:\s+(?:VÀ|&|-|–)\s+(?:HƯỚNG DẪN(?: GIẢI| CHẤM)?|LỜI GIẢI(?: CHI TIẾT)?))?(?:\s+CHI TIẾT)?(?:\s*[-–—:]\s*(?:BUỔI|Buổi|ĐỀ|Đề|CHỦ ĐỀ|Chủ đề|CHƯƠNG|Chương|BÀI|Bài|MÃ ĐỀ|Mã đề)(?=[\s\d]).{0,80})?\s*$/i;
+  var RE_MUC_MOI = /^\s*(?:BUỔI|Buổi|ĐỀ(?:\s+SỐ)?|Đề(?:\s+số)?|MÃ ĐỀ|CHỦ ĐỀ|Chủ đề|CHƯƠNG|Chương|BÀI|Bài)\s+(?:\d+|[IVX]+)(?![\d\wÀ-ỹ])/;
+  var RE_MUC_LUC = /\t\s*\d+\s*$/; /* dòng mục lục có số trang ở cuối */
+  var RE_TIEU_DE_ML = /^\s*(?:PHẦN|Buổi|BUỔI|Đáp án và|Chủ đề|CHỦ ĐỀ)(?=[\s\d])/;
+  function tieuDe(d) { return d.s.replace(/[\u0001\u0002]\d+[\u0001\u0002]/g, ""); }
+  function cacPhanDapAn(doan) {
+    var ra = [], daCo = {}, n = 0;
     for (var i = 0; i < doan.length; i++) {
-      var t = doan[i].s.replace(/[\u0001\u0002]\d+[\u0001\u0002]/g, ""), c = RE_CAU.exec(doan[i].s);
+      var t = tieuDe(doan[i]), c = RE_CAU.exec(doan[i].s);
       if (c) { daCo[+c[1]] = 1; n++; continue; }
-      if (n < 2 || !RE_PHAN_DA.test(t)) continue;
-      for (var j = i + 1; j < doan.length && j < i + 8; j++) {
-        var c2 = RE_CAU.exec(doan[j].s);
-        if (c2) { if (daCo[+c2[1]] && khongConDe(doan.slice(i + 1))) return { tu: i, doan: doan.slice(i + 1), goc: i + 1 }; break; }
-      }
+      if (n < 2 || t.length > 150 || RE_MUC_LUC.test(t) || !RE_PHAN_DA.test(t)) continue;
+      var het = i + 1;
+      while (het < doan.length) { var u = tieuDe(doan[het]); if (u.length < 200 && RE_MUC_MOI.test(u) && !RE_MUC_LUC.test(u)) break; het++; }
+      var trong = doan.slice(i + 1, het), dau = null;
+      for (var j = 0; j < trong.length && !dau; j++) dau = RE_CAU.exec(trong[j].s);
+      if (dau && daCo[+dau[1]] && khongConDe(trong) && laDapAn(trong)) { ra.push({ tu: i, het: het, doan: trong }); daCo = {}; n = 0; i = het - 1; }
     }
-    return null;
+    return ra;
   }
+
   /* phần còn lại phải đúng là đáp án: gần như không còn "câu" nào có đủ 4 phương án A B C D (đề của phần sau thì có) */
   function khongConDe(ds) {
     var khoi = [], cur = null;
@@ -457,32 +473,48 @@
     var coPA = khoi.filter(function (k) { return timNhan(k.join("\n"), "ABCD", "[.)]"); }).length;
     return coPA <= khoi.length * 0.05;
   }
-  function ghepDapAn(ra, cuoi, ngoai) {
+  /* ít nhất một nửa số "câu" trong phần này phải ghi đáp án; không thì giữ nguyên là câu hỏi (thà thừa còn hơn nuốt mất câu) */
+  function laDapAn(ds) {
     var khoi = [], cur = null;
+    ds.forEach(function (d) { var t = tieuDe(d), c = RE_CAU.exec(d.s); if (c) { cur = [t.replace(RE_CAU, "")]; khoi.push(cur); } else if (cur) cur.push(t); });
+    var co = khoi.filter(function (k) { var t = "\n" + k.join("\n"); return RE_CHON.test(t) || RE_DAPSO.test(t) || /(^|[\s;])a\s?[).:\-–]\s*(Đúng|Sai|Đ|S)(?![A-Za-zÀ-ỹ])/.test(t) || /^\n\s*(\[[^\]]*\]\s*)?[ABCD](?![A-Za-zÀ-ỹ])\s*[.\n]?/.test(t); }).length;
+    return co * 2 >= khoi.length;
+  }
+  /* trong phần đáp án riêng: "Đáp số: 0,34." có thể nằm giữa dòng lời giải; ghi nhiều số khác nhau thì để trống */
+  function dapSoCuoi(txt) {
+    var re = /(?:Đáp án|Đáp số|ĐÁP ÁN|ĐS|Trả lời)\s*[:=]\s*\$?\s*([-−]?\d+(?:[.,]\d+)?)(?![.,]?\d)(?!\s*[.·×]\s*10)/g, x, ra = [];
+    while ((x = re.exec(txt))) ra.push(x[1].replace("−", "-").replace(".", ","));
+    return ra.length && ra.every(function (v) { return v === ra[0]; }) ? ra[0] : "";
+  }
+  var PHAN_SO = { I: 1, II: 2, III: 3, IV: 4, 1: 1, 2: 2, 3: 3, 4: 4 };
+  function ghepDapAn(ra, cuoi, ngoai) {
+    var khoi = [], cur = null, phanDA = 0;
     cuoi.doan.forEach(function (d) {
-      var c = RE_CAU.exec(d.s);
-      if (c) { cur = { so: +c[1], dong: [d.s.slice(c[0].length).replace(/^\s*\[[^\]]*\]\s*/, "")] }; khoi.push(cur); }
+      var c = RE_CAU.exec(d.s), t = tieuDe(d), p = !c && t.length < 200 && RE_PHAN.exec(t);
+      if (p && p[1]) { phanDA = PHAN_SO[p[1].toUpperCase()] || 0; cur = null; return; }
+      if (c) { cur = { so: +c[1], phan: phanDA, dong: [d.s.slice(c[0].length).replace(/^\s*\[[^\]]*\]\s*/, "")] }; khoi.push(cur); }
       else if (cur) cur.dong.push(d.s);
-      else { maTrong(d.s, RE_ANH).forEach(function (x) { ngoai.anh.push({ i: x, gan: "phần đáp án cuối tệp" }); }); }
+      else { maTrong(d.s, RE_ANH).forEach(function (x) { ngoai.anh.push({ i: x, gan: "phần đáp án" }); }); }
     });
     var khop = khoi.length === ra.length && khoi.every(function (k, i) { return k.so === ra[i].so; });
-    var duy = {}; ra.forEach(function (q, i) { duy[q.so] = duy[q.so] == null ? i : -1; });
+    var duy = {}, theoPhan = {};
+    ra.forEach(function (q, i) { duy[q.so] = duy[q.so] == null ? i : -1; var k = q.phan + ":" + q.so; theoPhan[k] = theoPhan[k] == null ? i : -1; });
     var n = 0, hong = 0;
     khoi.forEach(function (k, i) {
-      var j = khop ? i : duy[k.so]; if (j == null || j < 0) { hong++; return; }
+      var j = khop ? i : theoPhan[k.phan + ":" + k.so]; if (j == null) j = duy[k.so]; if (j == null || j < 0) { hong++; return; }
       var q = ra[j], tho = k.dong.join("\n"), txt = tho.replace(/[\u0001\u0002]\d+[\u0001\u0002]/g, " "), dap = "", x;
       if (q.dang === "tl" && (x = RE_DAPSO.exec("\n" + txt))) { q.dang = "tln"; }
       if (q.dang === "tn") { x = RE_CHON.exec(txt) || /^\s*([ABCD])(?![A-Za-zÀ-ỹ])/.exec(txt); if (x) dap = x[1]; }
       else if (q.dang === "ds") { var y = "abcd".split("").map(function (m) { var z = new RegExp("(?:^|[\\s;,])" + m + "\\s?[).:\\-–]\\s*(Đúng|Sai|ĐÚNG|SAI|Đ|S)(?![A-Za-zÀ-ỹ])").exec(txt); return z ? (/^[Đđ]/.test(z[1]) ? "D" : "S") : "?"; }).join(""); if (y.indexOf("?") < 0) dap = y; }
-      else if (q.dang === "tln") { x = RE_DAPSO.exec("\n" + txt); if (x) dap = x[1].replace("−", "-").replace(".", ","); }
+      else if (q.dang === "tln") { var ds = dapSoCuoi(txt); if (ds) dap = ds; }
       maTrong(tho, RE_ANH).forEach(function (a) { q.anh.push({ i: a, o: "lời giải" }); });
       maTrong(tho, RE_THIEU).forEach(function (a) { q.thieu.push({ i: a, o: "lời giải" }); });
       var gt = gopCongThuc(sach(tho.replace(RE_THIEU, " … ")));
       q.giai = q.giai ? q.giai + "\n" + gt : gt;
       if (dap) {
         var cu = q.dap && !/\?/.test(q.dap) ? q.dap : "";
-        if (cu && cu !== dap) { q.canh.push("ĐÁP ÁN MÂU THUẪN: trong câu là " + cu + ", phần đáp án cuối tệp là " + dap); q.dap = q.dang === "ds" ? "????" : ""; }
-        else if (!q.canh.some(function (c) { return /MÂU THUẪN/.test(c); })) { q.dap = dap; q.cachNhan = (cu ? q.cachNhan + " + " : "") + "phần đáp án cuối tệp"; n++; }
+        if (cu && cu !== dap) { q.canh.push("ĐÁP ÁN MÂU THUẪN: trong câu là " + cu + ", phần đáp án là " + dap); q.dap = q.dang === "ds" ? "????" : ""; }
+        else if (!q.canh.some(function (c) { return /MÂU THUẪN/.test(c); })) { q.dap = dap; q.cachNhan = (cu ? q.cachNhan + " + " : "") + "phần đáp án riêng"; n++; }
       }
     });
     return { so: khoi.length, ghep: n, hong: hong, khop: khop };

@@ -41,6 +41,15 @@ dung(hai.length === 2 && hai[0].dap === 'C' && hai[1].dap === 'A', 'phần đáp
 const bon = mot('Câu 1. A', 'A. 1\tB. 2\tC. 3\tD. 4', 'Câu 2. B', 'A. 5\tB. 6\tC. 7\tD. 8', 'LỜI GIẢI', 'Câu 1. Phần mới', 'A. 9\tB. 2\tC. 3\tD. 4');
 dung(bon.length === 3, 'tiêu đề giữa tệp, sau đó vẫn là đề thì không được cắt: ' + bon.length);
 
+const buoi = mot('Đáp án và hướng dẫn – Buổi 1\t10', 'Buổi 1 – Bài 8. Mô hình', 'Câu 1. [M1] A', 'A. 1\tB. 2\tC. 3\tD. 4', 'Câu 2. [M2] B', 'A. 5\tB. 6\tC. 7\tD. 8', 'Đáp án và hướng dẫn – Buổi 1', 'PHẦN I', 'Câu 1 [M1]', 'Đáp án: C', 'Câu 2 [M2]', 'Đáp án: A',
+  'Buổi 2 – Bài 9. Boyle', 'Câu 1. C', 'A. 1\tB. 2\tC. 3\tD. 4', 'Câu 2. D', 'A. 5\tB. 6\tC. 7\tD. 8', 'Đáp án và hướng dẫn – Buổi 2', 'Câu 1', 'Đáp án: D', 'Câu 2', 'Đáp án: B');
+dung(buoi.length === 4 && buoi.map(x => x.dap).join('') === 'CADB' && buoi.map(x => x.bai).join() === '8,8,9,9', 'đáp án theo từng buổi: ' + JSON.stringify(buoi.map(x => [x.so, x.dap, x.bai])));
+
+const giua = mot('PHẦN III. Câu trả lời ngắn', 'Câu 1. Tính n.', 'Câu 2. Tính N.', 'Đáp án và hướng dẫn', 'PHẦN III', 'Câu 1', 'n = 15/44 = 0,34 mol. Đáp số: 0,34.', 'Câu 2', 'Đáp số: 3,0.10²³ ... Đáp số: 3');
+dung(giua.length === 2 && giua[0].dap === '0,34', 'đáp số giữa dòng: ' + JSON.stringify(giua.map(x => x.dap)));
+const rieng = mot('Câu 1. A', 'a) x', 'Câu 2. Một người đi', 'Đáp án:', 'a) 425 m.', 'Câu 1. Một người bơi', 'a) y');
+dung(rieng.length === 3, 'dòng "Đáp án:" của một câu không được nuốt câu sau: ' + rieng.length);
+
 /* 2. lọc trùng */
 const c = (de, pa, dap, hinh) => ({ dang: 'tn', de, pa, dap, hinh: hinh || [], ten: de });
 const cu = [c('Quãng đường vật đi được trong 2 s là', ['4 m', '8 m', '2 m', '6 m'], 'A')];
