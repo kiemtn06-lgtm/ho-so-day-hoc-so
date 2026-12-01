@@ -49,6 +49,7 @@ Trang `.html` lớn (vài MB, dòng rất dài): tìm bằng Grep, sửa bằng 
 
 - Mọi kho GitHub của phòng làm bài (`D:\phong-*`) để RIÊNG TƯ; Render vẫn tự triển khai từ kho riêng tư (đã thử). Phòng mới tạo kho cũng phải để riêng tư.
 - Kho `ho-so-day-hoc-so` phải công khai (GitHub Pages). KHÔNG đưa vào đó tệp có đáp án chỉ dành cho phòng thi. Các tệp loại này giữ trên máy (đã `.gitignore`) và lưu ở kho riêng tư `kiemtn06-lgtm/ho-so-kho-rieng` (`D:\ho-so-kho-rieng`): `tools/k11_bai_tap/hk1/`, `tools/k11_bai_tap/chuan_hk1.py`, `K11/On_tap_HK1/PHONG_MO_RONG_HK1_CAN_DUYET.md`, `chương 2- Chất khí/`. Sửa các tệp đó thì chép sang kho riêng rồi commit.
+- 02/12/2026: lịch sử git của kho hồ sơ đã được viết lại để bỏ các tệp trên (128 commit, cây tệp hiện tại không đổi); bản sao nguyên vẹn trước khi viết lại ở `D:ho-so-sao-luu` (chỉ trên máy, KHÔNG đưa lên mạng). GitHub vẫn giữ commit cũ truy cập được bằng mã SHA cho tới khi hỗ trợ GitHub dọn; đừng `git pull`/`push` từ bản sao cũ (sẽ đưa lại lịch sử cũ lên).
 - Đáp án của các trang cho học sinh tự luyện (Bài tập theo bài, Mở rộng cuối bài, Ôn tập, bài tập trong hồ sơ) vẫn công khai theo ý đồ của trang, kể cả khi phòng thi dùng lại câu đó.
 
 ## Sửa theo phiếu trên GitHub (Claude chạy trong `.github/workflows/claude-sua.yml`)
