@@ -47,6 +47,24 @@ td.k{font-weight:700;background:#faf7f0;width:21%}
 .luyen button{font:inherit;font-size:14px;font-weight:600;border:2px solid var(--c);background:#fff;color:var(--ink);border-radius:12px;padding:8px 16px;cursor:pointer}
 .luyen button:hover{background:var(--c);color:#fff}
 .lp{margin-top:12px}
+.diem{margin:8px 0;padding:8px 12px;background:#eef3fb;border-radius:10px;font-size:14.5px}
+.goc.an{display:none}
+body.ln .sec{display:none}
+body.ln .sec.hien{display:block}
+body.ln #mucluc,body.ln .giong,body.ln .sam{display:none}
+.btns button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tien{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:12px 0;font-size:16px}
+.tien .vach{height:7px;background:#e8e2d3;border-radius:6px;margin-top:6px;overflow:hidden}.tien .vach i{display:block;height:100%;background:#15803d}
+.tongket{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--ok);border-radius:18px;padding:18px 24px;margin:18px 0}
+.tongket .btns{display:block;margin-top:12px}.tongket h2{margin:0 0 10px}
+.tk{font-size:16px}
+.goc{cursor:pointer}
+.goc:hover table{outline:2px solid var(--c);outline-offset:2px}
+.goiy{margin:6px 0 2px;color:var(--c);font-weight:600;font-size:14.5px}
+.anchu{background:#f3efe6;border-radius:10px;padding:12px 14px;color:var(--muted);margin:8px 0}
+.dem{margin-top:10px;background:#fff7e0;border-left:5px solid #d97706;border-radius:10px;padding:10px 14px;font-size:15.5px}
+.dem button{font:inherit;font-size:13.5px;margin-left:8px;border:1px solid #d97706;background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer}
+@media print{body.ln .sec{display:block!important}.tien,.tongket{display:none!important}.goc.an{display:block!important}.anchu,.dem{display:none!important}}
 .lp .hd{margin:0 0 8px;color:var(--muted);font-size:14.5px}
 td.slot{min-width:130px;height:54px;background:#fcfbf7;border:2px dashed #cfc7b4;padding:4px}
 td.slot.dung{border:2px solid var(--ok);background:var(--okbg)}
@@ -66,7 +84,7 @@ td.slot .the{border-width:1px;font-size:14px}
 @media print{
   body{background:#fff;font-size:12px}
   header.top{background:#fff;color:#000;padding:0}
-  .bar,.luyen,.btns{display:none!important}
+  .bar,.luyen,.btns,.goiy{display:none!important}
   .sec{box-shadow:none;break-inside:avoid;margin:8px 0;padding:10px 14px}
   .wrap{max-width:none;padding:0}
   table{font-size:11.5px}
@@ -76,12 +94,13 @@ td.slot .the{border-width:1px;font-size:14px}
 <body>
 <header class="top"><div class="wrap">
   <h1>So sánh khái niệm dễ nhầm</h1>
-  <p class="lead">Vật lí 12 KNTT, Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng). Tám cặp khái niệm hay bị nhầm: đọc bảng, chú ý khung đỏ "Hay nhầm", rồi luyện ghép thẻ vào bảng để tự kiểm tra.</p>
+  <p class="lead">Vật lí 12 KNTT, Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng). Tám cặp khái niệm hay bị nhầm: đọc bảng, chú ý khung đỏ "Hay nhầm", rồi luyện ghép thẻ vào bảng: mỗi lần đặt thẻ được chấm ngay, sai quá số lần cho phép thì phải ghép lại từ đầu.</p>
   <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
 </div></header>
 <div class="wrap">
   <div class="bar" id="mucluc"></div>
-  <div class="btns"><button onclick="window.print()">In các bảng so sánh</button></div>
+  <div class="btns"><button id="mL" class="on">✋ Luyện ghép từng bảng</button> <button id="mX">📖 Xem tất cả bảng để ôn</button> <button onclick="window.print()">In các bảng so sánh</button></div>
+  <div id="tien" class="tien" hidden></div><div id="tong" class="tongket" hidden></div>
   <div id="noidung"></div>
 </div>
 <script>
@@ -165,11 +184,11 @@ var D=[
 var mu=document.getElementById("mucluc"),nd=document.getElementById("noidung");
 D.forEach(function(d,i){
   var a=document.createElement("a");a.href="#c"+i;a.textContent=(i+1)+". "+["Bay hơi – sôi","Kết tinh – vô định hình","Dấu của A, Q","Nội năng – nhiệt lượng","c, λ, L","Ba đẳng quá trình","R và k","Celsius – Kelvin"][i];mu.appendChild(a);
-  var h='<section class="sec" id="c'+i+'" style="--c:'+d.c+'"><h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p><div class="tw"><table><tr>';
+  var h='<section class="sec" id="c'+i+'" style="--c:'+d.c+'"><h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p><div class="tw goc"><table><tr>';
   d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
   d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){return k?'<td>'+x+'</td>':'<td class="k">'+x+'</td>'}).join('')+'</tr>'});
-  h+='</table></div><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div>';
-  h+='<div class="luyen" data-i="'+i+'"><button class="mo">✋ Luyện: ghép thẻ vào bảng</button><div class="lp" hidden></div></div>';
+  h+='</table></div><div class="anchu" hidden>🙈 Bảng gốc đã ẩn: hãy ghép thẻ bằng trí nhớ. Muốn xem lại bảng, bấm "Đóng phần luyện".</div><div class="goiy">👆 Bấm vào bảng để luyện: bảng hiện 10 giây rồi tự ẩn, em ghép lại từ trí nhớ.</div><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div>';
+  h+='<div class="luyen" data-i="'+i+'"><div class="dem" hidden></div><div class="lp" hidden></div></div>';
   h+='<div class="ref">'+d.r+'</div></section>';
   nd.insertAdjacentHTML("beforeend",h);
 });
@@ -177,68 +196,126 @@ D.forEach(function(d,i){
 /* ---------- luyện ghép thẻ vào bảng ---------- */
 var uid=0;
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+/* Luật chấm: mỗi lần đặt thẻ vào ô được chấm ngay. Đúng: thẻ khoá lại ở ô. Sai: thẻ bật về khay, tính 1 lần sai.
+   Quá SAI_TOI_DA lần sai (lần sai kế tiếp): mất hết phần đã ghép của bảng này, thẻ được xáo lại, phải ghép lại từ đầu. */
+var SAI_TOI_DA=1;
 function dung(lp,d){
-  var h='<p class="hd">Chọn một thẻ rồi bấm vào ô của bảng (hoặc kéo thả thẻ vào ô). Bấm thẻ đã đặt để lấy ra.</p><div class="tw"><table><tr>';
+  var h='<p class="hd">Chọn một thẻ rồi bấm vào ô của bảng (hoặc kéo thả thẻ vào ô). <b>Mỗi lần đặt được chấm ngay:</b> đúng thì thẻ được giữ lại; sai thì thẻ về khay. Được sai <b>'+SAI_TOI_DA+'</b> lần; lần sai kế tiếp bảng sẽ <b>xoá hết, ghép lại từ đầu</b>.</p><div class="tw"><table><tr>';
   d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
   var cards=[];
   d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){
     if(!k)return '<td class="k">'+x+'</td>';
     if(!x)return '<td class="rong">—</td>';
     cards.push(x);return '<td class="slot" data-a="'+x.replace(/"/g,'&quot;')+'"></td>'}).join('')+'</tr>'});
-  h+='</table></div><div class="pool"></div><div class="ct"><button class="kt">Kiểm tra</button><button class="da">Hiện đáp án</button><button class="lai">Làm lại</button><span class="kq" role="status"></span></div>';
+  h+='</table></div><div class="pool"></div><div class="diem"></div><div class="ct"><button class="lai">Làm lại từ đầu</button><span class="kq" role="status"></span></div>';
   lp.innerHTML=h;
-  var pool=lp.querySelector(".pool"),kq=lp.querySelector(".kq"),sel=null;
+  var pool=lp.querySelector(".pool"),kq=lp.querySelector(".kq"),diem=lp.querySelector(".diem"),sel=null,
+      st={dung:0,sai:0,luot:0,tongDung:0,tongSai:0,xong:false,khoa:false};
   function lamThe(t){var c=document.createElement("div");c.className="the";c.textContent=t;c.draggable=true;c.id="t"+(++uid);return c}
-  function xoaMau(){lp.querySelectorAll(".slot").forEach(function(s){s.classList.remove("dung","sai","trong")});kq.textContent=""}
-  function chon(c){if(sel)sel.classList.remove("sel");sel=(sel===c)?null:c;if(sel)sel.classList.add("sel")}
-  function ve(c){pool.appendChild(c);c.classList.remove("sel")}
-  function dat(slot,c){
-    var cu=slot.firstElementChild;if(cu&&cu!==c)ve(cu);
-    slot.appendChild(c);c.classList.remove("sel");if(sel===c)sel=null;xoaMau()}
+  function hienDiem(){
+    diem.innerHTML='Bảng này: đúng <b>'+st.dung+'/'+cards.length+'</b> ô · sai trong lượt này <b>'+Math.min(st.sai,SAI_TOI_DA)+'/'+SAI_TOI_DA+'</b> · phải làm lại <b>'+st.luot+'</b> lần · tổng cộng đã đặt đúng <b>'+st.tongDung+'</b>, sai <b>'+st.tongSai+'</b>'}
   function khoiTao(){
-    pool.innerHTML="";sel=null;
-    lp.querySelectorAll(".slot").forEach(function(s){s.innerHTML=""});
-    shuffle(cards.slice()).forEach(function(t){pool.appendChild(lamThe(t))});xoaMau()}
-  khoiTao();
+    pool.innerHTML="";sel=null;st.dung=0;st.sai=0;st.xong=false;st.khoa=false;
+    lp.querySelectorAll(".slot").forEach(function(s){s.innerHTML="";s.classList.remove("dung","sai","khoa")});
+    shuffle(cards.slice()).forEach(function(t){pool.appendChild(lamThe(t))});hienDiem()}
+  khoiTao();kq.textContent="";
+  function chon(c){if(sel)sel.classList.remove("sel");sel=(sel===c)?null:c;if(sel)sel.classList.add("sel")}
+  function danh(slot,c){
+    if(st.xong||st.khoa||!c||slot.firstElementChild)return;          // ô đã có thẻ đúng thì khoá
+    if(c.textContent===slot.dataset.a){
+      slot.appendChild(c);c.classList.remove("sel");c.draggable=false;slot.classList.add("dung");if(sel===c)sel=null;
+      st.dung++;st.tongDung++;hienDiem();
+      if(st.dung===cards.length){st.xong=true;lp.dispatchEvent(new CustomEvent("hoanthanh",{bubbles:true,detail:{tongSai:st.tongSai,tongDung:st.tongDung,luot:st.luot}}));kq.textContent="✓ Hoàn thành! Ghép đúng cả "+cards.length+" ô"+(st.luot?", sau "+st.luot+" lần làm lại.":(st.sai?" (có "+st.sai+" lần sai).":", không sai lần nào."));}
+      else kq.textContent="✓ Đúng!";
+    }else{
+      st.sai++;st.tongSai++;c.classList.remove("sel");if(sel===c)sel=null;
+      slot.classList.add("sai");st.khoa=true;
+      if(st.sai>SAI_TOI_DA){
+        kq.textContent="✗ Sai lần nữa. Mất hết phần đã ghép của bảng này, ghép lại từ đầu!";st.luot++;hienDiem();
+        setTimeout(function(){khoiTao();hienDiem()},1300);
+      }else{
+        kq.textContent="✗ Sai! Thẻ trả về khay. Lần sai nữa bảng sẽ xoá hết.";hienDiem();
+        setTimeout(function(){slot.classList.remove("sai");st.khoa=false},900);
+      }
+    }
+  }
   lp.addEventListener("click",function(e){
     var c=e.target.closest(".the"),s=e.target.closest(".slot");
     if(c&&c.parentNode===pool){chon(c);return}
-    if(c&&s&&!sel){ve(c);xoaMau();return}
-    if(s&&sel){dat(s,sel);return}
-    if(e.target===pool&&sel){ve(sel);sel=null}
+    if(s&&sel){danh(s,sel)}
   });
-  lp.addEventListener("dragstart",function(e){var c=e.target.closest(".the");if(!c)return;e.dataTransfer.setData("text/plain",c.id);e.dataTransfer.effectAllowed="move"});
-  lp.addEventListener("dragover",function(e){if(e.target.closest(".slot")||e.target.closest(".pool"))e.preventDefault()});
+  lp.addEventListener("dragstart",function(e){var c=e.target.closest(".the");if(!c||c.parentNode!==pool||st.khoa){e.preventDefault();return}e.dataTransfer.setData("text/plain",c.id);e.dataTransfer.effectAllowed="move"});
+  lp.addEventListener("dragover",function(e){var s=e.target.closest(".slot");if(s&&!s.firstElementChild)e.preventDefault()});
   lp.addEventListener("drop",function(e){
-    var id=e.dataTransfer.getData("text/plain"),c=id&&document.getElementById(id);if(!c)return;
-    var s=e.target.closest(".slot");e.preventDefault();
-    if(s)dat(s,c);else if(e.target.closest(".pool")){ve(c);xoaMau()}});
-  lp.querySelector(".kt").onclick=function(){
-    var ok=0,tong=0,trong=0;
-    lp.querySelectorAll(".slot").forEach(function(s){
-      tong++;s.classList.remove("dung","sai","trong");
-      var c=s.firstElementChild;
-      if(!c){s.classList.add("trong");trong++}
-      else if(c.textContent===s.dataset.a){s.classList.add("dung");ok++}
-      else s.classList.add("sai")});
-    kq.textContent=ok===tong?"✓ Chính xác! Đúng cả "+tong+"/"+tong+" ô.":"Đúng "+ok+"/"+tong+" ô"+(trong?(", còn "+trong+" ô trống"):"")+". Ô đỏ là chưa đúng, bấm thẻ đó để lấy ra rồi ghép lại."};
-  lp.querySelector(".da").onclick=function(){
-    var thes=[].slice.call(lp.querySelectorAll(".the"));
-    lp.querySelectorAll(".slot").forEach(function(s){
-      var c=s.firstElementChild;if(c&&c.textContent!==s.dataset.a){ve(c)}});
-    thes=[].slice.call(pool.querySelectorAll(".the"));
-    lp.querySelectorAll(".slot").forEach(function(s){
-      if(s.firstElementChild)return;
-      for(var k=0;k<thes.length;k++){if(thes[k].textContent===s.dataset.a){s.appendChild(thes[k]);thes.splice(k,1);break}}});
-    xoaMau();lp.querySelectorAll(".slot").forEach(function(s){s.classList.add("dung")});kq.textContent="Đây là đáp án đúng."};
-  lp.querySelector(".lai").onclick=khoiTao;
+    var id=e.dataTransfer.getData("text/plain"),c=id&&document.getElementById(id),s=e.target.closest(".slot");
+    if(!c||!s)return;e.preventDefault();danh(s,c)});
+  lp.querySelector(".lai").onclick=function(){st.luot++;khoiTao();kq.textContent="";lp.dispatchEvent(new CustomEvent("lamlai",{bubbles:true}))};
+}
+/* Bấm vào bảng gốc: máy tự chạy 10 giây (không cần bấm nút nào), hết giờ bảng tự ẩn và phần ghép thẻ hiện ra. */
+function veDem(lu,n){lu.querySelector(".dem").innerHTML='⏳ Bảng gốc sẽ <b>tự ẩn sau '+n+' giây</b>, hãy ghi nhớ!'}
+function batDau(sec){
+  var lu=sec.querySelector(".luyen");if(lu._pha==="dem"||lu._pha==="lam")return;
+  var lp=lu.querySelector(".lp"),goc=sec.querySelector(".goc"),an=sec.querySelector(".anchu"),dem=lu.querySelector(".dem"),n=10;
+  if(!lp.firstChild||lu._pha==="xong")dung(lp,D[+lu.dataset.i]);
+  lp.hidden=true;an.hidden=true;goc.classList.remove("an");lu._pha="dem";dem.hidden=false;veDem(lu,n);
+  sec.querySelector(".goiy").hidden=true;
+  lu._tm=setInterval(function(){n--;
+    if(n>0){veDem(lu,n);return}
+    clearInterval(lu._tm);dem.hidden=true;goc.classList.add("an");an.hidden=false;lp.hidden=false;lu._pha="lam"},1000);
 }
 nd.addEventListener("click",function(e){
-  var b=e.target.closest(".mo");if(!b)return;
-  var lu=b.closest(".luyen"),lp=lu.querySelector(".lp");
-  if(lp.hidden){if(!lp.firstChild)dung(lp,D[+lu.dataset.i]);lp.hidden=false;b.textContent="✋ Đóng phần luyện"}
-  else{lp.hidden=true;b.textContent="✋ Luyện: ghép thẻ vào bảng"}
-});
+  var g=e.target.closest(".goc");if(!g)return;batDau(g.closest(".sec"))});
+/* ghép xong hoặc bấm "Làm lại từ đầu": bảng gốc hiện lại, bấm vào bảng để luyện lần nữa */
+nd.addEventListener("hoanthanh",function(e){var sec=e.target.closest(".sec"),lu=sec.querySelector(".luyen");
+  clearInterval(lu._tm);sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;lu._pha="xong";
+  var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để luyện lại: bảng hiện 10 giây rồi tự ẩn."});
+nd.addEventListener("lamlai",function(e){var sec=e.target.closest(".sec"),lu=sec.querySelector(".luyen");
+  clearInterval(lu._tm);sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;
+  lu.querySelector(".lp").hidden=true;lu.querySelector(".dem").hidden=true;lu._pha="xong";
+  var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để bắt đầu lại: bảng hiện 10 giây rồi tự ẩn."});
+/* ---------- chế độ luyện từng bảng: thứ tự ngẫu nhiên cho mỗi em, mỗi lần một bảng, tự chạy 10 giây ---------- */
+var LN={on:false,order:[],i:0,kq:[],tm:0},mL=document.getElementById("mL"),mX=document.getElementById("mX"),
+    tien=document.getElementById("tien"),tong=document.getElementById("tong");
+function secs(){return [].slice.call(nd.querySelectorAll(".sec"))}
+function resetSec(sec){
+  var lu=sec.querySelector(".luyen");clearInterval(lu._tm);
+  sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;
+  var lp=lu.querySelector(".lp");lp.hidden=true;lp.innerHTML="";lu.querySelector(".dem").hidden=true;lu._pha=undefined;
+  var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để luyện: bảng hiện 10 giây rồi tự ẩn, em ghép lại từ trí nhớ."}
+function hienBang(){
+  var S=secs(),sec=S[LN.order[LN.i]];
+  S.forEach(function(x){x.classList.remove("hien")});sec.classList.add("hien");resetSec(sec);
+  sec.querySelector(".goiy").hidden=true;
+  tien.hidden=false;tong.hidden=true;
+  tien.innerHTML='<b>Bảng '+(LN.i+1)+'/'+LN.order.length+'</b> · '+D[LN.order[LN.i]].t+'<div class="vach"><i style="width:'+(LN.i/LN.order.length*100)+'%"></i></div>';
+  window.scrollTo(0,0);batDau(sec)}
+function batDauLuyen(){
+  clearTimeout(LN.tm);
+  LN.order=shuffle(D.map(function(_,i){return i}));LN.i=0;LN.kq=[];
+  secs().forEach(function(s){s.classList.remove("hien");resetSec(s)});hienBang()}
+function tongKet(){
+  secs().forEach(function(s){s.classList.remove("hien")});tien.hidden=true;tong.hidden=false;
+  var d=0,s=0,l=0,h='<h2>🎉 Đã xong cả '+LN.kq.length+' bảng</h2><div class="tw"><table><tr><th>Bảng</th><th>Số lần đặt sai</th><th>Phải làm lại</th></tr>';
+  LN.kq.forEach(function(k){d+=k.dung;s+=k.sai;l+=k.luot;h+='<tr><td>'+k.t+'</td><td>'+k.sai+'</td><td>'+k.luot+'</td></tr>'});
+  h+='</table></div><p class="tk">Tổng cộng: đặt đúng <b>'+d+'</b> lần, đặt sai <b>'+s+'</b> lần, phải làm lại <b>'+l+'</b> lần.</p><div class="btns"><button id="lai2">Luyện lại (xáo lại thứ tự)</button> <button id="xem2">Xem tất cả bảng để ôn</button></div>';
+  tong.innerHTML=h;window.scrollTo(0,0);
+  document.getElementById("lai2").onclick=function(){datCheDo(true)};
+  document.getElementById("xem2").onclick=function(){datCheDo(false)}}
+function datCheDo(ln){
+  LN.on=ln;clearTimeout(LN.tm);document.body.classList.toggle("ln",ln);
+  mL.classList.toggle("on",ln);mX.classList.toggle("on",!ln);tong.hidden=true;
+  if(ln){batDauLuyen()}else{tien.hidden=true;secs().forEach(function(s){s.classList.remove("hien");resetSec(s)})}}
+mL.onclick=function(){datCheDo(true)};mX.onclick=function(){datCheDo(false)};
+nd.addEventListener("hoanthanh",function(e){
+  if(!LN.on)return;var sec=e.target.closest(".sec"),dt=e.detail||{},n=4,dem=sec.querySelector(".dem");
+  LN.kq.push({t:D[LN.order[LN.i]].t,sai:dt.tongSai||0,dung:dt.tongDung||0,luot:dt.luot||0});
+  dem.hidden=false;
+  (function tick(){
+    dem.innerHTML='➡️ Sang bảng tiếp theo sau <b>'+n+'</b> giây…';
+    if(n--<=0){LN.i++;if(LN.i<LN.order.length)hienBang();else tongKet();return}
+    LN.tm=setTimeout(tick,1000)})()});
+nd.addEventListener("lamlai",function(e){if(LN.on)batDau(e.target.closest(".sec"))});
+datCheDo(true);
 </script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
 <!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
