@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="utf-8"><meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thẻ ôn lí thuyết Vật lí 12 – Nhiệt &amp; Khí lí tưởng</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../nguon/lib/katex.css">
+<script src="../nguon/lib/katex.js"></script>
+<style>
+:root{--bg:#f7f4ee;--paper:#fffdf9;--ink:#1d2330;--muted:#5a6272;--line:#e4ddd0;--ok:#15803d;--okbg:#e8f6ec;--warn:#b91c1c;--warnbg:#fdecec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 48px}
+header.top{background:linear-gradient(120deg,#2a1a12,#5b2410 38%,#0f2f6b 72%,#0b4a5e);color:#fff;padding:26px 0 20px}
+header.top .wrap{padding-bottom:0}
+h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px;font-weight:800}
+.lead{margin:0;opacity:.9;max-width:720px}
+.tacgia{font-style:italic;font-size:12px;opacity:.85;margin-top:6px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+.bar button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer}
+.bar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bar .sp{flex:1}
+.stat{font-size:14px;color:var(--muted);margin:4px 0 12px}
+.stat b{color:var(--ink)}
+.card{max-width:760px;margin:6px auto 12px;background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--c,#c2410c);border-radius:18px;padding:22px 26px;box-shadow:0 6px 22px rgba(40,30,10,.09)}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);margin-bottom:10px;flex-wrap:wrap}
+.tag{color:#fff;border-radius:6px;padding:1px 8px;font-weight:600}
+.lv{border:1px solid var(--muted);border-radius:6px;padding:0 7px;font-weight:700}
+.q{font-size:20px;font-weight:700;line-height:1.4;margin:6px 0 12px}
+.fig{margin:4px 0 12px;text-align:center}
+.fig svg{width:100%;max-width:470px;height:auto;background:#fff;border:1px solid var(--line);border-radius:10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{font:inherit;font-size:17px;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--c,#475569);background:#faf7f0}
+.opt b.l{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.right b.l{background:var(--ok)}
+.opt.wrong{border-color:var(--warn);background:var(--warnbg)}
+.opt.wrong b.l{background:var(--warn)}
+.opt:disabled{cursor:default}
+.fb{margin-top:14px;border-radius:12px;padding:12px 16px;font-size:16px}
+.fb.ok{background:var(--okbg);border-left:5px solid var(--ok)}
+.fb.no{background:var(--warnbg);border-left:5px solid var(--warn)}
+.fb .kq{font-weight:800;margin-bottom:2px}
+.ref{font-size:12.5px;color:var(--muted);margin-top:6px}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.nav button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:10px 22px;cursor:pointer;color:#fff;background:#475569}
+.hint{font-size:12.5px;color:var(--muted);text-align:center}
+.katex{font-size:1.06em}
+#inbody{display:none}
+table.in{width:100%;border-collapse:collapse;font-size:12px}
+table.in th,table.in td{border:1px solid #999;padding:4px 7px;vertical-align:top}
+table.in th{background:#eee}
+table.in tr{break-inside:avoid}
+table.in td.u{background:#f3efe6;font-weight:700}
+table.in svg{width:240px;height:auto}
+@media print{
+  body{background:#fff;font-size:12px}
+  header.top{background:#fff;color:#000;padding:0}
+  .bar,.stat,#cardbox,.nav,.hint{display:none!important}
+  #inbody{display:block}
+  .wrap{padding:0;max-width:none}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>Thẻ ôn lí thuyết · Nhiệt &amp; Khí lí tưởng</h1>
+  <p class="lead">Vật lí 12 KNTT, Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng). Mỗi thẻ một câu hỏi, chọn A hoặc B; có thẻ đọc đồ thị lấy số liệu.</p>
+  <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
+</div></header>
+<div class="wrap">
+  <div class="bar" id="units"></div>
+  <div class="bar" id="opts">
+    <button data-f="all" class="on">Tất cả</button>
+    <button data-f="chua">Chưa đúng</button>
+    <button data-f="dothi">Chỉ thẻ đồ thị</button>
+    <button id="shuf">Xáo thẻ</button>
+    <button id="reset">Xoá tiến độ</button>
+    <span class="sp"></span>
+    <button id="print">In bảng ôn</button>
+  </div>
+  <div class="stat" id="stat"></div>
+  <div id="cardbox"></div>
+  <div class="nav"><button id="prev">← Trước</button><button id="next">Sau →</button></div>
+  <div class="hint">Phím A / B để chọn · ← → để chuyển thẻ · tiến độ lưu trong trình duyệt</div>
+  <div id="inbody"></div>
+</div>
+<script>
+var UNITS=[
+ {n:"Cấu trúc chất, chuyển thể",c:"#c2410c"},
+ {n:"Nội năng, định luật I",c:"#b45309"},
+ {n:"Thang nhiệt độ",c:"#a16207"},
+ {n:"c, λ, L",c:"#be123c"},
+ {n:"Mô hình động học phân tử",c:"#0e7490"},
+ {n:"Phương trình trạng thái",c:"#1d4ed8"},
+ {n:"Áp suất, động năng phân tử",c:"#6d28d9"}
+];
+
+/* ---------- vẽ đồ thị SVG ---------- */
+function fmt(v){return String(Math.round(v*100)/100).replace(".",",").replace("-","−")}
+function plot(o){
+  var W=460,H=290,L=54,R=18,T=30,B=44;
+  function sx(v){return L+(v-o.x0)/(o.x1-o.x0)*(W-L-R)}
+  function sy(v){return H-B-(v-o.y0)/(o.y1-o.y0)*(H-T-B)}
+  var s='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-family="Be Vietnam Pro,Arial,sans-serif" font-size="12">';
+  var i,n,v;
+  n=Math.round((o.x1-o.x0)/o.dx);
+  for(i=0;i<=n;i++){v=o.x0+i*o.dx;
+    s+='<line x1="'+sx(v)+'" y1="'+T+'" x2="'+sx(v)+'" y2="'+(H-B)+'" stroke="#e3e6ec"/>';
+    s+='<text x="'+sx(v)+'" y="'+(H-B+16)+'" text-anchor="middle" fill="#444">'+fmt(v)+'</text>';}
+  n=Math.round((o.y1-o.y0)/o.dy);
+  for(i=0;i<=n;i++){v=o.y0+i*o.dy;
+    s+='<line x1="'+L+'" y1="'+sy(v)+'" x2="'+(W-R)+'" y2="'+sy(v)+'" stroke="#e3e6ec"/>';
+    s+='<text x="'+(L-6)+'" y="'+(sy(v)+4)+'" text-anchor="end" fill="#444">'+fmt(v)+'</text>';}
+  s+='<line x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-R)+'" y2="'+(H-B)+'" stroke="#222" stroke-width="1.6"/>';
+  var ax=o.yAt0?sx(0):L;
+  s+='<line x1="'+ax+'" y1="'+(H-B)+'" x2="'+ax+'" y2="'+T+'" stroke="#222" stroke-width="1.6"/>';
+  s+='<text x="'+(W-R)+'" y="'+(H-6)+'" text-anchor="end" font-weight="600">'+o.xl+'</text>';
+  s+='<text x="'+(ax+(o.yAt0?6:-L+4))+'" y="'+(T-14)+'" font-weight="600">'+o.yl+'</text>';
+  if(o.ex)s+=o.ex(sx,sy);
+  (o.s||[]).forEach(function(c){
+    var d=c.pts.map(function(p,k){return (k?'L':'M')+sx(p[0]).toFixed(1)+' '+sy(p[1]).toFixed(1)}).join(' ');
+    s+='<path d="'+d+'" fill="none" stroke="'+(c.col||'#c2410c')+'" stroke-width="2.8" stroke-linejoin="round"'+(c.dash?' stroke-dasharray="6 5"':'')+'/>';
+    if(c.lab)s+='<text x="'+sx(c.lab[0])+'" y="'+sy(c.lab[1])+'" fill="'+(c.col||'#c2410c')+'" font-weight="700" font-size="14">'+c.lab[2]+'</text>';
+  });
+  return s+'</svg>';
+}
+function hyp(k,a,b){var p=[],i;for(i=0;i<=40;i++){var v=a+(b-a)*i/40;p.push([v,k/v])}return p}
+var FIG={
+ melt:function(){return plot({x0:0,x1:14,dx:2,y0:0,y1:120,dy:20,xl:"τ (phút)",yl:"t (°C)",s:[{pts:[[0,20],[4,80],[10,80],[13,110]]}]})},
+ amorph:function(){return plot({x0:0,x1:14,dx:2,y0:0,y1:100,dy:20,xl:"τ (phút)",yl:"t (°C)",s:[{pts:[[0,20],[3,40],[6,58],[9,72],[12,83],[14,90]]}]})},
+ boil:function(){return plot({x0:0,x1:36,dx:4,y0:0,y1:120,dy:20,xl:"τ (phút)",yl:"t (°C)",s:[{pts:[[0,20],[8,100],[30,100],[34,116]]}]})},
+ pv:function(){return plot({x0:0,x1:6,dx:1,y0:0,y1:9,dy:1,xl:"V (lít)",yl:"p (atm)",s:[{pts:hyp(4,1,6),col:"#1d4ed8",lab:[4.6,1.35,"(1)"]},{pts:hyp(8,1,6),col:"#c2410c",lab:[4.6,2.45,"(2)"]}]})},
+ isobar:function(){return plot({x0:0,x1:7,dx:1,y0:0,y1:4,dy:1,xl:"V (lít)",yl:"p (10⁵ Pa)",
+   ex:function(sx,sy){return '<rect x="'+sx(2)+'" y="'+sy(2)+'" width="'+(sx(5)-sx(2))+'" height="'+(sy(0)-sy(2))+'" fill="#fde6d3" opacity=".8"/>'},
+   s:[{pts:[[2,2],[5,2]],col:"#c2410c"},{pts:[[2,0],[2,2]],col:"#999",dash:1},{pts:[[5,0],[5,2]],col:"#999",dash:1}]})},
+ vt:function(){return plot({x0:0,x1:400,dx:100,y0:0,y1:9,dy:1,xl:"T (K)",yl:"V (lít)",s:[{pts:[[0,0],[400,8]],col:"#1d4ed8"}]})},
+ pt:function(){return plot({x0:0,x1:500,dx:100,y0:0,y1:2.5,dy:.5,xl:"T (K)",yl:"p (atm)",s:[{pts:[[0,0],[500,2.5]],col:"#1d4ed8"}]})},
+ vc:function(){return plot({x0:-300,x1:100,dx:100,y0:0,y1:8,dy:1,yAt0:1,xl:"t (°C)",yl:"V (lít)",s:[{pts:[[-273,0],[0,5.46]],col:"#1d4ed8",dash:1},{pts:[[0,5.46],[100,7.46]],col:"#1d4ed8"}]})}
+};
+
+/* [đơn vị, mức, câu hỏi, đáp án đúng, đáp án nhiễu, giải thích, nguồn, hình] */
+var C=[
+[0,"NB","Ở thể nào, các phân tử sắp xếp có trật tự và chỉ dao động quanh vị trí cân bằng cố định?","Thể rắn","Thể lỏng","Rắn: rất gần nhau, có trật tự, vị trí cân bằng cố định. Lỏng: vị trí cân bằng luôn thay đổi. Khí: rất xa nhau, chuyển động hỗn loạn.","SGK Bài 1, tr. 6"],
+[0,"NB","Sự chuyển từ thể khí sang thể lỏng gọi là gì?","Sự ngưng tụ","Sự đông đặc","Nóng chảy ⇄ đông đặc (rắn ⇄ lỏng); hoá hơi (bay hơi, sôi) ⇄ ngưng tụ (lỏng ⇄ khí); thăng hoa ⇄ ngưng kết (rắn ⇄ khí).","SGK Bài 1, tr. 7–8"],
+[0,"NB","Loại chất rắn nào có nhiệt độ nóng chảy xác định?","Chất rắn kết tinh","Chất rắn vô định hình","Vô định hình: mềm dần khi nung nóng, không có nhiệt độ nóng chảy xác định.","SGK Bài 1, tr. 8–9"],
+[0,"NB","Đồ thị t–τ của một chất rắn kết tinh được đun nóng đều. Nhiệt độ nóng chảy của chất là:","80 °C","110 °C","Nhiệt độ nóng chảy là nhiệt độ của đoạn nằm ngang (80 °C). 110 °C chỉ là nhiệt độ cuối khi chất đã lỏng.","SGK Bài 1, Hình 1.7","melt"],
+[0,"TH","Cũng đồ thị đó: khoảng thời gian chất tồn tại hoàn toàn ở thể rắn (trước khi bắt đầu nóng chảy) là:","4 phút đầu","10 phút đầu","Đoạn dốc đầu từ 0 đến 4 phút là rắn nóng lên. Từ 4 đến 10 phút chất nóng chảy (rắn + lỏng cùng tồn tại).","SGK Bài 1, Hình 1.7","melt"],
+[0,"TH","Cũng đồ thị đó: thời gian nóng chảy (đoạn nhiệt độ không đổi) kéo dài:","6 phút","10 phút","Đoạn nằm ngang từ phút thứ 4 đến phút thứ 10 nên 10 − 4 = 6 phút.","SGK Bài 1, Hình 1.7","melt"],
+[0,"NB","Đồ thị t–τ khi đun một chất rắn cho thấy nhiệt độ tăng liên tục, không có đoạn nằm ngang. Chất này là:","Chất rắn vô định hình","Chất rắn kết tinh","Chất kết tinh luôn có đoạn nằm ngang (nhiệt độ không đổi khi nóng chảy).","SGK Bài 1, tr. 9","amorph"],
+[0,"TH","Đồ thị t–τ khi đun một chất lỏng. Nhiệt độ sôi của chất lỏng là:","100 °C","116 °C","Đoạn nằm ngang là lúc sôi, nhiệt độ không đổi (100 °C).","SGK Bài 1, Hình 1.7","boil"],
+[0,"TH","Cũng đồ thị đó: chất lỏng sôi trong khoảng thời gian:","22 phút (từ phút 8 đến 30)","30 phút","Đoạn nằm ngang từ phút thứ 8 đến phút thứ 30: 30 − 8 = 22 phút.","SGK Bài 1","boil"],
+[0,"NB","Sự bay hơi khác sự sôi ở điểm nào?","Bay hơi chỉ ở mặt thoáng, ở mọi nhiệt độ","Bay hơi chỉ xảy ra khi đến nhiệt độ sôi","Sôi xảy ra cả trong lòng chất lỏng, ở nhiệt độ sôi xác định và nhiệt độ không đổi.","SGK Bài 1, tr. 8"],
+[0,"TH","Khi chất rắn kết tinh đang nóng chảy, nhiệt độ của nó:","Không đổi","Tăng liên tục","Nhiệt lượng dùng để phá cấu trúc tinh thể, tăng thế năng tương tác, không tăng động năng trung bình.","SGK Bài 1, Bài 5"],
+[0,"VD","Nồi áp suất nấu nhanh chín vì:","Áp suất tăng nên nhiệt độ sôi tăng","Áp suất tăng nên nhiệt độ sôi giảm","Nước trong nồi sôi ở nhiệt độ cao hơn 100 °C nên thức ăn chín nhanh hơn.","SGK Bài 1"],
+[0,"VD","Quần áo phơi mau khô hơn khi:","Có nắng và gió","Gấp gọn, để nơi râm mát","Nắng làm tăng nhiệt độ, gió cuốn hơi nước đi: sự bay hơi nhanh hơn. Diện tích mặt thoáng lớn cũng làm bay hơi nhanh.","SGK Bài 1, tr. 8"],
+
+[1,"NB","Nội năng của vật là:","Tổng động năng và thế năng của các phân tử cấu tạo nên vật","Tổng động năng và thế năng của cả vật chuyển động","Nội năng kí hiệu U, đơn vị J.","SGK Bài 2, tr. 10"],
+[1,"NB","Nội năng của vật phụ thuộc vào:","Nhiệt độ và thể tích của vật","Vận tốc và độ cao của vật","Nhiệt độ liên quan động năng phân tử; thể tích liên quan thế năng tương tác phân tử.","SGK Bài 2, tr. 10"],
+[1,"TH","Cọ hai bàn tay vào nhau làm tay nóng lên: nội năng thay đổi bằng cách:","Thực hiện công","Truyền nhiệt","Cọ xát, búa đập đinh, nén khí là thực hiện công. Ngâm nước nóng, đặt lên bếp là truyền nhiệt.","SGK Bài 2, tr. 11"],
+[1,"NB","Biểu thức của định luật I của nhiệt động lực học:","ΔU = A + Q","ΔU = A − Q","Độ biến thiên nội năng bằng tổng công và nhiệt lượng vật nhận được.","SGK Bài 2, (2.1), tr. 12"],
+[1,"NB","Khi khí thực hiện công lên bên ngoài thì:","A < 0","A > 0","A > 0: vật nhận công; A < 0: vật thực hiện công.","SGK Bài 2, tr. 12"],
+[1,"NB","Khi vật toả nhiệt ra môi trường thì:","Q < 0","Q > 0","Q > 0: vật nhận nhiệt; Q < 0: vật toả nhiệt.","SGK Bài 2, tr. 12"],
+[1,"TH","Khí nhận nhiệt 100 J và thực hiện công 40 J. Nội năng của khí:","Tăng 60 J","Tăng 140 J","Q = +100 J, A = −40 J nên ΔU = A + Q = −40 + 100 = 60 J (tăng).","SGK Bài 2, tr. 12"],
+[1,"VD","Khí giãn nở đẳng áp ở p = 2·10⁵ Pa, thể tích tăng từ 2 lít lên 5 lít (đồ thị p–V, phần tô là diện tích dưới đường). Độ lớn công khí thực hiện:","600 J","6·10⁵ J","|A| = pΔV = 2·10⁵ · 3·10⁻³ = 600 J (đổi 1 lít = 10⁻³ m³). Khí giãn nên A = −600 J.","SGK Bài 2, tr. 12–13","isobar"],
+
+[2,"NB","Nhiệt truyền tự nhiên từ:","Vật nhiệt độ cao sang vật nhiệt độ thấp","Vật nhiệt độ thấp sang vật nhiệt độ cao","Hai vật cùng nhiệt độ thì đạt cân bằng nhiệt, không truyền nhiệt.","SGK Bài 3, tr. 15"],
+[2,"NB","Mốc 0 °C trong thang Celsius là nhiệt độ của:","Nước đá đang tan (áp suất tiêu chuẩn)","Nước đang sôi (áp suất tiêu chuẩn)","Nước sôi là mốc 100 °C. 1 °C bằng 1/100 khoảng giữa hai mốc.","SGK Bài 3, tr. 16"],
+[2,"NB","Thang Kelvin lấy mốc 273,16 K ứng với:","Điểm ba của nước","Nước đang sôi","0 K là độ không tuyệt đối. 1 K bằng 1/273,16 khoảng từ độ không tuyệt đối đến điểm ba của nước.","SGK Bài 3, tr. 16–17"],
+[2,"NB","Ở độ không tuyệt đối (0 K):","Động năng chuyển động nhiệt của phân tử bằng 0","Nước bắt đầu đông đặc","0 K ≈ −273 °C; thế năng tương tác nhỏ nhất.","SGK Bài 3, tr. 16"],
+[2,"TH","Nhiệt độ 27 °C ứng với bao nhiêu kelvin?","300 K","246 K","T(K) = t(°C) + 273 = 27 + 273 = 300 K.","SGK Bài 3, tr. 17"],
+[2,"TH","Nhiệt độ của vật tăng thêm 20 °C thì tăng thêm:","20 K","293 K","Độ biến thiên nhiệt độ: ΔT = Δt, vì độ chia 1 K bằng độ chia 1 °C.","SGK Bài 3, tr. 17"],
+[2,"TH","Vật A (60 °C) tiếp xúc vật B (20 °C), nhiệt độ cân bằng là 40 °C. Vật nào toả nhiệt?","Vật A","Vật B","Vật có nhiệt độ ban đầu cao hơn nhiệt độ cân bằng toả nhiệt; Qtoả = Qthu.","SGK Bài 3, Bài 7"],
+
+[3,"NB","Nhiệt dung riêng của nước là 4200 J/(kg·K) nghĩa là:","Cần 4200 J để 1 kg nước tăng thêm 1 K","Cần 4200 J để 1 kg nước hoá hơi hoàn toàn","c = Q/(mΔt): nhiệt lượng để 1 kg chất tăng 1 K.","SGK Bài 4, tr. 20"],
+[3,"NB","Nhiệt nóng chảy riêng λ dùng để tính nhiệt lượng cho quá trình:","Nóng chảy hoàn toàn: Q = λm","Hoá hơi hoàn toàn: Q = λm","Hoá hơi dùng nhiệt hoá hơi riêng L: Q = Lm.","SGK Bài 5, tr. 24"],
+[3,"NB","Đơn vị của nhiệt hoá hơi riêng L là:","J/kg","J/(kg·K)","J/(kg·K) là đơn vị nhiệt dung riêng c. λ và L đều có đơn vị J/kg.","SGK Bài 6, tr. 27"],
+[3,"TH","Đang đun nước sôi ở 100 °C (nhiệt độ không đổi). Nhiệt lượng hoá hơi m kg nước tính bằng:","Q = Lm","Q = mcΔt","Đang chuyển thể thì nhiệt độ không đổi, không dùng mcΔt.","SGK Bài 7, tr. 30"],
+[3,"TH","Nước đang nóng lên từ 20 °C đến 80 °C (chưa sôi). Nhiệt lượng tính bằng:","Q = mcΔt","Q = λm","Nhiệt độ thay đổi, không chuyển thể: Q = mcΔt.","SGK Bài 4, tr. 20"],
+[3,"NB","Giá trị gần đúng của nhiệt hoá hơi riêng của nước là:","2,3·10⁶ J/kg","3,34·10⁵ J/kg","3,34·10⁵ J/kg là nhiệt nóng chảy riêng của nước đá. c nước ≈ 4200 J/(kg·K).","SGK Bài 5, 6"],
+[3,"NB","Thí nghiệm đo nhiệt dung riêng bằng nhiệt lượng kế cần:","Oát kế (đo công suất) và nhiệt kế","Lực kế và thước đo chiều dài","Cần đo m, công suất P, nhiệt độ t theo thời gian τ; vẽ đồ thị t–τ lấy độ dốc: c = P/(m·độ dốc).","SGK Bài 4, tr. 22–23"],
+[3,"TH","Hai chất cùng khối lượng, đun cùng công suất. Đồ thị t–τ của chất nào dốc hơn?","Chất có c nhỏ hơn","Chất có c lớn hơn","Độ dốc = P/(mc). c nhỏ thì cùng nhiệt lượng làm nóng lên nhanh hơn.","SGK Bài 4, tr. 22–23"],
+
+[4,"NB","Mô hình khí lí tưởng coi phân tử khí là:","Chất điểm","Quả cầu có kích thước lớn","Chất điểm, chỉ tương tác khi va chạm, va chạm hoàn toàn đàn hồi.","SGK Bài 8, tr. 35–36"],
+[4,"NB","Giữa hai lần va chạm, phân tử khí lí tưởng:","Chuyển động thẳng đều","Chịu lực hút rất lớn của các phân tử khác","Phân tử chỉ tương tác khi va chạm.","SGK Bài 8, tr. 35–36"],
+[4,"TH","Chuyển động Brown của hạt phấn hoa chứng tỏ:","Phân tử chuyển động hỗn loạn không ngừng","Hạt phấn hoa tự chuyển động có hướng","Hạt bị các phân tử va chạm không đều từ mọi phía nên chuyển động ngẫu nhiên.","SGK Bài 8, tr. 35"],
+[4,"NB","Khi nhiệt độ chất khí tăng, tốc độ chuyển động nhiệt trung bình của phân tử:","Tăng","Giảm","Nhiệt độ càng cao, phân tử chuyển động càng nhanh.","SGK Bài 1, Bài 12"],
+
+[5,"NB","Định luật Boyle áp dụng cho quá trình:","Đẳng nhiệt (T không đổi)","Đẳng áp (p không đổi)","Boyle: pV = hằng số khi T không đổi, khối lượng khí không đổi.","SGK Bài 9, tr. 39"],
+[5,"TH","Nén khí đẳng nhiệt, thể tích giảm một nửa thì áp suất:","Tăng gấp đôi","Giảm một nửa","p₁V₁ = p₂V₂: V giảm 2 lần thì p tăng 2 lần.","SGK Bài 9, tr. 39"],
+[5,"NB","Định luật Charles (áp suất không đổi) có hệ thức:","V/T = hằng số","pV = hằng số","pV = hằng số là định luật Boyle (T không đổi).","SGK Bài 10, tr. 42"],
+[5,"NB","Quá trình đẳng tích: nhiệt độ tuyệt đối tăng gấp đôi thì áp suất:","Tăng gấp đôi","Giảm một nửa","p/T = hằng số.","SGK Bài 11, tr. 44"],
+[5,"NB","Đường đẳng nhiệt trong hệ toạ độ (p, V) có dạng:","Nhánh hypebol","Đường thẳng đi qua gốc O","Đường thẳng qua gốc O là dạng của đẳng áp (V–T) và đẳng tích (p–T).","SGK Hình 9.5"],
+[5,"TH","Hai đường đẳng nhiệt (1) và (2) trong hệ (p, V). Đường nào ứng với nhiệt độ cao hơn?","Đường (2), xa gốc O hơn","Đường (1), gần gốc O hơn","Với cùng V thì đường (2) có p lớn hơn, nghĩa là T cao hơn (pV/T = hằng số).","SGK Hình 9.6","pv"],
+[5,"TH","Cũng đồ thị đó: trên đường (1), khi V = 2 lít thì p bằng:","2 atm","4 atm","Đọc đường (1) tại V = 2: p = 2 atm (pV = 4). 4 atm là giá trị của đường (2).","SGK Hình 9.6","pv"],
+[5,"TH","Đồ thị V–T của một lượng khí đẳng áp. Khi T = 300 K, thể tích bằng:","6 lít","4 lít","Đường thẳng qua O: V/T = 2/100 = 0,02 lít/K nên V = 0,02·300 = 6 lít (4 lít ứng với T = 200 K).","SGK Hình 10.2","vt"],
+[5,"TH","Đồ thị p–T của một lượng khí đẳng tích. Khi T = 300 K, áp suất bằng:","1,5 atm","3 atm","Đường thẳng qua O: p/T = 1/200 atm/K nên p = 300/200 = 1,5 atm.","SGK Hình 11.1","pt"],
+[5,"TH","Đồ thị V–t (°C) của khí đẳng áp. Đường kéo dài (nét đứt) cắt trục t tại:","−273 °C","0 °C","Cắt tại −273 °C (0 K): đường V–T đi qua gốc O khi dùng nhiệt độ kelvin.","SGK Bài 10, tr. 42","vc"],
+[5,"NB","Khí lí tưởng là khí:","Tuân theo đúng định luật Boyle và Charles","Chỉ tuân theo định luật Boyle","Phương trình trạng thái: pV/T = hằng số.","SGK Bài 11, tr. 44–46"],
+[5,"NB","Phương trình trạng thái của khí lí tưởng (khối lượng khí không đổi):","pV/T = hằng số","pV·T = hằng số","Tức p₁V₁/T₁ = p₂V₂/T₂.","SGK Bài 11, tr. 44–46"],
+[5,"TH","Trong phương trình pV = nRT, nhiệt độ T phải tính bằng:","Kelvin","Độ Celsius","p (Pa), V (m³), n (mol), R ≈ 8,31 J/(mol·K). Ví dụ 27 °C = 300 K.","SGK Bài 11, tr. 45–47"],
+[5,"VD","Lượng khí trong bình thay đổi (bơm thêm khí). Nên dùng:","pV = nRT cho từng lượng khí","pV/T = hằng số như cũ","pV/T = hằng số chỉ dùng khi khối lượng khí không đổi.","SGK Bài 11, tr. 45–47"],
+[5,"VD","Khảo sát định luật Boyle bằng thí nghiệm: đồ thị p theo 1/V là:","Đường thẳng đi qua gốc O","Nhánh hypebol","p·V = hằng số nên p = hằng số·(1/V): đường thẳng qua O.","SGK Bài 9, tr. 38–39"],
+
+[6,"NB","Áp suất khí lên thành bình theo thuyết động học: p =","(1/3)·μ·m·v̄²","3·μ·m·v̄²","μ: mật độ phân tử, m: khối lượng một phân tử, v̄²: trung bình bình phương tốc độ.","SGK Bài 12, (12.1)"],
+[6,"TH","Chất khí gây ra áp suất lên thành bình vì:","Các phân tử va chạm liên tục vào thành bình","Các phân tử đứng yên đè lên thành bình","Mỗi va chạm đổi động lượng nên tác dụng lực; vô số va chạm cho lực trung bình ổn định.","SGK Bài 12, tr. 49–51"],
+[6,"NB","Giá trị của hằng số Boltzmann là:","k ≈ 1,38·10⁻²³ J/K","k ≈ 8,31 J/(mol·K)","8,31 J/(mol·K) là hằng số khí R; k = R/N_A.","SGK Bài 12, tr. 49"],
+[6,"NB","Động năng tịnh tiến trung bình của một phân tử khí lí tưởng:","(3/2)kT","(3/2)RT","W̄đ = ½mv̄² = (3/2)kT (k: hằng số Boltzmann, R dùng cho 1 mol).","SGK Bài 12, (12.2), (12.3)"],
+[6,"TH","Nhiệt độ tuyệt đối T tăng gấp đôi thì động năng trung bình của phân tử:","Tăng gấp đôi","Tăng gấp bốn","W̄đ tỉ lệ thuận với T.","SGK Bài 12, tr. 50"],
+[6,"TH","Nhiệt độ tuyệt đối T tăng gấp 4 lần thì căn bậc hai của v̄² (tốc độ căn quân phương):","Tăng 2 lần","Tăng 4 lần","W̄đ ∝ v̄² ∝ T nên v ∝ √T.","SGK Bài 12, tr. 50"]
+];
+
+function tex(s){
+  return s.replace(/\$([^$]+)\$/g,function(_,m){return katex.renderToString(m,{throwOnError:false})});
+}
+var KEY="k12-the-lt-v2",prog={},fil="all",unit=-1,list=[],pos=0,order=null,swap={},ans={};
+try{prog=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(prog))}catch(e){}}
+function build(){
+  list=[];
+  C.forEach(function(c,i){
+    if(unit>=0&&c[0]!==unit)return;
+    if(fil==="chua"&&prog[i]==="ok")return;
+    if(fil==="dothi"&&!c[7])return;
+    list.push(i);
+  });
+  if(order)list.sort(function(a,b){return order[a]-order[b]});
+  if(pos>=list.length)pos=Math.max(0,list.length-1);
+  show();
+}
+function opts(i){
+  if(swap[i]===undefined)swap[i]=Math.random()<.5;
+  var c=C[i];
+  return swap[i]?[{t:c[4],r:false},{t:c[3],r:true}]:[{t:c[3],r:true},{t:c[4],r:false}];
+}
+function show(){
+  var box=document.getElementById("cardbox");
+  var done=Object.keys(prog).filter(function(k){return prog[k]==="ok"}).length;
+  document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(list.length?pos+1:0)+"</b>/"+list.length;
+  if(!list.length){box.innerHTML='<div class="card"><div class="q">Không còn thẻ nào ở bộ lọc này.</div></div>';return}
+  var i=list[pos],c=C[i],u=UNITS[c[0]],o=opts(i),L=["A","B"];
+  var h='<div class="card" style="--c:'+u.c+'"><div class="meta"><span class="tag" style="background:'+u.c+'">'+u.n+'</span><span class="lv">'+c[1]+'</span>'+(c[7]?'<span>📈 đọc đồ thị</span>':'')+'<span>'+(prog[i]==="ok"?"✓ từng trả lời đúng":prog[i]==="no"?"✗ từng trả lời sai":"")+'</span></div>';
+  h+='<div class="q">'+tex(c[2])+'</div>';
+  if(c[7])h+='<div class="fig">'+FIG[c[7]]()+'</div>';
+  h+='<div class="opts">';
+  o.forEach(function(x,k){h+='<button class="opt" data-k="'+k+'"><b class="l">'+L[k]+'</b><span>'+tex(x.t)+'</span></button>'});
+  h+='</div><div id="fb"></div></div>';
+  box.innerHTML=h;
+  box.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){pick(+b.dataset.k)}});
+  if(ans[i]!==undefined)pick(ans[i],true);
+}
+function pick(k,again){
+  if(!list.length)return;
+  var i=list[pos],c=C[i],o=opts(i),good=o[k].r;
+  var bs=document.querySelectorAll(".opt");
+  bs.forEach(function(b,j){b.disabled=true;if(o[j].r)b.classList.add("right");else if(j===k)b.classList.add("wrong")});
+  document.getElementById("fb").innerHTML='<div class="fb '+(good?'ok':'no')+'"><div class="kq">'+(good?'✓ Chính xác!':'✗ Chưa đúng, đáp án là '+(o[0].r?'A':'B')+'.')+'</div>'+tex(c[5])+'<div class="ref">'+c[6]+'</div></div>';
+  if(!again){ans[i]=k;prog[i]=good?"ok":"no";save();
+    var done=Object.keys(prog).filter(function(x){return prog[x]==="ok"}).length;
+    document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(pos+1)+"</b>/"+list.length;}
+}
+function go(d){if(!list.length)return;pos=(pos+d+list.length)%list.length;show()}
+document.getElementById("next").onclick=function(){go(1)};
+document.getElementById("prev").onclick=function(){go(-1)};
+document.getElementById("shuf").onclick=function(){order=C.map(Math.random);pos=0;build()};
+document.getElementById("reset").onclick=function(){if(confirm("Xoá toàn bộ tiến độ?")){prog={};ans={};swap={};save();build()}};
+document.getElementById("print").onclick=function(){window.print()};
+document.querySelectorAll("#opts button[data-f]").forEach(function(bt){bt.onclick=function(){
+  document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.remove("on")});bt.classList.add("on");fil=bt.dataset.f;pos=0;build()}});
+document.addEventListener("keydown",function(e){
+  var k=e.key.toLowerCase();
+  if(k==="arrowright")go(1);else if(k==="arrowleft")go(-1);
+  else if((k==="a"||k==="b")&&!document.querySelector(".opt:disabled"))pick(k==="a"?0:1);
+});
+var ub=document.getElementById("units");
+["Tất cả"].concat(UNITS.map(function(u){return u.n})).forEach(function(n,k){
+  var b=document.createElement("button");b.textContent=n;if(k===0)b.className="on";
+  b.onclick=function(){ub.querySelectorAll("button").forEach(function(x){x.classList.remove("on")});b.className="on";unit=k-1;pos=0;build()};
+  ub.appendChild(b)});
+/* bảng in: câu hỏi, hai phương án, đáp án đúng */
+(function(){
+  var h='<table class="in"><tr><th style="width:30px">TT</th><th style="width:50%">Câu hỏi (chọn A hoặc B)</th><th>Đáp án và giải thích</th></tr>',last=-1,n=0;
+  C.forEach(function(c){
+    if(c[0]!==last){h+='<tr><td class="u" colspan="3">'+UNITS[c[0]].n+'</td></tr>';last=c[0]}
+    n++;
+    var a=(n%2)?c[3]:c[4],b=(n%2)?c[4]:c[3],right=(n%2)?"A":"B";
+    h+='<tr><td>'+n+'</td><td>'+tex(c[2])+(c[7]?'<br>'+FIG[c[7]]():'')+'<br><b>A.</b> '+tex(a)+'<br><b>B.</b> '+tex(b)+'</td><td><b>'+right+'.</b> '+tex(c[3])+'<br>'+tex(c[5])+' <i>['+c[6]+']</i></td></tr>';
+  });
+  document.getElementById("inbody").innerHTML=h+'</table>';
+})();
+build();
+</script>
+<!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
+<!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
+<!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
+</body>
+</html>
