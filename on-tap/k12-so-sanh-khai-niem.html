@@ -93,6 +93,7 @@ td.slot .the{border-width:1px;font-size:14px}
   table{font-size:11.5px}
 }
 </style>
+<script src="diem_qt.js"></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -276,6 +277,16 @@ nd.addEventListener("lamlai",function(e){var sec=e.target.closest(".sec"),lu=sec
   clearInterval(lu._tm);sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;
   lu.querySelector(".lp").hidden=true;lu.querySelector(".dem").hidden=true;lu._pha="xong";
   var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để bắt đầu lại: bảng hiện 10 giây rồi tự ẩn."});
+/* điểm quá trình (chỉ khi mở từ phòng làm bài): mỗi bảng 2 điểm nếu ghép đúng hết mà không đặt sai lần nào, 1 điểm nếu có đặt sai hoặc phải làm lại;
+   giữ điểm cao nhất của từng bảng trong trình duyệt, tổng gửi về phòng (tối đa 2 × số bảng) */
+function diemBang(idx,dt){
+  if(!window.DiemQT||!DiemQT.on)return;
+  var b={};try{b=JSON.parse(localStorage.getItem("k12-so-sanh-diem")||"{}")}catch(e){}
+  var p=(dt&&dt.tongSai)?1:2;if((b[idx]||0)<p)b[idx]=p;
+  try{localStorage.setItem("k12-so-sanh-diem",JSON.stringify(b))}catch(e){}
+  var s=0;for(var k in b)s+=b[k];
+  DiemQT.gui("bang",s,D.length*2,"Ghép bảng");
+}
 /* ---------- chế độ luyện từng bảng: thứ tự ngẫu nhiên cho mỗi em, mỗi lần một bảng, tự chạy 10 giây ---------- */
 var LN={on:false,order:[],i:0,kq:[],tm:0},mL=document.getElementById("mL"),mX=document.getElementById("mX"),
     tien=document.getElementById("tien"),tong=document.getElementById("tong");
@@ -312,6 +323,7 @@ mL.onclick=function(){datCheDo(true)};mX.onclick=function(){datCheDo(false)};
 nd.addEventListener("hoanthanh",function(e){
   if(!LN.on)return;var sec=e.target.closest(".sec"),dt=e.detail||{},n=4,dem=sec.querySelector(".dem");
   LN.kq.push({t:D[LN.order[LN.i]].t,sai:dt.tongSai||0,dung:dt.tongDung||0,luot:dt.luot||0});
+  diemBang(LN.order[LN.i],dt);
   dem.hidden=false;
   (function tick(){
     dem.innerHTML='➡️ Sang bảng tiếp theo sau <b>'+n+'</b> giây…';

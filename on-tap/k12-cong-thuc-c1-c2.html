@@ -809,9 +809,17 @@ body.keo #khay{display:block}
   <div class="goi">Kéo công thức thả vào ô trống đúng chỗ trên bản đồ. Trên điện thoại: chạm công thức rồi chạm ô trống.</div>
   <div id="chips"></div>
 </div>
+<script src="diem_qt.js"></script>
 <script>
 (function(){
   var nut=document.getElementById('keo'), khay=document.getElementById('khay'), chipsBox=document.getElementById('chips');
+  /* điểm quá trình (chỉ khi mở từ phòng làm bài): số công thức đặt đúng ngay lần đầu (chưa từng đặt sai chỗ nào); lưu trong trình duyệt, tổng gửi về phòng */
+  function diemKeo(i){
+    if(!window.DiemQT||!DiemQT.on)return;
+    var b=[];try{b=JSON.parse(localStorage.getItem('k12-keo-diem')||'[]')}catch(e){}
+    if(i!=null&&b.indexOf(i)<0){b.push(i);try{localStorage.setItem('k12-keo-diem',JSON.stringify(b))}catch(e){}}
+    DiemQT.gui('keo',b.length,slots.length,'Bản đồ công thức');
+  }
   var CHUONG=[{id:'c1',ten:'Chương I'},{id:'c2',ten:'Chương II'},{id:'hang-so',ten:'Hằng số'}];
   var slots=[].slice.call(document.querySelectorAll('main .f'));
   slots.forEach(function(s,i){
@@ -827,7 +835,8 @@ body.keo #khay{display:block}
     document.body.classList.remove('quiz','nen');
     document.body.classList.add('keo'); nut.setAttribute('aria-pressed','true'); nut.textContent='Đang kéo thả công thức';
     chips=[];
-    slots.forEach(function(s){
+    slots.forEach(function(s,ix){
+      s._ix=ix; s._sai=false;   /* điểm quá trình: ô nào từng bị đặt sai thì không được cộng */
       s.classList.remove('dung','sai','show'); s.classList.add('trong');
       s.innerHTML='<span class="o">thả công thức vào đây</span>';
       var h; try{h=katex.renderToString(s.getAttribute('data-tex')||'',{displayMode:false,throwOnError:false,strict:false})}catch(e){h=s._html}
@@ -871,9 +880,10 @@ body.keo #khay{display:block}
     var c=chipEl._c;
     if(c.key===s._key){
       c.xong=true; s.classList.remove('trong','toi','chon-o'); s.classList.add('dung'); s.innerHTML=s._html;
+      if(!s._sai)diemKeo(s._ix);
       chon=null; veTabs(); veChips(); return true;
     }
-    sai++; s.classList.remove('sai'); void s.offsetWidth; s.classList.add('sai');
+    s._sai=true; sai++; s.classList.remove('sai'); void s.offsetWidth; s.classList.add('sai');
     setTimeout(function(){s.classList.remove('sai')},500);
     veTabs(); return false;
   }

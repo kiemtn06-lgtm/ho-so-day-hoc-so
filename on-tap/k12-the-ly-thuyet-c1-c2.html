@@ -7,6 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../nguon/lib/katex.css">
 <script src="../nguon/lib/katex.js"></script>
+<script src="diem_qt.js"></script>
 <style>
 :root{--bg:#f7f4ee;--paper:#fffdf9;--ink:#1d2330;--muted:#5a6272;--line:#e4ddd0;--ok:#15803d;--okbg:#e8f6ec;--warn:#b91c1c;--warnbg:#fdecec}
 *{box-sizing:border-box}
@@ -260,6 +261,13 @@ function tex(s){
 var KEY="k12-the-lt-v2",prog={},fil="all",unit=-1,list=[],pos=0,order=null,swap={},ans={};
 try{prog=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(prog))}catch(e){}}
+/* điểm quá trình (chỉ khi mở từ phòng làm bài): số thẻ đúng ngay lần đầu; thẻ thường và thẻ đồ thị tính riêng để không tính hai lần */
+function diemQT(){
+  if(!window.DiemQT||!DiemQT.on)return;
+  var a=0,ta=0,b=0,tb=0;
+  C.forEach(function(c,i){var ok=prog[i]==="ok";if(c[7]){tb++;if(ok)b++}else{ta++;if(ok)a++}});
+  DiemQT.gui("the",a,ta,"Thẻ lí thuyết");DiemQT.gui("dothi",b,tb,"Thẻ đồ thị");
+}
 function build(){
   list=[];
   C.forEach(function(c,i){
@@ -300,7 +308,7 @@ function pick(k,again){
   var bs=document.querySelectorAll(".opt");
   bs.forEach(function(b,j){b.disabled=true;if(o[j].r)b.classList.add("right");else if(j===k)b.classList.add("wrong")});
   document.getElementById("fb").innerHTML='<div class="fb '+(good?'ok':'no')+'"><div class="kq">'+(good?'✓ Chính xác!':'✗ Chưa đúng, đáp án là '+(o[0].r?'A':'B')+'.')+'</div>'+tex(c[5])+'<div class="ref">'+c[6]+'</div></div>';
-  if(!again){ans[i]=k;prog[i]=good?"ok":"no";save();
+  if(!again){ans[i]=k;prog[i]=good?"ok":"no";save();diemQT();
     var done=Object.keys(prog).filter(function(x){return prog[x]==="ok"}).length;
     document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(pos+1)+"</b>/"+list.length;
     /* trả lời đúng thì tự chuyển sang thẻ kế sau 1,8 giây; sai thì ở lại để đọc lời giải, bấm Sau để đi tiếp */
@@ -341,6 +349,7 @@ var ub=document.getElementById("units");
 if(/[?&]dothi\b/.test(location.search)){fil="dothi";
   document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.toggle("on",x.dataset.f==="dothi")})}
 build();
+diemQT();
 </script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
 <!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
