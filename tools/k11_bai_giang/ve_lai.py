@@ -10,7 +10,7 @@ import numpy as np
 import cv2
 from PIL import Image, ImageDraw, ImageFont
 
-F = {'thuong': r'C:\Windows\Fonts\arial.ttf', 'dam': r'C:\Windows\Fonts\arialbd.ttf', 'nghieng': r'C:\Windows\Fonts\ariali.ttf'}
+F = {'toan': r'C:\Windows\Fonts\timesbd.ttf','thuong': r'C:\Windows\Fonts\arial.ttf', 'dam': r'C:\Windows\Fonts\arialbd.ttf', 'nghieng': r'C:\Windows\Fonts\ariali.ttf'}
 DEN, NAVY = (22, 24, 34), (14, 34, 80)
 
 
@@ -376,9 +376,47 @@ def b12_s15(im):
     return im
 
 
+def b13b_s10(im):
+    """K11 B13b slide 10: ba mũi tên khoảng cách đều SAI (λ/2 vẽ giữa bụng 1 và bụng 3 = λ; λ/4 vẽ giữa 2 bụng liền kề = λ/2; λ/2 dưới vẽ giữa nút 2 và nút cuối = λ).
+    Xóa nhãn/mũi tên cũ (vá nền), vẽ lại: λ/2 giữa hai bụng liền kề, λ/4 giữa một bụng và một nút liền kề, λ/2 giữa hai nút liền kề; vẽ nốt vách phải."""
+    a = np.array(im)
+    msk = np.zeros(a.shape[:2], np.uint8)
+    # các hộp chỉ chứa chú thích (không chạm quầng sóng: sóng cao nhất y≈322, thấp nhất y≈540, nút phải x=955)
+    for x0, y0, x1, y1 in ((235, 135, 850, 318), (380, 546, 990, 665), (944, 456, 966, 546), (393, 456, 410, 546)):
+        g = a[y0:y1, x0:x1].mean(axis=2).astype(np.uint8)
+        nen = cv2.medianBlur(g, 61)
+        m = ((g.astype(int) - nen) > 9).astype(np.uint8) * 255
+        msk[y0:y1, x0:x1] = np.maximum(msk[y0:y1, x0:x1], cv2.dilate(m, np.ones((13, 13), np.uint8)))
+    im = Image.fromarray(cv2.inpaint(a, msk, 9, cv2.INPAINT_TELEA))
+    TR, X = (240, 244, 252), (125, 401, 679, 955)
+    v = Ve(im, (100, 120, 1000, 680))
+
+    def mui2(xa, xb, y):
+        v.duong([(xa, y), (xb, y)], TR, 2.2)
+        v.mui((xa + 20, y), (xa, y), TR, 17, 6)
+        v.mui((xb - 20, y), (xb, y), TR, 17, 6)
+    ct = lambda xy, s: v.chu(xy, s, 62, 'toan', TR, 'ms')
+    # trên: λ/2 giữa bụng 1 (x=263) và bụng 2 (x=540)
+    for x in (263, 540):
+        v.duong([(x, 180), (x, 322)], TR, 2.2)
+    mui2(263, 540, 208); ct((401, 192), 'λ/2')
+    # λ/4 giữa bụng 2 (540) và nút (679)
+    v.dut((679, 291), (679, 428), TR, 2.0, 9, 6)
+    v.duong([(540, 262), (540, 322)], TR, 2.2)
+    mui2(540, 679, 291); ct((610, 275), 'λ/4')
+    # dưới: λ/2 giữa nút (401) và nút (679)
+    for x in (401, 679):
+        v.dut((x, 438), (x, 590), TR, 2.0, 9, 6)
+    mui2(401, 679, 565); ct((540, 636), 'λ/2')
+    # vách phải, đối xứng với vách trái (x=125, y 292–560)
+    v.duong([(955, 292), (955, 560)], TR, 2.6)
+    v.xong()
+    return im
+
+
 SUA_THEM = {('B11', 4): b11_s4, ('B11', 6): b11_s6, ('B11', 7): b11_s7, ('B11', 9): b11_s9, ('B11', 11): b11_s11,
             ('B12', 3): b12_s3, ('B12', 4): b12_s4, ('B12', 5): b12_s5, ('B12', 6): b12_s6, ('B12', 8): b12_s8, ('B12', 9): b12_s9,
-            ('B12', 10): b12_s10, ('B12', 12): b12_s12, ('B12', 13): b12_s13, ('B12', 14): b12_s14, ('B12', 15): b12_s15}
+            ('B12', 10): b12_s10, ('B12', 12): b12_s12, ('B12', 13): b12_s13, ('B12', 14): b12_s14, ('B12', 15): b12_s15, ('B13b', 10): b13b_s10}
 
 
 def main():
