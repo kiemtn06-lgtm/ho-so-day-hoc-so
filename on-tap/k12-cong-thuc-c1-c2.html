@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="utf-8"><meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công thức Nhiệt &amp; Khí lí tưởng</title>
+<meta name="description" content="Bản đồ công thức ôn tập Vật lí 12 KNTT – Chương I Vật lí nhiệt, Chương II Khí lí tưởng">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../nguon/lib/katex.css">
+<script src="../nguon/lib/katex.js"></script>
+<style>
+:root{
+  --bg:#f7f4ee; --paper:#fffdf9; --ink:#1d2330; --muted:#5a6272; --line:#e4ddd0;
+  --heat:#c2410c; --heat2:#ea580c; --heat-soft:#fff1e6; --heat-line:#fbd2b4;
+  --gas:#1d4ed8; --gas2:#0e7490; --gas-soft:#eaf2fe; --gas-line:#c7dbfb;
+  --add:#6d28d9; --add-soft:#f1eafe; --warn:#b91c1c; --warn-soft:#fdecec; --ok:#15803d;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 "Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 48px}
+.katex{font-size:1.08em}
+.katex svg{max-width:none} /* quy tắc svg chung bên dưới từng làm mũi tên vectơ rộng 0 */
+/* công thức trong dòng không bị ngắt dòng giữa chừng (vd. "(n −" / "1)λ") */
+.m{display:inline-block;white-space:nowrap;max-width:100%}
+.katex-display{margin:.35em 0}
+
+/* ---------- đầu trang ---------- */
+header.top{background:linear-gradient(120deg,#2a1a12 0%,#5b2410 38%,#0f2f6b 72%,#0b4a5e 100%);color:#fff;padding:34px 0 26px}
+header.top .wrap{padding-bottom:0}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;font-weight:600}
+h1{font-size:clamp(26px,4.2vw,42px);line-height:1.12;margin:6px 0 10px;font-weight:800;letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(90deg,#ffb37a,#ffd9a8 40%,#9fd0ff 60%,#7ee0f0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:760px;opacity:.9;margin:0}
+.tacgia{font-style:italic;font-size:12px;opacity:.9}
+body.nen .tacgia{font-size:8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:16px;font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:4px 10px;border-radius:99px}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.toolbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px}
+.toolbar a{color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--paper)}
+.toolbar a.c1{border-color:var(--heat-line);color:var(--heat)}
+.toolbar a.c2{border-color:var(--gas-line);color:var(--gas)}
+.toolbar .sp{flex:1}
+.btn{font:inherit;font-size:13.5px;font-weight:700;border:0;border-radius:99px;padding:7px 14px;cursor:pointer;background:var(--ink);color:#fff}
+.btn.ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+body.quiz .btn#quiz{background:var(--add)}
+
+/* ---------- chương ---------- */
+.chap{margin-top:34px}
+.chap-head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.chap-no{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;padding:6px 14px;border-radius:99px;margin-bottom:6px}
+.c1 .chap-no{background:var(--heat)} .c2 .chap-no{background:var(--gas)}
+.chap-head{flex-direction:column;align-items:flex-start;gap:4px}
+.chap-head h2{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.15}
+.chap-head p{margin:2px 0 0;color:var(--muted);max-width:720px}
+.thread{position:relative;padding-left:26px}
+.thread:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;border-radius:3px}
+.c1 .thread:before{background:linear-gradient(var(--heat2),var(--heat-line))}
+.c2 .thread:before{background:linear-gradient(var(--gas2),var(--gas-line))}
+.step{position:relative;margin:0 0 22px}
+.step:before{content:attr(data-n);position:absolute;left:-26px;top:2px;width:19px;height:19px;border-radius:50%;color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center}
+.c1 .step:before{background:var(--heat)} .c2 .step:before{background:var(--gas)}
+.step>h3{margin:0 0 4px;font-size:19px;line-height:1.25}
+.step>.why{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+.src{font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
+
+/* ---------- thẻ ---------- */
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;align-items:start}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;position:relative;break-inside:avoid}
+.c1 .card.key{border-color:var(--heat-line);background:linear-gradient(180deg,var(--heat-soft),var(--paper) 70%)}
+.c2 .card.key{border-color:var(--gas-line);background:linear-gradient(180deg,var(--gas-soft),var(--paper) 70%)}
+.card h4{margin:0 0 6px;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.card h4 .src{font-weight:600}
+.card p{margin:6px 0}
+.card ul{margin:6px 0;padding-left:18px}
+.card li{margin:2px 0}
+.f{display:block;text-align:center;font-size:1.18em;padding:6px 4px;border-radius:10px;cursor:default;transition:filter .2s,background .2s}
+.f.big{font-size:1.6em;padding:10px 4px}
+.sym{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);margin-top:8px;padding-top:6px}
+.sym b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;padding:2px 8px;border-radius:99px;vertical-align:middle}
+.tag.add{background:var(--add-soft);color:var(--add)}
+.tag.no{background:#eef0f3;color:var(--muted)}
+.card.add{border-style:dashed;border-color:#c9b6f5}
+.trap{background:var(--warn-soft);border:1px solid #f6c9c9;border-radius:12px;padding:10px 14px;font-size:14px;margin-top:10px}
+.trap b{color:var(--warn)}
+.note{font-size:13px;color:var(--muted)}
+table.mini{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}
+table.mini th,table.mini td{padding:3px 6px;border-bottom:1px solid var(--line);text-align:left}
+table.mini td.n{text-align:right;font-variant-numeric:tabular-nums}
+table.mini th{font-size:12px;color:var(--muted);font-weight:600}
+svg{max-width:100%;height:auto;display:block}
+svg text{font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+.fig{margin:0}
+svg.vt{max-height:120px;width:auto;margin:4px auto}
+body.nen svg.vt{max-height:46px;margin:1px auto}
+.fig figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:4px}
+
+/* chip 4 quá trình nhiệt */
+.phase-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+.ph{border-radius:12px;padding:10px 12px;border:1px solid var(--line);background:var(--paper)}
+.ph .lbl{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.ph.a .lbl{color:#0369a1}.ph.b .lbl{color:#7c3aed}.ph.c .lbl{color:#c2410c}.ph.d .lbl{color:#be123c}
+
+/* phương trình gốc + 3 đẳng quá trình */
+.master{text-align:center;padding:16px 10px 6px}
+.master .f.big{font-size:2em}
+.iso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.iso .card{padding-top:12px}
+.iso .hold{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--gas-soft);color:var(--gas);margin-bottom:4px}
+.bridge{display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,var(--heat-soft),var(--gas-soft));border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;margin:4px 0 16px}
+.bridge .f{flex:0 0 auto;font-size:1.5em}
+.bridge p{margin:0}
+
+/* chế độ tự kiểm tra */
+body.quiz .f{filter:blur(7px);background:#ece7dd;cursor:pointer}
+body.quiz .f.show{filter:none;background:#fffbe6}
+.quiz-hint{display:none;font-size:13px;color:var(--add);font-weight:600}
+body.quiz .quiz-hint{display:inline}
+
+/* ---------- chế độ thu gọn: giữ nội dung, bố cục; vừa khổ A4, mỗi chương 1 trang ---------- */
+body.nen{font-size:8.4px;line-height:1.18}
+body.nen .katex{font-size:1em}
+body.nen .wrap{max-width:740px;padding:0 8px 8px}
+body.nen header.top{padding:8px 0 6px}
+body.nen header.top .wrap{padding-bottom:0}
+body.nen .kicker{font-size:8.5px}
+body.nen h1{font-size:15px;margin:1px 0 2px}
+body.nen .lead{font-size:8.2px;max-width:none}
+body.nen .legend{margin-top:4px;gap:4px;font-size:8.5px}
+body.nen .legend span{padding:1px 6px}
+body.nen .chap{margin-top:4px}
+body.nen .chap-head{margin-bottom:4px;gap:0}
+body.nen .chap-no{font-size:8.5px;padding:2px 8px;margin-bottom:2px}
+body.nen .chap-head h2{font-size:15px}
+body.nen .chap-head p{font-size:9.5px;max-width:none}
+body.nen .thread{padding-left:16px}
+body.nen .thread:before{left:5px;width:2px}
+body.nen .step{margin:0 0 4px}
+body.nen .step:before{left:-16px;width:12px;height:12px;font-size:8px;top:1px}
+body.nen .step>h3{font-size:10.5px;margin:0 0 1px}
+body.nen .step>.why{font-size:8.8px;margin:0 0 3px}
+body.nen .src{font-size:8px}
+body.nen .grid,body.nen .split,body.nen .iso,body.nen .phase-row{gap:4px}
+body.nen .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+body.nen .g3,body.nen .iso{grid-template-columns:repeat(3,minmax(0,1fr))}
+body.nen .g4,body.nen .phase-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+body.nen .split{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+body.nen .card{padding:2px 6px;border-radius:7px}
+body.nen .card h4{font-size:9.3px;margin:0 0 1px}
+body.nen .card p{margin:1px 0}
+body.nen .card ul{margin:2px 0;padding-left:13px}
+body.nen .card li{margin:0}
+body.nen .f{padding:0 2px;font-size:1em}
+body.nen .f.big{font-size:1.12em;padding:1px}
+body.nen .master{padding:4px}
+body.nen .master .f.big{font-size:1.25em}
+body.nen .katex-display{margin:.1em 0}
+body.nen .sym{font-size:8.2px;margin-top:2px;padding-top:2px}
+body.nen .note{font-size:8.2px}
+body.nen .trap{font-size:8.6px;padding:3px 7px;margin-top:4px}
+body.nen table.mini{font-size:8px;margin-top:1px;line-height:1.1}
+body.nen table.mini th,body.nen table.mini td{padding:0 4px}
+body.nen table.mini th{font-size:8px}
+body.nen .fig figcaption{font-size:8px;margin-top:1px}
+body.nen .fig svg{max-height:64px;width:auto;margin:0 auto}
+body.nen .step[data-n="4"] .fig svg{max-height:86px}
+body.nen .step[data-n="1"] .fig svg{max-height:72px}
+body.nen .step[data-n="2"] .split .fig svg{max-height:104px}
+body.nen .step[data-n="3"] .fig svg{max-height:84px}
+body.nen .tag{font-size:7.5px;padding:1px 6px}
+body.nen .iso svg{max-height:34px;width:auto;margin:0 auto}
+body.nen .ph{padding:3px 6px;border-radius:8px}
+body.nen .ph .lbl{font-size:8px}
+body.nen .iso .card{padding-top:4px}
+body.nen .iso .hold{font-size:8px;padding:1px 6px;margin-bottom:1px}
+body.nen .bridge{padding:4px 8px;margin:2px 0 6px;gap:8px}
+body.nen .bridge .f{font-size:1.2em}
+body.nen footer{margin-top:5px;font-size:7.5px;padding-top:3px}
+@media print{body.nen .chap.c2{break-before:auto} @page{margin:6mm}}
+body.nen .svgf{font-size:15px}
+body.nen #nen{background:var(--heat)}
+
+footer{margin-top:36px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+
+@media (max-width:900px){
+  .g3,.g4,.iso,.phase-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:15px}
+  .g2,.g3,.g4,.iso,.phase-row{grid-template-columns:1fr}
+  .thread{padding-left:22px}
+  .step:before{left:-22px}
+  .toolbar .sp{display:none}
+  .bridge{flex-direction:column;align-items:flex-start}
+}
+@media print{
+  @page{size:A4;margin:8mm}
+  body{background:#fff;font-size:11.5px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar,.no-print{display:none!important}
+  header.top{padding:16px 0 12px}
+  .wrap{max-width:none;padding:0}
+  .chap{margin-top:14px}
+  .chap.c2{break-before:page}
+  .step{margin-bottom:12px}
+  .card{padding:8px 10px}
+  .f.big{font-size:1.4em;padding:4px}
+  .master .f.big{font-size:1.6em}
+  body.quiz .f{filter:none;background:none}
+  /* in A4: giữ lưới như màn hình rộng, thu nhỏ hình */
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3,.iso{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g4,.phase-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .split{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+  .grid,.split,.iso,.phase-row{gap:8px}
+  .fig svg{max-height:58mm;width:auto;margin:0 auto}
+  .iso svg{max-height:30mm;width:auto;margin:0 auto}
+  .step[data-n="4"] .fig svg{max-height:72mm}
+  .step>.why{margin-bottom:6px}
+  header.top .lead{font-size:11px}
+  h1 em{background:none;-webkit-text-fill-color:#ffc58f;color:#ffc58f}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Công thức <em>Nhiệt &amp; Khí lí tưởng</em></h1>
+    <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
+  </div>
+</header>
+
+<nav class="toolbar">
+  <div class="wrap">
+    <a class="c1" href="#c1">I. Vật lí nhiệt</a>
+    <a class="c2" href="#c2">II. Khí lí tưởng</a>
+    <a href="#hang-so">Hằng số · đổi đơn vị</a>
+    <span class="sp"></span>
+    <span class="quiz-hint">Bấm vào ô mờ để xem công thức</span>
+    <button class="btn" id="nen" type="button" aria-pressed="false">Thu gọn 1–2 trang</button>
+    <button class="btn" id="keo" type="button" aria-pressed="false">Kéo thả công thức vào bản đồ</button>
+    <button class="btn ghost" id="quiz" type="button" aria-pressed="false">Tự kiểm tra: che công thức</button>
+    <button class="btn ghost" type="button" onclick="window.print()">In A4</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ======================================================= CHƯƠNG I -->
+<section class="chap c1" id="c1">
+  <div class="chap-head">
+    <div class="chap-no">Chương I</div>
+    <div>
+      <h2>Vật lí nhiệt</h2>
+      <p>Phân tử chuyển động → vật có nội năng → nội năng đổi khi nhận công hoặc nhận nhiệt → nhiệt lượng làm vật nóng lên hoặc chuyển thể.</p>
+    </div>
+  </div>
+
+  <div class="thread">
+
+  <!-- 1 -->
+  <div class="step" data-n="1">
+    <h3>Cấu trúc chất và sự chuyển thể <span class="src">Bài 1 · SGK tr. 6–9</span></h3>
+    <p class="why">Phần định tính, làm nền để hiểu vì sao khi đang chuyển thể thì nhiệt độ đứng yên.</p>
+    <div class="split">
+      <div class="card">
+        <h4>Mô hình động học phân tử về cấu tạo chất <span class="src">tr. 6</span></h4>
+        <ul>
+          <li>Các chất cấu tạo từ các hạt riêng biệt là <b>phân tử</b>.</li>
+          <li>Phân tử chuyển động <b>không ngừng</b>; nhiệt độ càng cao thì tốc độ trung bình càng lớn.</li>
+          <li>Giữa các phân tử có <b>lực liên kết</b> (hút và đẩy).</li>
+        </ul>
+        <div class="sym">Khoảng cách phân tử càng lớn thì lực liên kết càng yếu; sắp xếp càng trật tự thì liên kết càng mạnh (tr. 7). Chất rắn kết tinh nóng chảy ở nhiệt độ xác định; khi đang nóng chảy hoặc đang sôi, nhiệt nhận vào dùng để phá liên kết nên <b>nhiệt độ không đổi</b> (tr. 8–9).</div>
+      </div>
+      <figure class="fig card">
+        <svg viewBox="0 0 360 230" role="img" aria-label="Sơ đồ các hình thức chuyển thể">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#c2410c"/></marker></defs>
+          <g fill="#fff1e6" stroke="#c2410c" stroke-width="2.5">
+            <circle cx="180" cy="34" r="24"/><circle cx="52" cy="190" r="24"/><circle cx="308" cy="190" r="24"/>
+          </g>
+          <g font-size="14" font-weight="700" text-anchor="middle" fill="#1d2330">
+            <text x="180" y="39">Khí</text><text x="52" y="195">Lỏng</text><text x="308" y="195">Rắn</text>
+          </g>
+          <g stroke="#c2410c" stroke-width="2" fill="none" marker-end="url(#ah)">
+            <path d="M64,166 L162,52"/><path d="M152,62 L54,176" stroke-dasharray="5 4"/>
+            <path d="M296,166 L198,52"/><path d="M208,62 L306,176" stroke-dasharray="5 4"/>
+            <path d="M80,184 L280,184"/><path d="M280,198 L80,198" stroke-dasharray="5 4"/>
+          </g>
+          <g font-size="12.5" fill="#5a6272" text-anchor="middle">
+            <text x="86" y="104" transform="rotate(-49 86 104)">Hoá hơi</text>
+            <text x="132" y="120" transform="rotate(-49 132 120)">Ngưng tụ</text>
+            <text x="230" y="120" transform="rotate(49 230 120)">Thăng hoa</text>
+            <text x="276" y="104" transform="rotate(49 276 104)">Ngưng kết</text>
+            <text x="180" y="177">Đông đặc</text><text x="180" y="216">Nóng chảy</text>
+          </g>
+        </svg>
+        <figcaption>Vẽ lại theo Hình 1.4 (SGK tr. 7). Nét liền và nét đứt là hai chiều ngược nhau.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="step" data-n="2">
+    <h3>Nội năng và định luật I của nhiệt động lực học <span class="src">Bài 2 · SGK tr. 10–14</span></h3>
+    <p class="why">Phương trình trung tâm của chương: mọi bài toán năng lượng nhiệt đều quy về <span class="m">\Delta U=A+Q</span>.</p>
+    <div class="split">
+      <div class="grid">
+        <div class="card key">
+          <h4>Định luật I <span class="src">tr. 12 · (2.1)</span></h4>
+          <span class="f big M">\Delta U=A+Q</span>
+          <div class="sym"><b>ΔU</b> độ biến thiên nội năng (J) · <b>A</b> công vật nhận (J) · <b>Q</b> nhiệt lượng vật nhận (J)</div>
+        </div>
+        <div class="card">
+          <h4>Nội năng <span class="src">tr. 10</span></h4>
+          <p><span class="m">U</span> = tổng động năng và thế năng của các phân tử cấu tạo nên vật, đơn vị jun (J). Phụ thuộc <b>nhiệt độ</b> và <b>thể tích</b> của vật.</p>
+          <p class="note">Hai cách làm thay đổi nội năng: <b>thực hiện công</b>, <b>truyền nhiệt</b> (tr. 11).</p>
+        </div>
+        <div class="card">
+          <h4>Hai trường hợp riêng <span class="src">tr. 30</span></h4>
+          <div class="grid g2">
+            <div><span class="f M">\Delta U=Q</span><p class="note" style="text-align:center;margin:0">chỉ truyền nhiệt</p></div>
+            <div><span class="f M">\Delta U=A</span><p class="note" style="text-align:center;margin:0">chỉ thực hiện công</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="grid">
+        <figure class="fig card">
+          <svg viewBox="0 0 340 210" role="img" aria-label="Quy ước dấu của A và Q">
+            <defs>
+              <marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#15803d"/></marker>
+              <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b91c1c"/></marker>
+            </defs>
+            <circle cx="170" cy="105" r="42" fill="#fff1e6" stroke="#c2410c" stroke-width="2.5"/>
+            <text x="170" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2330">Vật</text>
+            <text x="170" y="119" text-anchor="middle" font-size="12" fill="#5a6272">nội năng U</text>
+            <g stroke-width="3" fill="none">
+              <path d="M58,62 L128,88" stroke="#15803d" marker-end="url(#ai)"/>
+              <path d="M58,150 L128,124" stroke="#15803d" marker-end="url(#ai)"/>
+              <path d="M212,88 L282,62" stroke="#b91c1c" marker-end="url(#ao)"/>
+              <path d="M212,124 L282,150" stroke="#b91c1c" marker-end="url(#ao)"/>
+            </g>
+            <g font-size="14" font-weight="700">
+              <text x="10" y="22" fill="#15803d">Q &gt; 0</text><text x="330" y="22" fill="#b91c1c" text-anchor="end">Q &lt; 0</text>
+              <text x="10" y="202" fill="#15803d">A &gt; 0</text><text x="330" y="202" fill="#b91c1c" text-anchor="end">A &lt; 0</text>
+            </g>
+            <g font-size="11.5" fill="#5a6272">
+              <text x="10" y="40">vật nhận nhiệt</text><text x="330" y="40" text-anchor="end">vật truyền nhiệt</text>
+              <text x="10" y="184">vật nhận công</text><text x="330" y="184" text-anchor="end">vật thực hiện công</text>
+            </g>
+          </svg>
+          <figcaption>Quy ước dấu, vẽ lại theo Hình 2.4 (SGK tr. 12): <b style="color:var(--ok)">đi vào vật: dương</b>, <b style="color:var(--warn)">đi ra: âm</b>.</figcaption>
+        </figure>
+        <div class="card">
+          <h4>Tính công A (đã học lớp 10) <span class="src">tr. 30</span></h4>
+          <span class="f M">A=Fs\cos\alpha \qquad A=mgh \qquad A=\mathcal{P}t</span>
+          <span class="f M">|A|=p\,\Delta V</span>
+          <p class="note">Công của khí khi <b>áp suất không đổi</b>, <span class="m">\Delta V=V_2-V_1</span>. Khí giãn nở thì khí thực hiện công: <span class="m">A&lt;0</span>; khí bị nén thì nhận công: <span class="m">A&gt;0</span>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:12px">
+      <figure class="fig card">
+        <svg viewBox="0 0 360 200" role="img" aria-label="Sơ đồ nguyên tắc động cơ nhiệt">
+          <defs><marker id="ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1d2330"/></marker></defs>
+          <rect x="70" y="8" width="220" height="40" rx="9" fill="#fde2cf" stroke="#c2410c" stroke-width="2"/>
+          <text x="180" y="33" text-anchor="middle" font-size="14" font-weight="700">Nguồn nóng T₁</text>
+          <rect x="70" y="152" width="220" height="40" rx="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="180" y="177" text-anchor="middle" font-size="14" font-weight="700">Nguồn lạnh T₂ &lt; T₁</text>
+          <circle cx="180" cy="100" r="28" fill="#fff" stroke="#1d2330" stroke-width="2"/>
+          <text x="180" y="98" text-anchor="middle" font-size="10.5">tác nhân</text><text x="180" y="110" text-anchor="middle" font-size="10.5">(khí, hơi)</text>
+          <g stroke="#1d2330" stroke-width="2.5" fill="none" marker-end="url(#ae)">
+            <path d="M180,50 L180,70"/><path d="M180,130 L180,150"/><path d="M210,100 L300,100"/>
+          </g>
+          <g font-size="15" font-weight="700"><text x="190" y="66">Q₁</text><text x="190" y="146">Q₂</text><text x="306" y="105">A</text></g>
+        </svg>
+        <figcaption>Ba bộ phận chính của động cơ nhiệt, vẽ lại theo Hình 2.6a (SGK tr. 13).</figcaption>
+      </figure>
+      <div class="card add">
+        <h4>Hiệu suất động cơ nhiệt <span class="tag add">bổ sung</span></h4>
+        <span class="f big M">H=\dfrac{A}{Q_1}</span>
+        <div class="sym"><b>A</b> công cơ học động cơ thực hiện (J) · <b>Q₁</b> nhiệt lượng tác nhân nhận từ nguồn nóng (J) · <b>H &lt; 1</b>, thường ghi theo %. SGK 12 chỉ mô tả động cơ nhiệt, không ghi công thức này.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="step" data-n="3">
+    <h3>Nhiệt độ – thang nhiệt độ <span class="src">Bài 3 · SGK tr. 15–19</span></h3>
+    <p class="why">Nhiệt độ cho biết chiều truyền nhiệt: nhiệt năng truyền từ vật nhiệt độ <b>cao</b> sang vật nhiệt độ <b>thấp</b>; bằng nhau thì cân bằng nhiệt (tr. 15).</p>
+    <div class="split">
+      <div class="grid">
+        <div class="card key">
+          <h4>Đổi Celsius ↔ Kelvin <span class="src">tr. 18–19</span></h4>
+          <span class="f big M">T\,(\text{K})=t\,(^\circ\text{C})+273</span>
+          <div class="sym">Giá trị chính xác: <span class="m">T=t+273{,}15</span> (tr. 17). Trong bài tập dùng bản làm tròn 273.</div>
+        </div>
+        <div class="grid g2">
+          <div class="card">
+            <h4>Độ tăng nhiệt độ <span class="src">tr. 17</span></h4>
+            <span class="f M">\Delta T\,(\text{K})=\Delta t\,(^\circ\text{C})</span>
+            <p class="note">1 độ chia °C bằng 1 độ chia K.</p>
+          </div>
+          <div class="card">
+            <h4>Thang Fahrenheit <span class="src">tr. 18</span></h4>
+            <span class="f M">t\,(^\circ\text{F})=32+1{,}8\,t\,(^\circ\text{C})</span>
+            <p class="note">Mục "Em có biết".</p>
+          </div>
+        </div>
+        <div class="trap"><b>Lỗi hay gặp:</b> thay <span class="m">t</span> (°C) vào công thức của chương II. Các định luật chất khí và <span class="m">\overline{E}_d=\tfrac32kT</span> luôn dùng <b>T (K)</b>.</div>
+      </div>
+      <figure class="fig card">
+        <svg viewBox="0 0 340 280" role="img" aria-label="Các nhiệt độ mốc trong thang Celsius và Kelvin">
+          <g font-size="12.5" font-weight="700" text-anchor="middle"><text x="90" y="16" fill="#c2410c">Celsius (°C)</text><text x="250" y="16" fill="#1d4ed8">Kelvin (K)</text></g>
+          <rect x="80" y="26" width="20" height="230" rx="10" fill="#fff1e6" stroke="#c2410c" stroke-width="2"/>
+          <rect x="240" y="26" width="20" height="230" rx="10" fill="#eaf2fe" stroke="#1d4ed8" stroke-width="2"/>
+          <g stroke="#9aa3b2" stroke-dasharray="3 3"><line x1="100" y1="46" x2="240" y2="46"/><line x1="100" y1="150" x2="240" y2="150"/><line x1="100" y1="138" x2="240" y2="138"/><line x1="100" y1="246" x2="240" y2="246"/></g>
+          <g font-size="12" text-anchor="end" fill="#1d2330"><text x="74" y="50">100</text><text x="74" y="160">0</text><text x="74" y="134">0,01</text><text x="74" y="250">−273,15</text></g>
+          <g font-size="12" fill="#1d2330"><text x="266" y="50">373,15</text><text x="266" y="160">273,15</text><text x="266" y="134">273,16</text><text x="266" y="250">0</text></g>
+          <g font-size="11" fill="#5a6272" text-anchor="middle"><text x="170" y="42">nước sôi</text><text x="170" y="164">nước đá tan</text><text x="170" y="132">điểm ba</text><text x="170" y="241">độ không tuyệt đối</text></g>
+        </svg>
+        <figcaption>Vẽ lại theo Hình 3.2 (SGK tr. 16). Ở 0 K động năng chuyển động nhiệt của phân tử bằng 0.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="step" data-n="4">
+    <h3>Nhiệt lượng: một đường đun nóng, bốn công thức <span class="src">Bài 4, 5, 6, 7 · SGK tr. 20–31</span></h3>
+    <p class="why">Đun nóng nước đá đến khi hoá hơi hết: đoạn <b>dốc</b> thì nhiệt độ tăng, dùng <span class="m">mc\Delta T</span>; đoạn <b>nằm ngang</b> thì chuyển thể ở nhiệt độ không đổi, dùng <span class="m">\lambda m</span> hoặc <span class="m">Lm</span>. Tổng nhiệt lượng bằng tổng các đoạn.</p>
+    <figure class="fig card">
+      <svg viewBox="0 0 760 300" role="img" aria-label="Đường đun nóng nước đá đến hoá hơi với công thức từng đoạn">
+        <defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1d2330"/></marker></defs>
+        <line x1="60" y1="270" x2="740" y2="270" stroke="#1d2330" stroke-width="1.6" marker-end="url(#ax)"/>
+        <line x1="60" y1="282" x2="60" y2="14" stroke="#1d2330" stroke-width="1.6" marker-end="url(#ax)"/>
+        <text x="726" y="292" font-size="13" text-anchor="end" fill="#5a6272">nhiệt lượng nhận vào Q</text>
+        <text x="68" y="20" font-size="13" fill="#5a6272">t (°C)</text>
+        <g stroke="#cfd5de" stroke-dasharray="4 4"><line x1="60" y1="200" x2="140" y2="200"/><line x1="60" y1="80" x2="420" y2="80"/></g>
+        <text x="52" y="204" font-size="12.5" text-anchor="end">0</text><text x="52" y="84" font-size="12.5" text-anchor="end">100</text>
+        <g stroke-width="5" stroke-linecap="round" fill="none">
+          <path d="M62,250 L140,200" stroke="#0369a1"/>
+          <path d="M140,200 L290,200" stroke="#7c3aed"/>
+          <path d="M290,200 L420,80" stroke="#c2410c"/>
+          <path d="M420,80 L700,80" stroke="#be123c"/>
+        </g>
+        <g fill="#fff" stroke="#1d2330" stroke-width="1.5"><circle cx="140" cy="200" r="4"/><circle cx="290" cy="200" r="4"/><circle cx="420" cy="80" r="4"/></g>
+        <g font-size="12.5" font-weight="600" fill="#5a6272" text-anchor="middle">
+          <text x="112" y="250">rắn</text><text x="215" y="190">rắn + lỏng</text><text x="370" y="168">lỏng</text><text x="560" y="102">lỏng + hơi</text>
+        </g>
+        <foreignObject x="66" y="150" width="140" height="40"><div xmlns="http://www.w3.org/1999/xhtml" class="svgf" style="color:#0369a1"><span class="m">Q_1=mc_{đá}\Delta T</span></div></foreignObject>
+        <foreignObject x="160" y="208" width="130" height="40"><div xmlns="http://www.w3.org/1999/xhtml" class="svgf" style="color:#7c3aed"><span class="m">Q_2=\lambda m</span></div></foreignObject>
+        <foreignObject x="250" y="96" width="160" height="50"><div xmlns="http://www.w3.org/1999/xhtml" class="svgf" style="color:#c2410c"><span class="m">Q_3=mc_{nước}\Delta T</span></div></foreignObject>
+        <foreignObject x="500" y="34" width="140" height="44"><div xmlns="http://www.w3.org/1999/xhtml" class="svgf" style="color:#be123c"><span class="m">Q_4=Lm</span></div></foreignObject>
+        <foreignObject x="470" y="200" width="270" height="44"><div xmlns="http://www.w3.org/1999/xhtml" class="svgf" style="color:#1d2330;font-weight:700"><span class="m">Q=Q_1+Q_2+Q_3+Q_4</span></div></foreignObject>
+      </svg>
+      <figcaption>Ghép từ Hình 1.5, 1.7 (SGK tr. 8–9) và cách giải bài tập nhiều giai đoạn (Bài 7, SGK tr. 30). Áp suất tiêu chuẩn.</figcaption>
+    </figure>
+
+    <div class="phase-row">
+      <div class="ph a"><div class="lbl">Đổi nhiệt độ</div><span class="f M">Q=mc\Delta T</span><div class="note">(4.3) · tr. 20</div></div>
+      <div class="ph b"><div class="lbl">Nóng chảy</div><span class="f M">Q=\lambda m</span><div class="note">(5.3) · tr. 24</div></div>
+      <div class="ph c"><div class="lbl">Đổi nhiệt độ</div><span class="f M">Q=mc\Delta T</span><div class="note">c khác nhau cho nước đá, nước</div></div>
+      <div class="ph d"><div class="lbl">Hoá hơi</div><span class="f M">Q=Lm</span><div class="note">(6.3) · tr. 27</div></div>
+    </div>
+
+    <div class="grid g3" style="margin-top:12px">
+      <div class="card key">
+        <h4>Nhiệt dung riêng <span class="src">Bài 4 · (4.2)</span></h4>
+        <span class="f M">c=\dfrac{Q}{m\Delta T}</span>
+        <p class="note">Nhiệt lượng để <b>1 kg</b> chất tăng thêm <b>1 °C</b>. Đơn vị <b>J/kg.K</b>.</p>
+        <table class="mini"><tr><th>Chất (Bảng 4.1)</th><th>c (J/kg.K)</th></tr>
+          <tr><td>Nước</td><td class="n">4 200</td></tr><tr><td>Nước đá</td><td class="n">2 100</td></tr><tr><td>Không khí</td><td class="n">1 000</td></tr><tr><td>Thuỷ tinh</td><td class="n">840</td></tr><tr><td>Đất</td><td class="n">800</td></tr><tr><td>Sắt</td><td class="n">440</td></tr><tr><td>Đồng</td><td class="n">380</td></tr><tr><td>Thuỷ ngân</td><td class="n">140</td></tr><tr><td>Chì</td><td class="n">130</td></tr></table>
+      </div>
+      <div class="card key">
+        <h4>Nhiệt nóng chảy riêng <span class="src">Bài 5 · (5.2)</span></h4>
+        <span class="f M">\lambda=\dfrac{Q}{m}</span>
+        <p class="note">Nhiệt lượng để <b>1 kg</b> chất nóng chảy <b>hoàn toàn</b> ở nhiệt độ nóng chảy. Đơn vị <b>J/kg</b>.</p>
+        <table class="mini"><tr><th>Chất (Bảng 5.1)</th><th>t nc (°C)</th><th>λ (J/kg)</th></tr>
+          <tr><td>Nước đá</td><td class="n">0</td><td class="n">3,34.10⁵</td></tr><tr><td>Sắt</td><td class="n">1535</td><td class="n">2,77.10⁵</td></tr><tr><td>Đồng</td><td class="n">1084</td><td class="n">1,80.10⁵</td></tr><tr><td>Chì</td><td class="n">327</td><td class="n">0,25.10⁵</td></tr></table>
+      </div>
+      <div class="card key">
+        <h4>Nhiệt hoá hơi riêng <span class="src">Bài 6 · (6.2)</span></h4>
+        <span class="f M">L=\dfrac{Q}{m}</span>
+        <p class="note">Nhiệt lượng để <b>1 kg</b> chất lỏng hoá hơi <b>hoàn toàn</b> ở nhiệt độ xác định. Đơn vị <b>J/kg</b>.</p>
+        <table class="mini"><tr><th>Chất (Bảng 6.1)</th><th>t sôi (°C)</th><th>L (J/kg)</th></tr>
+          <tr><td>Nước</td><td class="n">100</td><td class="n">2,26.10⁶</td></tr><tr><td>Rượu</td><td class="n">78</td><td class="n">8,57.10⁵</td></tr><tr><td>Thuỷ ngân</td><td class="n">357</td><td class="n">2,85.10⁵</td></tr><tr><td>Ether</td><td class="n">34,5</td><td class="n">0,40.10⁶</td></tr></table>
+        <p class="note">L giảm khi nhiệt độ tăng: nước ở 50 °C có L = 2,39.10⁶ J/kg (tr. 27).</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:12px">
+      <div class="card key">
+        <h4>Cân bằng nhiệt <span class="src">Bài 7 · tr. 30–31</span></h4>
+        <span class="f big M">|Q_{\text{toả}}|=|Q_{\text{thu}}|\;\Leftrightarrow\;Q_{\text{toả}}+Q_{\text{thu}}=0</span>
+        <div class="sym">Dùng khi các vật chỉ truyền nhiệt cho nhau, không truyền nhiệt ra bên ngoài. Vật toả nhiệt có <b>Q &lt; 0</b>, vật thu nhiệt có <b>Q &gt; 0</b>.</div>
+      </div>
+      <div class="card">
+        <h4>Ba bài thực hành đo <span class="src">tr. 22–29</span></h4>
+        <table class="mini">
+          <tr><td>Nhiệt dung riêng của nước (Hình 4.2)</td><td><span class="m">c=\dfrac{\overline{\mathcal{P}}(\tau_N-\tau_M)}{m(t_N-t_M)}</span></td></tr>
+          <tr><td>Nhiệt nóng chảy riêng của nước đá (Hình 5.1)</td><td><span class="m">\lambda=\dfrac{\overline{\mathcal{P}}\tau_M}{m}</span></td></tr>
+          <tr><td>Nhiệt hoá hơi riêng của nước (Hình 6.1)</td><td><span class="m">L=\dfrac{\overline{\mathcal{P}}(\tau_Q-\tau_P)}{m_P-m_Q}</span></td></tr>
+        </table>
+        <p class="note">Tử số là nhiệt lượng điện trở toả ra: <span class="m">Q=\overline{\mathcal{P}}\,\tau</span> (công suất trung bình × thời gian).</p>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</section>
+
+<!-- ======================================================= CHƯƠNG II -->
+<section class="chap c2" id="c2">
+  <div class="chap-head">
+    <div class="chap-no">Chương II</div>
+    <div>
+      <h2>Khí lí tưởng</h2>
+      <p>Mô hình phân tử → ba định luật thực nghiệm (p, V, T) → gộp thành phương trình trạng thái → quay lại phân tử để giải thích áp suất và nhiệt độ.</p>
+    </div>
+  </div>
+
+  <div class="thread">
+
+  <!-- 5 -->
+  <div class="step" data-n="5">
+    <h3>Mô hình động học phân tử chất khí <span class="src">Bài 8 · SGK tr. 34–36</span></h3>
+    <div class="grid g2">
+      <div class="card">
+        <h4>Ba nội dung của mô hình <span class="src">tr. 35</span></h4>
+        <ul>
+          <li>Phân tử khí có kích thước <b>rất nhỏ</b> so với khoảng cách giữa chúng.</li>
+          <li>Chuyển động <b>hỗn loạn, không ngừng</b>; nhiệt độ càng cao chuyển động càng nhanh.</li>
+          <li>Va chạm với thành bình gây ra <b>áp suất</b>.</li>
+        </ul>
+        <p class="note"><b>Khí lí tưởng</b> (tr. 36, 44): phân tử coi là chất điểm, chỉ tương tác khi va chạm, va chạm hoàn toàn đàn hồi; tuân theo đúng định luật Boyle và Charles.</p>
+      </div>
+      <div class="card key">
+        <h4>Tốc độ trung bình của phân tử <span class="src">tr. 35</span></h4>
+        <span class="f big M">\overline{v}=\dfrac{v_1+v_2+\ldots+v_n}{n}</span>
+        <p class="note">Ở điều kiện chuẩn (0 °C, 1 atm), phân tử oxygen có <span class="m">\overline{v}\approx 400\ \text{m/s}</span>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="step" data-n="6">
+    <h3>Ba định luật = một phương trình, giữ một đại lượng không đổi <span class="src">Bài 9, 10, 11 · SGK tr. 37–47</span></h3>
+    <p class="why">Học phương trình trạng thái trước, rồi "gạch" đại lượng không đổi để ra từng định luật. Trạng thái của một lượng khí xác định gồm <span class="m">p</span> (Pa), <span class="m">V</span> (m³), <span class="m">T</span> (K) (tr. 37).</p>
+    <div class="card key master">
+      <h4 style="justify-content:center">Phương trình trạng thái của khí lí tưởng <span class="src">tr. 45 · (11.1)</span></h4>
+      <span class="f big M">\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}\;\Rightarrow\;\dfrac{pV}{T}=\text{hằng số}</span>
+      <p class="note">Một lượng khí xác định (khối lượng không đổi). Hằng số phụ thuộc lượng khí.</p>
+    </div>
+    <div class="iso" style="margin-top:12px">
+      <div class="card">
+        <span class="hold">T không đổi · đẳng nhiệt</span>
+        <h4>Định luật Boyle <span class="src">Bài 9 · tr. 39</span></h4>
+        <span class="f M">pV=\text{hằng số}\;\;(9.1)</span>
+        <span class="f M">p_1V_1=p_2V_2\;\;(9.2)</span>
+        <svg viewBox="0 0 220 150" aria-label="Đường đẳng nhiệt trong hệ p–V">
+          <defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1d2330"/></marker></defs>
+          <line x1="24" y1="132" x2="210" y2="132" stroke="#1d2330" marker-end="url(#ag)"/><line x1="24" y1="140" x2="24" y2="8" stroke="#1d2330" marker-end="url(#ag)"/>
+          <text x="204" y="146" font-size="12">V</text><text x="8" y="16" font-size="12">p</text><text x="12" y="146" font-size="11">O</text>
+          <path d="M40,22 Q60,104 196,116" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+          <path d="M58,22 Q80,92 196,100" fill="none" stroke="#0e7490" stroke-width="2.5"/>
+          <text x="184" y="128" font-size="11" fill="#1d4ed8">T₁</text><text x="184" y="94" font-size="11" fill="#0e7490">T₂</text>
+        </svg>
+        <p class="note">Hypebol (Hình 9.5, 9.6): đường xa gốc hơn có nhiệt độ cao hơn, <span class="m">T_2&gt;T_1</span>.</p>
+      </div>
+      <div class="card">
+        <span class="hold">p không đổi · đẳng áp</span>
+        <h4>Định luật Charles <span class="src">Bài 10 · tr. 42</span></h4>
+        <span class="f M">\dfrac{V}{T}=\text{hằng số}\;\;(10.3)</span>
+        <span class="f M">\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2}\;\;(10.4)</span>
+        <svg viewBox="0 0 220 150" aria-label="Đường đẳng áp trong hệ V–T">
+          <line x1="24" y1="132" x2="210" y2="132" stroke="#1d2330" marker-end="url(#ag)"/><line x1="24" y1="140" x2="24" y2="8" stroke="#1d2330" marker-end="url(#ag)"/>
+          <text x="214" y="148" font-size="12" text-anchor="end">T (K)</text><text x="8" y="16" font-size="12">V</text><text x="12" y="146" font-size="11">O</text>
+          <path d="M24,132 L70,92" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4 4"/><path d="M70,92 L180,14" stroke="#1d4ed8" stroke-width="2.5"/>
+          <path d="M24,132 L70,110" stroke="#0e7490" stroke-width="2" stroke-dasharray="4 4"/><path d="M70,110 L196,52" stroke="#0e7490" stroke-width="2.5"/>
+          <text x="184" y="18" font-size="11" fill="#1d4ed8">p₁</text><text x="198" y="58" font-size="11" fill="#0e7490">p₂</text>
+        </svg>
+        <p class="note">Đường thẳng kéo dài qua O (Hình 10.2): đường dốc hơn có áp suất nhỏ hơn, <span class="m">p_1&lt;p_2</span>.</p>
+      </div>
+      <div class="card">
+        <span class="hold">V không đổi · đẳng tích</span>
+        <h4>Quá trình đẳng tích <span class="src">tr. 45, 53</span></h4>
+        <span class="f M">\dfrac{p}{T}=\text{hằng số}</span>
+        <span class="f M">\dfrac{p_1}{T_1}=\dfrac{p_2}{T_2}</span>
+        <svg viewBox="0 0 220 150" aria-label="Đường đẳng tích trong hệ p–T">
+          <line x1="24" y1="132" x2="210" y2="132" stroke="#1d2330" marker-end="url(#ag)"/><line x1="24" y1="140" x2="24" y2="8" stroke="#1d2330" marker-end="url(#ag)"/>
+          <text x="214" y="148" font-size="12" text-anchor="end">T (K)</text><text x="8" y="16" font-size="12">p</text><text x="12" y="146" font-size="11">O</text>
+          <path d="M24,132 L70,100" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4 4"/><path d="M70,100 L196,12" stroke="#1d4ed8" stroke-width="2.5"/>
+        </svg>
+        <p class="note">SGK không có bài riêng; tự suy từ (11.1) khi <span class="m">V_1=V_2</span> (hoạt động tr. 45, ví dụ tr. 53).</p>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:12px">
+      <div class="card">
+        <h4>Charles theo nhiệt độ Celsius <span class="src">tr. 41 · Hình 10.1a</span></h4>
+        <svg class="vt" viewBox="0 0 240 112" aria-label="Đường đẳng áp trong hệ V–t, kéo dài cắt trục t tại −273 °C">
+          <line x1="6" y1="88" x2="232" y2="88" stroke="#1d2330" marker-end="url(#ag)"/><line x1="140" y1="104" x2="140" y2="4" stroke="#1d2330" marker-end="url(#ag)"/>
+          <text x="234" y="108" font-size="15" text-anchor="end">t (°C)</text><text x="122" y="16" font-size="15">V</text><text x="126" y="104" font-size="14">O</text>
+          <path d="M26,88 L78,66.1" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M78,66.1 L220,6.3" stroke="#1d4ed8" stroke-width="3"/>
+          <circle cx="26" cy="88" r="4" fill="#b91c1c"/><circle cx="140" cy="40" r="3" fill="#1d2330"/>
+          <text x="26" y="108" font-size="15" fill="#b91c1c" font-weight="700" text-anchor="middle">−273</text>
+          <text x="146" y="58" font-size="15">V₀</text>
+        </svg>
+        <p class="note">Đường thẳng <b>không qua gốc</b>; kéo dài (nét đứt) cắt trục t tại <b>−273 °C</b> (0 K). <span class="m">V_0</span> thể tích ở 0 °C.</p>
+      </div>
+      <div class="card add">
+        <h4>Khối lượng riêng khi đẳng áp <span class="tag add">bổ sung</span></h4>
+        <span class="f M">\rho_1T_1=\rho_2T_2</span>
+        <p class="note">Lượng khí không đổi, <span class="m">p</span> không đổi: từ <span class="m">\tfrac{V_1}{T_1}=\tfrac{V_2}{T_2}</span> và <span class="m">V=\tfrac{m}{\rho}</span>. Dùng cho SGK tr. 44, bài 2.</p>
+      </div>
+      <div class="card add">
+        <h4>Áp suất trong lòng chất lỏng <span class="tag add">bổ sung</span></h4>
+        <span class="f M">p=p_0+\rho gh</span>
+        <p class="note"><span class="m">p_0</span> áp suất khí quyển (Pa), <span class="m">\rho</span> khối lượng riêng chất lỏng (kg/m³), <span class="m">h</span> độ sâu (m). Lớp 10; dùng cho bọt khí nổi từ đáy giếng (SGK tr. 40, bài 2).</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:8px">Boyle, Charles là định luật gần đúng: đúng khi <span class="m">p\le 10^6\ \text{Pa}</span> và <span class="m">T\ge 200\ \text{K}</span> (tr. 44).</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="step" data-n="7">
+    <h3>Phương trình Clapeyron: khi biết lượng khí <span class="src">Bài 11, 13 · SGK tr. 46–53</span></h3>
+    <div class="split">
+      <div class="card key">
+        <h4>Phương trình Clapeyron <span class="src">tr. 46 · (11.2)</span></h4>
+        <span class="f big M">pV=nRT</span>
+        <span class="f M">n=\dfrac{m}{M}=\dfrac{N}{N_A}</span>
+        <div class="sym"><b>n</b> số mol · <b>m</b> khối lượng khí (kg) · <b>M</b> khối lượng mol (kg/mol) · <b>N</b> số phân tử · <b>R = 8,31 J/mol.K</b> · <b>N<sub>A</sub> = 6,02.10²³ mol⁻¹</b></div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h4>Điều kiện tiêu chuẩn <span class="src">tr. 46</span></h4>
+          <p style="margin:0"><span class="m">p=1{,}013\cdot10^5\ \text{Pa},\ T=273\ \text{K}</span>: 1 mol khí bất kì chiếm <span class="m">V=22{,}4\cdot10^{-3}\ \text{m}^3</span> (22,4 L). Từ đó tính được <span class="m">R=8{,}31</span>.</p>
+        </div>
+        <div class="card">
+          <h4>Lượng khí thay đổi (bơm thêm, xả bớt) <span class="src">tr. 53</span></h4>
+          <span class="f M">p_1V_1=\dfrac{m_1}{M}RT_1;\quad p_2V_2=\dfrac{m_2}{M}RT_2</span>
+          <p class="note">Viết Clapeyron cho từng lượng khí, không dùng (11.1) vì khối lượng khí đã đổi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="step" data-n="8">
+    <h3>Trở lại phân tử: áp suất và nhiệt độ <span class="src">Bài 12 · SGK tr. 48–51</span></h3>
+    <div class="bridge">
+      <span class="f M">\overline{E}_d=\dfrac{3}{2}kT</span>
+      <p><b>Cây cầu của chương:</b> nhiệt độ tuyệt đối là thước đo động năng trung bình của phân tử (12.3, tr. 50). Cùng nhiệt độ thì mọi khí có cùng <span class="m">\overline{E}_d</span>.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <h4>Một phân tử va chạm thành bình <span class="src">tr. 48</span></h4>
+        <span class="f M">|\Delta\vec{p}|=2mv</span>
+        <span class="f M">p_m=\dfrac{m}{V}v^2</span>
+        <p class="note">Va chạm đàn hồi, đổi chiều vận tốc. <span class="m">p_m</span> áp suất do một phân tử gây ra.</p>
+      </div>
+      <div class="card key">
+        <h4>Áp suất chất khí <span class="src">tr. 49 · (12.1), (12.2)</span></h4>
+        <span class="f M">p=\dfrac{1}{3}\dfrac{Nm}{V}\overline{v^2}=\dfrac{1}{3}\mu m\overline{v^2}</span>
+        <span class="f M">p=\dfrac{2}{3}\mu\overline{E}_d</span>
+        <p class="note"><span class="m">\mu=\tfrac{N}{V}</span> mật độ phân tử (m⁻³); <span class="m">\overline{E}_d=\tfrac{m\overline{v^2}}{2}</span> động năng tịnh tiến trung bình.</p>
+      </div>
+      <div class="card">
+        <h4>Trung bình bình phương tốc độ <span class="src">tr. 49, 51</span></h4>
+        <span class="f M">\overline{v^2}=\dfrac{v_1^2+v_2^2+\ldots+v_N^2}{N}</span>
+        <p class="note"><span class="m">\sqrt{\overline{v^2}}</span> là <b>tốc độ căn quân phương</b>, khác tốc độ trung bình <span class="m">\overline{v}</span>.</p>
+      </div>
+    </div>
+    <div class="grid g2" style="margin-top:12px">
+      <div class="card key">
+        <h4>Hằng số Boltzmann <span class="src">tr. 49</span></h4>
+        <span class="f big M">k=\dfrac{R}{N_A}=1{,}38\cdot10^{-23}\ \text{J/K}</span>
+      </div>
+      <div class="card add">
+        <h4>Tốc độ căn quân phương <span class="tag add">bổ sung</span></h4>
+        <span class="f big M">\sqrt{\overline{v^2}}=\sqrt{\dfrac{3kT}{m}}=\sqrt{\dfrac{3RT}{M}}</span>
+        <p class="note">Suy từ (12.3) với <span class="m">k=\tfrac{R}{N_A}</span>, <span class="m">m=\tfrac{M}{N_A}</span>. <span class="m">m</span> khối lượng một phân tử (kg), <span class="m">M</span> khối lượng mol (kg/mol), <span class="m">T</span> (K).</p>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</section>
+
+<!-- ======================================================= HẰNG SỐ -->
+<section class="chap" id="hang-so">
+  <div class="grid g2">
+    <div class="card">
+      <h4>Hằng số dùng trong hai chương</h4>
+      <table class="mini">
+        <tr><td>Hằng số khí lí tưởng</td><td><span class="m">R=8{,}31\ \text{J/mol.K}</span></td><td class="src">tr. 46</td></tr>
+        <tr><td>Số Avogadro</td><td><span class="m">N_A=6{,}02\cdot10^{23}\ \text{mol}^{-1}</span></td><td class="src">tr. 49</td></tr>
+        <tr><td>Hằng số Boltzmann</td><td><span class="m">k=1{,}38\cdot10^{-23}\ \text{J/K}</span></td><td class="src">tr. 49</td></tr>
+        <tr><td>Nhiệt dung riêng của nước</td><td><span class="m">c=4\,200\ \text{J/kg.K}</span></td><td class="src">tr. 20</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h4>Đổi đơn vị trước khi thay số</h4>
+      <table class="mini">
+        <tr><td>Thể tích</td><td><span class="m">1\ \text{L}=1\ \text{dm}^3=10^{-3}\ \text{m}^3;\ 1\ \text{cm}^3=1\ \text{mL}=10^{-6}\ \text{m}^3</span></td></tr>
+        <tr><td>Áp suất</td><td><span class="m">1\ \text{atm}=1{,}013\cdot10^5\ \text{Pa};\ 1\ \text{kPa}=10^3\ \text{Pa}</span></td></tr>
+        <tr><td>Nhiệt độ</td><td><span class="m">T=t+273</span></td></tr>
+        <tr><td>Khối lượng mol</td><td><span class="m">M\ (\text{g/mol})\to\text{kg/mol}:\ \times10^{-3}</span></td></tr>
+      </table>
+      <p class="note">Trong tỉ số cùng loại như <span class="m">p_1V_1=p_2V_2</span> có thể giữ nguyên đơn vị hai vế; trong <span class="m">pV=nRT</span> bắt buộc dùng đơn vị SI.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Nguồn: SGK Vật lí 12 Kết nối tri thức, Chương I (Bài 1–7, tr. 5–32), Chương II (Bài 8–13, tr. 33–54). Hình vẽ lại theo SGK; số liệu bảng lấy từ Bảng 4.1, 5.1, 6.1.
+  Bố cục, phần "Lỗi hay gặp" và các ghi chú do Claude soạn – cần giáo viên duyệt. Bản Word cùng nội dung: <code>K12/On_tap_HK1/01a_Cong_thuc_on_tap_C1_C2.docx</code>.
+</footer>
+</main>
+
+<style>.svgf{font-size:15px;line-height:1.2;white-space:nowrap}</style>
+<script>
+(function(){
+  var opt = {throwOnError:false, strict:false};
+  document.querySelectorAll('.m, .M').forEach(function(el){
+    var tex = el.textContent;
+    el.setAttribute('data-tex', tex);
+    try { katex.render(tex, el, Object.assign({displayMode: el.classList.contains('M')}, opt)); }
+    catch(e){ el.textContent = tex; }
+  });
+  var n = document.getElementById('nen');
+  function datNen(on){
+    document.body.classList.toggle('nen', on);
+    n.setAttribute('aria-pressed', on);
+    n.textContent = on ? 'Xem đầy đủ' : 'Thu gọn 1–2 trang';
+    try { localStorage.setItem('k12ctNen', on ? '1' : '0'); } catch(e){}
+  }
+  var dau = /[?&#]gon\b/.test(location.search + location.hash);
+  if(!dau){ try { dau = localStorage.getItem('k12ctNen') === '1'; } catch(e){} }
+  if(/[?&#]day-du\b/.test(location.search + location.hash)) dau = false;
+  datNen(dau);
+  n.addEventListener('click', function(){ datNen(!document.body.classList.contains('nen')); });
+  var b = document.getElementById('quiz');
+  b.addEventListener('click', function(){
+    var on = document.body.classList.toggle('quiz');
+    b.setAttribute('aria-pressed', on);
+    b.textContent = on ? 'Hiện lại tất cả công thức' : 'Tự kiểm tra: che công thức';
+    document.querySelectorAll('.f.show').forEach(function(x){x.classList.remove('show')});
+  });
+  document.addEventListener('click', function(e){
+    if(!document.body.classList.contains('quiz')) return;
+    var f = e.target.closest('.f'); if(f) f.classList.toggle('show');
+  });
+})();
+</script>
+
+<!-- ============ Kéo thả công thức vào bản đồ (02/12/2026) ============ -->
+<style>
+body.keo #keo{background:var(--add)}
+body.keo{padding-bottom:42vh}
+body.keo .f.trong{border:2px dashed #b9a7e6;background:#f6f2ff;min-height:2.3em;display:flex;align-items:center;justify-content:center;color:#8b7bb8;font-size:1em;font-weight:700;cursor:pointer}
+body.keo .f.trong .o{font-size:12.5px;font-weight:600;letter-spacing:.02em}
+body.keo .f.trong.toi{border-color:var(--add);background:#e9defd;box-shadow:0 0 0 3px #d9c9fb}
+body.keo .f.chon-o{outline:3px solid var(--add);outline-offset:2px}
+body.keo .f.dung{background:#e8f7ee;box-shadow:inset 0 0 0 2px #86d5a4}
+body.keo .f.sai{animation:lac .45s;border-color:var(--warn)!important;background:var(--warn-soft)!important}
+@keyframes lac{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#khay{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,253,249,.97);backdrop-filter:blur(6px);border-top:2px solid var(--add);box-shadow:0 -6px 24px rgba(0,0,0,.12)}
+body.keo #khay{display:block}
+#khay .dau{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:8px 16px 4px}
+#khay .dau b{font-size:14px}
+#khay .tab{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:4px 11px;cursor:pointer}
+#khay .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+#khay .sp{flex:1}
+#khay .tk{font-size:13px;color:var(--muted)}
+#khay .tk b{color:var(--ink)}
+#khay .goi{font-size:12.5px;color:var(--add);font-weight:600;max-width:1180px;margin:0 auto;padding:0 16px}
+#chips{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:6px 16px 10px;max-height:22vh;overflow-y:auto}
+.chip{background:#fff;border:1px solid #cdbff0;border-radius:10px;padding:4px 10px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 1px 2px rgba(0,0,0,.06);font-size:15px;line-height:1.3}
+.chip .katex-display{margin:0}
+.chip.chon{outline:3px solid var(--add);background:#f1eafe}
+.chip.dang{opacity:.3}
+.chip.bong{position:fixed;z-index:60;pointer-events:none;opacity:.95;box-shadow:0 8px 22px rgba(0,0,0,.25);cursor:grabbing;transform:translate(-50%,-50%)}
+#khay .xong{font-size:14px;color:var(--ok);font-weight:700;padding:6px 0}
+@media (max-width:700px){#khay .goi{font-size:11.5px}#chips{max-height:26vh}.chip{font-size:13.5px;padding:3px 8px}}
+@media print{#khay{display:none!important}body.keo{padding-bottom:0}}
+</style>
+<div id="khay" aria-label="Khay công thức">
+  <div class="dau">
+    <b>Khay công thức</b>
+    <span id="tabs"></span>
+    <span class="sp"></span>
+    <span class="tk" id="tk"></span>
+    <button class="tab" id="lamlai" type="button">Làm lại</button>
+    <button class="tab" id="thoat" type="button">Thoát</button>
+  </div>
+  <div class="goi">Kéo công thức thả vào ô trống đúng chỗ trên bản đồ. Trên điện thoại: chạm công thức rồi chạm ô trống.</div>
+  <div id="chips"></div>
+</div>
+<script>
+(function(){
+  var nut=document.getElementById('keo'), khay=document.getElementById('khay'), chipsBox=document.getElementById('chips');
+  var CHUONG=[{id:'c1',ten:'Chương I'},{id:'c2',ten:'Chương II'},{id:'hang-so',ten:'Hằng số'}];
+  var slots=[].slice.call(document.querySelectorAll('main .f'));
+  slots.forEach(function(s,i){
+    s._html=s.innerHTML; s._key=(s.getAttribute('data-tex')||'').replace(/\s+/g,'');
+    var c=s.closest('section'); s._ch=c?c.id:'c1';
+  });
+  CHUONG=CHUONG.filter(function(c){return slots.some(function(s){return s._ch===c.id})});
+  var dangCh=CHUONG[0].id, chips=[], chon=null, sai=0, bat=false;
+
+  function tron(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+  function batDau(){
+    bat=true; sai=0; chon=null;
+    document.body.classList.remove('quiz','nen');
+    document.body.classList.add('keo'); nut.setAttribute('aria-pressed','true'); nut.textContent='Đang kéo thả công thức';
+    chips=[];
+    slots.forEach(function(s){
+      s.classList.remove('dung','sai','show'); s.classList.add('trong');
+      s.innerHTML='<span class="o">thả công thức vào đây</span>';
+      var h; try{h=katex.renderToString(s.getAttribute('data-tex')||'',{displayMode:false,throwOnError:false,strict:false})}catch(e){h=s._html}
+      chips.push({key:s._key,html:h,ch:s._ch,xong:false});
+    });
+    tron(chips); veTabs(); veChips();
+  }
+  function thoat(){
+    bat=false; chon=null;
+    document.body.classList.remove('keo'); nut.setAttribute('aria-pressed','false'); nut.textContent='Kéo thả công thức vào bản đồ';
+    slots.forEach(function(s){s.classList.remove('trong','dung','sai','toi','chon-o');s.innerHTML=s._html});
+  }
+  function conLai(ch){return chips.filter(function(c){return !c.xong&&(!ch||c.ch===ch)}).length}
+  function veTabs(){
+    var t=document.getElementById('tabs');t.innerHTML='';
+    CHUONG.forEach(function(c){
+      var b=document.createElement('button');b.type='button';b.className='tab'+(c.id===dangCh?' on':'');
+      var n=conLai(c.id); b.textContent=c.ten+(n?' · còn '+n:' ✓');
+      b.onclick=function(){dangCh=c.id;chon=null;veTabs();veChips();var sec=document.getElementById(c.id);if(sec)sec.scrollIntoView({behavior:'smooth'})};
+      t.appendChild(b);
+    });
+    var tong=slots.length, dung=tong-conLai();
+    document.getElementById('tk').innerHTML='Đúng <b>'+dung+'</b>/'+tong+' · sai <b>'+sai+'</b> lần';
+  }
+  function veChips(){
+    chipsBox.innerHTML='';
+    var ds=chips.filter(function(c){return !c.xong&&c.ch===dangCh});
+    if(!ds.length){
+      var khac=CHUONG.filter(function(c){return conLai(c.id)});
+      chipsBox.innerHTML='<div class="xong">'+(khac.length?'✓ Xong phần này! Chọn '+khac[0].ten+' ở trên để làm tiếp.':'🎉 Hoàn thành cả bản đồ: '+slots.length+' công thức, sai '+sai+' lần. Bấm "Làm lại" để luyện lần nữa.')+'</div>';
+      return;
+    }
+    ds.forEach(function(c){
+      var d=document.createElement('div');d.className='chip';d.innerHTML=c.html;d._c=c;
+      d.addEventListener('pointerdown',batKeo);
+      chipsBox.appendChild(d);
+    });
+  }
+  function thu(chipEl,s){
+    if(!s||!s.classList.contains('trong'))return false;
+    var c=chipEl._c;
+    if(c.key===s._key){
+      c.xong=true; s.classList.remove('trong','toi','chon-o'); s.classList.add('dung'); s.innerHTML=s._html;
+      chon=null; veTabs(); veChips(); return true;
+    }
+    sai++; s.classList.remove('sai'); void s.offsetWidth; s.classList.add('sai');
+    setTimeout(function(){s.classList.remove('sai')},500);
+    veTabs(); return false;
+  }
+  /* kéo bằng chuột hoặc ngón tay; chạm không kéo thì là "chọn" */
+  var keo=null, cuon=0;
+  function batKeo(e){
+    if(e.button>0)return;
+    var el=e.currentTarget; e.preventDefault();
+    keo={el:el,x:e.clientX,y:e.clientY,dang:false,bong:null,toi:null};
+    document.addEventListener('pointermove',diKeo);
+    document.addEventListener('pointerup',thaKeo);
+    document.addEventListener('pointercancel',huyKeo);
+  }
+  function diKeo(e){
+    if(!keo)return;
+    if(!keo.dang){
+      if(Math.abs(e.clientX-keo.x)+Math.abs(e.clientY-keo.y)<7)return;
+      keo.dang=true; keo.el.classList.add('dang');
+      var b=keo.el.cloneNode(true); b.classList.remove('dang','chon'); b.classList.add('bong'); document.body.appendChild(b); keo.bong=b;
+      clearInterval(cuon); cuon=setInterval(tuCuon,30);
+    }
+    keo.bong.style.left=e.clientX+'px'; keo.bong.style.top=e.clientY+'px'; keo.cy=e.clientY;
+    var o=document.elementFromPoint(e.clientX,e.clientY); o=o&&o.closest('.f.trong');
+    if(keo.toi&&keo.toi!==o)keo.toi.classList.remove('toi');
+    if(o)o.classList.add('toi'); keo.toi=o;
+  }
+  function tuCuon(){
+    if(!keo||!keo.dang)return;
+    var top=khay.getBoundingClientRect().top, y=keo.cy;
+    if(y<90)window.scrollBy(0,-14);
+    else if(y>top-70&&y<top)window.scrollBy(0,14);
+  }
+  function donKeo(){
+    document.removeEventListener('pointermove',diKeo);
+    document.removeEventListener('pointerup',thaKeo);
+    document.removeEventListener('pointercancel',huyKeo);
+    clearInterval(cuon);
+    if(keo){ if(keo.bong)keo.bong.remove(); keo.el.classList.remove('dang'); if(keo.toi)keo.toi.classList.remove('toi'); }
+  }
+  function thaKeo(e){
+    var k=keo; donKeo(); keo=null; if(!k)return;
+    if(!k.dang){ /* chạm: chọn hoặc bỏ chọn */
+      chipsBox.querySelectorAll('.chip.chon').forEach(function(x){if(x!==k.el)x.classList.remove('chon')});
+      k.el.classList.toggle('chon'); chon=k.el.classList.contains('chon')?k.el:null; return;
+    }
+    var o=document.elementFromPoint(e.clientX,e.clientY); o=o&&o.closest('.f.trong');
+    thu(k.el,o);
+  }
+  function huyKeo(){donKeo();keo=null}
+  document.addEventListener('click',function(e){
+    if(!bat||!chon)return;
+    var s=e.target.closest('.f.trong'); if(s)thu(chon,s);
+  });
+  nut.addEventListener('click',function(){bat?thoat():batDau()});
+  document.getElementById('thoat').onclick=thoat;
+  document.getElementById('lamlai').onclick=function(){thoat();batDau()};
+  document.getElementById('quiz').addEventListener('click',function(){if(bat)thoat()},true);
+  document.getElementById('nen').addEventListener('click',function(){if(bat)thoat()},true);
+  /* mở bằng ...?keo (nút trong phòng làm bài) thì vào thẳng chế độ kéo thả */
+  if(/[?&#]keo\b/.test(location.search+location.hash))batDau();
+})();
+</script>
+<!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
+<!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
+<!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
+</body>
+</html>

@@ -337,6 +337,9 @@ var ub=document.getElementById("units");
   });
   document.getElementById("inbody").innerHTML=h+'</table>';
 })();
+/* mở bằng ...?dothi (nút "Đọc đồ thị và hình" trong phòng) thì vào thẳng bộ lọc "Chỉ thẻ đồ thị" */
+if(/[?&]dothi\b/.test(location.search)){fil="dothi";
+  document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.toggle("on",x.dataset.f==="dothi")})}
 build();
 </script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
