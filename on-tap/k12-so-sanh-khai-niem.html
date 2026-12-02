@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="utf-8"><meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So sánh khái niệm dễ nhầm – Vật lí 12 Nhiệt &amp; Khí lí tưởng</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4ee;--paper:#fffdf9;--ink:#1d2330;--muted:#5a6272;--line:#e4ddd0;--ok:#15803d;--okbg:#e8f6ec;--warn:#b91c1c;--warnbg:#fdecec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px 48px}
+header.top{background:linear-gradient(120deg,#2a1a12,#5b2410 38%,#0f2f6b 72%,#0b4a5e);color:#fff;padding:26px 0 20px}
+header.top .wrap{padding-bottom:0}
+h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px;font-weight:800}
+.lead{margin:0;opacity:.9;max-width:740px}
+.tacgia{font-style:italic;font-size:12px;opacity:.85;margin-top:6px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.bar a{font-size:13.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 13px;text-decoration:none}
+.bar a:hover{background:var(--ink);color:#fff}
+.sec{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:20px 24px;margin:18px 0;box-shadow:0 6px 22px rgba(40,30,10,.07)}
+.sec h2{margin:0 0 2px;font-size:21px}
+.sec .sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{border:1px solid var(--line);padding:8px 11px;vertical-align:top;text-align:left}
+th{background:#f3efe6}
+td.k{font-weight:700;background:#faf7f0;width:21%}
+.sam{background:var(--warnbg);border-left:5px solid var(--warn);border-radius:10px;padding:10px 14px;margin:12px 0}
+.sam b{color:var(--warn)}
+.giong{background:var(--okbg);border-left:5px solid var(--ok);border-radius:10px;padding:8px 14px;margin:12px 0;font-size:15px}
+.quiz{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.quiz .q{font-weight:700;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--c);background:#faf7f0}
+.opt b.l{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right b.l{background:var(--ok)}
+.opt.wrong{border-color:var(--warn);background:var(--warnbg)}.opt.wrong b.l{background:var(--warn)}
+.opt:disabled{cursor:default}
+.fb{margin-top:10px;border-radius:10px;padding:9px 13px;font-size:15px}
+.fb.ok{background:var(--okbg);border-left:5px solid var(--ok)}
+.fb.no{background:var(--warnbg);border-left:5px solid var(--warn)}
+.ref{font-size:12.5px;color:var(--muted);margin-top:8px}
+.luyen{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.luyen button{font:inherit;font-size:14px;font-weight:600;border:2px solid var(--c);background:#fff;color:var(--ink);border-radius:12px;padding:8px 16px;cursor:pointer}
+.luyen button:hover{background:var(--c);color:#fff}
+.lp{margin-top:12px}
+.lp .hd{margin:0 0 8px;color:var(--muted);font-size:14.5px}
+td.slot{min-width:130px;height:54px;background:#fcfbf7;border:2px dashed #cfc7b4;padding:4px}
+td.slot.dung{border:2px solid var(--ok);background:var(--okbg)}
+td.slot.sai{border:2px solid var(--warn);background:var(--warnbg)}
+td.slot.trong{border:2px dashed var(--warn)}
+td.rong{text-align:center;color:#aaa;background:#f3f1ea}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;padding:10px;min-height:56px;background:#f3efe6;border-radius:12px}
+.the{background:#fff;border:2px solid var(--c);border-radius:10px;padding:6px 10px;font-size:14.5px;cursor:grab;user-select:none;max-width:100%}
+.the.sel{background:var(--c);color:#fff}
+td.slot .the{border-width:1px;font-size:14px}
+.ct{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ct button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 14px;cursor:pointer}
+.ct .kt{background:var(--ink);color:#fff}
+.kq{font-weight:600;font-size:15px}
+.btns{margin:14px 0}
+.btns button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;cursor:pointer}
+@media print{
+  body{background:#fff;font-size:12px}
+  header.top{background:#fff;color:#000;padding:0}
+  .bar,.luyen,.btns{display:none!important}
+  .sec{box-shadow:none;break-inside:avoid;margin:8px 0;padding:10px 14px}
+  .wrap{max-width:none;padding:0}
+  table{font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>So sánh khái niệm dễ nhầm</h1>
+  <p class="lead">Vật lí 12 KNTT, Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng). Tám cặp khái niệm hay bị nhầm: đọc bảng, chú ý khung đỏ "Hay nhầm", rồi luyện ghép thẻ vào bảng để tự kiểm tra.</p>
+  <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
+</div></header>
+<div class="wrap">
+  <div class="bar" id="mucluc"></div>
+  <div class="btns"><button onclick="window.print()">In các bảng so sánh</button></div>
+  <div id="noidung"></div>
+</div>
+<script>
+/* mỗi cặp: tiêu đề, màu, cột, hàng (tên hàng + các ô), giống, nhầm, câu hỏi [hỏi, đúng, sai, giải thích], nguồn */
+var D=[
+{t:"Bay hơi và sôi",c:"#c2410c",s:"Cùng là hoá hơi (lỏng → khí)",
+ cot:["","Bay hơi","Sôi"],
+ hang:[["Xảy ra ở","Mặt thoáng của chất lỏng","Cả trong lòng và ở mặt thoáng"],
+       ["Nhiệt độ","Mọi nhiệt độ","Nhiệt độ sôi xác định"],
+       ["Trong quá trình","Nhiệt độ chất lỏng có thể đổi","Nhiệt độ không đổi dù vẫn đun"],
+       ["Tốc độ","Chậm","Nhanh, mạnh"],
+       ["Phụ thuộc","Nhiệt độ, diện tích mặt thoáng, gió, bản chất chất lỏng","Áp suất trên mặt thoáng, bản chất chất lỏng"]],
+ giong:"Đều là hoá hơi, đều cần cung cấp năng lượng.",
+ nham:"Cho rằng bay hơi chỉ xảy ra ở nhiệt độ sôi. Thực tế bay hơi xảy ra ở mọi nhiệt độ; chỉ sự sôi mới có nhiệt độ sôi xác định.",
+ r:"SGK Bài 1, tr. 8"},
+{t:"Chất rắn kết tinh và vô định hình",c:"#b45309",s:"Hai loại chất rắn nóng chảy khác nhau",
+ cot:["","Kết tinh","Vô định hình"],
+ hang:[["Cấu trúc","Phân tử sắp xếp có trật tự (tinh thể)","Không có trật tự xác định"],
+       ["Khi nung nóng","Có nhiệt độ nóng chảy xác định","Mềm dần rồi hoá lỏng, không có nhiệt độ nóng chảy xác định"],
+       ["Đồ thị t–τ","Có đoạn nằm ngang","Nhiệt độ tăng liên tục"],
+       ["Ví dụ","Nước đá, muối ăn, kim loại","Thuỷ tinh, nhựa đường"]],
+ giong:"Đều là chất rắn, đều nóng chảy khi nhận đủ nhiệt.",
+ nham:"Cho rằng mọi chất rắn đều có nhiệt độ nóng chảy xác định. Chỉ chất rắn kết tinh mới có.",
+ r:"SGK Bài 1, tr. 8–9"},
+{t:"Công nhận và công thực hiện (dấu của A và Q)",c:"#a16207",s:"Định luật I: ΔU = A + Q",
+ cot:["Tình huống","Dấu","Ý nghĩa"],
+ hang:[["Nén khí, ma sát, búa đập","A > 0","Vật nhận công"],
+       ["Khí giãn, đẩy pit-tông","A < 0","Vật thực hiện công"],
+       ["Đun nóng, tiếp xúc vật nóng hơn","Q > 0","Vật nhận nhiệt"],
+       ["Toả nhiệt ra môi trường","Q < 0","Vật toả nhiệt"]],
+ giong:"A và Q đều tính theo vật (hệ) đang xét: nhận thì dương, mất đi thì âm.",
+ nham:"Cho rằng khí sinh công thì A > 0. Với kí hiệu của SGK, khí thực hiện công thì A < 0 (nội năng giảm bớt phần công này).",
+ r:"SGK Bài 2, tr. 12"},
+{t:"Nhiệt lượng và nội năng",c:"#be123c",s:"Hai đại lượng cùng đơn vị J nhưng khác bản chất",
+ cot:["","Nội năng U","Nhiệt lượng Q"],
+ hang:[["Là gì","Tổng động năng và thế năng của các phân tử cấu tạo nên vật","Phần nội năng vật nhận thêm hoặc mất đi trong quá trình truyền nhiệt"],
+       ["Vật có hay không","Mọi vật đều có","Chỉ xuất hiện khi có truyền nhiệt, không phải thứ vật \"chứa\""],
+       ["Phụ thuộc","Nhiệt độ và thể tích","Khối lượng, độ biến thiên nhiệt độ, chất (Q = mcΔt)"],
+       ["Đơn vị","J","J"]],
+ giong:"Đều đo bằng jun; truyền nhiệt là một cách làm thay đổi nội năng.",
+ nham:"Nói \"vật chứa nhiều nhiệt lượng\" hoặc \"nhiệt độ cao nghĩa là nhiệt lượng lớn\". Vật có nội năng; nhiệt lượng là số đo năng lượng được truyền.",
+ r:"SGK Bài 2, tr. 10–11"},
+{t:"Nhiệt dung riêng c, nhiệt nóng chảy riêng λ, nhiệt hoá hơi riêng L",c:"#9f1239",s:"Chọn công thức nào cho từng giai đoạn",
+ cot:["","c","λ","L"],
+ hang:[["Ý nghĩa","Nhiệt lượng để 1 kg chất tăng 1 K","Nhiệt lượng để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy","Nhiệt lượng để 1 kg chất lỏng hoá hơi hoàn toàn ở nhiệt độ sôi"],
+       ["Đơn vị","J/(kg·K)","J/kg","J/kg"],
+       ["Công thức","Q = mcΔt","Q = λm","Q = Lm"],
+       ["Nhiệt độ vật","Thay đổi","Không đổi","Không đổi"],
+       ["Nước","4200 J/(kg·K)","3,34·10⁵ J/kg (nước đá)","2,3·10⁶ J/kg"]],
+ giong:"Đều là thông số của chất, tra bảng khi giải bài.",
+ nham:"Dùng Q = mcΔt cho giai đoạn đang nóng chảy hoặc đang sôi (khi đó Δt = 0 nên Q = 0, sai). Bài nhiều giai đoạn: tính từng giai đoạn rồi cộng.",
+ r:"SGK Bài 4–7, tr. 20–31"},
+{t:"Ba đẳng quá trình: Boyle, Charles, đẳng tích",c:"#1d4ed8",s:"Mỗi quá trình giữ một đại lượng không đổi",
+ cot:["","Đẳng nhiệt (Boyle)","Đẳng áp (Charles)","Đẳng tích"],
+ hang:[["Không đổi","Nhiệt độ T","Áp suất p","Thể tích V"],
+       ["Hệ thức","pV = hằng số","V/T = hằng số","p/T = hằng số"],
+       ["Quan hệ","p tỉ lệ nghịch V","V tỉ lệ thuận T","p tỉ lệ thuận T"],
+       ["Đồ thị","p–V: hypebol","V–T: đường thẳng kéo dài qua O","p–T: đường thẳng kéo dài qua O"]],
+ giong:"Cả ba đều là trường hợp riêng của pV/T = hằng số (khối lượng khí không đổi).",
+ nham:"Vẽ đồ thị V–t hoặc p–t theo độ Celsius rồi cho rằng đường thẳng qua gốc O. Chỉ khi dùng kelvin thì đường thẳng mới đi qua O; theo °C đường cắt trục t tại −273 °C.",
+ r:"SGK Bài 9–11, tr. 37–46"},
+{t:"Hằng số khí R và hằng số Boltzmann k",c:"#6d28d9",s:"R tính cho 1 mol, k tính cho 1 phân tử",
+ cot:["","R","k"],
+ hang:[["Giá trị","≈ 8,31 J/(mol·K)","≈ 1,38·10⁻²³ J/K"],
+       ["Tính cho","1 mol khí","1 phân tử"],
+       ["Dùng trong","pV = nRT","W̄đ = (3/2)kT; pV = NkT"],
+       ["Quan hệ","k = R/N_A, với N_A ≈ 6,02·10²³ mol⁻¹",""]],
+ giong:"Đều là hằng số của khí lí tưởng, k = R/N_A.",
+ nham:"Viết động năng trung bình một phân tử là (3/2)RT. Động năng của một phân tử dùng k; R chỉ xuất hiện khi tính theo số mol.",
+ r:"SGK Bài 12, tr. 49–50"},
+{t:"Độ Celsius và kelvin",c:"#0e7490",s:"Hai thang nhiệt độ, độ chia bằng nhau",
+ cot:["","Celsius (t)","Kelvin (T)"],
+ hang:[["Mốc","0 °C: nước đá tan; 100 °C: nước sôi","0 K: độ không tuyệt đối; 273,16 K: điểm ba của nước"],
+       ["Đổi","t = T − 273","T = t + 273"],
+       ["Độ biến thiên","Δt","ΔT = Δt"],
+       ["Dùng khi","Đo đạc thông thường; tính nhiệt lượng mcΔt (Δt hay ΔT đều được)","Mọi công thức khí: pV/T, pV = nRT, W̄đ = (3/2)kT"]],
+ giong:"1 °C và 1 K là hai độ chia bằng nhau.",
+ nham:"Thay thẳng nhiệt độ °C vào pV/T = hằng số. Phải đổi sang kelvin trước; riêng hiệu nhiệt độ thì °C và K như nhau.",
+ r:"SGK Bài 3, tr. 16–17"}
+];
+var mu=document.getElementById("mucluc"),nd=document.getElementById("noidung");
+D.forEach(function(d,i){
+  var a=document.createElement("a");a.href="#c"+i;a.textContent=(i+1)+". "+["Bay hơi – sôi","Kết tinh – vô định hình","Dấu của A, Q","Nội năng – nhiệt lượng","c, λ, L","Ba đẳng quá trình","R và k","Celsius – Kelvin"][i];mu.appendChild(a);
+  var h='<section class="sec" id="c'+i+'" style="--c:'+d.c+'"><h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p><div class="tw"><table><tr>';
+  d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
+  d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){return k?'<td>'+x+'</td>':'<td class="k">'+x+'</td>'}).join('')+'</tr>'});
+  h+='</table></div><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div>';
+  h+='<div class="luyen" data-i="'+i+'"><button class="mo">✋ Luyện: ghép thẻ vào bảng</button><div class="lp" hidden></div></div>';
+  h+='<div class="ref">'+d.r+'</div></section>';
+  nd.insertAdjacentHTML("beforeend",h);
+});
+
+/* ---------- luyện ghép thẻ vào bảng ---------- */
+var uid=0;
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function dung(lp,d){
+  var h='<p class="hd">Chọn một thẻ rồi bấm vào ô của bảng (hoặc kéo thả thẻ vào ô). Bấm thẻ đã đặt để lấy ra.</p><div class="tw"><table><tr>';
+  d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
+  var cards=[];
+  d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){
+    if(!k)return '<td class="k">'+x+'</td>';
+    if(!x)return '<td class="rong">—</td>';
+    cards.push(x);return '<td class="slot" data-a="'+x.replace(/"/g,'&quot;')+'"></td>'}).join('')+'</tr>'});
+  h+='</table></div><div class="pool"></div><div class="ct"><button class="kt">Kiểm tra</button><button class="da">Hiện đáp án</button><button class="lai">Làm lại</button><span class="kq" role="status"></span></div>';
+  lp.innerHTML=h;
+  var pool=lp.querySelector(".pool"),kq=lp.querySelector(".kq"),sel=null;
+  function lamThe(t){var c=document.createElement("div");c.className="the";c.textContent=t;c.draggable=true;c.id="t"+(++uid);return c}
+  function xoaMau(){lp.querySelectorAll(".slot").forEach(function(s){s.classList.remove("dung","sai","trong")});kq.textContent=""}
+  function chon(c){if(sel)sel.classList.remove("sel");sel=(sel===c)?null:c;if(sel)sel.classList.add("sel")}
+  function ve(c){pool.appendChild(c);c.classList.remove("sel")}
+  function dat(slot,c){
+    var cu=slot.firstElementChild;if(cu&&cu!==c)ve(cu);
+    slot.appendChild(c);c.classList.remove("sel");if(sel===c)sel=null;xoaMau()}
+  function khoiTao(){
+    pool.innerHTML="";sel=null;
+    lp.querySelectorAll(".slot").forEach(function(s){s.innerHTML=""});
+    shuffle(cards.slice()).forEach(function(t){pool.appendChild(lamThe(t))});xoaMau()}
+  khoiTao();
+  lp.addEventListener("click",function(e){
+    var c=e.target.closest(".the"),s=e.target.closest(".slot");
+    if(c&&c.parentNode===pool){chon(c);return}
+    if(c&&s&&!sel){ve(c);xoaMau();return}
+    if(s&&sel){dat(s,sel);return}
+    if(e.target===pool&&sel){ve(sel);sel=null}
+  });
+  lp.addEventListener("dragstart",function(e){var c=e.target.closest(".the");if(!c)return;e.dataTransfer.setData("text/plain",c.id);e.dataTransfer.effectAllowed="move"});
+  lp.addEventListener("dragover",function(e){if(e.target.closest(".slot")||e.target.closest(".pool"))e.preventDefault()});
+  lp.addEventListener("drop",function(e){
+    var id=e.dataTransfer.getData("text/plain"),c=id&&document.getElementById(id);if(!c)return;
+    var s=e.target.closest(".slot");e.preventDefault();
+    if(s)dat(s,c);else if(e.target.closest(".pool")){ve(c);xoaMau()}});
+  lp.querySelector(".kt").onclick=function(){
+    var ok=0,tong=0,trong=0;
+    lp.querySelectorAll(".slot").forEach(function(s){
+      tong++;s.classList.remove("dung","sai","trong");
+      var c=s.firstElementChild;
+      if(!c){s.classList.add("trong");trong++}
+      else if(c.textContent===s.dataset.a){s.classList.add("dung");ok++}
+      else s.classList.add("sai")});
+    kq.textContent=ok===tong?"✓ Chính xác! Đúng cả "+tong+"/"+tong+" ô.":"Đúng "+ok+"/"+tong+" ô"+(trong?(", còn "+trong+" ô trống"):"")+". Ô đỏ là chưa đúng, bấm thẻ đó để lấy ra rồi ghép lại."};
+  lp.querySelector(".da").onclick=function(){
+    var thes=[].slice.call(lp.querySelectorAll(".the"));
+    lp.querySelectorAll(".slot").forEach(function(s){
+      var c=s.firstElementChild;if(c&&c.textContent!==s.dataset.a){ve(c)}});
+    thes=[].slice.call(pool.querySelectorAll(".the"));
+    lp.querySelectorAll(".slot").forEach(function(s){
+      if(s.firstElementChild)return;
+      for(var k=0;k<thes.length;k++){if(thes[k].textContent===s.dataset.a){s.appendChild(thes[k]);thes.splice(k,1);break}}});
+    xoaMau();lp.querySelectorAll(".slot").forEach(function(s){s.classList.add("dung")});kq.textContent="Đây là đáp án đúng."};
+  lp.querySelector(".lai").onclick=khoiTao;
+}
+nd.addEventListener("click",function(e){
+  var b=e.target.closest(".mo");if(!b)return;
+  var lu=b.closest(".luyen"),lp=lu.querySelector(".lp");
+  if(lp.hidden){if(!lp.firstChild)dung(lp,D[+lu.dataset.i]);lp.hidden=false;b.textContent="✋ Đóng phần luyện"}
+  else{lp.hidden=true;b.textContent="✋ Luyện: ghép thẻ vào bảng"}
+});
+</script>
+<!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
+<!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
+<!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
+</body>
+</html>
