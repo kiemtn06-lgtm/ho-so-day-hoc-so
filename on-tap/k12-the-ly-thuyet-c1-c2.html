@@ -261,12 +261,12 @@ function tex(s){
 var KEY="k12-the-lt-v2",prog={},fil="all",unit=-1,list=[],pos=0,order=null,swap={},ans={};
 try{prog=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(prog))}catch(e){}}
-/* điểm quá trình (chỉ khi mở từ phòng làm bài): số thẻ đúng ngay lần đầu; thẻ thường và thẻ đồ thị tính riêng để không tính hai lần */
+/* điểm quá trình (chỉ khi mở từ phòng làm bài): số thẻ đúng ngay lần đầu trong cả bộ thẻ (gồm thẻ đồ thị) */
 function diemQT(){
   if(!window.DiemQT||!DiemQT.on)return;
-  var a=0,ta=0,b=0,tb=0;
-  C.forEach(function(c,i){var ok=prog[i]==="ok";if(c[7]){tb++;if(ok)b++}else{ta++;if(ok)a++}});
-  DiemQT.gui("the",a,ta,"Thẻ lí thuyết");DiemQT.gui("dothi",b,tb,"Thẻ đồ thị");
+  var a=0;
+  C.forEach(function(c,i){if(prog[i]==="ok")a++});
+  DiemQT.gui("the",a,C.length,"Thẻ lí thuyết");
 }
 function build(){
   list=[];
