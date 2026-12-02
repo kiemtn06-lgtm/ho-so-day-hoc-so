@@ -30,6 +30,8 @@ h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px;font-weight:800}
 .q{font-size:20px;font-weight:700;line-height:1.4;margin:6px 0 12px}
 .fig{margin:4px 0 12px;text-align:center}
 .fig svg{width:100%;max-width:470px;height:auto;background:#fff;border:1px solid var(--line);border-radius:10px}
+.fig img{max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px}
+.fig .nguonh{font-size:12px;color:var(--muted);margin-top:2px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:560px){.opts{grid-template-columns:1fr}}
 .opt{font:inherit;font-size:17px;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
@@ -56,6 +58,8 @@ table.in th{background:#eee}
 table.in tr{break-inside:avoid}
 table.in td.u{background:#f3efe6;font-weight:700}
 table.in svg{width:240px;height:auto}
+table.in img{width:240px;height:auto}
+table.in .nguonh{display:none}
 @media print{
   body{background:#fff;font-size:12px}
   header.top{background:#fff;color:#000;padding:0}
@@ -68,7 +72,7 @@ table.in svg{width:240px;height:auto}
 <body>
 <header class="top"><div class="wrap">
   <h1>Thẻ ôn lí thuyết · Nhiệt &amp; Khí lí tưởng</h1>
-  <p class="lead">Vật lí 12 KNTT, Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng). Mỗi thẻ một câu hỏi, chọn A hoặc B; có thẻ đọc đồ thị lấy số liệu.</p>
+  <p class="lead">Vật lí 12 KNTT, Chương I (Vật lí nhiệt) và Chương II (Khí lí tưởng). Mỗi thẻ một câu hỏi, chọn A hoặc B; có thẻ đọc đồ thị lấy số liệu, gồm đồ thị thật trong SGK và bộ câu hỏi ôn tập.</p>
   <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
 </div></header>
 <div class="wrap">
@@ -141,6 +145,26 @@ var FIG={
  pt:function(){return plot({x0:0,x1:500,dx:100,y0:0,y1:2.5,dy:.5,xl:"T (K)",yl:"p (atm)",s:[{pts:[[0,0],[500,2.5]],col:"#1d4ed8"}]})},
  vc:function(){return plot({x0:-300,x1:100,dx:100,y0:0,y1:8,dy:1,yAt0:1,xl:"t (°C)",yl:"V (lít)",s:[{pts:[[-273,0],[0,5.46]],col:"#1d4ed8",dash:1},{pts:[[0,5.46],[100,7.46]],col:"#1d4ed8"}]})}
 };
+/* Hình THẬT lấy từ bộ câu hỏi 02 (SGK và câu ngân hàng), không vẽ lại: [tệp, rộng hiển thị (px), ghi chú nguồn hình] */
+var ANH={
+ h15:["sgk-h1-5-dun-soi.png",420,"Hình 1.5, SGK tr. 8"],
+ h42:["sgk-h4-2-do-c.png",470,"Hình 4.2, SGK tr. 22"],
+ h61:["sgk-h6-1-do-L.png",400,"Hình 6.1, SGK tr. 29"],
+ b10:["b10-thiec.png",380,"Bộ 02 Chương I, câu B10"],
+ b14:["b14-chat-X-dong-dac.png",380,"Bộ 02 Chương I, câu B14"],
+ b15:["b15-nuoc-da-soi.png",420,"Bộ 02 Chương I, câu B15"],
+ b16:["b16-naphtalen.png",420,"Bộ 02 Chương I, câu B16"],
+ benz:["c1-ds8-benzene.png",420,"Bộ 02 Chương I, Phần II câu 8"],
+ bang:["c1-tln4-bang-Q.png",400,"Bộ 02 Chương I, Phần III câu 4"],
+ h102:["sgk-h10-2-dang-ap.png",320,"Hình 10.2, SGK tr. 42"],
+ h132:["sgk-h13-2-so-sanh-T.png",330,"Hình 13.2, SGK tr. 53"],
+ h134:["sgk-h13-4-chu-trinh-pT.png",330,"Hình 13.4, SGK tr. 54"],
+ tn22:["c2-tn22-pT.png",300,"Bộ 02 Chương II, Phần I câu 22"],
+ ds5:["c2-ds5-nen-dang-nhiet.png",300,"Bộ 02 Chương II, Phần II câu 5"],
+ ds6:["c2-ds6-pV.png",360,"Bộ 02 Chương II, Phần II câu 6"]
+};
+Object.keys(ANH).forEach(function(k){var a=ANH[k];
+  FIG[k]=function(){return '<img src="hinh-k12-the/'+a[0]+'" alt="Đồ thị ('+a[2]+')" style="width:'+a[1]+'px" loading="lazy"><div class="nguonh">'+a[2]+'</div>'}});
 
 /* [đơn vị, mức, câu hỏi, đáp án đúng, đáp án nhiễu, giải thích, nguồn, hình] */
 var C=[
@@ -210,7 +234,24 @@ var C=[
 [6,"NB","Giá trị của hằng số Boltzmann là:","k ≈ 1,38·10⁻²³ J/K","k ≈ 8,31 J/(mol·K)","8,31 J/(mol·K) là hằng số khí R; k = R/N_A.","SGK Bài 12, tr. 49"],
 [6,"NB","Động năng tịnh tiến trung bình của một phân tử khí lí tưởng:","(3/2)kT","(3/2)RT","W̄đ = ½mv̄² = (3/2)kT (k: hằng số Boltzmann, R dùng cho 1 mol).","SGK Bài 12, (12.2), (12.3)"],
 [6,"TH","Nhiệt độ tuyệt đối T tăng gấp đôi thì động năng trung bình của phân tử:","Tăng gấp đôi","Tăng gấp bốn","W̄đ tỉ lệ thuận với T.","SGK Bài 12, tr. 50"],
-[6,"TH","Nhiệt độ tuyệt đối T tăng gấp 4 lần thì căn bậc hai của v̄² (tốc độ căn quân phương):","Tăng 2 lần","Tăng 4 lần","W̄đ ∝ v̄² ∝ T nên v ∝ √T.","SGK Bài 12, tr. 50"]
+[6,"TH","Nhiệt độ tuyệt đối T tăng gấp 4 lần thì căn bậc hai của v̄² (tốc độ căn quân phương):","Tăng 2 lần","Tăng 4 lần","W̄đ ∝ v̄² ∝ T nên v ∝ √T.","SGK Bài 12, tr. 50"],
+
+/* 02/12/2026: thẻ đọc đồ thị từ HÌNH THẬT của bộ 02 (để cuối mảng cho tiến độ đã lưu không lệch; trang tự xếp theo đơn vị) */
+[0,"NB","Đồ thị nhiệt độ của nước theo thời gian khi được đun sôi (Hình 1.5). Nước bắt đầu sôi ở thời điểm nào?","t₁ (điểm B)","t₂ (điểm C)","Đoạn AB: nước nóng lên từ 20 °C đến 100 °C. Từ B (thời điểm t₁) nhiệt độ giữ nguyên 100 °C: nước bắt đầu sôi và sôi suốt đoạn BC.","SGK Bài 1, Hình 1.5, tr. 8 (bộ 02 Chương I, câu A6)","h15"],
+[0,"TH","Đun nóng một mẫu thiếc bằng nguồn nhiệt có công suất không đổi. Theo đồ thị, mẫu thiếc nóng chảy trong bao lâu?","5 phút (từ phút 8 đến phút 13)","13 phút","Đoạn nằm ngang ở 232 °C là lúc thiếc nóng chảy: 13 − 8 = 5 phút. Phút thứ 13 là lúc thiếc nóng chảy hết, tính từ khi bắt đầu đun.","Bộ 02 Chương I, câu B10 (lời giải: 5,0 phút)","b10"],
+[0,"TH","Để nguội chất lỏng X (chất kết tinh) và theo dõi nhiệt độ theo thời gian, thu được đồ thị bên. Nhiệt độ đông đặc của X là:","80 °C","95 °C","Đoạn nằm ngang (phút 3 đến phút 11) là lúc X đông đặc, nhiệt độ không đổi 80 °C. 95 °C là nhiệt độ ban đầu khi X còn lỏng.","Bộ 02 Chương I, câu B14","b14"],
+[0,"TH","Đun nóng liên tục một khối nước đá từ −20 °C ở áp suất tiêu chuẩn. Đoạn DE trên đồ thị ứng với:","Nước đang sôi ở 100 °C","Nước đá đang nóng chảy","AB: nước đá nóng lên; BC (0 °C): nước đá nóng chảy; CD: nước nóng lên; DE (100 °C): nước sôi.","Bộ 02 Chương I, câu B15 (ý c)","b15"],
+[0,"TH","Để naphtalen lỏng ở 90 °C nguội dần trong không khí. Theo đồ thị, naphtalen đông đặc trong khoảng thời gian:","5 phút (từ phút 2 đến phút 7)","7 phút","Đoạn nằm ngang ở 80 °C từ phút 2 đến phút 7: 7 − 2 = 5 phút. Trong lúc đông đặc, naphtalen vẫn toả nhiệt nhưng nhiệt độ không đổi.","Bộ 02 Chương I, câu B16 (đọc số liệu trên đồ thị)","b16"],
+[0,"TH","Đồ thị thực nghiệm khi làm lạnh benzene (ban đầu ở thể lỏng, 12 °C). Nhiệt độ đông đặc của benzene đo được khoảng:","6 °C","12 °C","Giai đoạn 2 (từ 2 phút 15 giây đến 4 phút 07 giây) nằm ngang ở khoảng 6 °C: benzene đang đông đặc, có cả lỏng và rắn, vẫn toả nhiệt. 12 °C là nhiệt độ ban đầu.","Bộ 02 Chương I, Phần II câu 8 (ý c)","benz"],
+[3,"TH","Đồ thị nhiệt độ của nước theo thời gian khi đo nhiệt dung riêng (Hình 4.2). Nhiệt độ của nước tại điểm N (τ = 400 s) xấp xỉ:","33 °C","38 °C","Gióng N sang trục t được khoảng 33 °C (giữa vạch 30 và 35); tại M (100 s) khoảng 25,7 °C. Với m = 0,15 kg, P ≈ 15,5 W: c = P(τN − τM)/[m(tN − tM)] ≈ 15,5·300/(0,15·7,4) ≈ 4,2·10³ J/(kg·K).","SGK Bài 4, Hình 4.2, tr. 22 (bộ 02 Chương I, câu A42)","h42"],
+[3,"TH","Đồ thị khối lượng nước theo thời gian khi đo nhiệt hoá hơi riêng (Hình 6.1). Tại điểm Q (τ = 700 s), khối lượng nước xấp xỉ:","0,115 kg","0,119 kg","Gióng Q sang trục m được khoảng 0,1153 kg; 0,119 kg là giá trị gần P (200 s). Khối lượng giảm dần vì nước hoá hơi. L = P(τQ − τP)/(mP − mQ) ≈ 15,2·500/0,0034 ≈ 2,2·10⁶ J/kg.","SGK Bài 6, Hình 6.1, tr. 29 (bộ 02 Chương I, câu A52)","h61"],
+[3,"VD","Đồ thị nhiệt độ của khối băng theo nhiệt lượng Q cung cấp. Nhiệt lượng để khối băng ở 0 °C nóng chảy hoàn toàn là:","100 kJ","200 kJ","Trục Q chia 10 ô cho 200 kJ (mỗi ô 20 kJ); đoạn nằm ngang ở 0 °C dài 5 ô nên Q = 100 kJ. Suy ra m = Q/λ = 10⁵/(3,34·10⁵) ≈ 0,30 kg.","Bộ 02 Chương I, Phần III câu 4 (đáp án 0,30 kg)","bang"],
+[5,"TH","Hình 10.2: hai đường đẳng áp của cùng một lượng khí ứng với áp suất p₁ và p₂. So sánh p₁ và p₂:","p₁ < p₂","p₁ > p₂","Cùng T, điểm trên đường p₁ có V lớn hơn. Vì pV/T = hằng số nên V lớn hơn ứng với p nhỏ hơn: p₁ < p₂ (đường dốc hơn ứng với áp suất nhỏ hơn).","SGK Bài 10, Hình 10.2, tr. 42 (bộ 02 Chương II, câu A23)","h102"],
+[5,"VD","Hình 13.2: đường đẳng áp MC cắt hai đường đẳng nhiệt tại 1 và 2; gióng xuống trục OV được V₁ < V₂. Suy ra:","T₁ < T₂","T₁ > T₂","Từ 1 sang 2 là đẳng áp nên V/T = hằng số: V₁ < V₂ thì T₁ < T₂. Đường đẳng nhiệt càng xa gốc O thì nhiệt độ càng cao.","SGK Bài 13, Hình 13.2, tr. 53 (bộ 02 Chương II, câu A38)","h132"],
+[5,"TH","Hình 13.4: bốn quá trình liên tiếp của một lượng khí trong hệ (p, T). Quá trình nào là đẳng tích?","1 → 2","3 → 4","Đẳng tích: p/T không đổi, đường biểu diễn có phần kéo dài đi qua gốc O. Chỉ đường 1 → 2 kéo dài (nét đứt) qua O. 3 → 4 song song với 1 → 2 nhưng không qua O; 2 → 3 và 4 → 1 là đẳng áp.","SGK Bài 13, Hình 13.4, tr. 54 (bộ 02 Chương II, câu A44)","h134"],
+[5,"TH","Khối khí lí tưởng biến đổi từ (1) sang (2) như đồ thị (p, T). Trong quá trình này, khối khí:","Bị nén đẳng áp","Dãn đẳng áp","p không đổi (p₀), T giảm từ T₂ xuống T₁; V/T = hằng số nên V giảm: khí bị nén đẳng áp.","Bộ 02 Chương II, Phần I câu 22 (đáp án D)","tn22"],
+[5,"TH","Khối khí ở điều kiện tiêu chuẩn (trạng thái A) được nén đẳng nhiệt đến B (đồ thị p–V). Áp suất ở trạng thái B là:","2 atm","1 atm","Đọc đồ thị: V giảm từ 2,24 lít xuống 1,12 lít (một nửa). Đẳng nhiệt pV = hằng số: 1·2,24 = p·1,12 nên p = 2 atm.","Bộ 02 Chương II, Phần II câu 5 (ý b)","ds5"],
+[5,"VD","Khối khí lí tưởng biến đổi từ (1) sang (2) theo đường cong như hình. Quá trình (1) → (2) có phải đẳng nhiệt không?","Không, vì p₁V₁ = 4p₀V₀ còn p₂V₂ = 3p₀V₀","Có, vì đường biểu diễn là đường cong","Đẳng nhiệt thì pV không đổi. Đọc đồ thị: (1) có 4p₀ và V₀; (2) có p₀ và 3V₀. Tích pV khác nhau nên không phải đẳng nhiệt (nhiệt độ giảm).","Bộ 02 Chương II, Phần II câu 6 (ý c)","ds6"]
 ];
 
 function tex(s){
@@ -228,6 +269,7 @@ function build(){
     list.push(i);
   });
   if(order)list.sort(function(a,b){return order[a]-order[b]});
+  else list.sort(function(a,b){return C[a][0]-C[b][0]||a-b});
   if(pos>=list.length)pos=Math.max(0,list.length-1);
   show();
 }
@@ -260,9 +302,13 @@ function pick(k,again){
   document.getElementById("fb").innerHTML='<div class="fb '+(good?'ok':'no')+'"><div class="kq">'+(good?'✓ Chính xác!':'✗ Chưa đúng, đáp án là '+(o[0].r?'A':'B')+'.')+'</div>'+tex(c[5])+'<div class="ref">'+c[6]+'</div></div>';
   if(!again){ans[i]=k;prog[i]=good?"ok":"no";save();
     var done=Object.keys(prog).filter(function(x){return prog[x]==="ok"}).length;
-    document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(pos+1)+"</b>/"+list.length;}
+    document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(pos+1)+"</b>/"+list.length;
+    /* trả lời đúng thì tự chuyển sang thẻ kế sau 1,8 giây; sai thì ở lại để đọc lời giải, bấm Sau để đi tiếp */
+    if(good){document.querySelector("#fb .fb").insertAdjacentHTML("beforeend",'<div class="ref">➡️ Đúng rồi, tự chuyển sang thẻ kế…</div>');
+      clearTimeout(tmAuto);tmAuto=setTimeout(function(){if(list[pos]===i)go(1)},1800);}}
 }
-function go(d){if(!list.length)return;pos=(pos+d+list.length)%list.length;show()}
+var tmAuto=0;
+function go(d){if(!list.length)return;clearTimeout(tmAuto);pos=(pos+d+list.length)%list.length;show()}
 document.getElementById("next").onclick=function(){go(1)};
 document.getElementById("prev").onclick=function(){go(-1)};
 document.getElementById("shuf").onclick=function(){order=C.map(Math.random);pos=0;build()};
@@ -283,7 +329,7 @@ var ub=document.getElementById("units");
 /* bảng in: câu hỏi, hai phương án, đáp án đúng */
 (function(){
   var h='<table class="in"><tr><th style="width:30px">TT</th><th style="width:50%">Câu hỏi (chọn A hoặc B)</th><th>Đáp án và giải thích</th></tr>',last=-1,n=0;
-  C.forEach(function(c){
+  C.map(function(c,i){return i}).sort(function(a,b){return C[a][0]-C[b][0]||a-b}).forEach(function(i){var c=C[i];
     if(c[0]!==last){h+='<tr><td class="u" colspan="3">'+UNITS[c[0]].n+'</td></tr>';last=c[0]}
     n++;
     var a=(n%2)?c[3]:c[4],b=(n%2)?c[4]:c[3],right=(n%2)?"A":"B";
