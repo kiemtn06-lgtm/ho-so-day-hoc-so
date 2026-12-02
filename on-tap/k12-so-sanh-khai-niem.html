@@ -52,6 +52,9 @@ td.k{font-weight:700;background:#faf7f0;width:21%}
 body.ln .sec{display:none}
 body.ln .sec.hien{display:block}
 body.ln #mucluc,body.ln .giong,body.ln .sam{display:none}
+/* đang luyện: học sinh chỉ thấy tiến độ và bảng, không thấy dải tiêu đề và các nút chế độ/in (xem tất cả bảng thì vẫn đủ) */
+body.ln header.top,body.ln .btns{display:none}
+body.ln .wrap{padding-top:16px}
 .btns button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tien{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:12px 0;font-size:16px}
 .tien .vach{height:7px;background:#e8e2d3;border-radius:6px;margin-top:6px;overflow:hidden}.tien .vach i{display:block;height:100%;background:#15803d}
@@ -315,7 +318,8 @@ nd.addEventListener("hoanthanh",function(e){
     if(n--<=0){LN.i++;if(LN.i<LN.order.length)hienBang();else tongKet();return}
     LN.tm=setTimeout(tick,1000)})()});
 nd.addEventListener("lamlai",function(e){if(LN.on)batDau(e.target.closest(".sec"))});
-datCheDo(true);
+/* mở thẳng chế độ xem tất cả bảng (cho cô): so-sanh-khai-niem.html?xem ; mặc định là luyện, học sinh chỉ thấy tiến độ và bảng */
+datCheDo(!/[?&]xem\b/.test(location.search));
 </script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
 <!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
