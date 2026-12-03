@@ -46,6 +46,21 @@
         if (tries[mode] <= 4) setTimeout(function () { gui(mode, right, g, nhan); }, 20000);
       });
   }
+  /* Theo dõi rời trang khi luyện thêm: chỉ khi mở từ phòng (on). Mỗi lần em quay lại gửi MỘT lượt {thời gian vắng, trang bị ẩn hay chỉ mất tiêu điểm}
+     về /api/qt/away; phòng chỉ hiện cho cô xem, không ảnh hưởng điểm. Phòng chưa có đường này thì bỏ qua lặng lẽ. */
+  var MODE = /the-ly-thuyet/.test(location.pathname) ? 'the' : /so-sanh/.test(location.pathname) ? 'bang' : /cong-thuc/.test(location.pathname) ? 'keo' : '';
+  if (on && MODE) {
+    var t0 = 0, hid = false;
+    var roi = function () {
+      if (!t0) return;
+      var ms = Date.now() - t0, h = hid; t0 = 0; hid = false;
+      if (ms < 1000) return;
+      try { fetch(room + '/api/qt/away', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ sid: sid, mode: MODE, ms: ms, h: h ? 1 : 0 }), keepalive: true }).catch(function () {}); } catch (e) {}
+    };
+    document.addEventListener('visibilitychange', function () { if (document.hidden) { if (!t0) t0 = Date.now(); hid = true; } else roi(); });
+    window.addEventListener('blur', function () { if (!t0) t0 = Date.now(); });
+    window.addEventListener('focus', roi);
+  }
   window.DiemQT = { on: on, gui: gui };
   if (on) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', who); else who(); }
 })();
