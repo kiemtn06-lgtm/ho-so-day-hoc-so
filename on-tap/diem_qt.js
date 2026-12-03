@@ -11,6 +11,15 @@
   if (h.phong && h.sid) { room = h.phong; sid = h.sid; try { sessionStorage.setItem(KEY, JSON.stringify({ phong: room, sid: sid })); } catch (e) {} }
   else { try { var r = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (r) { room = r.phong; sid = r.sid; } } catch (e) {} }
   var on = !!(room && sid && OK.indexOf(room) >= 0);
+  var MODE = /the-ly-thuyet/.test(location.pathname) ? 'the' : /so-sanh/.test(location.pathname) ? 'bang' : /cong-thuc/.test(location.pathname) ? 'keo' : '';
+  /* cô chưa mở (hoặc đã đóng) bài luyện này trong phòng: che trang, không cho làm */
+  function khoa() {
+    if (document.getElementById('diemqt-khoa')) return;
+    var o = document.createElement('div'); o.id = 'diemqt-khoa'; o.setAttribute('role', 'alertdialog');
+    o.style.cssText = 'position:fixed;inset:0;z-index:100000;background:rgba(15,23,42,.92);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;font:600 18px/1.5 "Be Vietnam Pro","Segoe UI",Arial,sans-serif';
+    o.innerHTML = '<div style="font-size:44px">🔒</div><div>Cô chưa mở bài luyện này trong phòng (hoặc đã đóng).</div><div style="font-weight:400;font-size:15px;max-width:520px">Em quay lại phòng làm bài, chờ cô mở rồi bấm nút trong phòng.</div>';
+    (document.body || document.documentElement).appendChild(o);
+  }
   var box = null, last = {}, tries = {};
   function pill(txt, bad) {
     if (!box) {
@@ -25,9 +34,9 @@
   }
   function who() {
     if (!on) return;
-    fetch(room + '/api/qt/who?sid=' + encodeURIComponent(sid)).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    fetch(room + '/api/qt/who?sid=' + encodeURIComponent(sid) + '&mode=' + MODE).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (j) { ten = j.name || ''; pill('✓ Đang tính điểm quá trình cho: ' + ten); })
-      .catch(function (e) { pill(e === 404 || e === 403 ? 'Chưa ghi nhận điểm: em vào lại phòng, rồi mở trang này từ nút trong phòng.' : 'Chưa nối được phòng (máy chủ đang ngủ?). Thử lại sau ít phút.', true); });
+      .catch(function (e) { if (e === 403) { khoa(); return; } pill(e === 404 || e === 403 ? 'Chưa ghi nhận điểm: em vào lại phòng, rồi mở trang này từ nút trong phòng.' : 'Chưa nối được phòng (máy chủ đang ngủ?). Thử lại sau ít phút.', true); });
   }
   function gui(mode, right, g, nhan) {
     if (!on) return;
@@ -38,7 +47,7 @@
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (x) {
         if (x.s === 200) { pill('✓ Đã ghi điểm quá trình' + (ten ? ' cho ' + ten : '') + ': ' + (nhan || mode) + ' ' + right + '/' + g); tries[mode] = 0; }
-        else { delete last[mode]; pill(x.s === 403 ? 'Chưa ghi nhận điểm: em vào lại phòng, rồi mở trang này từ nút trong phòng.' : 'Chưa ghi được điểm: ' + ((x.j && x.j.error) || x.s), true); }
+        else { delete last[mode]; if (x.j && x.j.dong) { khoa(); return; } pill(x.s === 403 ? 'Chưa ghi nhận điểm: em vào lại phòng, rồi mở trang này từ nút trong phòng.' : 'Chưa ghi được điểm: ' + ((x.j && x.j.error) || x.s), true); }
       })
       .catch(function () {
         delete last[mode]; tries[mode] = (tries[mode] || 0) + 1;
@@ -48,14 +57,13 @@
   }
   /* Theo dõi rời trang khi luyện thêm: chỉ khi mở từ phòng (on). Mỗi lần em quay lại gửi MỘT lượt {thời gian vắng, trang bị ẩn hay chỉ mất tiêu điểm}
      về /api/qt/away; phòng chỉ hiện cho cô xem, không ảnh hưởng điểm. Phòng chưa có đường này thì bỏ qua lặng lẽ. */
-  var MODE = /the-ly-thuyet/.test(location.pathname) ? 'the' : /so-sanh/.test(location.pathname) ? 'bang' : /cong-thuc/.test(location.pathname) ? 'keo' : '';
   if (on && MODE) {
     var t0 = 0, hid = false;
     var roi = function () {
       if (!t0) return;
       var ms = Date.now() - t0, h = hid; t0 = 0; hid = false;
       if (ms < 1000) return;
-      try { fetch(room + '/api/qt/away', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ sid: sid, mode: MODE, ms: ms, h: h ? 1 : 0 }), keepalive: true }).catch(function () {}); } catch (e) {}
+      try { fetch(room + '/api/qt/away', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ sid: sid, mode: MODE, ms: ms, h: h ? 1 : 0 }), keepalive: true }).then(function (r) { if (r.status === 403) r.json().then(function (j) { if (j && j.dong) khoa(); }); }).catch(function () {}); } catch (e) {}
     };
     document.addEventListener('visibilitychange', function () { if (document.hidden) { if (!t0) t0 = Date.now(); hid = true; } else roi(); });
     window.addEventListener('blur', function () { if (!t0) t0 = Date.now(); });
