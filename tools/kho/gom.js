@@ -7,14 +7,16 @@
    (4) khối 11, 10: câu phòng chép từ trang bài tập của hồ sơ (phòng Sóng, phòng Mở rộng Chương II: cùng mã, đề và phương án gần như y hệt, cùng đáp án).
    Mọi trường hợp còn lại giữ cả hai và ghi vào kho-cau-hoi/nghi-trung-<khối>.json.
    Chạy: node tools/kho/gom.js 12   |   node tools/kho/gom.js 11   |   node tools/kho/gom.js 10
-   (khối 11 chạy trước: node tools/kho/k11_bai_tap_vao_kho.js ; node tools/kho/chup_hinh_gk11.js. Khối 10 chạy trước: node tools/kho/k10_mo_rong_vao_kho.js) */
+   (khối 11 chạy trước: node tools/kho/k11_bai_tap_vao_kho.js ; node tools/kho/chup_hinh_gk11.js. Khối 10 chạy trước: node tools/kho/k10_mo_rong_vao_kho.js.
+    Mọi khối: thẻ ôn lí thuyết vào bằng node tools/kho/the_on_vao_kho.js → nguon/data/the_on.js, mã TO-, nguồn "hoso";
+    bản chép thẻ trong phòng làm bài (mã TL-) không gom lại) */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.join(__dirname, '..', '..'), RA = path.join(R, 'kho-cau-hoi');
 const NL = require(path.join(R, 'nguon/lib/nhap_loi.js'));
 const KHOI = process.argv[2];
 if (!['10', '11', '12'].includes(KHOI)) { console.error('Cách dùng: node tools/kho/gom.js 10|11|12'); process.exit(1); }
 global.window = {};
-const TEP_DL = { 10: ['k10-3.js', 'ngan_hang.js', 'k10_mr.js'], 11: ['ngan_hang.js', 'k11_bt.js'], 12: ['k12-2.js', 'ngan_hang.js'] };
+const TEP_DL = { 10: ['k10-3.js', 'ngan_hang.js', 'k10_mr.js', 'the_on.js'], 11: ['ngan_hang.js', 'k11_bt.js', 'the_on.js'], 12: ['k12-2.js', 'ngan_hang.js', 'the_on.js'] };
 for (const f of TEP_DL[KHOI]) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 const NH = window.HSDH_NH;
 const bam = b => crypto.createHash('md5').update(b).digest('hex').slice(0, 10);
@@ -75,7 +77,8 @@ function them(r) {
   if (r.dang === 'ds') c.y = (r.muc || []).map(thuan);
   if (r.rieng.bang) c.hinh.push('bang-' + bam(thuan(r.rieng.bang).replace(/\s+/g, '')));
   const loi = [];
-  if (c.dang === 'tn') { if (!c.pa || c.pa.length !== 4) loi.push('không đủ 4 phương án'); if (!/^[ABCD]$/.test(c.dap)) loi.push('thiếu đáp án'); }
+  /* thẻ ôn lí thuyết (mã TO-) cố ý chỉ có 2 phương án A, B: không phải lỗi */
+  if (c.dang === 'tn') { if (!c.pa || (c.pa.length !== 4 && !(r.rieng.hai_pa && c.pa.length === 2))) loi.push('không đủ 4 phương án'); if (!/^[ABCD]$/.test(c.dap)) loi.push('thiếu đáp án'); }
   if (c.dang === 'ds') { if (!c.y || c.y.length !== 4) loi.push('không đủ 4 ý'); if (!c.y || c.dap.length !== c.y.length || /\?/.test(c.dap)) loi.push('thiếu đáp án'); }
   if (c.dang === 'tln' && !c.dap) loi.push('thiếu đáp án');
   if (/📎/.test(c.goc_de)) loi.push('thiếu nội dung đề (nguồn chỉ có lời giải)');
@@ -97,7 +100,7 @@ function tuHoSo(nguon, cacBai, anh) {
     }
     /* mã trong q.hinh là đồ thị vẽ riêng của trang ôn tập (trùng mã với hình SGK nhưng là hình khác): không lấy hình SGK */
     if ((q.hinh || []).length && !uri) thieuHinh = 'đồ thị vẽ ' + q.hinh.join(', ');
-    const rieng = { muc: q.muc || '', don_vi: (q.tln && q.tln.don_vi) || '', dung_sai: q.tln ? q.tln.dung_sai : undefined, nhom: q.nhom };
+    const rieng = { muc: q.muc || '', don_vi: (q.tln && q.tln.don_vi) || '', dung_sai: q.tln ? q.tln.dung_sai : undefined, nhom: q.nhom, hai_pa: /^TO-/.test(q.id) || undefined };
     if (q.bang) rieng.bang = q.bang.map(t => '<table class="data">' + t.map(h => '<tr>' + h.map(o => '<td>' + o + '</td>').join('') + '</tr>').join('') + '</table>').join('');
     const chung = { nguon, id: q.id, bai: parseInt(b.ma.slice(1), 10), dang: q.dang, de: q.de, muc: null, dap: '', giai: '', hinh, thieuHinh, rieng };
     if (q.dang === 'tn') Object.assign(chung, { muc: q.tn.phuong_an, dap: q.tn.dap_an, giai: q.tn.giai_thich });
@@ -111,12 +114,14 @@ const cuaKhoi = Object.keys(NH.chuong).filter(k => NH.chuong[k].khoi === KHOI);
 if (KHOI === '12') {
   const HS = window.HSDH_DATA['12-2'];
   tuHoSo('hoso', HS.bai, m => HS.anh && HS.anh[m]);
-  for (const k of cuaKhoi) tuHoSo('chamdiem', NH.chuong[k].bai, m => NH.anh[m]);
+  /* thẻ ôn lí thuyết (mã TO-, nguon/data/the_on.js) là câu của hồ sơ; còn lại là câu lấy từ Chấm điểm */
+  for (const [nguon, la] of [['hoso', q => /^TO-/.test(q.id)], ['chamdiem', q => !/^TO-/.test(q.id)]])
+    for (const k of cuaKhoi) tuHoSo(nguon, NH.chuong[k].bai.map(b => ({ ma: b.ma, cau_hoi: b.cau_hoi.filter(la) })), m => NH.anh[m]);
 } else {
   /* khối 11, 10: câu của trang bài tập trong hồ sơ (mã BT- hoặc MR-, được nối vào cùng ngân hàng) đứng trước câu từ Chấm điểm.
      Khối 10 còn có dữ liệu bài học Chương III (k10-3.js) */
   if (KHOI === '10') { const HS = window.HSDH_DATA['10-3']; tuHoSo('hoso', HS.bai, m => HS.anh && HS.anh[m]); }
-  const TRANG = KHOI === '10' ? /^MR-/ : /^BT-/;
+  const TRANG = KHOI === '10' ? /^(MR|TO)-/ : /^(BT|TO)-/;
   for (const [nguon, la] of [['hoso', q => TRANG.test(q.id)], ['chamdiem', q => !TRANG.test(q.id)]])
     for (const k of cuaKhoi) tuHoSo(nguon, NH.chuong[k].bai.map(b => ({ ma: b.ma, cau_hoi: b.cau_hoi.filter(la) })), m => NH.anh[m]);
 }
@@ -137,6 +142,7 @@ for (const [nguon, thu] of PHONG) {
   if (!fs.existsSync(goc)) { console.log('KHÔNG có phòng', goc); continue; }
   const C = docJson(path.join(goc, 'data/cfg.json')), K = docJson(path.join(goc, 'data/key.json'));
   C.questions.forEach(q => {
+    if (/^TL-/.test(q.id)) return;   // thẻ ôn lí thuyết chép vào phòng: kho lấy từ nguon/data/the_on.js (mã TO-)
     const hinh = []; let thieuHinh = '';
     ((q.fig && q.fig.img) || []).forEach(t => { const f = path.join(goc, 'public/img', t); if (fs.existsSync(f)) hinh.push(tuTep(f)); else thieuHinh = t; });
     if (nguon === 'p-gk1' && q.fig) { const f = path.join(HINH_CHUP, q.id + '.png'); if (fs.existsSync(f)) hinh.push(tuTep(f)); else thieuHinh = q.id + '.png (chạy tools/kho/chup_hinh_gk11.js)'; }

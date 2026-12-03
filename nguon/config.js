@@ -41,7 +41,9 @@ window.HO_SO = {
   ],
   khoi: {
     10: { ten: "Vật lí 10", chuong: [
-      { ten: "Mở đầu" },
+      { ten: "Mở đầu", luyenTap: [
+        { ten: "ÔN LÍ THUYẾT CHƯƠNG I, II, III", trang: "on-tap/k10-the-ly-thuyet-c1-c3.html", ghiChu: "Bộ 123 thẻ ôn lí thuyết Mở đầu, Động học và Động lực học: mỗi thẻ một câu hỏi chọn A hoặc B, tự chấm ngay; 17 thẻ đọc số liệu từ đồ thị và hình vẽ trên lưới. Học sinh tự ôn, kết quả chỉ lưu trên máy của em (giáo viên không xem được)." },
+        { ten: "Bảng so sánh khái niệm dễ nhầm (Chương I, II, III)", trang: "on-tap/k10-so-sanh-khai-niem.html", ghiChu: "Mười một cặp khái niệm hay nhầm (sai số hệ thống và ngẫu nhiên, sai số tuyệt đối và tỉ đối, quãng đường và độ dịch chuyển, tốc độ và vận tốc, đồ thị d–t và v–t, nhanh dần và chậm dần, ném ngang theo hai phương, tổng hợp và phân tích lực, lực cân bằng và lực – phản lực, khối lượng và trọng lượng, ma sát nghỉ và trượt): bảng so sánh, khung Hay nhầm và phần luyện ghép thẻ vào bảng (chọn thẻ rồi bấm ô, hoặc kéo thả) cho mỗi cặp." } ] },
       /* tên chương II, III theo SGK KNTT (Động học, Động lực học) */
       { ten: "Động học", luyenTap: [
         { ten: "Bài giảng Bài 12. Chuyển động ném (ném ngang)", trang: "bai-giang/k10-B12.html", ghiChu: "Bài giảng tương tác: bấm vào khung rồi dùng phím → để chuyển slide. Hai video thí nghiệm chỉ có trên máy giáo viên (thư mục bai-giang/Chuyendongnem-media), không đưa lên mạng. Phần mở rộng cuối bài: nút \"Mở rộng cuối bài\" ở hai slide cuối." },
@@ -57,6 +59,8 @@ window.HO_SO = {
     11: { ten: "Vật lí 11", chuong: [
       /* bài tập theo bài lấy từ tập Bài tập Vật lí 11 HKI (bản giáo viên). Dựng lại: python -I -X utf8 tools/k11_bai_tap/dung.py */
       { ten: "Dao động", luyenTap: [
+        { ten: "ÔN LÍ THUYẾT CHƯƠNG I, II", trang: "on-tap/k11-the-ly-thuyet-c1-c2.html", ghiChu: "Bộ 87 thẻ ôn lí thuyết Dao động và Sóng: mỗi thẻ một câu hỏi chọn A hoặc B, tự chấm ngay; 16 thẻ đọc số liệu từ đồ thị (x–t, v–t, a–x, năng lượng, sóng u–x, u–t, dao động kí, sóng dừng, giao thoa). Học sinh tự ôn, kết quả chỉ lưu trên máy của em (giáo viên không xem được)." },
+        { ten: "Bảng so sánh khái niệm dễ nhầm (Chương I, II)", trang: "on-tap/k11-so-sanh-khai-niem.html", ghiChu: "Tám cặp khái niệm hay nhầm (T, f và ω; li độ, vận tốc, gia tốc; tắt dần, duy trì, cưỡng bức; sóng ngang và sóng dọc; bước sóng và biên độ; cực đại và cực tiểu giao thoa; nút và bụng; sóng âm và sóng điện từ): bảng so sánh, khung Hay nhầm và phần luyện ghép thẻ vào bảng (chọn thẻ rồi bấm ô, hoặc kéo thả) cho mỗi cặp." },
         { ten: "Bài tập · Bài 1. Dao động điều hòa", trang: "bai-giang/k11-bai-tap.html#B1", ghiChu: BT11_GC },
         { ten: "Bài tập · Bài 2. Mô tả dao động điều hòa", trang: "bai-giang/k11-bai-tap.html#B2", ghiChu: BT11_GC },
         { ten: "Bài tập · Bài 3. Vận tốc, gia tốc trong dao động điều hòa", trang: "bai-giang/k11-bai-tap.html#B3", ghiChu: BT11_GC },

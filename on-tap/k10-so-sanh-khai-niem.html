@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="utf-8"><meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So sánh khái niệm dễ nhầm – Vật lí 10 Động học &amp; Động lực học</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4ee;--paper:#fffdf9;--ink:#1d2330;--muted:#5a6272;--line:#e4ddd0;--ok:#15803d;--okbg:#e8f6ec;--warn:#b91c1c;--warnbg:#fdecec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px 48px}
+header.top{background:linear-gradient(120deg,#0b2e24,#14532d 38%,#0f2f6b 72%,#0b4a5e);color:#fff;padding:26px 0 20px}
+header.top .wrap{padding-bottom:0}
+h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px;font-weight:800}
+.lead{margin:0;opacity:.9;max-width:740px}
+.tacgia{font-style:italic;font-size:12px;opacity:.85;margin-top:6px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.bar a{font-size:13.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 13px;text-decoration:none}
+.bar a:hover{background:var(--ink);color:#fff}
+.sec{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:20px 24px;margin:18px 0;box-shadow:0 6px 22px rgba(40,30,10,.07)}
+.sec h2{margin:0 0 2px;font-size:21px}
+.sec .sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{border:1px solid var(--line);padding:8px 11px;vertical-align:top;text-align:left}
+th{background:#f3efe6}
+td.k{font-weight:700;background:#faf7f0;width:21%}
+.sam{background:var(--warnbg);border-left:5px solid var(--warn);border-radius:10px;padding:10px 14px;margin:12px 0}
+.sam b{color:var(--warn)}
+.giong{background:var(--okbg);border-left:5px solid var(--ok);border-radius:10px;padding:8px 14px;margin:12px 0;font-size:15px}
+.quiz{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.quiz .q{font-weight:700;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--c);background:#faf7f0}
+.opt b.l{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right b.l{background:var(--ok)}
+.opt.wrong{border-color:var(--warn);background:var(--warnbg)}.opt.wrong b.l{background:var(--warn)}
+.opt:disabled{cursor:default}
+.fb{margin-top:10px;border-radius:10px;padding:9px 13px;font-size:15px}
+.fb.ok{background:var(--okbg);border-left:5px solid var(--ok)}
+.fb.no{background:var(--warnbg);border-left:5px solid var(--warn)}
+.ref{font-size:12.5px;color:var(--muted);margin-top:8px}
+.luyen{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.luyen button{font:inherit;font-size:14px;font-weight:600;border:2px solid var(--c);background:#fff;color:var(--ink);border-radius:12px;padding:8px 16px;cursor:pointer}
+.luyen button:hover{background:var(--c);color:#fff}
+.lp{margin-top:12px}
+.diem{margin:8px 0;padding:8px 12px;background:#eef3fb;border-radius:10px;font-size:14.5px}
+.goc.an{display:none}
+body.ln .sec{display:none}
+body.ln .sec.hien{display:block}
+body.ln #mucluc,body.ln .giong,body.ln .sam{display:none}
+/* đang luyện: học sinh chỉ thấy tiến độ và bảng, không thấy dải tiêu đề và các nút chế độ/in (xem tất cả bảng thì vẫn đủ) */
+body.ln header.top,body.ln .btns{display:none}
+body.ln .wrap{padding-top:16px}
+.btns button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tien{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:12px 0;font-size:16px}
+.tien .vach{height:7px;background:#e8e2d3;border-radius:6px;margin-top:6px;overflow:hidden}.tien .vach i{display:block;height:100%;background:#15803d}
+.tongket{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--ok);border-radius:18px;padding:18px 24px;margin:18px 0}
+.tongket .btns{display:block;margin-top:12px}.tongket h2{margin:0 0 10px}
+.tk{font-size:16px}
+.goc{cursor:pointer}
+.goc:hover table{outline:2px solid var(--c);outline-offset:2px}
+.goiy{margin:6px 0 2px;color:var(--c);font-weight:600;font-size:14.5px}
+.anchu{background:#f3efe6;border-radius:10px;padding:12px 14px;color:var(--muted);margin:8px 0}
+.dem{margin-top:10px;background:#fff7e0;border-left:5px solid #d97706;border-radius:10px;padding:10px 14px;font-size:15.5px}
+.dem button{font:inherit;font-size:13.5px;margin-left:8px;border:1px solid #d97706;background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer}
+@media print{body.ln .sec{display:block!important}.tien,.tongket{display:none!important}.goc.an{display:block!important}.anchu,.dem{display:none!important}}
+.lp .hd{margin:0 0 8px;color:var(--muted);font-size:14.5px}
+td.slot{min-width:130px;height:54px;background:#fcfbf7;border:2px dashed #cfc7b4;padding:4px}
+td.slot.dung{border:2px solid var(--ok);background:var(--okbg)}
+td.slot.sai{border:2px solid var(--warn);background:var(--warnbg)}
+td.slot.trong{border:2px dashed var(--warn)}
+td.rong{text-align:center;color:#aaa;background:#f3f1ea}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;padding:10px;min-height:56px;background:#f3efe6;border-radius:12px}
+.the{background:#fff;border:2px solid var(--c);border-radius:10px;padding:6px 10px;font-size:14.5px;cursor:grab;user-select:none;max-width:100%}
+.the.sel{background:var(--c);color:#fff}
+td.slot .the{border-width:1px;font-size:14px}
+.ct{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ct button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 14px;cursor:pointer}
+.ct .kt{background:var(--ink);color:#fff}
+.kq{font-weight:600;font-size:15px}
+.btns{margin:14px 0}
+.btns button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;cursor:pointer}
+@media print{
+  body{background:#fff;font-size:12px}
+  header.top{background:#fff;color:#000;padding:0}
+  .bar,.luyen,.btns,.goiy{display:none!important}
+  .sec{box-shadow:none;break-inside:avoid;margin:8px 0;padding:10px 14px}
+  .wrap{max-width:none;padding:0}
+  table{font-size:11.5px}
+}
+</style>
+<script src="diem_qt.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>So sánh khái niệm dễ nhầm</h1>
+  <p class="lead">Vật lí 10 KNTT, Chương I (Mở đầu), Chương II (Động học) và Chương III (Động lực học). Mười một cặp khái niệm hay bị nhầm: đọc bảng, chú ý khung đỏ "Hay nhầm", rồi luyện ghép thẻ vào bảng: mỗi lần đặt thẻ được chấm ngay, sai quá số lần cho phép thì phải ghép lại từ đầu.</p>
+  <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
+</div></header>
+<div class="wrap">
+  <div class="bar" id="mucluc"></div>
+  <div class="btns"><button id="mL" class="on">✋ Luyện ghép từng bảng</button> <button id="mX">📖 Xem tất cả bảng để ôn</button> <button onclick="window.print()">In các bảng so sánh</button></div>
+  <div id="tien" class="tien" hidden></div><div id="tong" class="tongket" hidden></div>
+  <div id="noidung"></div>
+</div>
+<script>
+/* mỗi cặp: tiêu đề, màu, cột, hàng (tên hàng + các ô), giống, nhầm, câu hỏi [hỏi, đúng, sai, giải thích], nguồn */
+var D=[
+{t:"Sai số hệ thống và sai số ngẫu nhiên",c:"#475569",s:"Hai loại sai số của phép đo",
+ cot:["","Sai số hệ thống","Sai số ngẫu nhiên"],
+ hang:[["Nguyên nhân","Đặc điểm, cấu tạo của dụng cụ đo (hoặc người đo dùng sai cách)","Không rõ ràng: thao tác chưa chuẩn, điều kiện thí nghiệm thay đổi, giác quan"],
+       ["Biểu hiện","Kết quả lệch về một phía so với giá trị thật","Mỗi lần đo cho kết quả khác nhau một chút"],
+       ["Cách khắc phục","Hiệu chỉnh dụng cụ, chọn dụng cụ tốt hơn","Đo nhiều lần, lấy giá trị trung bình"],
+       ["Ví dụ","Cân chưa chỉnh về vạch 0","Bấm đồng hồ lúc sớm lúc muộn"]],
+ giong:"Đều làm kết quả đo khác giá trị thật; không phép đo nào tránh hết sai số.",
+ nham:"Cho rằng đo thật nhiều lần thì hết sai số. Đo nhiều lần chỉ giảm sai số ngẫu nhiên; sai số hệ thống (dụng cụ lệch) vẫn còn nguyên.",
+ r:"SGK Bài 3, tr. 17"},
+{t:"Sai số tuyệt đối và sai số tỉ đối",c:"#64748b",s:"Hai cách nói độ lớn của sai số",
+ cot:["","Sai số tuyệt đối ΔA","Sai số tỉ đối δA"],
+ hang:[["Công thức","ΔA = ΔA trung bình + ΔA dụng cụ","δA = ΔA / A trung bình · 100%"],
+       ["Đơn vị","Cùng đơn vị với đại lượng đo","Không có đơn vị (%)"],
+       ["Cho biết","Khoảng lệch có thể có quanh giá trị trung bình","Mức độ chính xác của phép đo"],
+       ["Đo gián tiếp","Tổng, hiệu: cộng các sai số tuyệt đối","Tích, thương: cộng các sai số tỉ đối"]],
+ giong:"Đều nói về độ lớn sai số; từ sai số tỉ đối suy ra được sai số tuyệt đối và ngược lại.",
+ nham:"Với hiệu A = B − C lại trừ sai số: ΔA = ΔB − ΔC. Sai số luôn được cộng, không bao giờ trừ bớt nhau.",
+ r:"SGK Bài 3, tr. 18"},
+{t:"Quãng đường và độ dịch chuyển",c:"#c2410c",s:"Cùng đo bằng mét nhưng khác bản chất",
+ cot:["","Quãng đường s","Độ dịch chuyển d"],
+ hang:[["Loại đại lượng","Vô hướng, chỉ có độ lớn","Vectơ, có độ lớn và hướng"],
+       ["Giá trị","Không âm","Có thể dương, âm hoặc bằng 0"],
+       ["Cách tính","Cộng độ dài các đoạn đường đã đi","Vị trí cuối trừ vị trí đầu: d = x₂ − x₁"],
+       ["Đi một vòng về chỗ cũ","Bằng chiều dài vòng đã đi","Bằng 0"]],
+ giong:"Cùng đơn vị mét; có độ lớn bằng nhau khi vật chuyển động thẳng, không đổi chiều.",
+ nham:"Dùng quãng đường thay cho độ dịch chuyển khi vật đổi chiều chuyển động. Khi đó s lớn hơn độ lớn của d.",
+ r:"SGK Bài 4"},
+{t:"Tốc độ và vận tốc",c:"#b45309",s:"Chia quãng đường hay chia độ dịch chuyển cho thời gian",
+ cot:["","Tốc độ","Vận tốc"],
+ hang:[["Loại đại lượng","Vô hướng","Vectơ, cùng hướng với độ dịch chuyển"],
+       ["Giá trị trung bình","v = s / t","v = d / t"],
+       ["Dấu trên trục Ox","Không âm","Âm khi vật đi ngược chiều dương"],
+       ["Chạy một vòng sân về chỗ cũ","Khác 0","Vận tốc trung bình bằng 0"]],
+ giong:"Cùng đơn vị m/s (km/h); chuyển động thẳng không đổi chiều thì tốc độ bằng độ lớn vận tốc.",
+ nham:"Tính tốc độ trung bình bằng trung bình cộng các tốc độ. Phải lấy tổng quãng đường chia tổng thời gian: nửa đường 40 km/h, nửa đường 60 km/h thì được 48 km/h, không phải 50 km/h.",
+ r:"SGK Bài 5, tr. 26–29"},
+{t:"Đồ thị d–t và đồ thị v–t",c:"#a16207",s:"Đọc độ dốc và diện tích cho đúng đồ thị",
+ cot:["","Đồ thị d–t","Đồ thị v–t"],
+ hang:[["Độ dốc cho biết","Vận tốc","Gia tốc"],
+       ["Diện tích dưới đồ thị cho biết","","Độ dịch chuyển"],
+       ["Đoạn nằm ngang","Vật đứng yên","Vật chuyển động thẳng đều"],
+       ["Chuyển động thẳng đều","Đường thẳng xiên","Đường thẳng nằm ngang"],
+       ["Chuyển động thẳng biến đổi đều","Đường cong parabol","Đường thẳng xiên"]],
+ giong:"Đều có trục hoành là thời gian; đều đọc số liệu tại những điểm nằm đúng trên vạch lưới.",
+ nham:"Thấy đoạn nằm ngang là nói vật đứng yên mà không xem trục tung. Đoạn nằm ngang trên đồ thị v–t là vật chuyển động thẳng đều.",
+ r:"SGK Bài 7, 9"},
+{t:"Chuyển động nhanh dần và chậm dần",c:"#be123c",s:"Xét dấu của tích a·v, không chỉ dấu của a",
+ cot:["","Nhanh dần đều","Chậm dần đều"],
+ hang:[["Độ lớn vận tốc","Tăng đều theo thời gian","Giảm đều theo thời gian"],
+       ["Dấu của a và v","a cùng dấu v (a·v > 0)","a ngược dấu v (a·v < 0)"],
+       ["Hướng vectơ gia tốc","Cùng hướng vận tốc","Ngược hướng vận tốc"],
+       ["Hợp lực tác dụng","Cùng hướng chuyển động","Ngược hướng chuyển động"]],
+ giong:"Cả hai đều có gia tốc không đổi; dùng chung ba công thức v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad.",
+ nham:"Cho rằng a > 0 là nhanh dần, a < 0 là chậm dần. Dấu của a phụ thuộc chiều dương đã chọn; vật đi theo chiều âm mà nhanh dần thì a < 0.",
+ r:"SGK Bài 8, 9"},
+{t:"Ném ngang: hai chuyển động thành phần",c:"#0369a1",s:"Phân tích theo phương ngang và phương thẳng đứng",
+ cot:["","Phương ngang (Ox)","Phương thẳng đứng (Oy)"],
+ hang:[["Dạng chuyển động","Thẳng đều","Rơi tự do"],
+       ["Gia tốc","Bằng 0","Bằng g"],
+       ["Vận tốc","Không đổi, bằng v₀","Tăng dần: g·t"],
+       ["Toạ độ","x = v₀t","y = ½gt²"],
+       ["Dùng để tính","Tầm xa L = v₀t","Thời gian rơi t = √(2H/g)"]],
+ giong:"Hai chuyển động xảy ra đồng thời, độc lập với nhau, cùng thời gian t.",
+ nham:"Cho rằng ném càng mạnh thì rơi càng lâu. Thời gian rơi chỉ phụ thuộc độ cao H; v₀ chỉ làm tăng tầm xa.",
+ r:"SGK Bài 12, tr. 49–51"},
+{t:"Tổng hợp lực và phân tích lực",c:"#1d4ed8",s:"Hai phép ngược nhau, cùng dùng quy tắc hình bình hành",
+ cot:["","Tổng hợp lực","Phân tích lực"],
+ hang:[["Làm gì","Thay nhiều lực bằng một hợp lực","Thay một lực bằng hai lực thành phần"],
+       ["Trong hình bình hành","Hợp lực là đường chéo phải tìm","Lực đã cho là đường chéo"],
+       ["Số kết quả","Chỉ một hợp lực","Nhiều cách, chọn theo phương lực có tác dụng"],
+       ["Ví dụ","Hai tàu kéo cùng kéo một tàu hàng","Trọng lực trên mặt nghiêng: P sin α và P cos α"]],
+ giong:"Lực thay thế phải có tác dụng giống hệt các lực ban đầu; đều theo quy tắc hình bình hành.",
+ nham:"Cộng độ lớn F = F₁ + F₂ cho mọi trường hợp (chỉ đúng khi hai lực cùng chiều), và viết ngược P sin α với P cos α trên mặt nghiêng.",
+ r:"SGK Bài 13"},
+{t:"Hai lực cân bằng và cặp lực – phản lực",c:"#6d28d9",s:"Đều cùng giá, cùng độ lớn, ngược chiều",
+ cot:["","Hai lực cân bằng","Lực và phản lực"],
+ hang:[["Đặt vào","Cùng một vật","Hai vật khác nhau"],
+       ["Phương, chiều, độ lớn","Cùng giá, cùng độ lớn, ngược chiều","Cùng giá, cùng độ lớn, ngược chiều"],
+       ["Loại lực","Có thể khác loại (trọng lực và lực căng)","Luôn cùng loại"],
+       ["Triệt tiêu tác dụng","Có: hợp lực bằng 0","Không, vì đặt vào hai vật khác nhau"],
+       ["Sách nằm yên trên bàn","Trọng lực P và lực đỡ N của bàn lên sách","Lực N của bàn lên sách và lực sách ép lên bàn"]],
+ giong:"Cả hai cặp đều gồm hai lực cùng giá, cùng độ lớn, ngược chiều.",
+ nham:"Cho rằng trọng lực P và lực đỡ N là cặp lực – phản lực. Hai lực này cùng đặt vào quyển sách nên là hai lực cân bằng; phản lực của P là lực sách hút Trái Đất.",
+ r:"SGK Bài 13, 16"},
+{t:"Khối lượng và trọng lượng",c:"#7e22ce",s:"Kilôgam hay niutơn",
+ cot:["","Khối lượng m","Trọng lượng P"],
+ hang:[["Là gì","Số đo lượng chất và mức quán tính của vật","Độ lớn của trọng lực tác dụng lên vật"],
+       ["Đơn vị","kg","N"],
+       ["Dụng cụ đo","Cân","Lực kế"],
+       ["Mang lên Mặt Trăng","Không đổi","Giảm (vì g nhỏ hơn)"],
+       ["Liên hệ","m = P / g","P = m·g"]],
+ giong:"Vật có khối lượng càng lớn thì trọng lượng càng lớn (ở cùng một nơi).",
+ nham:"Nói vật nặng 2 kg rồi thay thẳng 2 vào chỗ lực, hoặc quên đổi gam sang kilôgam: 500 g phải đổi thành 0,5 kg, P = 4,9 N.",
+ r:"SGK Bài 15, 17"},
+{t:"Lực ma sát nghỉ và lực ma sát trượt",c:"#9a3412",s:"Vật chưa trượt hay đang trượt",
+ cot:["","Ma sát nghỉ","Ma sát trượt"],
+ hang:[["Xuất hiện khi","Vật có xu hướng trượt nhưng vẫn đứng yên","Vật đang trượt trên bề mặt vật khác"],
+       ["Độ lớn","Bằng lực tác dụng song song mặt tiếp xúc, tối đa F₀","F = μN"],
+       ["Khi lực kéo tăng","Tăng theo, đến F₀ thì vật bắt đầu trượt","Gần như không đổi"],
+       ["Ví dụ","Đẩy tủ mà tủ chưa nhúc nhích","Xe phanh gấp, bánh xe trượt trên đường"]],
+ giong:"Đều xuất hiện ở mặt tiếp xúc, song song với mặt tiếp xúc, cản trở chuyển động (hoặc xu hướng chuyển động).",
+ nham:"Tính ma sát nghỉ bằng μN dù vật đang đứng yên. Vật đứng yên thì ma sát nghỉ bằng đúng lực đẩy; chỉ ma sát trượt mới tính bằng μN.",
+ r:"SGK Bài 18, tr. 72–75"}
+];
+var MUC=["Hệ thống – ngẫu nhiên","Tuyệt đối – tỉ đối","Quãng đường – độ dịch chuyển","Tốc độ – vận tốc","Đồ thị d–t – v–t","Nhanh dần – chậm dần","Ném ngang","Tổng hợp – phân tích lực","Cân bằng – phản lực","Khối lượng – trọng lượng","Ma sát nghỉ – trượt"];
+var mu=document.getElementById("mucluc"),nd=document.getElementById("noidung");
+D.forEach(function(d,i){
+  var a=document.createElement("a");a.href="#c"+i;a.textContent=(i+1)+". "+MUC[i];mu.appendChild(a);
+  var h='<section class="sec" id="c'+i+'" style="--c:'+d.c+'"><h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p><div class="tw goc"><table><tr>';
+  d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
+  d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){return k?'<td>'+x+'</td>':'<td class="k">'+x+'</td>'}).join('')+'</tr>'});
+  h+='</table></div><div class="anchu" hidden>🙈 Bảng gốc đã ẩn: hãy ghép thẻ bằng trí nhớ. Muốn xem lại bảng, bấm "Đóng phần luyện".</div><div class="goiy">👆 Bấm vào bảng để luyện: bảng hiện 10 giây rồi tự ẩn, em ghép lại từ trí nhớ.</div><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div>';
+  h+='<div class="luyen" data-i="'+i+'"><div class="dem" hidden></div><div class="lp" hidden></div></div>';
+  h+='<div class="ref">'+d.r+'</div></section>';
+  nd.insertAdjacentHTML("beforeend",h);
+});
+
+/* ---------- luyện ghép thẻ vào bảng ---------- */
+var uid=0;
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+/* Luật chấm: mỗi lần đặt thẻ vào ô được chấm ngay. Đúng: thẻ khoá lại ở ô. Sai: thẻ bật về khay, tính 1 lần sai.
+   Quá SAI_TOI_DA lần sai (lần sai kế tiếp): mất hết phần đã ghép của bảng này, thẻ được xáo lại, phải ghép lại từ đầu. */
+var SAI_TOI_DA=1;
+function dung(lp,d){
+  var h='<p class="hd">Chọn một thẻ rồi bấm vào ô của bảng (hoặc kéo thả thẻ vào ô). <b>Mỗi lần đặt được chấm ngay:</b> đúng thì thẻ được giữ lại; sai thì thẻ về khay. Được sai <b>'+SAI_TOI_DA+'</b> lần; lần sai kế tiếp bảng sẽ <b>xoá hết, ghép lại từ đầu</b>.</p><div class="tw"><table><tr>';
+  d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
+  var cards=[];
+  d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){
+    if(!k)return '<td class="k">'+x+'</td>';
+    if(!x)return '<td class="rong">—</td>';
+    cards.push(x);return '<td class="slot" data-a="'+x.replace(/"/g,'&quot;')+'"></td>'}).join('')+'</tr>'});
+  h+='</table></div><div class="pool"></div><div class="diem"></div><div class="ct"><button class="lai">Làm lại từ đầu</button><span class="kq" role="status"></span></div>';
+  lp.innerHTML=h;
+  var pool=lp.querySelector(".pool"),kq=lp.querySelector(".kq"),diem=lp.querySelector(".diem"),sel=null,
+      st={dung:0,sai:0,luot:0,tongDung:0,tongSai:0,xong:false,khoa:false};
+  function lamThe(t){var c=document.createElement("div");c.className="the";c.textContent=t;c.draggable=true;c.id="t"+(++uid);return c}
+  function hienDiem(){
+    diem.innerHTML='Bảng này: đúng <b>'+st.dung+'/'+cards.length+'</b> ô · sai trong lượt này <b>'+Math.min(st.sai,SAI_TOI_DA)+'/'+SAI_TOI_DA+'</b> · phải làm lại <b>'+st.luot+'</b> lần · tổng cộng đã đặt đúng <b>'+st.tongDung+'</b>, sai <b>'+st.tongSai+'</b>'}
+  function khoiTao(){
+    pool.innerHTML="";sel=null;st.dung=0;st.sai=0;st.xong=false;st.khoa=false;
+    lp.querySelectorAll(".slot").forEach(function(s){s.innerHTML="";s.classList.remove("dung","sai","khoa")});
+    shuffle(cards.slice()).forEach(function(t){pool.appendChild(lamThe(t))});hienDiem()}
+  khoiTao();kq.textContent="";
+  function chon(c){if(sel)sel.classList.remove("sel");sel=(sel===c)?null:c;if(sel)sel.classList.add("sel")}
+  function danh(slot,c){
+    if(st.xong||st.khoa||!c||slot.firstElementChild)return;          // ô đã có thẻ đúng thì khoá
+    if(c.textContent===slot.dataset.a){
+      slot.appendChild(c);c.classList.remove("sel");c.draggable=false;slot.classList.add("dung");if(sel===c)sel=null;
+      st.dung++;st.tongDung++;hienDiem();
+      if(st.dung===cards.length){st.xong=true;lp.dispatchEvent(new CustomEvent("hoanthanh",{bubbles:true,detail:{tongSai:st.tongSai,tongDung:st.tongDung,luot:st.luot}}));kq.textContent="✓ Hoàn thành! Ghép đúng cả "+cards.length+" ô"+(st.luot?", sau "+st.luot+" lần làm lại.":(st.sai?" (có "+st.sai+" lần sai).":", không sai lần nào."));}
+      else kq.textContent="✓ Đúng!";
+    }else{
+      st.sai++;st.tongSai++;c.classList.remove("sel");if(sel===c)sel=null;
+      slot.classList.add("sai");st.khoa=true;
+      if(st.sai>SAI_TOI_DA){
+        kq.textContent="✗ Sai lần nữa. Mất hết phần đã ghép của bảng này, ghép lại từ đầu!";st.luot++;hienDiem();
+        setTimeout(function(){khoiTao();hienDiem()},1300);
+      }else{
+        kq.textContent="✗ Sai! Thẻ trả về khay. Lần sai nữa bảng sẽ xoá hết.";hienDiem();
+        setTimeout(function(){slot.classList.remove("sai");st.khoa=false},900);
+      }
+    }
+  }
+  lp.addEventListener("click",function(e){
+    var c=e.target.closest(".the"),s=e.target.closest(".slot");
+    if(c&&c.parentNode===pool){chon(c);return}
+    if(s&&sel){danh(s,sel)}
+  });
+  lp.addEventListener("dragstart",function(e){var c=e.target.closest(".the");if(!c||c.parentNode!==pool||st.khoa){e.preventDefault();return}e.dataTransfer.setData("text/plain",c.id);e.dataTransfer.effectAllowed="move"});
+  lp.addEventListener("dragover",function(e){var s=e.target.closest(".slot");if(s&&!s.firstElementChild)e.preventDefault()});
+  lp.addEventListener("drop",function(e){
+    var id=e.dataTransfer.getData("text/plain"),c=id&&document.getElementById(id),s=e.target.closest(".slot");
+    if(!c||!s)return;e.preventDefault();danh(s,c)});
+  lp.querySelector(".lai").onclick=function(){st.luot++;khoiTao();kq.textContent="";lp.dispatchEvent(new CustomEvent("lamlai",{bubbles:true}))};
+}
+/* Bấm vào bảng gốc: máy tự chạy 10 giây (không cần bấm nút nào), hết giờ bảng tự ẩn và phần ghép thẻ hiện ra. */
+function veDem(lu,n){lu.querySelector(".dem").innerHTML='⏳ Bảng gốc sẽ <b>tự ẩn sau '+n+' giây</b>, hãy ghi nhớ!'}
+function batDau(sec){
+  var lu=sec.querySelector(".luyen");if(lu._pha==="dem"||lu._pha==="lam")return;
+  var lp=lu.querySelector(".lp"),goc=sec.querySelector(".goc"),an=sec.querySelector(".anchu"),dem=lu.querySelector(".dem"),n=10;
+  if(!lp.firstChild||lu._pha==="xong")dung(lp,D[+lu.dataset.i]);
+  lp.hidden=true;an.hidden=true;goc.classList.remove("an");lu._pha="dem";dem.hidden=false;veDem(lu,n);
+  sec.querySelector(".goiy").hidden=true;
+  lu._tm=setInterval(function(){n--;
+    if(n>0){veDem(lu,n);return}
+    clearInterval(lu._tm);dem.hidden=true;goc.classList.add("an");an.hidden=false;lp.hidden=false;lu._pha="lam"},1000);
+}
+nd.addEventListener("click",function(e){
+  var g=e.target.closest(".goc");if(!g)return;batDau(g.closest(".sec"))});
+/* ghép xong hoặc bấm "Làm lại từ đầu": bảng gốc hiện lại, bấm vào bảng để luyện lần nữa */
+nd.addEventListener("hoanthanh",function(e){var sec=e.target.closest(".sec"),lu=sec.querySelector(".luyen");
+  clearInterval(lu._tm);sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;lu._pha="xong";
+  var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để luyện lại: bảng hiện 10 giây rồi tự ẩn."});
+nd.addEventListener("lamlai",function(e){var sec=e.target.closest(".sec"),lu=sec.querySelector(".luyen");
+  clearInterval(lu._tm);sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;
+  lu.querySelector(".lp").hidden=true;lu.querySelector(".dem").hidden=true;lu._pha="xong";
+  var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để bắt đầu lại: bảng hiện 10 giây rồi tự ẩn."});
+/* điểm quá trình (chỉ khi mở từ phòng làm bài): mỗi bảng 2 điểm nếu ghép đúng hết mà không đặt sai lần nào, 1 điểm nếu có đặt sai hoặc phải làm lại;
+   giữ điểm cao nhất của từng bảng trong trình duyệt, tổng gửi về phòng (tối đa 2 × số bảng) */
+function diemBang(idx,dt){
+  if(!window.DiemQT||!DiemQT.on)return;
+  var b={};try{b=JSON.parse(localStorage.getItem("k10-so-sanh-diem")||"{}")}catch(e){}
+  var p=(dt&&dt.tongSai)?1:2;if((b[idx]||0)<p)b[idx]=p;
+  try{localStorage.setItem("k10-so-sanh-diem",JSON.stringify(b))}catch(e){}
+  var s=0;for(var k in b)s+=b[k];
+  DiemQT.gui("bang",s,D.length*2,"Ghép bảng");
+}
+/* ---------- chế độ luyện từng bảng: thứ tự ngẫu nhiên cho mỗi em, mỗi lần một bảng, tự chạy 10 giây ---------- */
+var LN={on:false,order:[],i:0,kq:[],tm:0},mL=document.getElementById("mL"),mX=document.getElementById("mX"),
+    tien=document.getElementById("tien"),tong=document.getElementById("tong");
+function secs(){return [].slice.call(nd.querySelectorAll(".sec"))}
+function resetSec(sec){
+  var lu=sec.querySelector(".luyen");clearInterval(lu._tm);
+  sec.querySelector(".goc").classList.remove("an");sec.querySelector(".anchu").hidden=true;
+  var lp=lu.querySelector(".lp");lp.hidden=true;lp.innerHTML="";lu.querySelector(".dem").hidden=true;lu._pha=undefined;
+  var g=sec.querySelector(".goiy");g.hidden=false;g.textContent="👆 Bấm vào bảng để luyện: bảng hiện 10 giây rồi tự ẩn, em ghép lại từ trí nhớ."}
+function hienBang(){
+  var S=secs(),sec=S[LN.order[LN.i]];
+  S.forEach(function(x){x.classList.remove("hien")});sec.classList.add("hien");resetSec(sec);
+  sec.querySelector(".goiy").hidden=true;
+  tien.hidden=false;tong.hidden=true;
+  tien.innerHTML='<b>Bảng '+(LN.i+1)+'/'+LN.order.length+'</b> · '+D[LN.order[LN.i]].t+'<div class="vach"><i style="width:'+(LN.i/LN.order.length*100)+'%"></i></div>';
+  window.scrollTo(0,0);batDau(sec)}
+function batDauLuyen(){
+  clearTimeout(LN.tm);
+  LN.order=shuffle(D.map(function(_,i){return i}));LN.i=0;LN.kq=[];
+  secs().forEach(function(s){s.classList.remove("hien");resetSec(s)});hienBang()}
+function tongKet(){
+  secs().forEach(function(s){s.classList.remove("hien")});tien.hidden=true;tong.hidden=false;
+  var d=0,s=0,l=0,h='<h2>🎉 Đã xong cả '+LN.kq.length+' bảng</h2><div class="tw"><table><tr><th>Bảng</th><th>Số lần đặt sai</th><th>Phải làm lại</th></tr>';
+  LN.kq.forEach(function(k){d+=k.dung;s+=k.sai;l+=k.luot;h+='<tr><td>'+k.t+'</td><td>'+k.sai+'</td><td>'+k.luot+'</td></tr>'});
+  h+='</table></div><p class="tk">Tổng cộng: đặt đúng <b>'+d+'</b> lần, đặt sai <b>'+s+'</b> lần, phải làm lại <b>'+l+'</b> lần.</p><div class="btns"><button id="lai2">Luyện lại (xáo lại thứ tự)</button> <button id="xem2">Xem tất cả bảng để ôn</button></div>';
+  tong.innerHTML=h;window.scrollTo(0,0);
+  document.getElementById("lai2").onclick=function(){datCheDo(true)};
+  document.getElementById("xem2").onclick=function(){datCheDo(false)}}
+function datCheDo(ln){
+  LN.on=ln;clearTimeout(LN.tm);document.body.classList.toggle("ln",ln);
+  mL.classList.toggle("on",ln);mX.classList.toggle("on",!ln);tong.hidden=true;
+  if(ln){batDauLuyen()}else{tien.hidden=true;secs().forEach(function(s){s.classList.remove("hien");resetSec(s)})}}
+mL.onclick=function(){datCheDo(true)};mX.onclick=function(){datCheDo(false)};
+nd.addEventListener("hoanthanh",function(e){
+  if(!LN.on)return;var sec=e.target.closest(".sec"),dt=e.detail||{},n=4,dem=sec.querySelector(".dem");
+  LN.kq.push({t:D[LN.order[LN.i]].t,sai:dt.tongSai||0,dung:dt.tongDung||0,luot:dt.luot||0});
+  diemBang(LN.order[LN.i],dt);
+  dem.hidden=false;
+  (function tick(){
+    dem.innerHTML='➡️ Sang bảng tiếp theo sau <b>'+n+'</b> giây…';
+    if(n--<=0){LN.i++;if(LN.i<LN.order.length)hienBang();else tongKet();return}
+    LN.tm=setTimeout(tick,1000)})()});
+nd.addEventListener("lamlai",function(e){if(LN.on)batDau(e.target.closest(".sec"))});
+/* mở thẳng chế độ xem tất cả bảng (cho cô): so-sanh-khai-niem.html?xem ; mặc định là luyện, học sinh chỉ thấy tiến độ và bảng */
+datCheDo(!/[?&]xem\b/.test(location.search));
+</script>
+<!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
+<!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
+<!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
+</body>
+</html>

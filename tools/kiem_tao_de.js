@@ -11,7 +11,7 @@ global.localStorage = { getItem: () => null, setItem: () => {} };
 global.document = { addEventListener: () => {}, getElementById: () => null };
 global.atob = global.atob || (s => Buffer.from(s, 'base64').toString('binary'));
 window.katex = require(path.join(R, 'nguon/lib/katex.js'));
-for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', 'k11_bt.js', 'k10_mr.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
+for (const f of ['k12-2.js', 'k10-3.js', 'ngan_hang.js', 'k11_bt.js', 'k10_mr.js', 'the_on.js', '../config.js']) eval(fs.readFileSync(path.join(R, 'nguon/data', f), 'utf8'));
 eval(fs.readFileSync(path.join(R, 'nguon/lib/tao_de.js'), 'utf8'));
 TaoDe.init({ cfg: window.HO_SO, data: window.HSDH_DATA, ve: () => {} });
 const X = TaoDe._;

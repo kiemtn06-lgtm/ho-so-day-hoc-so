@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="utf-8"><meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thẻ ôn lí thuyết Vật lí 11 – Dao động &amp; Sóng</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../nguon/lib/katex.css">
+<script src="../nguon/lib/katex.js"></script>
+<script src="diem_qt.js"></script>
+<style>
+:root{--bg:#f7f4ee;--paper:#fffdf9;--ink:#1d2330;--muted:#5a6272;--line:#e4ddd0;--ok:#15803d;--okbg:#e8f6ec;--warn:#b91c1c;--warnbg:#fdecec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","Segoe UI",Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 48px}
+header.top{background:linear-gradient(120deg,#2a1a12,#5b2410 38%,#0f2f6b 72%,#0b4a5e);color:#fff;padding:26px 0 20px}
+header.top .wrap{padding-bottom:0}
+h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px;font-weight:800}
+.lead{margin:0;opacity:.9;max-width:720px}
+.tacgia{font-style:italic;font-size:12px;opacity:.85;margin-top:6px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+.bar button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer}
+.bar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bar .sp{flex:1}
+.stat{font-size:14px;color:var(--muted);margin:4px 0 12px}
+.stat b{color:var(--ink)}
+.card{max-width:760px;margin:6px auto 12px;background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--c,#c2410c);border-radius:18px;padding:22px 26px;box-shadow:0 6px 22px rgba(40,30,10,.09)}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);margin-bottom:10px;flex-wrap:wrap}
+.tag{color:#fff;border-radius:6px;padding:1px 8px;font-weight:600}
+.lv{border:1px solid var(--muted);border-radius:6px;padding:0 7px;font-weight:700}
+.q{font-size:20px;font-weight:700;line-height:1.4;margin:6px 0 12px}
+.fig{margin:4px 0 12px;text-align:center}
+.fig svg{width:100%;max-width:470px;height:auto;background:#fff;border:1px solid var(--line);border-radius:10px}
+.fig img{max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px}
+.fig .nguonh{font-size:12px;color:var(--muted);margin-top:2px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{font:inherit;font-size:17px;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--c,#475569);background:#faf7f0}
+.opt b.l{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.right b.l{background:var(--ok)}
+.opt.wrong{border-color:var(--warn);background:var(--warnbg)}
+.opt.wrong b.l{background:var(--warn)}
+.opt:disabled{cursor:default}
+.fb{margin-top:14px;border-radius:12px;padding:12px 16px;font-size:16px}
+.fb.ok{background:var(--okbg);border-left:5px solid var(--ok)}
+.fb.no{background:var(--warnbg);border-left:5px solid var(--warn)}
+.fb .kq{font-weight:800;margin-bottom:2px}
+.ref{font-size:12.5px;color:var(--muted);margin-top:6px}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.nav button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:10px 22px;cursor:pointer;color:#fff;background:#475569}
+.hint{font-size:12.5px;color:var(--muted);text-align:center}
+.katex{font-size:1.06em}
+#inbody{display:none}
+table.in{width:100%;border-collapse:collapse;font-size:12px}
+table.in th,table.in td{border:1px solid #999;padding:4px 7px;vertical-align:top}
+table.in th{background:#eee}
+table.in tr{break-inside:avoid}
+table.in td.u{background:#f3efe6;font-weight:700}
+table.in svg{width:240px;height:auto}
+table.in img{width:240px;height:auto}
+table.in .nguonh{display:none}
+@media print{
+  body{background:#fff;font-size:12px}
+  header.top{background:#fff;color:#000;padding:0}
+  .bar,.stat,#cardbox,.nav,.hint{display:none!important}
+  #inbody{display:block}
+  .wrap{padding:0;max-width:none}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>Thẻ ôn lí thuyết · Dao động &amp; Sóng</h1>
+  <p class="lead">Vật lí 11 KNTT, Chương I (Dao động, Bài 1–7) và Chương II (Sóng, Bài 8–15). Mỗi thẻ một câu hỏi, chọn A hoặc B; có thẻ đọc số liệu từ đồ thị x – t, v – t, a – x, năng lượng, sóng u – x, u – t, dao động kí, sóng dừng, giao thoa.</p>
+  <div class="tacgia">Cô Ngọc Kiểm _NĐC</div>
+</div></header>
+<div class="wrap">
+  <div class="bar" id="units"></div>
+  <div class="bar" id="opts">
+    <button data-f="all" class="on">Tất cả</button>
+    <button data-f="chua">Chưa đúng</button>
+    <button data-f="dothi">Chỉ thẻ đồ thị</button>
+    <button id="shuf">Xáo thẻ</button>
+    <button id="reset">Xoá tiến độ</button>
+    <span class="sp"></span>
+    <button id="print">In bảng ôn</button>
+  </div>
+  <div class="stat" id="stat"></div>
+  <div id="cardbox"></div>
+  <div class="nav"><button id="prev">← Trước</button><button id="next">Sau →</button></div>
+  <div class="hint">Phím A / B để chọn · ← → để chuyển thẻ · tiến độ lưu trong trình duyệt</div>
+  <div id="inbody"></div>
+</div>
+<script>
+var UNITS=[
+ {n:"Dao động điều hoà",c:"#c2410c"},
+ {n:"Vận tốc, gia tốc",c:"#b45309"},
+ {n:"Năng lượng dao động",c:"#be123c"},
+ {n:"Tắt dần, cưỡng bức, cộng hưởng",c:"#a16207"},
+ {n:"Sóng cơ, sóng ngang – dọc",c:"#0e7490"},
+ {n:"Sóng điện từ",c:"#6d28d9"},
+ {n:"Giao thoa sóng",c:"#1d4ed8"},
+ {n:"Sóng dừng, đo tốc độ âm",c:"#15803d"}
+];
+/* Hình tự vẽ (tools/on_tap_k11/ve_hinh_the.js → hinh-k11-the/*.svg), số liệu nằm đúng trên lưới: [tệp, rộng hiển thị (px), ghi chú hình] */
+var ANH={
+ xt:["xt-co-ban.svg",470,"Đồ thị li độ – thời gian"],
+ xtpha:["xt-pha.svg",470,"Đồ thị li độ – thời gian"],
+ xt2:["xt-hai-dd.svg",470,"Đồ thị li độ – thời gian của hai dao động (1), (2)"],
+ vt:["vt.svg",470,"Đồ thị vận tốc – thời gian"],
+ ax:["ax.svg",470,"Đồ thị gia tốc theo li độ"],
+ wx:["w-x.svg",470,"Thế năng Wt và cơ năng W theo li độ"],
+ wt:["w-t.svg",470,"Động năng Wđ và thế năng Wt theo thời gian"],
+ tat:["tat-dan.svg",470,"Đồ thị li độ – thời gian"],
+ ch:["cong-huong.svg",470,"Biên độ dao động cưỡng bức theo tần số ngoại lực"],
+ ux:["u-x.svg",470,"Hình dạng sợi dây (đồ thị u – x) tại một thời điểm"],
+ ut:["u-t.svg",470,"Đồ thị u – t của một phần tử môi trường có sóng truyền qua"],
+ ddk:["dao-dong-ki.svg",400,"Màn hình dao động kí (dạng Hình 8.4 SGK)"],
+ sd:["song-dung.svg",480,"Sóng dừng trên dây hai đầu cố định"],
+ gt:["giao-thoa.svg",420,"Giao thoa hai nguồn cùng pha S₁, S₂ trên mặt nước"]
+};
+var FIG={};
+Object.keys(ANH).forEach(function(k){var a=ANH[k];
+  FIG[k]=function(){return '<img src="hinh-k11-the/'+a[0]+'" alt="'+a[2]+'" style="width:'+a[1]+'px" loading="lazy"><div class="nguonh">'+a[2]+' (hình vẽ lại)</div>'}});
+
+/* [đơn vị, mức, câu hỏi, đáp án đúng, đáp án nhiễu, giải thích, nguồn, hình] */
+var C=[
+[0,"NB","Dao động điều hoà là dao động trong đó li độ của vật là:","Một hàm cos (hoặc sin) của thời gian","Một hàm bậc nhất của thời gian","x = Acos(ωt + φ), với A, ω, φ là hằng số. Li độ là hàm bậc nhất của thời gian là chuyển động thẳng đều, không phải dao động.","SGK Bài 1"],
+[0,"NB","Con lắc lò xo nằm ngang dao động điều hoà với biên độ A. Quỹ đạo của vật là:","Một đoạn thẳng dài 2A","Một đường hình sin","Vật chỉ chạy qua lại trên đoạn thẳng từ −A đến A. Đường hình sin là đồ thị li độ theo thời gian, không phải quỹ đạo.","SGK Bài 1"],
+[0,"NB","Trong phương trình x = Acos(ωt + φ), đại lượng (ωt + φ) gọi là:","Pha của dao động ở thời điểm t","Pha ban đầu","Pha ban đầu là φ (giá trị của pha lúc t = 0). (ωt + φ) thay đổi theo thời gian, cho biết trạng thái của vật ở thời điểm t.","SGK Bài 2"],
+[0,"NB","Chu kì của dao động điều hoà là:","Thời gian vật thực hiện một dao động toàn phần","Thời gian vật đi từ biên này đến biên kia","Đi từ biên này đến biên kia chỉ mất nửa chu kì (T/2). Một dao động toàn phần: đi rồi trở về đúng trạng thái cũ (cùng vị trí, cùng chiều chuyển động).","SGK Bài 2"],
+[0,"TH","Một vật thực hiện 20 dao động trong 10 s. Tần số dao động là:","2 Hz","0,5 Hz","f = N/t = 20/10 = 2 Hz. 0,5 s là chu kì T = t/N, không phải tần số.","SGK Bài 2"],
+[0,"TH","Vật dao động với x = 5cos(4πt + π/3) (cm). Tần số của dao động là:","2 Hz","4π Hz","Trong phương trình, 4π rad/s là tần số góc ω. Tần số f = ω/(2π) = 4π/(2π) = 2 Hz.","SGK Bài 2"],
+[0,"TH","Hai dao động cùng chu kì có pha ban đầu φ₁ = π/3 và φ₂ = −π/6. So với dao động 2, dao động 1:","Sớm pha π/2","Trễ pha π/2","Δφ = φ₁ − φ₂ = π/3 − (−π/6) = π/2 > 0 nên dao động 1 sớm pha π/2 (hai dao động vuông pha).","SGK Bài 2"],
+[0,"TH","Lúc t = 0 vật đang ở biên dương (x = A). Pha ban đầu trong x = Acos(ωt + φ) là:","φ = 0","φ = π","x(0) = Acos φ = A nên cos φ = 1, φ = 0. φ = π ứng với vật ở biên âm (x = −A).","SGK Bài 2"],
+[0,"TH","Trong một chu kì, vật dao động điều hoà biên độ A đi được quãng đường:","4A","2A","Một chu kì: biên → VTCB → biên kia → VTCB → biên cũ, mỗi đoạn A, tổng 4A. 2A là quãng đường trong nửa chu kì.","SGK Bài 2"],
+
+[1,"NB","Vật dao động điều hoà có tốc độ lớn nhất khi ở:","Vị trí cân bằng","Vị trí biên","Ở VTCB tốc độ cực đại v_max = ωA; ở biên vận tốc bằng 0.","SGK Bài 3"],
+[1,"NB","Gia tốc của vật dao động điều hoà có độ lớn cực đại khi vật ở:","Vị trí biên","Vị trí cân bằng","a = −ω²x: |x| lớn nhất (ở biên) thì |a| lớn nhất, bằng ω²A. Ở VTCB gia tốc bằng 0.","SGK Bài 3"],
+[1,"NB","Hệ thức giữa gia tốc và li độ của vật dao động điều hoà:","a = −ω²x","a = ω²x","Dấu trừ cho biết gia tốc luôn ngược dấu li độ, tức luôn hướng về VTCB.","SGK Bài 3"],
+[1,"TH","Vectơ gia tốc của vật dao động điều hoà luôn:","Hướng về vị trí cân bằng","Cùng chiều với vectơ vận tốc","Vận tốc cùng chiều chuyển động; gia tốc hướng về VTCB. Hai vectơ chỉ cùng chiều khi vật đi về VTCB.","SGK Bài 3"],
+[1,"NB","So với li độ, vận tốc của vật dao động điều hoà:","Sớm pha π/2","Trễ pha π/2","v = −ωAsin(ωt + φ) = ωAcos(ωt + φ + π/2): vận tốc sớm pha π/2 so với li độ; gia tốc ngược pha với li độ.","SGK Bài 3"],
+[1,"TH","Khi vật đi từ vị trí cân bằng ra biên, vectơ vận tốc và vectơ gia tốc:","Ngược chiều nhau","Cùng chiều nhau","Ra biên: vận tốc hướng ra xa VTCB, gia tốc hướng về VTCB nên ngược chiều, vật chuyển động chậm dần.","SGK Bài 3"],
+[1,"TH","Chuyển động của vật dao động điều hoà khi đi từ biên về vị trí cân bằng là chuyển động:","Nhanh dần (không đều)","Nhanh dần đều","Gia tốc a = −ω²x thay đổi theo li độ nên không phải chuyển động biến đổi đều.","SGK Bài 3"],
+[1,"TH","Vật dao động điều hoà với A = 5 cm, ω = 4 rad/s. Tốc độ cực đại là:","20 cm/s","80 cm/s","v_max = ωA = 4·5 = 20 cm/s. 80 là ω²A, tức độ lớn gia tốc cực đại (cm/s²).","SGK Bài 3"],
+[1,"VD","Vật dao động điều hoà với A = 10 cm, ω = 2 rad/s. Khi x = 6 cm, tốc độ của vật là:","16 cm/s","8 cm/s","v = ω√(A² − x²) = 2·√(100 − 36) = 2·8 = 16 cm/s. 8 cm/s là kết quả khi quên nhân ω.","SGK Bài 3, Bài 4"],
+[1,"VD","Vật dao động điều hoà có v_max = 20 cm/s và a_max = 80 cm/s². Biên độ dao động là:","5 cm","4 cm","ω = a_max/v_max = 80/20 = 4 rad/s; A = v_max/ω = 20/4 = 5 cm. 4 là giá trị ω (rad/s), không phải biên độ.","SGK Bài 3, Bài 4"],
+
+[2,"NB","Bỏ qua ma sát, cơ năng của vật dao động điều hoà:","Không đổi theo thời gian","Biến thiên tuần hoàn với chu kì T","Động năng và thế năng chuyển hoá qua lại, tổng W = Wđ + Wt được bảo toàn.","SGK Bài 5"],
+[2,"NB","Cơ năng W = ½mω²A² của vật dao động điều hoà tỉ lệ thuận với:","Bình phương biên độ","Biên độ","W tỉ lệ với A²: biên độ tăng 2 lần thì cơ năng tăng 4 lần.","SGK Bài 5"],
+[2,"TH","Giữ nguyên m và ω, tăng biên độ dao động lên gấp đôi thì cơ năng:","Tăng 4 lần","Tăng 2 lần","W = ½mω²A²: A tăng 2 lần nên W tăng 2² = 4 lần.","SGK Bài 5"],
+[2,"TH","Vật dao động điều hoà với chu kì T. Động năng của vật biến thiên tuần hoàn với chu kì:","T/2","T","Wđ = W·sin²(ωt + φ) = (W/2)[1 − cos(2ωt + 2φ)]: tần số góc 2ω nên chu kì T/2. Trong một chu kì, động năng đạt cực đại hai lần (hai lần qua VTCB).","SGK Bài 5"],
+[2,"NB","Khi vật dao động điều hoà đi qua vị trí cân bằng (gốc thế năng tại VTCB):","Động năng bằng cơ năng, thế năng bằng 0","Thế năng bằng cơ năng, động năng bằng 0","Ở VTCB x = 0 nên Wt = 0, tốc độ lớn nhất nên Wđ = W. Ở biên thì ngược lại.","SGK Bài 5"],
+[2,"TH","Khi vật dao động điều hoà đi từ biên về vị trí cân bằng thì:","Thế năng chuyển hoá thành động năng","Động năng chuyển hoá thành thế năng","Về VTCB: |x| giảm nên Wt giảm, tốc độ tăng nên Wđ tăng.","SGK Bài 5"],
+[2,"VD","Vật dao động điều hoà biên độ A. Tại li độ x = A/2, tỉ số thế năng và cơ năng Wt/W là:","1/4","1/2","Wt/W = x²/A² = (1/2)² = 1/4; khi đó Wđ = 3W/4. Thế năng tỉ lệ với x², không tỉ lệ với x.","SGK Bài 5, Bài 7"],
+[2,"VD","Vật dao động điều hoà biên độ A. Động năng bằng thế năng tại li độ:","x = ±A/√2","x = ±A/2","Wđ = Wt thì Wt = W/2 nên x²/A² = 1/2, x = ±A/√2 ≈ ±0,71A.","SGK Bài 5, Bài 7"],
+
+[3,"NB","Dao động tắt dần là dao động có:","Biên độ giảm dần theo thời gian","Tần số giảm dần theo thời gian","Năng lượng giảm dần nên biên độ giảm dần; chu kì gần như không đổi.","SGK Bài 6"],
+[3,"NB","Nguyên nhân gây ra dao động tắt dần là:","Lực cản, lực ma sát của môi trường","Trọng lực tác dụng lên vật","Lực cản sinh công âm, cơ năng chuyển dần thành nhiệt năng nên dao động tắt dần.","SGK Bài 6"],
+[3,"NB","Dao động cưỡng bức (khi đã ổn định) có tần số bằng:","Tần số của ngoại lực cưỡng bức","Tần số riêng của hệ","Ngoại lực tuần hoàn tần số f thì hệ dao động với tần số f, biên độ không đổi.","SGK Bài 6"],
+[3,"NB","Hiện tượng cộng hưởng xảy ra khi:","Tần số ngoại lực bằng (gần bằng) tần số riêng của hệ","Biên độ ngoại lực lớn nhất có thể","Khi f tiến đến f₀, biên độ dao động cưỡng bức tăng đến cực đại: đó là cộng hưởng.","SGK Bài 6"],
+[3,"TH","Bộ giảm xóc của ô tô, xe máy là ứng dụng của:","Dao động tắt dần","Hiện tượng cộng hưởng","Giảm xóc làm dao động của khung xe tắt nhanh sau khi qua chỗ mấp mô.","SGK Bài 6"],
+[3,"TH","Đoàn quân không được đi đều bước khi qua cầu vì:","Có thể xảy ra cộng hưởng làm cầu dao động mạnh","Tổng trọng lượng đoàn quân quá lớn","Bước chân đều tạo ngoại lực tuần hoàn; nếu tần số bước chân gần tần số riêng của cầu thì biên độ dao động của cầu rất lớn.","SGK Bài 6"],
+[3,"TH","Xe buýt dừng ở bến nhưng không tắt máy, thân xe vẫn rung. Dao động của thân xe là:","Dao động cưỡng bức","Dao động tắt dần","Động cơ đang chạy tác dụng ngoại lực tuần hoàn lên thân xe nên thân xe dao động cưỡng bức với tần số của động cơ.","SGK Bài 6"],
+
+[4,"NB","Bước sóng là:","Khoảng cách giữa hai điểm gần nhau nhất trên phương truyền sóng dao động cùng pha","Khoảng cách giữa một ngọn sóng và một lõm sóng liền kề","Bước sóng là khoảng cách giữa hai ngọn sóng liên tiếp. Ngọn sóng và lõm sóng liền kề chỉ cách nhau λ/2.","SGK Bài 8, tr. 34"],
+[4,"NB","Hệ thức giữa bước sóng λ, tốc độ truyền sóng v, chu kì T và tần số f:","λ = vT = v/f","λ = v·f","Trong một chu kì sóng truyền được một bước sóng: λ = vT, mà T = 1/f nên λ = v/f.","SGK Bài 8, tr. 35"],
+[4,"TH","Khi sóng truyền trên mặt nước, các phần tử nước:","Chỉ dao động tại chỗ quanh vị trí cân bằng","Chuyển động theo sóng ra xa nguồn","Miếng xốp trên mặt nước chỉ nhấp nhô tại chỗ, không trôi ra xa: sóng truyền dao động, không đưa phần tử đi theo.","SGK Bài 8, tr. 33"],
+[4,"NB","Tốc độ truyền sóng cơ phụ thuộc vào:","Tính chất của môi trường truyền sóng","Tần số dao động của nguồn","Cùng một môi trường, đổi tần số nguồn thì v không đổi, chỉ λ thay đổi.","SGK Bài 8, tr. 34 (Em có biết)"],
+[4,"TH","Cùng một môi trường, tăng tần số của nguồn sóng thì bước sóng:","Giảm","Tăng","v không đổi, λ = v/f nên f tăng thì λ giảm.","SGK Bài 8, tr. 35"],
+[4,"NB","Sóng ngang là sóng mà các phần tử môi trường dao động:","Theo phương vuông góc với phương truyền sóng","Theo phương trùng với phương truyền sóng","Dao động trùng phương truyền sóng là sóng dọc (ví dụ sóng trên lò xo bị nén, dãn).","SGK Bài 9, tr. 37"],
+[4,"NB","Sóng âm truyền trong không khí là:","Sóng dọc","Sóng ngang","Các lớp không khí bị nén, dãn liên tiếp dọc theo phương truyền âm, giống sóng dọc trên lò xo.","SGK Bài 9, tr. 38"],
+[4,"TH","Khi sóng cơ truyền đi, sóng mang theo:","Năng lượng, không mang các phần tử môi trường đi theo","Cả năng lượng và các phần tử môi trường","Phần tử chỉ dao động tại chỗ; năng lượng dao động từ nguồn được truyền đi xa.","SGK Bài 9, tr. 38"],
+[4,"TH","Âm nghe càng cao (càng bổng) khi:","Tần số âm càng lớn","Biên độ âm càng lớn","Biên độ lớn thì âm nghe càng to; tần số lớn thì âm nghe càng cao.","SGK Bài 9, tr. 38"],
+[4,"TH","Trên mặt nước, khoảng cách giữa 5 ngọn sóng liên tiếp là 2 m. Bước sóng là:","0,5 m","0,4 m","5 ngọn sóng liên tiếp có 4 khoảng: 4λ = 2 m nên λ = 0,5 m. Chia cho 5 là đếm nhầm số khoảng.","SGK Bài 8, tr. 35–36"],
+[4,"VD","Sóng có tần số 50 Hz truyền với tốc độ 2 m/s. Hai điểm gần nhau nhất trên phương truyền sóng dao động ngược pha cách nhau:","2 cm","4 cm","λ = v/f = 200/50 = 4 cm. Hai điểm ngược pha gần nhất cách nhau λ/2 = 2 cm; 4 cm là khoảng cách hai điểm cùng pha gần nhất.","SGK Bài 8, tr. 34"],
+[4,"NB","Trong bài thực hành đo tần số sóng âm, dao động kí dùng để:","Hiển thị đồ thị u – t, đọc chu kì rồi suy ra tần số","Đo trực tiếp bước sóng của âm","Đọc số ô của một chu kì nhân với thời gian mỗi ô được T; f = 1/T.","SGK Bài 10, tr. 41–43"],
+
+[5,"NB","Sóng điện từ là:","Điện từ trường lan truyền trong không gian","Dao động của các phần tử môi trường lan truyền trong không gian","Dao động của phần tử môi trường lan truyền là sóng cơ. Sóng điện từ là điện từ trường lan truyền.","SGK Bài 11, tr. 44"],
+[5,"NB","Tốc độ của sóng điện từ trong chân không là:","3·10⁸ m/s","340 m/s","340 m/s là tốc độ âm trong không khí. Mọi sóng điện từ truyền trong chân không với c = 3·10⁸ m/s (bằng tốc độ ánh sáng).","SGK Bài 11, tr. 44"],
+[5,"TH","Khác với sóng cơ, sóng điện từ truyền được trong:","Chân không","Chỉ môi trường vật chất (rắn, lỏng, khí)","Sóng cơ cần môi trường vật chất; sóng điện từ truyền được cả trong chân không (ánh sáng Mặt Trời tới Trái Đất).","SGK Bài 11, tr. 44; Bài 9, tr. 39"],
+[5,"NB","Ánh sáng nhìn thấy có bước sóng trong chân không nằm trong khoảng:","Từ 0,38 μm đến 0,76 μm","Từ 0,76 μm đến 1 mm","Từ 0,76 μm đến 1 mm là tia hồng ngoại (Bảng 11.1).","SGK Bài 11, tr. 45, 47"],
+[5,"TH","Sắp xếp theo bước sóng GIẢM dần:","Sóng vô tuyến, hồng ngoại, ánh sáng nhìn thấy, tử ngoại, tia X","Tia X, tử ngoại, ánh sáng nhìn thấy, hồng ngoại, sóng vô tuyến","Sóng vô tuyến có bước sóng dài nhất; tia X (và tia gamma) ngắn nhất. Thứ tự thứ hai là bước sóng TĂNG dần.","SGK Bài 11, Hình 11.3, tr. 45"],
+[5,"TH","So với ánh sáng tím, ánh sáng đỏ có:","Bước sóng dài hơn, tần số nhỏ hơn","Bước sóng dài hơn, tần số lớn hơn","Đỏ ≈ 0,76 μm, tím ≈ 0,38 μm. Cùng tốc độ c nên f = c/λ: bước sóng dài hơn thì tần số nhỏ hơn.","SGK Bài 11, tr. 45"],
+[5,"VD","Sóng điện từ có tần số 100 MHz truyền trong chân không có bước sóng:","3 m","0,33 m","λ = c/f = 3·10⁸/10⁸ = 3 m (sóng vô tuyến). 0,33 m là kết quả khi lật ngược phân số f/c.","SGK Bài 11, tr. 47"],
+[5,"NB","Vật có nhiệt độ cao hơn môi trường xung quanh phát ra:","Tia hồng ngoại","Tia X","Tia X được tạo ra khi electron tốc độ cao đập vào tấm kim loại có nguyên tử lượng lớn.","SGK Bài 11, tr. 45–46"],
+
+[6,"NB","Hai nguồn kết hợp là hai nguồn dao động:","Cùng phương, cùng tần số, độ lệch pha không đổi theo thời gian","Cùng biên độ, tần số có thể khác nhau","Điều kiện giao thoa là hai nguồn kết hợp; cùng biên độ không bắt buộc, nhưng tần số phải bằng nhau.","SGK Bài 12, tr. 49"],
+[6,"TH","Hai nguồn cùng pha. Điểm M có hiệu đường đi d₂ − d₁ = 2λ. M nằm trên:","Một đường cực đại (k = 2)","Một đường cực tiểu","Hiệu đường đi bằng số nguyên lần λ thì hai sóng tới M cùng pha, M dao động mạnh nhất (cực đại).","SGK Bài 12, tr. 49"],
+[6,"TH","Hai nguồn cùng pha. Điểm M có hiệu đường đi |d₂ − d₁| = 1,5λ. M nằm trên:","Cực tiểu thứ hai (tính từ đường trung trực)","Cực tiểu thứ nhất (tính từ đường trung trực)","Cực tiểu thứ nhất ứng với |d₂ − d₁| = 0,5λ; thứ hai: 1,5λ; thứ ba: 2,5λ. Cực tiểu gọi theo thứ tự, không có cực tiểu “k = 0”.","SGK Bài 12, tr. 49"],
+[6,"TH","Trên đoạn thẳng nối hai nguồn S₁S₂, hai cực đại liên tiếp cách nhau:","λ/2","λ","Trên S₁S₂, đi một đoạn Δx thì hiệu đường đi đổi 2Δx; hai cực đại liên tiếp có hiệu đường đi hơn kém λ nên Δx = λ/2.","SGK Bài 12, tr. 51 (câu hỏi 1)"],
+[6,"NB","Hai nguồn kết hợp cùng pha. Đường trung trực của S₁S₂ là:","Một đường cực đại","Một đường cực tiểu","Mọi điểm trên trung trực có d₁ = d₂, hiệu đường đi bằng 0 (số nguyên lần λ) nên dao động cực đại.","SGK Bài 12, Hình 12.2, tr. 49"],
+[6,"NB","Trong thí nghiệm Young, khoảng vân i là:","Khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp","Khoảng cách giữa một vân sáng và vân tối liền kề","Vân sáng và vân tối liền kề chỉ cách nhau i/2.","SGK Bài 12, tr. 50"],
+[6,"NB","Công thức xác định bước sóng ánh sáng trong thí nghiệm Young:","λ = ia/D","λ = iD/a","a: khoảng cách hai khe; D: từ hai khe đến màn. Từ i = λD/a suy ra λ = ia/D.","SGK Bài 12, tr. 50"],
+[6,"VD","Thí nghiệm Young: a = 1 mm, D = 2 m, đo được i = 1,2 mm. Bước sóng ánh sáng là:","0,6 μm","2,4 mm","λ = ia/D = 1,2·10⁻³·10⁻³/2 = 0,6·10⁻⁶ m = 0,6 μm. 2,4 mm là kết quả của iD/a (đảo a và D).","SGK Bài 12, tr. 50–51"],
+[6,"TH","Đo khoảng cách giữa 6 vân sáng liên tiếp được 6 mm. Khoảng vân là:","1,2 mm","1 mm","6 vân sáng liên tiếp có 5 khoảng vân: 5i = 6 mm nên i = 1,2 mm.","SGK Bài 12, tr. 51"],
+
+[7,"NB","Sóng dừng là:","Sóng tổng hợp của sóng tới và sóng phản xạ, có các nút và bụng ở vị trí cố định","Sóng không truyền đi vì nguồn đã ngừng dao động","Hai sóng cùng biên độ, cùng bước sóng truyền ngược chiều giao thoa với nhau tạo nên sóng dừng.","SGK Bài 13, tr. 52–53"],
+[7,"NB","Trong sóng dừng, hai nút sóng liên tiếp cách nhau:","λ/2","λ","Hai nút (hoặc hai bụng) liên tiếp cách nhau λ/2; nút và bụng liền kề cách nhau λ/4.","SGK Bài 13, Hình 13.3, tr. 53"],
+[7,"NB","Điều kiện để có sóng dừng trên dây hai đầu cố định dài L:","L = nλ/2 (n = 1, 2, 3, …)","L = (2n + 1)λ/4 (n = 0, 1, 2, …)","L = (2n + 1)λ/4 dùng cho dây một đầu cố định, một đầu tự do (hoặc ống khí một đầu kín, một đầu hở).","SGK Bài 13, (13.1), tr. 53–54"],
+[7,"TH","Dây đàn hồi dài 1,2 m, hai đầu cố định, có sóng dừng với 3 bụng sóng. Bước sóng là:","0,8 m","0,4 m","3 bụng thì n = 3: L = 3λ/2 nên λ = 2L/3 = 0,8 m. 0,4 m chỉ là λ/2 (chiều dài một bó sóng).","SGK Bài 13, tr. 53–54"],
+[7,"TH","Trong ống sáo (cột khí một đầu kín, một đầu hở) có sóng dừng, tại đầu hở là:","Bụng sóng","Nút sóng","Đầu kín là nút, đầu hở (đầu tự do) là bụng, nên L = (2n + 1)λ/4.","SGK Bài 13, Hình 13.7, tr. 54"],
+[7,"TH","Dây đàn dài L, hai đầu cố định, tốc độ sóng trên dây v. Tần số âm cơ bản dây phát ra là:","f = v/(2L)","f = v/(4L)","Âm cơ bản ứng với 1 bụng: λ = 2L nên f = v/(2L). v/(4L) là âm cơ bản của ống một đầu kín, một đầu hở.","SGK Bài 13, tr. 53"],
+[7,"TH","Đo tốc độ âm bằng ống cộng hưởng: hai vị trí liên tiếp của pit-tông cho âm to nhất cách nhau:","λ/2","λ","Hai lần cộng hưởng liên tiếp: chiều dài cột khí hơn kém nhau λ/2, nên d = l₂ − l₁ = λ/2 và v = 2df.","SGK Bài 15, tr. 58–59"],
+[7,"VD","Thực hành với âm thoa 440 Hz, đo được l₂ − l₁ = 38 cm. Tốc độ truyền âm đo được là:","≈ 334 m/s","≈ 167 m/s","λ = 2(l₂ − l₁) = 0,76 m; v = λf = 0,76·440 ≈ 334 m/s. 167 m/s là khi lấy nhầm λ = l₂ − l₁.","SGK Bài 15, tr. 58–59"],
+
+/* thẻ đọc đồ thị (hình tự vẽ, số liệu nằm đúng trên lưới) */
+[0,"NB","Đồ thị li độ – thời gian của một vật dao động điều hoà. Biên độ dao động là:","4 cm","8 cm","Biên độ là li độ cực đại: đỉnh đồ thị ở 4 cm. 8 cm là khoảng từ đỉnh xuống đáy (2A), bằng chiều dài quỹ đạo.","SGK Bài 2, đồ thị x – t","xt"],
+[0,"TH","Cũng đồ thị đó: chu kì dao động là:","0,4 s","0,2 s","Hai đỉnh liên tiếp ở t = 0 và t = 0,4 s nên T = 0,4 s. 0,2 s là khoảng từ đỉnh tới đáy liền kề (T/2).","SGK Bài 2, đồ thị x – t","xt"],
+[0,"VD","Đồ thị li độ – thời gian của một vật dao động điều hoà x = 3cos(ωt + φ) (cm). Pha ban đầu φ là:","π/2","−π/2","Lúc t = 0: x = 0 và ngay sau đó x giảm (vật đi theo chiều âm). x = 3cos φ = 0 và v = −3ωsin φ < 0 nên sin φ > 0, φ = π/2. φ = −π/2 ứng với vật qua VTCB theo chiều dương.","SGK Bài 2, đồ thị x – t","xtpha"],
+[0,"TH","Đồ thị li độ – thời gian của hai dao động (1) và (2) cùng chu kì. Dao động (1) so với dao động (2):","Sớm pha π/2","Trễ pha π/2","(1) đạt cực đại lúc t = 0; (2) đạt cực đại muộn hơn 0,2 s = T/4 (T = 0,8 s). Dao động nào đạt cực đại trước thì sớm pha: (1) sớm pha π/2 so với (2).","SGK Bài 2, độ lệch pha","xt2"],
+[1,"TH","Đồ thị vận tốc – thời gian của một vật dao động điều hoà. Lúc t = 0 vật đang:","Qua vị trí cân bằng theo chiều dương","Ở biên dương","Lúc t = 0, v = +10π cm/s là giá trị cực đại: vật ở VTCB và đi theo chiều dương. Đây là đồ thị v – t, không phải x – t, nên đỉnh đồ thị không phải là biên.","SGK Bài 3, đồ thị v – t","vt"],
+[1,"VD","Đồ thị gia tốc a theo li độ x của một vật dao động điều hoà. Tần số góc của dao động là:","10 rad/s","100 rad/s","a = −ω²x: tại x = 4 cm, a = −400 cm/s² nên ω² = 400/4 = 100, ω = 10 rad/s. 100 là ω², chưa lấy căn.","SGK Bài 3, a = −ω²x","ax"],
+[2,"VD","Đồ thị thế năng Wt theo li độ x và cơ năng W của một vật dao động điều hoà. Tại li độ x = 2 cm, động năng của vật là:","0,06 J","0,02 J","Đọc đồ thị: W = 0,08 J; tại x = 2 cm, Wt = 0,02 J. Wđ = W − Wt = 0,08 − 0,02 = 0,06 J. 0,02 J là thế năng tại đó.","SGK Bài 5, Bài 7","wx"],
+[2,"TH","Đồ thị động năng Wđ và thế năng Wt theo thời gian của một vật dao động điều hoà. Chu kì dao động của vật là:","0,4 s","0,2 s","Hai đỉnh liên tiếp của Wt cách nhau 0,2 s: đó là chu kì của động năng, thế năng (bằng T/2). Chu kì dao động T = 2·0,2 = 0,4 s.","SGK Bài 5","wt"],
+[3,"NB","Đồ thị li độ – thời gian bên biểu diễn loại dao động nào?","Dao động tắt dần","Dao động cưỡng bức","Biên độ (đường nét đứt bao ngoài) giảm dần theo thời gian, trong khi khoảng thời gian giữa hai đỉnh liên tiếp gần như không đổi (1 s).","SGK Bài 6","tat"],
+[3,"TH","Đồ thị biên độ dao động cưỡng bức theo tần số f của ngoại lực. Khi tăng f từ 6 Hz lên 9 Hz thì biên độ dao động cưỡng bức:","Giảm","Tăng","Biên độ lớn nhất khi f = f₀ = 5 Hz (cộng hưởng). Từ 6 Hz lên 9 Hz, f càng xa f₀ nên biên độ giảm; tần số ngoại lực lớn hơn không có nghĩa là biên độ lớn hơn.","SGK Bài 6, cộng hưởng","ch"],
+[4,"NB","Hình dạng một sợi dây có sóng ngang truyền qua tại một thời điểm. Bước sóng là:","12 cm","6 cm","Hai ngọn sóng liên tiếp ở x = 3 cm và x = 15 cm nên λ = 12 cm. 6 cm là khoảng từ ngọn sóng đến lõm sóng liền kề (λ/2).","SGK Bài 8, Hình 8.2, tr. 33","ux"],
+[4,"VD","Cũng hình đó, sóng truyền theo chiều dương Ox. Tại thời điểm này, phần tử dây tại M đang:","Đi lên","Đi xuống","Sóng truyền sang phải nên ngọn sóng ở bên trái M (x = 3 cm) sắp truyền tới M: M sắp lên tới vị trí cao, tức đang đi lên. Cách nhớ: phần tử lặp lại trạng thái của phần tử đứng trước nó (phía nguồn).","SGK Bài 8, Hình 8.3, tr. 33–34","ux"],
+[4,"TH","Đồ thị li độ u theo thời gian t của MỘT phần tử môi trường có sóng truyền qua. Khoảng cách giữa hai đỉnh liên tiếp trên đồ thị này cho biết:","Chu kì sóng T = 4 ms","Bước sóng λ = 4 mm","Trục ngang là thời gian nên khoảng giữa hai đỉnh là chu kì (4 ms), không phải bước sóng. Bước sóng đọc trên đồ thị u – x (trục ngang là vị trí).","SGK Bài 8, Hình 8.4, tr. 35","ut"],
+[4,"TH","Màn hình dao động kí khi đo tần số âm (mỗi ô ngang ứng với 1 ms). Tần số của âm là:","250 Hz","500 Hz","Một chu kì (từ đỉnh này đến đỉnh kế) chiếm 4 ô nên T = 4 ms, f = 1/T = 250 Hz. 500 Hz là khi lấy nhầm nửa chu kì (2 ô) làm T.","SGK Bài 8, Hình 8.4; Bài 10","ddk"],
+[7,"TH","Sóng dừng trên dây dài 60 cm, hai đầu cố định như hình. Bước sóng là:","40 cm","20 cm","Dây có 3 bụng (3 bó sóng): L = 3λ/2 nên λ = 2·60/3 = 40 cm. 20 cm là chiều dài một bó sóng (λ/2), tức khoảng cách hai nút liên tiếp.","SGK Bài 13, (13.1), tr. 53","sd"],
+[6,"VD","Giao thoa hai nguồn cùng pha S₁, S₂ (nét liền: cực đại; nét đứt: cực tiểu). Điểm M có hiệu đường đi |d₁ − d₂| bằng:","1,5λ","2λ","Tính từ trung trực sang phía S₂: cực tiểu thứ nhất (0,5λ), cực đại (λ), cực tiểu thứ hai (1,5λ). M nằm trên cực tiểu thứ hai nên |d₁ − d₂| = 1,5λ. 2λ là cực đại kế tiếp.","SGK Bài 12, Hình 12.2, tr. 49","gt"]
+];
+
+function tex(s){
+  return s.replace(/\$([^$]+)\$/g,function(_,m){return katex.renderToString(m,{throwOnError:false})});
+}
+var KEY="k11-the-lt-v1",prog={},fil="all",unit=-1,list=[],pos=0,order=null,swap={},ans={};
+try{prog=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(prog))}catch(e){}}
+/* điểm quá trình (chỉ khi mở từ phòng làm bài): số thẻ đúng ngay lần đầu trong cả bộ thẻ (gồm thẻ đồ thị) */
+function diemQT(){
+  if(!window.DiemQT||!DiemQT.on)return;
+  var a=0;
+  C.forEach(function(c,i){if(prog[i]==="ok")a++});
+  DiemQT.gui("the",a,C.length,"Thẻ lí thuyết");
+}
+function build(){
+  list=[];
+  C.forEach(function(c,i){
+    if(unit>=0&&c[0]!==unit)return;
+    if(fil==="chua"&&prog[i]==="ok")return;
+    if(fil==="dothi"&&!c[7])return;
+    list.push(i);
+  });
+  if(order)list.sort(function(a,b){return order[a]-order[b]});
+  else list.sort(function(a,b){return C[a][0]-C[b][0]||a-b});
+  if(pos>=list.length)pos=Math.max(0,list.length-1);
+  show();
+}
+function opts(i){
+  if(swap[i]===undefined)swap[i]=Math.random()<.5;
+  var c=C[i];
+  return swap[i]?[{t:c[4],r:false},{t:c[3],r:true}]:[{t:c[3],r:true},{t:c[4],r:false}];
+}
+function show(){
+  var box=document.getElementById("cardbox");
+  var done=Object.keys(prog).filter(function(k){return prog[k]==="ok"}).length;
+  document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(list.length?pos+1:0)+"</b>/"+list.length;
+  if(!list.length){box.innerHTML='<div class="card"><div class="q">Không còn thẻ nào ở bộ lọc này.</div></div>';return}
+  var i=list[pos],c=C[i],u=UNITS[c[0]],o=opts(i),L=["A","B"];
+  var h='<div class="card" style="--c:'+u.c+'"><div class="meta"><span class="tag" style="background:'+u.c+'">'+u.n+'</span><span class="lv">'+c[1]+'</span>'+(c[7]?'<span>📈 đọc đồ thị</span>':'')+'<span>'+(prog[i]==="ok"?"✓ từng trả lời đúng":prog[i]==="no"?"✗ từng trả lời sai":"")+'</span></div>';
+  h+='<div class="q">'+tex(c[2])+'</div>';
+  if(c[7])h+='<div class="fig">'+FIG[c[7]]()+'</div>';
+  h+='<div class="opts">';
+  o.forEach(function(x,k){h+='<button class="opt" data-k="'+k+'"><b class="l">'+L[k]+'</b><span>'+tex(x.t)+'</span></button>'});
+  h+='</div><div id="fb"></div></div>';
+  box.innerHTML=h;
+  box.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){pick(+b.dataset.k)}});
+  if(ans[i]!==undefined)pick(ans[i],true);
+}
+function pick(k,again){
+  if(!list.length)return;
+  var i=list[pos],c=C[i],o=opts(i),good=o[k].r;
+  var bs=document.querySelectorAll(".opt");
+  bs.forEach(function(b,j){b.disabled=true;if(o[j].r)b.classList.add("right");else if(j===k)b.classList.add("wrong")});
+  document.getElementById("fb").innerHTML='<div class="fb '+(good?'ok':'no')+'"><div class="kq">'+(good?'✓ Chính xác!':'✗ Chưa đúng, đáp án là '+(o[0].r?'A':'B')+'.')+'</div>'+tex(c[5])+'<div class="ref">'+c[6]+'</div></div>';
+  if(!again){ans[i]=k;prog[i]=good?"ok":"no";save();diemQT();
+    var done=Object.keys(prog).filter(function(x){return prog[x]==="ok"}).length;
+    document.getElementById("stat").innerHTML="Trả lời đúng <b>"+done+"</b>/"+C.length+" thẻ · đang xem <b>"+(pos+1)+"</b>/"+list.length;
+    /* trả lời đúng thì tự chuyển sang thẻ kế sau 1,8 giây; sai thì ở lại để đọc lời giải, bấm Sau để đi tiếp */
+    if(good){document.querySelector("#fb .fb").insertAdjacentHTML("beforeend",'<div class="ref">➡️ Đúng rồi, tự chuyển sang thẻ kế…</div>');
+      clearTimeout(tmAuto);tmAuto=setTimeout(function(){if(list[pos]===i)go(1)},1800);}}
+}
+var tmAuto=0;
+function go(d){if(!list.length)return;clearTimeout(tmAuto);pos=(pos+d+list.length)%list.length;show()}
+document.getElementById("next").onclick=function(){go(1)};
+document.getElementById("prev").onclick=function(){go(-1)};
+document.getElementById("shuf").onclick=function(){order=C.map(Math.random);pos=0;build()};
+document.getElementById("reset").onclick=function(){if(confirm("Xoá toàn bộ tiến độ?")){prog={};ans={};swap={};save();build()}};
+document.getElementById("print").onclick=function(){window.print()};
+document.querySelectorAll("#opts button[data-f]").forEach(function(bt){bt.onclick=function(){
+  document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.remove("on")});bt.classList.add("on");fil=bt.dataset.f;pos=0;build()}});
+document.addEventListener("keydown",function(e){
+  var k=e.key.toLowerCase();
+  if(k==="arrowright")go(1);else if(k==="arrowleft")go(-1);
+  else if((k==="a"||k==="b")&&!document.querySelector(".opt:disabled"))pick(k==="a"?0:1);
+});
+var ub=document.getElementById("units");
+["Tất cả"].concat(UNITS.map(function(u){return u.n})).forEach(function(n,k){
+  var b=document.createElement("button");b.textContent=n;if(k===0)b.className="on";
+  b.onclick=function(){ub.querySelectorAll("button").forEach(function(x){x.classList.remove("on")});b.className="on";unit=k-1;pos=0;build()};
+  ub.appendChild(b)});
+/* bảng in: câu hỏi, hai phương án, đáp án đúng */
+(function(){
+  var h='<table class="in"><tr><th style="width:30px">TT</th><th style="width:50%">Câu hỏi (chọn A hoặc B)</th><th>Đáp án và giải thích</th></tr>',last=-1,n=0;
+  C.map(function(c,i){return i}).sort(function(a,b){return C[a][0]-C[b][0]||a-b}).forEach(function(i){var c=C[i];
+    if(c[0]!==last){h+='<tr><td class="u" colspan="3">'+UNITS[c[0]].n+'</td></tr>';last=c[0]}
+    n++;
+    var a=(n%2)?c[3]:c[4],b=(n%2)?c[4]:c[3],right=(n%2)?"A":"B";
+    h+='<tr><td>'+n+'</td><td>'+tex(c[2])+(c[7]?'<br>'+FIG[c[7]]():'')+'<br><b>A.</b> '+tex(a)+'<br><b>B.</b> '+tex(b)+'</td><td><b>'+right+'.</b> '+tex(c[3])+'<br>'+tex(c[5])+' <i>['+c[6]+']</i></td></tr>';
+  });
+  document.getElementById("inbody").innerHTML=h+'</table>';
+})();
+/* mở bằng ...?dothi (nút "Đọc đồ thị và hình" trong phòng) thì vào thẳng bộ lọc "Chỉ thẻ đồ thị" */
+if(/[?&]dothi\b/.test(location.search)){fil="dothi";
+  document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.toggle("on",x.dataset.f==="dothi")})}
+build();
+diemQT();
+</script>
+<!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
+<!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
+<!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
+</body>
+</html>
