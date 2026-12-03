@@ -8,6 +8,17 @@ const root = path.join(__dirname, '..', 'nguon');
 const t = fs.readFileSync(src, 'utf8');
 
 const nd = JSON.parse(/<script type="application\/json" id="nd">([\s\S]*?)<\/script>/.exec(t)[1]);
+/* Sửa câu hỏi theo phiếu (SUA_TREN_MANG.md): trang gốc của giáo viên chưa sửa nên phải áp lại mỗi lần dựng, nếu không sẽ bị xóa.
+   Mỗi mục: [mã chương, mã câu, đoạn cuối câu cũ, đoạn cuối câu mới, ghi chú] */
+const SUA_CAU = [
+  ['12-2', 'B8-TN2', 'các hạt khói chuyển động', 'các hạt khói chuyển động như thế nào?', 'phiếu #2 (18/11/2026): câu hỏi thiếu "như thế nào?"'],
+];
+for (const [mc, id, cu, moi, gc] of SUA_CAU) {
+  if (mc !== ma) continue;
+  let thay = 0;
+  for (const b of nd.bai) for (const c of b.cau_hoi) if (c.id === id && typeof c.de === 'string' && c.de.endsWith(cu)) { c.de = c.de.slice(0, c.de.length - cu.length) + moi; thay++; }
+  console.log(thay ? '  sửa câu ' + id + ': ' + gc : '  KHÔNG thấy câu cần sửa ' + id + ' (đã sửa hoặc trang gốc đổi): ' + gc);
+}
 let moDau = {};
 const md = /var MO_DAU = (\{[\s\S]*?\});/.exec(t);
 if (md) moDau = Function('return ' + md[1])();

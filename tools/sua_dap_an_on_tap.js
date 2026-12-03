@@ -1,7 +1,25 @@
 /* Sửa đáp án trong trang Ôn tập / Bài giảng K12 Chương II (dữ liệu "Mở rộng ôn tập" nhúng trong trang, nguồn .docx của giáo viên).
    Dùng chung cho tools/build_on_tap.js và tools/build_bai_giang.js (tự áp khi dựng lại), hoặc chạy riêng trên trang đã dựng:
      node tools/sua_dap_an_on_tap.js on-tap/k12-chuong2.html bai-giang/k12-chuong2.html
-   Mỗi mục: [ghi chú, đoạn cũ, đoạn mới]. Đoạn nằm trong khối JSON nên dấu " được viết là \". */
+   Mỗi mục: [ghi chú, đoạn cũ, đoạn mới]. Đoạn nằm trong khối JSON nên dấu " được viết là \".
+   Sửa ẢNH nhúng (trang gốc của giáo viên chỉ có ảnh cũ): khai báo ở ANH, ảnh mới để trong tools/sua_anh_on_tap/. */
+const fs = require('fs'), path = require('path'), crypto = require('crypto');
+const ANH = [
+  { gc: 'K12 Bài 12, ảnh slide 12 (khoá "12"): "căn quần phương" -> "căn quân phương" (02/12/2026, SUA_TREN_MANG.md)',
+    cu: '593d6ee8f892baf1',   // 16 kí tự đầu của SHA-1 của cả chuỗi data:image/jpeg;base64,... trong trang gốc
+    tep: 'sua_anh_on_tap/k12_pp12_slide12.jpg' },
+];
+function suaAnh(h, ten) {
+  const re = /data:image\/jpeg;base64,[A-Za-z0-9+\/=]+/g;
+  for (const a of ANH) {
+    const moi = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(__dirname, a.tep)).toString('base64');
+    let n = 0;
+    h = h.replace(re, m => (crypto.createHash('sha1').update(m).digest('hex').slice(0, 16) === a.cu ? (n++, moi) : m));
+    if (n) console.log('  sửa ảnh (' + n + ' chỗ):', a.gc, ten ? '· ' + ten : '');
+    else if (!h.includes(moi)) console.log('  KHÔNG thấy ảnh cần sửa:', a.gc, ten ? '· ' + ten : '');
+  }
+  return h;
+}
 const SUA = [
   ['SBT Vật lí 12 KNTT câu 1.3 (Mở rộng Bài 8, câu 6: hai chất khí trộn lẫn): đáp án (1), (2) và (3) = D, không phải B',
     '<div class=\\"mo ok\\"><b>B.</b><span>(2) và (3).</span></div><div class=\\"mo\\"><b>C.</b><span>(3) và (1).</span></div><div class=\\"mo\\"><b>D.</b><span>cả (1), (2) và (3).</span>',
@@ -20,6 +38,7 @@ function chuyenHinhB11(h, ten) {
 }
 function sua(h, ten) {
   h = chuyenHinhB11(h, ten);
+  h = suaAnh(h, ten);
   for (const [gc, cu, moi] of SUA) {
     const n = h.split(cu).length - 1;
     if (n) { h = h.split(cu).join(moi); console.log('  sửa (' + n + ' chỗ):', gc, ten ? '· ' + ten : ''); }
