@@ -4,7 +4,7 @@
    Chỉ gửi tới địa chỉ phòng có trong danh sách OK. Điểm do trang tự chấm trong trình duyệt của em, phòng chỉ nhận và giữ số lớn nhất.
    Dùng:  DiemQT.gui('the', số đúng, tổng)   (mode: the | dothi | bang | keo) */
 (function () {
-  var OK = ['https://phong-on-tap-chuong-1-2.onrender.com', 'http://localhost:3100', 'http://127.0.0.1:3100'];
+  var OK = ['https://phong-on-tap-chuong-1-2.onrender.com', 'https://phong-lam-bai-li10.onrender.com', 'https://phong-lam-bai-li11.onrender.com', 'http://localhost:3100', 'http://127.0.0.1:3100'];
   var KEY = 'diemqt-phong', room = '', sid = '', ten = '';
   function doc(s) { var o = {}; String(s || '').replace(/^#/, '').split('&').forEach(function (p) { var i = p.indexOf('='); if (i > 0) o[p.slice(0, i)] = decodeURIComponent(p.slice(i + 1)); }); return o; }
   var h = doc(location.hash);
