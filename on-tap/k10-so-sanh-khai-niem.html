@@ -53,7 +53,7 @@ body.ln .sec{display:none}
 body.ln .sec.hien{display:block}
 body.ln #mucluc,body.ln .giong,body.ln .sam{display:none}
 /* đang luyện: học sinh chỉ thấy tiến độ và bảng, không thấy dải tiêu đề và các nút chế độ/in (xem tất cả bảng thì vẫn đủ) */
-body.ln header.top,body.ln .btns{display:none}
+body.ln header.top{display:none}
 body.ln .wrap{padding-top:16px}
 .btns button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tien{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:12px 0;font-size:16px}
@@ -63,11 +63,11 @@ body.ln .wrap{padding-top:16px}
 .tk{font-size:16px}
 .goc{cursor:pointer}
 .goc:hover table{outline:2px solid var(--c);outline-offset:2px}
+.hinh{margin:12px 0 2px;text-align:center}.hinh svg{max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
 .goiy{margin:6px 0 2px;color:var(--c);font-weight:600;font-size:14.5px}
 .anchu{background:#f3efe6;border-radius:10px;padding:12px 14px;color:var(--muted);margin:8px 0}
 .dem{margin-top:10px;background:#fff7e0;border-left:5px solid #d97706;border-radius:10px;padding:10px 14px;font-size:15.5px}
 .dem button{font:inherit;font-size:13.5px;margin-left:8px;border:1px solid #d97706;background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer}
-@media print{body.ln .sec{display:block!important}.tien,.tongket{display:none!important}.goc.an{display:block!important}.anchu,.dem{display:none!important}}
 .lp .hd{margin:0 0 8px;color:var(--muted);font-size:14.5px}
 td.slot{min-width:130px;height:54px;background:#fcfbf7;border:2px dashed #cfc7b4;padding:4px}
 td.slot.dung{border:2px solid var(--ok);background:var(--okbg)}
@@ -84,13 +84,37 @@ td.slot .the{border-width:1px;font-size:14px}
 .kq{font-weight:600;font-size:15px}
 .btns{margin:14px 0}
 .btns button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;cursor:pointer}
+/* bản in (dựng sẵn ở #inbody, ẩn trên màn hình) */
+#inbody{display:none}
+.ib-dau{margin:0 0 8px;border-bottom:1.5px solid #000;padding-bottom:6px}
+.ib-td{font-size:16px;font-weight:800;line-height:1.3}
+.ib-ld{font-size:11.5px;margin-top:2px}
+.ib-ten{margin-top:10px;font-size:13px;display:flex;gap:6px;align-items:flex-end}
+.ib-ten i{flex:1;border-bottom:1px dotted #000;height:15px}.ib-ten i.ng{flex:0 0 130px}
+.ib-hd{font-size:11.5px;font-style:italic;margin-top:5px}
+.ib-sec{break-inside:avoid;page-break-inside:avoid;margin:0 0 12px}
+.ib-sec h2{font-size:14px;margin:0 0 1px}
+.ib-sec .sub{font-size:11.5px;font-style:italic;margin:0 0 4px;color:#000}
+#inbody table{table-layout:fixed;font-size:11.5px;width:100%}
+#inbody th,#inbody td{border:1px solid #555;padding:4px 7px;background:#fff;color:#000}
+#inbody th:first-child{width:24%}
+#inbody td.k{background:#fff}
+#inbody td.o{height:34px}
+#inbody td.rong{text-align:center;color:#555}
+#inbody .giong,#inbody .sam{display:block;background:#fff;border:0;border-left:3px solid #000;border-radius:0;padding:3px 10px;margin:5px 0;font-size:11.5px}
+#inbody .sam b{color:#000}
+#inbody .hinh{margin:5px 0}#inbody .hinh svg{width:78%;border:0;padding:0}
+#inbody .ref{font-size:10.5px;color:#333;margin-top:3px}
+.ib-nhom{margin-top:6px;font-size:11.5px}
+.ib-pool{display:flex;flex-wrap:wrap;gap:5px 6px;margin-top:4px}
+.ib-pool span{border:1.2px solid #000;border-radius:6px;padding:2px 8px;background:#fff}
+@page{size:A4;margin:12mm 11mm}
 @media print{
-  body{background:#fff;font-size:12px}
-  header.top{background:#fff;color:#000;padding:0}
-  .bar,.luyen,.btns,.goiy{display:none!important}
-  .sec{box-shadow:none;break-inside:avoid;margin:8px 0;padding:10px 14px}
-  .wrap{max-width:none;padding:0}
-  table{font-size:11.5px}
+  body{background:#fff;color:#000;font-size:12px}
+  body>*:not(#inbody){display:none!important}
+  #inbody{display:block}
+  .inban{display:none}
+  body:not(.in-co) #banKhong,body.in-co #banCo{display:block}
 }
 </style>
 <script src="diem_qt.js"></script>
@@ -103,7 +127,7 @@ td.slot .the{border-width:1px;font-size:14px}
 </div></header>
 <div class="wrap">
   <div class="bar" id="mucluc"></div>
-  <div class="btns"><button id="mL" class="on">✋ Luyện ghép từng bảng</button> <button id="mX">📖 Xem tất cả bảng để ôn</button> <button onclick="window.print()">In các bảng so sánh</button></div>
+  <div class="btns"><button id="mL" class="on">✋ Luyện ghép từng bảng</button> <button id="mX">📖 Xem tất cả bảng để ôn</button> <button id="inKhongNut">🖨 In không đáp án</button> <button id="inCoNut">🖨 In có đáp án</button></div>
   <div id="tien" class="tien" hidden></div><div id="tong" class="tongket" hidden></div>
   <div id="noidung"></div>
 </div>
@@ -136,7 +160,7 @@ var D=[
        ["Đi một vòng về chỗ cũ","Bằng chiều dài vòng đã đi","Bằng 0"]],
  giong:"Cùng đơn vị mét; có độ lớn bằng nhau khi vật chuyển động thẳng, không đổi chiều.",
  nham:"Dùng quãng đường thay cho độ dịch chuyển khi vật đổi chiều chuyển động. Khi đó s lớn hơn độ lớn của d.",
- r:"SGK Bài 4"},
+ r:"SGK Bài 4",h:"sd"},
 {t:"Tốc độ và vận tốc",c:"#b45309",s:"Chia quãng đường hay chia độ dịch chuyển cho thời gian",
  cot:["","Tốc độ","Vận tốc"],
  hang:[["Loại đại lượng","Vô hướng","Vectơ, cùng hướng với độ dịch chuyển"],
@@ -155,7 +179,7 @@ var D=[
        ["Chuyển động thẳng biến đổi đều","Đường cong parabol","Đường thẳng xiên"]],
  giong:"Đều có trục hoành là thời gian; đều đọc số liệu tại những điểm nằm đúng trên vạch lưới.",
  nham:"Thấy đoạn nằm ngang là nói vật đứng yên mà không xem trục tung. Đoạn nằm ngang trên đồ thị v–t là vật chuyển động thẳng đều.",
- r:"SGK Bài 7, 9"},
+ r:"SGK Bài 7, 9",h:"dt"},
 {t:"Chuyển động nhanh dần và chậm dần",c:"#be123c",s:"Xét dấu của tích a·v, không chỉ dấu của a",
  cot:["","Nhanh dần đều","Chậm dần đều"],
  hang:[["Độ lớn vận tốc","Tăng đều theo thời gian","Giảm đều theo thời gian"],
@@ -164,7 +188,7 @@ var D=[
        ["Hợp lực tác dụng","Cùng hướng chuyển động","Ngược hướng chuyển động"]],
  giong:"Cả hai đều có gia tốc không đổi; dùng chung ba công thức v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad.",
  nham:"Cho rằng a > 0 là nhanh dần, a < 0 là chậm dần. Dấu của a phụ thuộc chiều dương đã chọn; vật đi theo chiều âm mà nhanh dần thì a < 0.",
- r:"SGK Bài 8, 9"},
+ r:"SGK Bài 8, 9",h:"nc"},
 {t:"Ném ngang: hai chuyển động thành phần",c:"#0369a1",s:"Phân tích theo phương ngang và phương thẳng đứng",
  cot:["","Phương ngang (Ox)","Phương thẳng đứng (Oy)"],
  hang:[["Dạng chuyển động","Thẳng đều","Rơi tự do"],
@@ -174,7 +198,7 @@ var D=[
        ["Dùng để tính","Tầm xa L = v₀t","Thời gian rơi t = √(2H/g)"]],
  giong:"Hai chuyển động xảy ra đồng thời, độc lập với nhau, cùng thời gian t.",
  nham:"Cho rằng ném càng mạnh thì rơi càng lâu. Thời gian rơi chỉ phụ thuộc độ cao H; v₀ chỉ làm tăng tầm xa.",
- r:"SGK Bài 12, tr. 49–51"},
+ r:"SGK Bài 12, tr. 49–51",h:"nn"},
 {t:"Tổng hợp lực và phân tích lực",c:"#1d4ed8",s:"Hai phép ngược nhau, cùng dùng quy tắc hình bình hành",
  cot:["","Tổng hợp lực","Phân tích lực"],
  hang:[["Làm gì","Thay nhiều lực bằng một hợp lực","Thay một lực bằng hai lực thành phần"],
@@ -183,7 +207,7 @@ var D=[
        ["Ví dụ","Hai tàu kéo cùng kéo một tàu hàng","Trọng lực trên mặt nghiêng: P sin α và P cos α"]],
  giong:"Lực thay thế phải có tác dụng giống hệt các lực ban đầu; đều theo quy tắc hình bình hành.",
  nham:"Cộng độ lớn F = F₁ + F₂ cho mọi trường hợp (chỉ đúng khi hai lực cùng chiều), và viết ngược P sin α với P cos α trên mặt nghiêng.",
- r:"SGK Bài 13"},
+ r:"SGK Bài 13",h:"th"},
 {t:"Hai lực cân bằng và cặp lực – phản lực",c:"#6d28d9",s:"Đều cùng giá, cùng độ lớn, ngược chiều",
  cot:["","Hai lực cân bằng","Lực và phản lực"],
  hang:[["Đặt vào","Cùng một vật","Hai vật khác nhau"],
@@ -193,7 +217,7 @@ var D=[
        ["Sách nằm yên trên bàn","Trọng lực P và lực đỡ N của bàn lên sách","Lực N của bàn lên sách và lực sách ép lên bàn"]],
  giong:"Cả hai cặp đều gồm hai lực cùng giá, cùng độ lớn, ngược chiều.",
  nham:"Cho rằng trọng lực P và lực đỡ N là cặp lực – phản lực. Hai lực này cùng đặt vào quyển sách nên là hai lực cân bằng; phản lực của P là lực sách hút Trái Đất.",
- r:"SGK Bài 13, 16"},
+ r:"SGK Bài 13, 16",h:"cb"},
 {t:"Khối lượng và trọng lượng",c:"#7e22ce",s:"Kilôgam hay niutơn",
  cot:["","Khối lượng m","Trọng lượng P"],
  hang:[["Là gì","Số đo lượng chất và mức quán tính của vật","Độ lớn của trọng lực tác dụng lên vật"],
@@ -212,8 +236,120 @@ var D=[
        ["Ví dụ","Đẩy tủ mà tủ chưa nhúc nhích","Xe phanh gấp, bánh xe trượt trên đường"]],
  giong:"Đều xuất hiện ở mặt tiếp xúc, song song với mặt tiếp xúc, cản trở chuyển động (hoặc xu hướng chuyển động).",
  nham:"Tính ma sát nghỉ bằng μN dù vật đang đứng yên. Vật đứng yên thì ma sát nghỉ bằng đúng lực đẩy; chỉ ma sát trượt mới tính bằng μN.",
- r:"SGK Bài 18, tr. 72–75"}
+ r:"SGK Bài 18, tr. 72–75",h:"ms"}
 ];
+/* ---------- hình minh hoạ (SVG tự vẽ) cho các cặp cần nhìn hình: đặt trong khối bảng gốc nên ẩn cùng bảng khi luyện ---------- */
+var HINH=(function(){
+  var F='font-family="Arial,sans-serif"';
+  function r1(x){return Math.round(x*10)/10}
+  function t(x,y,s,o){o=o||{};return '<text x="'+r1(x)+'" y="'+r1(y)+'" '+F+' font-size="'+(o.sz||13)+'" fill="'+(o.c||'#1d2330')+'"'+(o.a?' text-anchor="'+o.a+'"':'')+(o.b?' font-weight="700"':'')+(o.i?' font-style="italic"':'')+'>'+s+'</text>'}
+  function sub(a,b,r){return a+'<tspan font-size="9" dy="3">'+b+'</tspan><tspan dy="-3">'+(r||'​')+'</tspan>'}
+  function ln(x1,y1,x2,y2,c,w,da){return '<line x1="'+r1(x1)+'" y1="'+r1(y1)+'" x2="'+r1(x2)+'" y2="'+r1(y2)+'" stroke="'+c+'" stroke-width="'+(w||1.5)+'"'+(da?' stroke-dasharray="'+da+'"':'')+'/>'}
+  function ar(x1,y1,x2,y2,c,w){var dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,h=9,b=4.5,bx=x2-ux*h,by=y2-uy*h;
+    return ln(x1,y1,bx,by,c,w||2.2)+'<polygon points="'+r1(x2)+','+r1(y2)+' '+r1(bx-uy*b)+','+r1(by+ux*b)+' '+r1(bx+uy*b)+','+r1(by-ux*b)+'" fill="'+c+'"/>'}
+  function ar2(x1,y1,x2,y2,c){return ar(x1,y1,x2,y2,c,1.2)+ar(x2,y2,x1,y1,c,1.2)}
+  function svg(w,h,ww,nd,lab){return '<svg viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" data-w="'+ww+'" role="img" aria-label="'+lab+'">'+nd+'</svg>'}
+  /* ô đồ thị nhỏ: gốc (ox+28, oy+100), trục hoành dài 150, trục tung cao 85; pts theo toạ độ 0..1 */
+  function G(ox,oy,yl,pts,o){
+    var X=function(u){return ox+28+u*150},Y=function(v){return oy+100-v*85},s='';
+    var P=pts.map(function(p){return r1(X(p[0]))+','+r1(Y(p[1]))}).join(' ');
+    if(o.fill)s+='<polygon points="'+P+' '+r1(X(pts[pts.length-1][0]))+','+Y(0)+' '+r1(X(pts[0][0]))+','+Y(0)+'" fill="'+o.c+'" fill-opacity=".18"/>';
+    s+=ar(ox+28,oy+104,ox+28,oy+4,'#333',1.3)+ar(ox+24,oy+100,ox+190,oy+100,'#333',1.3);
+    s+=t(ox+18,oy+114,'O',{sz:11})+t(ox+184,oy+115,'t',{i:1})+t(ox+36,oy+13,yl,{i:1});
+    s+='<polyline points="'+P+'" fill="none" stroke="'+o.c+'" stroke-width="2.6"/>';
+    if(o.tri){var v=function(u){return pts[0][1]+(pts[1][1]-pts[0][1])*u},u1=o.tri[0],u2=o.tri[1];
+      s+=ln(X(u1),Y(v(u1)),X(u2),Y(v(u1)),'#555',1.2,'4 3')+ln(X(u2),Y(v(u1)),X(u2),Y(v(u2)),'#555',1.2,'4 3');
+      s+=t((X(u1)+X(u2))/2,Y(v(u1))+(v(u2)>v(u1)?14:-6),'Δt',{sz:12,a:'middle'})+t(X(u2)+4,(Y(v(u1))+Y(v(u2)))/2+4,o.tri[2],{sz:12})}
+    if(o.lb)s+=t(o.lb[0],o.lb[1],o.lb[2],{sz:12,c:o.c,b:1,a:'middle'});
+    s+=t(ox+108,oy+126,o.cap,{sz:13,b:1,a:'middle'});
+    return s}
+  function para(u){var a=[];for(var i=0;i<=20;i++){var x=i/20;a.push([x,.05+.85*x*x])}return a}
+  var H={};
+  H.dt=function(){var c1='#a16207',c2='#1d4ed8',s='';
+    s+=t(4,15,'Đồ thị d–t: độ dốc cho biết vận tốc',{b:1,c:c1});
+    s+=G(0,22,'d',[[0,.5],[1,.5]],{c:c1,cap:'Đứng yên: nằm ngang',lb:[108,58,'d không đổi']});
+    s+=G(205,22,'d',[[0,.1],[1,.9]],{c:c1,cap:'Thẳng đều: thẳng xiên',tri:[.3,.7,'Δd'],lb:[292,46,'v = Δd/Δt']});
+    s+=G(410,22,'d',para(),{c:c1,cap:'Biến đổi đều: parabol'});
+    s+=t(4,181,'Đồ thị v–t: độ dốc cho biết gia tốc, diện tích dưới đồ thị cho biết độ dịch chuyển',{b:1,c:c2});
+    s+=G(0,188,'v',[[0,.55],[1,.55]],{c:c2,cap:'Thẳng đều: nằm ngang',fill:1,lb:[108,258,'diện tích = d']});
+    s+=G(205,188,'v',[[0,.2],[1,.9]],{c:c2,cap:'Nhanh dần đều: xiên lên',tri:[.3,.7,'Δv'],lb:[292,212,'a = Δv/Δt']});
+    s+=G(410,188,'v',[[0,.85],[1,.15]],{c:c2,cap:'Chậm dần đều: xiên xuống',fill:1});
+    return svg(620,324,560,s,'Hình dạng đồ thị d–t và v–t')};
+  H.sd=function(){var co='#c2410c',cb='#1d4ed8',s='';
+    s+='<path d="M40 120 C 90 20, 200 10, 270 112" fill="none" stroke="'+co+'" stroke-width="2.6"/>';
+    s+=ar(40,120,270,112,cb)+'<circle cx="40" cy="120" r="4" fill="#333"/><circle cx="270" cy="112" r="4" fill="#333"/>';
+    s+=t(30,138,'A',{b:1})+t(274,130,'B',{b:1})+t(155,22,'s = độ dài đường đã đi',{c:co,b:1,a:'middle'})+t(155,108,'d (từ A đến B)',{c:cb,b:1,a:'middle'});
+    s+=t(155,162,'Đi đường cong: s lớn hơn độ lớn của d',{b:1,a:'middle'});
+    var Y0=112;s+=ar(330,Y0,612,Y0,'#333',1.3)+t(606,Y0+16,'x',{i:1});
+    [[360,'A'],[480,'B'],[570,'C']].forEach(function(p){s+=ln(p[0],Y0-5,p[0],Y0+5,'#333',1.5)+t(p[0],Y0+20,p[1],{b:1,a:'middle'})});
+    s+=ar(360,62,570,62,co)+ar(570,84,480,84,co)+t(465,56,'đi từ A đến C',{c:co,sz:12,a:'middle'})+t(525,78,'quay về B',{c:co,sz:12,a:'middle'});
+    s+=ar(360,140,480,140,cb)+t(420,135,'d',{c:cb,b:1,a:'middle'});
+    s+=t(470,162,'Đi rồi quay lại: s = AC + CB, d = AB',{b:1,a:'middle'});
+    return svg(620,172,480,s,'Quãng đường và độ dịch chuyển')};
+  H.nc=function(){var s='';
+    function xe(cx,cy,c){return '<rect x="'+(cx-45)+'" y="'+(cy-12)+'" width="90" height="24" rx="6" fill="'+c+'"/><rect x="'+(cx-25)+'" y="'+(cy-28)+'" width="44" height="18" rx="5" fill="'+c+'" fill-opacity=".75"/>'+
+      '<circle cx="'+(cx-27)+'" cy="'+(cy+14)+'" r="8" fill="#333"/><circle cx="'+(cx+27)+'" cy="'+(cy+14)+'" r="8" fill="#333"/>'}
+    [[155,1,'Nhanh dần: a cùng hướng v (a·v > 0)'],[465,-1,'Chậm dần: a ngược hướng v (a·v < 0)']].forEach(function(p){var cx=p[0];
+      s+=xe(cx,72,p[1]>0?'#15803d':'#be123c')+ar(cx-50,24,cx+60,24,'#1d4ed8')+t(cx+66,29,'v',{b:1,i:1,c:'#1d4ed8',sz:15});
+      s+=(p[1]>0?ar(cx-15,108,cx+50,108,'#d97706'):ar(cx+50,108,cx-15,108,'#d97706'))+t(cx+(p[1]>0?56:-34),113,'a',{b:1,i:1,c:'#d97706',sz:15});
+      s+=t(cx,140,p[2],{b:1,a:'middle'})});
+    s+=ln(310,8,310,146,'#ddd',1);
+    return svg(620,150,480,s,'Hướng của vận tốc và gia tốc')};
+  H.nn=function(){var s='',X=function(u){return 50+u*260},Y=function(u){return 34+u*u*150};
+    s+='<rect x="0" y="34" width="50" height="150" fill="#e7e1d3"/>'+ln(0,184,350,184,'#555',1.5);
+    var P=[];for(var i=0;i<=24;i++){var u=i/24;P.push(r1(X(u))+','+r1(Y(u)))}
+    s+='<polyline points="'+P.join(' ')+'" fill="none" stroke="#0369a1" stroke-width="2.4" stroke-dasharray="6 4"/>';
+    s+=ar(50,34,104,34,'#0369a1')+t(78,26,sub('v','0'),{b:1,i:1,c:'#0369a1',a:'middle'});
+    var u=.5,x=X(u),y=Y(u),vy=2*u*150/260*62,k=62;
+    s+=ln(x+k,y,x+k,y+vy,'#888',1,'3 3')+ln(x,y+vy,x+k,y+vy,'#888',1,'3 3');
+    s+=ar(x,y,x+k,y,'#15803d')+ar(x,y,x,y+vy,'#be123c')+ar(x,y,x+k,y+vy,'#1d2330');
+    s+=t(x+12,y-8,sub('v','x',' = ')+sub('v','0'),{sz:12,c:'#15803d',b:1})+t(x-6,y+vy/2+8,sub('v','y',' = gt'),{sz:12,c:'#be123c',b:1,a:'end'})+t(x+k+6,y+vy+4,'v',{b:1,i:1,sz:14});
+    s+=ar2(20,36,20,182,'#555')+t(12,112,'H',{b:1,i:1,a:'end'});
+    s+=ar2(50,198,310,198,'#555')+t(180,214,'L = '+sub('v','0','t'),{b:1,a:'middle'});
+    s+=t(360,40,'Phương ngang:',{b:1,c:'#15803d'})+t(360,58,'thẳng đều, '+sub('v','x',' không đổi'),{sz:12.5});
+    s+=t(360,90,'Phương thẳng đứng:',{b:1,c:'#be123c'})+t(360,108,'rơi tự do, '+sub('v','y',' tăng dần'),{sz:12.5});
+    s+=t(360,140,'Thời gian rơi chỉ do H:',{b:1})+t(360,158,'t = √(2H/g)',{sz:12.5});
+    return svg(540,222,440,s,'Quỹ đạo ném ngang và hai thành phần vận tốc')};
+  H.th=function(){var s='',cf='#be123c',c1='#1d4ed8';
+    s+=ln(190,150,250,60,'#888',1.2,'5 4')+ln(100,60,250,60,'#888',1.2,'5 4');
+    s+=ar(40,150,190,150,c1)+ar(40,150,100,60,c1)+ar(40,150,250,60,cf,2.8);
+    s+=t(190,168,sub('F','1'),{b:1,i:1,c:c1})+t(84,56,sub('F','2'),{b:1,i:1,c:c1})+t(256,58,'F',{b:1,i:1,c:cf,sz:15});
+    s+=t(150,196,'Tổng hợp: biết F₁, F₂ → hợp lực F là đường chéo',{b:1,a:'middle'});
+    var T=[330,50],R=[600,150],L=Math.hypot(R[0]-T[0],R[1]-T[1]),ux=(R[0]-T[0])/L,uy=(R[1]-T[1])/L,nx=-uy,ny=ux;
+    s+='<polygon points="'+T[0]+','+T[1]+' '+T[0]+','+R[1]+' '+R[0]+','+R[1]+'" fill="#e7e1d3" stroke="#888"/>';
+    var M=[T[0]+(R[0]-T[0])*.5,T[1]+(R[1]-T[1])*.5],C=[M[0]-nx*13,M[1]-ny*13],ang=Math.atan2(uy,ux)*180/Math.PI,P=70;
+    s+='<rect x="'+r1(C[0]-18)+'" y="'+r1(C[1]-12)+'" width="36" height="24" rx="3" fill="#94a3b8" transform="rotate('+r1(ang)+' '+r1(C[0])+' '+r1(C[1])+')"/>';
+    var A=[C[0]+ux*P*uy,C[1]+uy*P*uy],B=[C[0]+nx*P*ux,C[1]+ny*P*ux],Pe=[C[0],C[1]+P];
+    s+=ln(A[0],A[1],Pe[0],Pe[1],'#888',1.2,'5 4')+ln(B[0],B[1],Pe[0],Pe[1],'#888',1.2,'5 4');
+    s+=ar(C[0],C[1],A[0],A[1],c1)+ar(C[0],C[1],B[0],B[1],c1)+ar(C[0],C[1],Pe[0],Pe[1],cf,2.8);
+    s+=t(A[0]+6,A[1]-4,'P sin α',{b:1,sz:12,c:c1})+t(B[0]-6,B[1]+4,'P cos α',{b:1,sz:12,c:c1,a:'end'})+t(Pe[0]+6,Pe[1]+6,'P',{b:1,i:1,c:cf,sz:15});
+    var r=34;s+='<path d="M'+(R[0]-r)+' '+R[1]+' A '+r+' '+r+' 0 0 1 '+r1(R[0]-ux*r)+' '+r1(R[1]-uy*r)+'" fill="none" stroke="#333"/>'+t(R[0]-r-14,R[1]-6,'α',{i:1});
+    s+=t(465,196,'Phân tích: P là đường chéo → P sin α, P cos α',{b:1,a:'middle'});
+    return svg(620,206,520,s,'Tổng hợp lực và phân tích lực')};
+  H.cb=function(){var s='';
+    function ban(ox){return '<rect x="'+(ox+30)+'" y="94" width="240" height="12" fill="#c8b48f"/>'+'<rect x="'+(ox+45)+'" y="106" width="10" height="56" fill="#c8b48f"/><rect x="'+(ox+245)+'" y="106" width="10" height="56" fill="#c8b48f"/>'+
+      '<rect x="'+(ox+110)+'" y="72" width="80" height="22" rx="2" fill="#6d28d9" fill-opacity=".85"/>'+t(ox+150,87,'Sách',{sz:12,c:'#fff',a:'middle',b:1})}
+    s+=ban(0)+ar(150,83,150,30,'#1d4ed8')+ar(150,83,150,140,'#be123c')+t(142,36,'N',{b:1,i:1,sz:15,c:'#1d4ed8',a:'end'})+t(142,140,'P',{b:1,i:1,sz:15,c:'#be123c',a:'end'});
+    s+=t(150,186,'Cân bằng: P và N cùng đặt vào sách',{b:1,a:'middle'})+t(150,204,'P: Trái Đất hút sách · N: bàn đỡ sách',{sz:12,a:'middle'});
+    s+=ban(320)+ar(470,94,470,38,'#1d4ed8')+ar(470,94,470,150,'#15803d')+'<circle cx="470" cy="94" r="3.5" fill="#333"/>';
+    s+=t(462,44,'N',{b:1,i:1,sz:15,c:'#1d4ed8',a:'end'})+t(462,150,'N′',{b:1,i:1,sz:15,c:'#15803d',a:'end'});
+    s+=t(470,186,'Lực – phản lực: N và N′ đặt vào hai vật',{b:1,a:'middle'})+t(470,204,'N: bàn đẩy sách · N′: sách ép xuống bàn',{sz:12,a:'middle'});
+    s+=ln(310,8,310,208,'#ddd',1);
+    return svg(640,214,520,s,'Hai lực cân bằng và cặp lực – phản lực')};
+  H.ms=function(){var s='',X=function(u){return 50+u*270},Y=function(v){return 160-v*125},c='#9a3412';
+    s+=ar(50,166,50,16,'#333',1.3)+ar(44,160,340,160,'#333',1.3)+t(40,174,'O',{sz:11})+t(300,178,'F kéo',{i:1})+t(58,24,'F ma sát',{i:1});
+    s+=ln(X(0),Y(0),X(.5),Y(.75),c,2.6)+ln(X(.5),Y(.75),X(.5),Y(.6),c,1.6,'4 3')+ln(X(.5),Y(.6),X(1),Y(.6),c,2.6);
+    s+=ln(50,Y(.75),X(.5),Y(.75),'#888',1,'3 3')+ln(50,Y(.6),X(.5),Y(.6),'#888',1,'3 3')+ln(X(.5),Y(.6),X(.5),160,'#888',1,'3 3');
+    s+=t(44,Y(.75)+4,sub('F','0'),{b:1,a:'end'})+t(44,Y(.6)+4,'μN',{b:1,a:'end'});
+    s+=t(X(.3),Y(.22),'Ma sát nghỉ',{b:1,c:'#1d4ed8'})+t(X(.3),Y(.22)+16,'= F kéo',{sz:12,c:'#1d4ed8'});
+    s+=t(X(.76),Y(.6)-10,'Ma sát trượt = μN',{b:1,c:'#be123c',a:'middle'});
+    s+=t(X(.5),Y(0)+16,'bắt đầu trượt',{sz:11.5,a:'middle'});
+    s+=t(370,60,'Vật chưa trượt:',{b:1,c:'#1d4ed8'})+t(370,78,'ma sát nghỉ tăng theo F kéo,',{sz:12.5})+t(370,94,'tối đa bằng F₀',{sz:12.5});
+    s+=t(370,126,'Vật đã trượt:',{b:1,c:'#be123c'})+t(370,144,'ma sát trượt gần như không đổi',{sz:12.5});
+    return svg(580,186,460,s,'Lực ma sát theo lực kéo')};
+  return H;
+})();
+function hinh(d){return d.h?'<div class="hinh">'+HINH[d.h]()+'</div>':''}
 var MUC=["Hệ thống – ngẫu nhiên","Tuyệt đối – tỉ đối","Quãng đường – độ dịch chuyển","Tốc độ – vận tốc","Đồ thị d–t – v–t","Nhanh dần – chậm dần","Ném ngang","Tổng hợp – phân tích lực","Cân bằng – phản lực","Khối lượng – trọng lượng","Ma sát nghỉ – trượt"];
 var mu=document.getElementById("mucluc"),nd=document.getElementById("noidung");
 D.forEach(function(d,i){
@@ -221,7 +357,7 @@ D.forEach(function(d,i){
   var h='<section class="sec" id="c'+i+'" style="--c:'+d.c+'"><h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p><div class="tw goc"><table><tr>';
   d.cot.forEach(function(c){h+='<th>'+c+'</th>'});h+='</tr>';
   d.hang.forEach(function(r){h+='<tr>'+r.map(function(x,k){return k?'<td>'+x+'</td>':'<td class="k">'+x+'</td>'}).join('')+'</tr>'});
-  h+='</table></div><div class="anchu" hidden>🙈 Bảng gốc đã ẩn: hãy ghép thẻ bằng trí nhớ. Muốn xem lại bảng, bấm "Đóng phần luyện".</div><div class="goiy">👆 Bấm vào bảng để luyện: bảng hiện 10 giây rồi tự ẩn, em ghép lại từ trí nhớ.</div><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div>';
+  h+='</table>'+hinh(d)+'</div><div class="anchu" hidden>🙈 Bảng gốc đã ẩn: hãy ghép thẻ bằng trí nhớ. Muốn xem lại bảng, bấm "Đóng phần luyện".</div><div class="goiy">👆 Bấm vào bảng để luyện: bảng hiện 10 giây rồi tự ẩn, em ghép lại từ trí nhớ.</div><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div>';
   h+='<div class="luyen" data-i="'+i+'"><div class="dem" hidden></div><div class="lp" hidden></div></div>';
   h+='<div class="ref">'+d.r+'</div></section>';
   nd.insertAdjacentHTML("beforeend",h);
@@ -360,9 +496,40 @@ nd.addEventListener("hoanthanh",function(e){
     if(n--<=0){LN.i++;if(LN.i<LN.order.length)hienBang();else tongKet();return}
     LN.tm=setTimeout(tick,1000)})()});
 nd.addEventListener("lamlai",function(e){if(LN.on)batDau(e.target.closest(".sec"))});
+/* ---------- bản in, hai bản dựng sẵn khi mở trang ----------
+   có đáp án: đủ mọi bảng, mọi ô, Giống, Hay nhầm (như "Xem tất cả bảng");
+   không đáp án: giữ dòng tiêu đề và cột tiêu chí, các ô nội dung để trống; ngay dưới mỗi bảng là "các nhóm từ" (nội dung các ô trống, xáo thứ tự cố định) */
+(function(){
+  var ib=document.createElement("div");ib.id="inbody";document.body.appendChild(ib);
+  var tit=document.querySelector("header.top h1").textContent,ld=document.querySelector("header.top .lead").textContent.split(/\.\s/)[0]+".";
+  function dau(co){return '<div class="ib-dau"><div class="ib-td">'+tit+' ('+(co?'Có đáp án':'Không đáp án')+')</div><div class="ib-ld">'+ld+'</div>'+
+    (co?'':'<div class="ib-ten">Họ tên: <i></i> Lớp: <i class="ng"></i></div><div class="ib-hd">Chọn các nhóm từ in ngay dưới mỗi bảng, điền vào ô trống thích hợp (mỗi nhóm từ dùng đúng một lần; ô có dấu — để trống).</div>')+'</div>'}
+  function tron(a,seed){var b=a.slice(),s=seed*7919+13;function r(){s=(s*9301+49297)%233280;return s/233280}
+    for(var i=b.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=b[i];b[i]=b[j];b[j]=t}
+    if(b.length>1&&b.every(function(x,k){return x===a[k]}))b.push(b.shift());return b}
+  var co='',kh='';
+  D.forEach(function(d,i){
+    var tieu='<h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p>',
+        th='<tr>'+d.cot.map(function(c){return '<th>'+c+'</th>'}).join('')+'</tr>',tc='<table>'+th,tk='<table>'+th,the=[];
+    d.hang.forEach(function(r){
+      tc+='<tr>'+r.map(function(x,k){return k?(x?'<td>'+x+'</td>':'<td class="rong">—</td>'):'<td class="k">'+x+'</td>'}).join('')+'</tr>';
+      tk+='<tr>'+r.map(function(x,k){if(!k)return '<td class="k">'+x+'</td>';if(!x)return '<td class="rong">—</td>';the.push(x);return '<td class="o"></td>'}).join('')+'</tr>'});
+    co+='<section class="ib-sec">'+tieu+tc+'</table>'+hinh(d)+'<div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div><div class="ref">'+d.r+'</div></section>';
+    kh+='<section class="ib-sec">'+tieu+tk+'</table><div class="ib-nhom"><b>Các nhóm từ để điền vào bảng '+(i+1)+' ('+the.length+' ô):</b><div class="ib-pool">'+
+      tron(the,i+1).map(function(x){return '<span>'+x+'</span>'}).join('')+'</div></div><div class="ref">'+d.r+'</div></section>';
+  });
+  ib.innerHTML='<div class="inban" id="banKhong">'+dau(false)+kh+'</div><div class="inban" id="banCo">'+dau(true)+co+'</div>';
+})();
+/* nút in: gắn class lên body rồi window.print(); in xong (afterprint) bỏ class. Bản in dựng sẵn trong #inbody (ẩn trên màn hình),
+   nên thẻ/bảng đang làm, bộ lọc và tiến độ không bị đụng tới. In bằng Ctrl+P (không qua nút) thì ra bản không đáp án. */
+function inBan(co){var b=document.body;b.classList.remove("in-co","in-khong");b.classList.add(co?"in-co":"in-khong");window.print()}
+window.addEventListener("afterprint",function(){document.body.classList.remove("in-co","in-khong")});
+document.getElementById("inKhongNut").onclick=function(){inBan(false)};
+document.getElementById("inCoNut").onclick=function(){inBan(true)};
 /* mở thẳng chế độ xem tất cả bảng (cho cô): so-sanh-khai-niem.html?xem ; mặc định là luyện, học sinh chỉ thấy tiến độ và bảng */
 datCheDo(!/[?&]xem\b/.test(location.search));
 </script>
+<!--tai-word--><script src="../nguon/lib/tai_word.js" defer></script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
 <!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
 <!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>

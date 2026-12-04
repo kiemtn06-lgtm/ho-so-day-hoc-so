@@ -43,3 +43,7 @@ SGK/
 
 # Cây thư mục agent của Niu (thẻ xem nhanh cho cô, có đường dẫn máy): chỉ trên máy
 AGENT_NIU/
+
+# Bài tập K12 tách từ OneDrive (có đáp án, chỉ trên máy)
+K12/To-chuyen-mon/
+K12/Bo-de/

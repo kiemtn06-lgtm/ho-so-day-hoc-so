@@ -53,7 +53,7 @@ body.ln .sec{display:none}
 body.ln .sec.hien{display:block}
 body.ln #mucluc,body.ln .giong,body.ln .sam{display:none}
 /* đang luyện: học sinh chỉ thấy tiến độ và bảng, không thấy dải tiêu đề và các nút chế độ/in (xem tất cả bảng thì vẫn đủ) */
-body.ln header.top,body.ln .btns{display:none}
+body.ln header.top{display:none}
 body.ln .wrap{padding-top:16px}
 .btns button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tien{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:12px 0;font-size:16px}
@@ -67,7 +67,6 @@ body.ln .wrap{padding-top:16px}
 .anchu{background:#f3efe6;border-radius:10px;padding:12px 14px;color:var(--muted);margin:8px 0}
 .dem{margin-top:10px;background:#fff7e0;border-left:5px solid #d97706;border-radius:10px;padding:10px 14px;font-size:15.5px}
 .dem button{font:inherit;font-size:13.5px;margin-left:8px;border:1px solid #d97706;background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer}
-@media print{body.ln .sec{display:block!important}.tien,.tongket{display:none!important}.goc.an{display:block!important}.anchu,.dem{display:none!important}}
 .lp .hd{margin:0 0 8px;color:var(--muted);font-size:14.5px}
 td.slot{min-width:130px;height:54px;background:#fcfbf7;border:2px dashed #cfc7b4;padding:4px}
 td.slot.dung{border:2px solid var(--ok);background:var(--okbg)}
@@ -84,13 +83,36 @@ td.slot .the{border-width:1px;font-size:14px}
 .kq{font-weight:600;font-size:15px}
 .btns{margin:14px 0}
 .btns button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;cursor:pointer}
+/* bản in (dựng sẵn ở #inbody, ẩn trên màn hình) */
+#inbody{display:none}
+.ib-dau{margin:0 0 8px;border-bottom:1.5px solid #000;padding-bottom:6px}
+.ib-td{font-size:16px;font-weight:800;line-height:1.3}
+.ib-ld{font-size:11.5px;margin-top:2px}
+.ib-ten{margin-top:10px;font-size:13px;display:flex;gap:6px;align-items:flex-end}
+.ib-ten i{flex:1;border-bottom:1px dotted #000;height:15px}.ib-ten i.ng{flex:0 0 130px}
+.ib-hd{font-size:11.5px;font-style:italic;margin-top:5px}
+.ib-sec{break-inside:avoid;page-break-inside:avoid;margin:0 0 12px}
+.ib-sec h2{font-size:14px;margin:0 0 1px}
+.ib-sec .sub{font-size:11.5px;font-style:italic;margin:0 0 4px;color:#000}
+#inbody table{table-layout:fixed;font-size:11.5px;width:100%}
+#inbody th,#inbody td{border:1px solid #555;padding:4px 7px;background:#fff;color:#000}
+#inbody th:first-child{width:24%}
+#inbody td.k{background:#fff}
+#inbody td.o{height:34px}
+#inbody td.rong{text-align:center;color:#555}
+#inbody .giong,#inbody .sam{display:block;background:#fff;border:0;border-left:3px solid #000;border-radius:0;padding:3px 10px;margin:5px 0;font-size:11.5px}
+#inbody .sam b{color:#000}
+#inbody .ref{font-size:10.5px;color:#333;margin-top:3px}
+.ib-nhom{margin-top:6px;font-size:11.5px}
+.ib-pool{display:flex;flex-wrap:wrap;gap:5px 6px;margin-top:4px}
+.ib-pool span{border:1.2px solid #000;border-radius:6px;padding:2px 8px;background:#fff}
+@page{size:A4;margin:12mm 11mm}
 @media print{
-  body{background:#fff;font-size:12px}
-  header.top{background:#fff;color:#000;padding:0}
-  .bar,.luyen,.btns,.goiy{display:none!important}
-  .sec{box-shadow:none;break-inside:avoid;margin:8px 0;padding:10px 14px}
-  .wrap{max-width:none;padding:0}
-  table{font-size:11.5px}
+  body{background:#fff;color:#000;font-size:12px}
+  body>*:not(#inbody){display:none!important}
+  #inbody{display:block}
+  .inban{display:none}
+  body:not(.in-co) #banKhong,body.in-co #banCo{display:block}
 }
 </style>
 <script src="diem_qt.js"></script>
@@ -103,7 +125,7 @@ td.slot .the{border-width:1px;font-size:14px}
 </div></header>
 <div class="wrap">
   <div class="bar" id="mucluc"></div>
-  <div class="btns"><button id="mL" class="on">✋ Luyện ghép từng bảng</button> <button id="mX">📖 Xem tất cả bảng để ôn</button> <button onclick="window.print()">In các bảng so sánh</button></div>
+  <div class="btns"><button id="mL" class="on">✋ Luyện ghép từng bảng</button> <button id="mX">📖 Xem tất cả bảng để ôn</button> <button id="inKhongNut">🖨 In không đáp án</button> <button id="inCoNut">🖨 In có đáp án</button></div>
   <div id="tien" class="tien" hidden></div><div id="tong" class="tongket" hidden></div>
   <div id="noidung"></div>
 </div>
@@ -330,9 +352,40 @@ nd.addEventListener("hoanthanh",function(e){
     if(n--<=0){LN.i++;if(LN.i<LN.order.length)hienBang();else tongKet();return}
     LN.tm=setTimeout(tick,1000)})()});
 nd.addEventListener("lamlai",function(e){if(LN.on)batDau(e.target.closest(".sec"))});
+/* ---------- bản in, hai bản dựng sẵn khi mở trang ----------
+   có đáp án: đủ mọi bảng, mọi ô, Giống, Hay nhầm (như "Xem tất cả bảng");
+   không đáp án: giữ dòng tiêu đề và cột tiêu chí, các ô nội dung để trống; ngay dưới mỗi bảng là "các nhóm từ" (nội dung các ô trống, xáo thứ tự cố định) */
+(function(){
+  var ib=document.createElement("div");ib.id="inbody";document.body.appendChild(ib);
+  var tit=document.querySelector("header.top h1").textContent,ld=document.querySelector("header.top .lead").textContent.split(/\.\s/)[0]+".";
+  function dau(co){return '<div class="ib-dau"><div class="ib-td">'+tit+' ('+(co?'Có đáp án':'Không đáp án')+')</div><div class="ib-ld">'+ld+'</div>'+
+    (co?'':'<div class="ib-ten">Họ tên: <i></i> Lớp: <i class="ng"></i></div><div class="ib-hd">Chọn các nhóm từ in ngay dưới mỗi bảng, điền vào ô trống thích hợp (mỗi nhóm từ dùng đúng một lần; ô có dấu — để trống).</div>')+'</div>'}
+  function tron(a,seed){var b=a.slice(),s=seed*7919+13;function r(){s=(s*9301+49297)%233280;return s/233280}
+    for(var i=b.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=b[i];b[i]=b[j];b[j]=t}
+    if(b.length>1&&b.every(function(x,k){return x===a[k]}))b.push(b.shift());return b}
+  var co='',kh='';
+  D.forEach(function(d,i){
+    var tieu='<h2>'+(i+1)+'. '+d.t+'</h2><p class="sub">'+d.s+'</p>',
+        th='<tr>'+d.cot.map(function(c){return '<th>'+c+'</th>'}).join('')+'</tr>',tc='<table>'+th,tk='<table>'+th,the=[];
+    d.hang.forEach(function(r){
+      tc+='<tr>'+r.map(function(x,k){return k?(x?'<td>'+x+'</td>':'<td class="rong">—</td>'):'<td class="k">'+x+'</td>'}).join('')+'</tr>';
+      tk+='<tr>'+r.map(function(x,k){if(!k)return '<td class="k">'+x+'</td>';if(!x)return '<td class="rong">—</td>';the.push(x);return '<td class="o"></td>'}).join('')+'</tr>'});
+    co+='<section class="ib-sec">'+tieu+tc+'</table><div class="giong"><b>Giống:</b> '+d.giong+'</div><div class="sam"><b>Hay nhầm:</b> '+d.nham+'</div><div class="ref">'+d.r+'</div></section>';
+    kh+='<section class="ib-sec">'+tieu+tk+'</table><div class="ib-nhom"><b>Các nhóm từ để điền vào bảng '+(i+1)+' ('+the.length+' ô):</b><div class="ib-pool">'+
+      tron(the,i+1).map(function(x){return '<span>'+x+'</span>'}).join('')+'</div></div><div class="ref">'+d.r+'</div></section>';
+  });
+  ib.innerHTML='<div class="inban" id="banKhong">'+dau(false)+kh+'</div><div class="inban" id="banCo">'+dau(true)+co+'</div>';
+})();
+/* nút in: gắn class lên body rồi window.print(); in xong (afterprint) bỏ class. Bản in dựng sẵn trong #inbody (ẩn trên màn hình),
+   nên thẻ/bảng đang làm, bộ lọc và tiến độ không bị đụng tới. In bằng Ctrl+P (không qua nút) thì ra bản không đáp án. */
+function inBan(co){var b=document.body;b.classList.remove("in-co","in-khong");b.classList.add(co?"in-co":"in-khong");window.print()}
+window.addEventListener("afterprint",function(){document.body.classList.remove("in-co","in-khong")});
+document.getElementById("inKhongNut").onclick=function(){inBan(false)};
+document.getElementById("inCoNut").onclick=function(){inBan(true)};
 /* mở thẳng chế độ xem tất cả bảng (cho cô): so-sanh-khai-niem.html?xem ; mặc định là luyện, học sinh chỉ thấy tiến độ và bảng */
 datCheDo(!/[?&]xem\b/.test(location.search));
 </script>
+<!--tai-word--><script src="../nguon/lib/tai_word.js" defer></script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
 <!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
 <!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>

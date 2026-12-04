@@ -54,19 +54,29 @@ h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px;font-weight:800}
 .katex{font-size:1.06em}
 #inbody{display:none}
 table.in{width:100%;border-collapse:collapse;font-size:12px}
-table.in th,table.in td{border:1px solid #999;padding:4px 7px;vertical-align:top}
-table.in th{background:#eee}
+table.in th,table.in td{border:1px solid #555;padding:4px 7px;vertical-align:top}
+table.in th{background:#fff;text-align:left}
 table.in tr{break-inside:avoid}
-table.in td.u{background:#f3efe6;font-weight:700}
+table.in td.u{background:#fff;font-weight:800;border-top:2px solid #000}
+table.in td.tl{white-space:nowrap;vertical-align:middle;text-align:center}
+table.in td.tl .o{display:inline-block;width:12px;height:12px;border:1.3px solid #000;vertical-align:-2px;margin:0 3px 0 6px}
 table.in svg{width:240px;height:auto}
-table.in img{width:240px;height:auto}
+table.in img{width:auto!important;max-width:300px;height:auto}
+table.in tbody.nhom{break-inside:avoid;page-break-inside:avoid}
 table.in .nguonh{display:none}
+.ib-dau{margin:0 0 8px;border-bottom:1.5px solid #000;padding-bottom:6px}
+.ib-td{font-size:16px;font-weight:800;line-height:1.3}
+.ib-ld{font-size:11.5px;margin-top:2px}
+.ib-ten{margin-top:10px;font-size:13px;display:flex;gap:6px;align-items:flex-end}
+.ib-ten i{flex:1;border-bottom:1px dotted #000;height:15px}.ib-ten i.ng{flex:0 0 130px}
+.ib-hd{font-size:11.5px;font-style:italic;margin-top:5px}
+@page{size:A4;margin:12mm 11mm}
 @media print{
-  body{background:#fff;font-size:12px}
-  header.top{background:#fff;color:#000;padding:0}
-  .bar,.stat,#cardbox,.nav,.hint{display:none!important}
+  body{background:#fff;color:#000;font-size:12px}
+  body>*:not(#inbody){display:none!important}
   #inbody{display:block}
-  .wrap{padding:0;max-width:none}
+  .inban{display:none}
+  body:not(.in-co) #banKhong,body.in-co #banCo{display:block}
 }
 </style>
 </head>
@@ -85,14 +95,14 @@ table.in .nguonh{display:none}
     <button id="shuf">Xáo thẻ</button>
     <button id="reset">Xoá tiến độ</button>
     <span class="sp"></span>
-    <button id="print">In bảng ôn</button>
+    <button id="inKhongNut">🖨 In không đáp án</button> <button id="inCoNut">🖨 In có đáp án</button>
   </div>
   <div class="stat" id="stat"></div>
   <div id="cardbox"></div>
   <div class="nav"><button id="prev">← Trước</button><button id="next">Sau →</button></div>
   <div class="hint">Phím A / B để chọn · ← → để chuyển thẻ · tiến độ lưu trong trình duyệt</div>
-  <div id="inbody"></div>
 </div>
+<div id="inbody"></div>
 <script>
 var UNITS=[
  {n:"Mở đầu, sai số",c:"#475569"},
@@ -340,7 +350,6 @@ document.getElementById("next").onclick=function(){go(1)};
 document.getElementById("prev").onclick=function(){go(-1)};
 document.getElementById("shuf").onclick=function(){order=C.map(Math.random);pos=0;build()};
 document.getElementById("reset").onclick=function(){if(confirm("Xoá toàn bộ tiến độ?")){prog={};ans={};swap={};save();build()}};
-document.getElementById("print").onclick=function(){window.print()};
 document.querySelectorAll("#opts button[data-f]").forEach(function(bt){bt.onclick=function(){
   document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.remove("on")});bt.classList.add("on");fil=bt.dataset.f;pos=0;build()}});
 document.addEventListener("keydown",function(e){
@@ -353,23 +362,41 @@ var ub=document.getElementById("units");
   var b=document.createElement("button");b.textContent=n;if(k===0)b.className="on";
   b.onclick=function(){ub.querySelectorAll("button").forEach(function(x){x.classList.remove("on")});b.className="on";unit=k-1;pos=0;build()};
   ub.appendChild(b)});
-/* bảng in: câu hỏi, hai phương án, đáp án đúng */
+/* bảng in, hai bản dựng sẵn khi mở trang (hình kịp tải):
+   bản có đáp án = câu, hai phương án, đáp án đúng và giải thích; bản không đáp án = cùng câu, cùng thứ tự A/B, cột "Trả lời" để trống.
+   Đáp án đúng nằm ở A hay B theo nội dung câu (không theo chẵn lẻ) để bản không đáp án không lộ quy luật. */
 (function(){
-  var h='<table class="in"><tr><th style="width:30px">TT</th><th style="width:50%">Câu hỏi (chọn A hoặc B)</th><th>Đáp án và giải thích</th></tr>',last=-1,n=0;
+  var tit=document.querySelector("header.top h1").textContent,ld=document.querySelector("header.top .lead").textContent.split(/\.\s/)[0]+".";
+  function dau(co){return '<div class="ib-dau"><div class="ib-td">'+tit+' ('+(co?'Có đáp án':'Không đáp án')+')</div><div class="ib-ld">'+ld+'</div>'+
+    (co?'':'<div class="ib-ten">Họ tên: <i></i> Lớp: <i class="ng"></i></div><div class="ib-hd">Mỗi câu chọn một phương án đúng: đánh dấu vào ô A hoặc B ở cột Trả lời.</div>')+'</div>'}
+  function doiAB(s){var h=7;for(var k=0;k<s.length;k++)h=(h*31+s.charCodeAt(k))|0;return ((h>>>4)&1)===1}
+  var co='<table class="in"><thead><tr><th style="width:30px">TT</th><th style="width:50%">Câu hỏi (chọn A hoặc B)</th><th>Đáp án và giải thích</th></tr></thead><tbody>',
+      kh='<table class="in"><thead><tr><th style="width:30px">TT</th><th>Câu hỏi (chọn A hoặc B)</th><th style="width:96px">Trả lời</th></tr></thead><tbody>',last=-1,n=0;
   C.map(function(c,i){return i}).sort(function(a,b){return C[a][0]-C[b][0]||a-b}).forEach(function(i){var c=C[i];
-    if(c[0]!==last){h+='<tr><td class="u" colspan="3">'+UNITS[c[0]].n+'</td></tr>';last=c[0]}
+    var moi=c[0]!==last;   /* tên đơn vị đi liền với câu đầu của nó, không bị bỏ lại cuối trang */
+    if(moi){var u='</tbody><tbody class="nhom"><tr><td class="u" colspan="3">'+UNITS[c[0]].n+'</td></tr>';co+=u;kh+=u;last=c[0]}
     n++;
-    var a=(n%2)?c[3]:c[4],b=(n%2)?c[4]:c[3],right=(n%2)?"A":"B";
-    h+='<tr><td>'+n+'</td><td>'+tex(c[2])+(c[7]?'<br>'+FIG[c[7]]():'')+'<br><b>A.</b> '+tex(a)+'<br><b>B.</b> '+tex(b)+'</td><td><b>'+right+'.</b> '+tex(c[3])+'<br>'+tex(c[5])+' <i>['+c[6]+']</i></td></tr>';
+    var sw=doiAB(c[2]),a=sw?c[4]:c[3],b=sw?c[3]:c[4],right=sw?"B":"A";
+    var q='<td>'+n+'</td><td>'+tex(c[2])+(c[7]?'<br>'+FIG[c[7]]().replace(/ loading="lazy"/g,''):'')+'<br><b>A.</b> '+tex(a)+'<br><b>B.</b> '+tex(b)+'</td>';
+    co+='<tr>'+q+'<td><b>'+right+'.</b> '+tex(c[3])+'<br>'+tex(c[5])+' <i>['+c[6]+']</i></td></tr>';
+    kh+='<tr>'+q+'<td class="tl"><span class="o"></span>A<span class="o"></span>B</td></tr>';
+    if(moi){co+='</tbody><tbody>';kh+='</tbody><tbody>'}
   });
-  document.getElementById("inbody").innerHTML=h+'</table>';
+  document.getElementById("inbody").innerHTML='<div class="inban" id="banKhong">'+dau(false)+kh+'</tbody></table></div><div class="inban" id="banCo">'+dau(true)+co+'</tbody></table></div>';
 })();
+/* nút in: gắn class lên body rồi window.print(); in xong (afterprint) bỏ class. Bản in dựng sẵn trong #inbody (ẩn trên màn hình),
+   nên thẻ/bảng đang làm, bộ lọc và tiến độ không bị đụng tới. In bằng Ctrl+P (không qua nút) thì ra bản không đáp án. */
+function inBan(co){var b=document.body;b.classList.remove("in-co","in-khong");b.classList.add(co?"in-co":"in-khong");window.print()}
+window.addEventListener("afterprint",function(){document.body.classList.remove("in-co","in-khong")});
+document.getElementById("inKhongNut").onclick=function(){inBan(false)};
+document.getElementById("inCoNut").onclick=function(){inBan(true)};
 /* mở bằng ...?dothi (nút "Đọc đồ thị và hình" trong phòng) thì vào thẳng bộ lọc "Chỉ thẻ đồ thị" */
 if(/[?&]dothi\b/.test(location.search)){fil="dothi";
   document.querySelectorAll("#opts button[data-f]").forEach(function(x){x.classList.toggle("on",x.dataset.f==="dothi")})}
 build();
 diemQT();
 </script>
+<!--tai-word--><script src="../nguon/lib/tai_word.js" defer></script>
 <!--nut-sua--><script src="../nguon/lib/nut_sua.js" defer></script>
 <!--am-thanh--><script src="../nguon/lib/am_thanh.js" defer></script>
 <!--tro-giang--><script src="../nguon/lib/tro_giang.js" defer></script>
