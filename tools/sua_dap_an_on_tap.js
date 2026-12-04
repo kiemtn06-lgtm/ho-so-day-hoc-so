@@ -21,6 +21,9 @@ function suaAnh(h, ten) {
   return h;
 }
 const SUA = [
+  ['B11-DS1 ý d (Bài 11 Đ/S 1): ý d trùng kết quả ý b -> nung đến 450 K, áp suất 1,5 atm (rà Đ/S mã 007, cô duyệt 05/12/2026)',
+    "\"noi_dung\":\"Nếu giữ $V = 6\\\\ \\\\mathrm{L}$ và nung đến $600\\\\ \\\\mathrm{K}$ thì áp suất là $2\\\\ \\\\mathrm{atm}$.\",\"dung\":true,\"giai_thich\":\"Đúng: $p = 1\\\\cdot\\\\dfrac{600}{300} = 2\\\\ \\\\mathrm{atm}$.\"",
+    "\"noi_dung\":\"Nếu giữ $V = 6\\\\ \\\\mathrm{L}$ và nung đến $450\\\\ \\\\mathrm{K}$ thì áp suất là $1{,}5\\\\ \\\\mathrm{atm}$.\",\"dung\":true,\"giai_thich\":\"Đúng: $p = 1\\\\cdot\\\\dfrac{450}{300} = 1{,}5\\\\ \\\\mathrm{atm}$.\""],
   ['SBT Vật lí 12 KNTT câu 1.3 (Mở rộng Bài 8, câu 6: hai chất khí trộn lẫn): đáp án (1), (2) và (3) = D, không phải B',
     '<div class=\\"mo ok\\"><b>B.</b><span>(2) và (3).</span></div><div class=\\"mo\\"><b>C.</b><span>(3) và (1).</span></div><div class=\\"mo\\"><b>D.</b><span>cả (1), (2) và (3).</span>',
     '<div class=\\"mo\\"><b>B.</b><span>(2) và (3).</span></div><div class=\\"mo\\"><b>C.</b><span>(3) và (1).</span></div><div class=\\"mo ok\\"><b>D.</b><span>cả (1), (2) và (3).</span>'],
