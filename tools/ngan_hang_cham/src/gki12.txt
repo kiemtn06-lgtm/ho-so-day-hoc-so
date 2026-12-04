@@ -191,7 +191,7 @@ nguon: K12 giữa kì I, đề ôn tập số 12, Phần II câu 3
 a) Nếu khí trong lốp thoát dần ra ngoài thì áp suất khí trong lốp giảm.
 b) Lượng khí trong lốp nếu ở áp suất $10^5$ Pa thì chiếm thể tích 60 L.
 c) Khi áp suất trong lốp giảm còn $1{,}8\cdot10^5$ Pa, lượng khí đã thoát ra nếu đo ở áp suất $10^5$ Pa có thể tích 15 L.
-d) Để bơm lốp trở lại áp suất $2{,}4\cdot10^5$ Pa bằng một bơm mà mỗi lần đưa 0,5 L khí ở áp suất $10^5$ Pa vào lốp thì cần bơm 20 lần.
+d) Để bơm lốp từ áp suất $1{,}8\cdot10^5$ Pa trở lại áp suất $2{,}4\cdot10^5$ Pa bằng một bơm mà mỗi lần đưa 0,5 L khí ở áp suất $10^5$ Pa vào lốp thì cần bơm 20 lần.
 LG: a) Đúng: số phân tử khí giảm trong cùng thể tích. b) Đúng: $V = \dfrac{2{,}4\cdot10^5\cdot25}{10^5} = 60$ L. c) Đúng: khí còn lại ứng với 45 L, đã thoát $60 - 45 = 15$ L. d) Sai: $n = \dfrac{15}{0{,}5} = 30$ lần.
 
 ### gki12-tf4 | 12-1:B4 | ds | DDSD
