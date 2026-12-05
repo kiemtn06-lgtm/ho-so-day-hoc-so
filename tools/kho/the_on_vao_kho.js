@@ -36,7 +36,7 @@ const TRANG = { 10: 'k10-the-ly-thuyet-c1-c3.html', 11: 'k11-the-ly-thuyet-c1-c2
 /* bài của thẻ: lấy "Bài N" (hoặc "Hình N.x") đầu tiên trong cột nguồn; thẻ dưới đây xếp tay (số = vị trí trong mảng C, đếm từ 0)
    vì nguồn không ghi bài hoặc bài đầu tiên không phải bài chính của câu */
 const BAI_TAY = {
-  10: { 103: 22 },                                   // thí nghiệm tổng hợp hai lực đồng quy: Bài 22
+  10: { 101: 22 },                                   // thí nghiệm tổng hợp hai lực đồng quy: Bài 22
   11: {},
   12: { 39: 8, 62: 1, 63: 1, 64: 1, 65: 1, 66: 1, 69: 5, 73: 10, 74: 9, 75: 9 }   // 39: tốc độ phân tử theo nhiệt độ (mô hình động học, Bài 8); 62–66, 69, 73–75: thẻ đọc đồ thị lấy từ bộ 02
 };

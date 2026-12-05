@@ -10,13 +10,13 @@
   "TO-029": "p-gk10:q119",
   "TO-031": "p-gk10:q121",
   "TO-033": "p-mr10:W10-I-03",
-  "TO-057": "hoso:B15-W-TN1",
-  "TO-064": "hoso:B16-TN6",
-  "TO-068": "hoso:B16-TN7",
-  "TO-075": "hoso:B17-W-TN9",
-  "TO-092": "p-gk10:q001",
-  "TO-097": "p-gk10:mr068",
-  "TO-098": "p-gk10:mr070"
+  "TO-055": "hoso:B15-W-TN1",
+  "TO-062": "hoso:B16-TN6",
+  "TO-066": "hoso:B16-TN7",
+  "TO-073": "hoso:B17-W-TN9",
+  "TO-090": "p-gk10:q001",
+  "TO-095": "p-gk10:mr068",
+  "TO-096": "p-gk10:mr070"
  },
  "11": {
   "TO-001": "chamdiem:CD-k11-gk1-2-mc-1",
