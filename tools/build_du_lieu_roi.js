@@ -45,7 +45,8 @@ function toT(s) {
 
 const KH = { mc: 'TN', ds: 'DS', tln: 'TLN', tl: 'TL' }, DG = { mc: 'tn', ds: 'ds', tln: 'tln', tl: 'tl' };
 const out = { ten: cfg.ten, sach: cfg.sach, moDau: {}, bai: [], sgk: {}, anh: {} };
-cfg.bai.forEach(b => {
+/* bài không có trang bài giảng (không có trường nguon, vd Bài 18, 19, 21, 22 của Chương III): chỉ có câu tài liệu HK I, gop_cau_word.js thêm bài đó vào sau */
+cfg.bai.filter(b => b.nguon).forEach(b => {
   const p = docTrang(b.nguon), dem = {}, soBai = b.ma.slice(1);
   const cau = p.EXORDER.map(([set, i, tag]) => {
     const q = p.QSETS[set][i]; if (!q) throw new Error(b.ma + ': thiếu câu ' + set + '[' + i + ']');

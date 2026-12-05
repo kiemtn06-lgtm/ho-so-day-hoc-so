@@ -90,10 +90,11 @@
     [["Kiến thức trọng tâm", b.kien_thuc.length], ["Công thức", b.cong_thuc.length], ["Dạng bài", b.dang_bai.length], ["Câu hỏi", b.cau_hoi.length], ["Thẻ ghi nhớ", b.the.length]].forEach(function (x) { h += '<div class="stat"><span class="muted">' + x[0] + "</span><b>" + x[1] + "</b></div>"; });
     h += "</div><h3>Vị trí đang dạy</h3>";
     var pos = Object.keys(S.pos).filter(function (k) { return k.indexOf(b.ma + "|") === 0; });
-    if (!pos.length) h += '<p class="muted">Chưa dạy bài này. Bấm "Dạy ngay" để mở chế độ lên lớp.</p>';
+    if (b.chua_bai_giang) h += '<p class="muted">Bài này chưa có bài giảng trình chiếu trong hồ sơ.</p>';
+    else if (!pos.length) h += '<p class="muted">Chưa dạy bài này. Bấm "Dạy ngay" để mở chế độ lên lớp.</p>';
     else h += pos.map(function (k) { var p = S.pos[k], l = k.split("|")[1]; return '<div class="card">' + (l ? "Lớp <b>" + esc(l) + "</b>" : "Chưa chọn lớp") + ": dừng ở slide " + (p.i + 1) + " / " + p.n + "</div>"; }).join("");
     h += '<div class="card">Chế độ lên lớp gồm: trình chiếu chữ lớn, gọi tên ngẫu nhiên, bấm giờ, ghi chú nhanh. Lần sau mở lại sẽ tiếp tục từ slide đang dạy của lớp đã chọn.</div>';
-    if (ch.baiGiang) h += '<a class="btn" target="_blank" rel="noopener" href="' + esc(bgUrl(ch, b)) + '">Mở riêng bài giảng ở tab mới</a>';
+    if (ch.baiGiang && !b.chua_bai_giang) h += '<a class="btn" target="_blank" rel="noopener" href="' + esc(bgUrl(ch, b)) + '">Mở riêng bài giảng ở tab mới</a>';
     return h;
   }
   function tabSGK(b) {
@@ -602,7 +603,7 @@
     if (V.page === "ph") { w.innerHTML = pageLB(); return; }
     if (V.page === "hd") { w.innerHTML = pageHD(); var c = $("hdChat"), last = c && c.lastElementChild; if (last) last.scrollIntoView({ block: "nearest" }); var iq = $("hdQ"); if (iq) iq.focus(); return; }
     if (!b) { w.innerHTML = '<div class="head"><h2>' + esc(CFG.khoi[V.khoi].ten) + '</h2></div><p class="muted">Khối này chưa có chương nào có dữ liệu bài học. Hiện mới có Chương 2 (Khí lí tưởng) của Khối 12.</p>'; return; }
-    var h = '<div class="head"><h2>' + esc(b.ten) + '</h2><span class="muted">SGK tr. ' + esc(b.trang_sgk || "") + '</span><span class="sp"></span>' + (curCh().baiGiang ? '<button class="go noprint" data-a="day">Dạy ngay</button>' : "") + "</div>";
+    var h = '<div class="head"><h2>' + esc(b.ten) + '</h2><span class="muted">SGK tr. ' + esc(b.trang_sgk || "") + '</span><span class="sp"></span>' + (curCh().baiGiang && !b.chua_bai_giang ? '<button class="go noprint" data-a="day">Dạy ngay</button>' : "") + "</div>";
     h += '<div class="tabs">' + TABS.map(function (t, i) { return '<button data-a="tab" data-i="' + i + '" class="' + (i === V.tab ? "on" : "") + '">' + t + "</button>"; }).join("") + "</div>";
     h += [tabTrinhChieu, tabSGK, tabKHBD, tabBaiTap, tabOnTap, tabKiemTra, tabGhiChu][V.tab](b);
     w.innerHTML = h;
