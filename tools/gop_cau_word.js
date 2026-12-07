@@ -8,9 +8,10 @@ const them = JSON.parse(fs.readFileSync(path.join(__dirname, 'cau_word_k10_c3.js
 const trung = JSON.parse(fs.readFileSync(path.join(__dirname, 'cau_trung_k10_c3.json'), 'utf8'));
 const s = fs.readFileSync(f, 'utf8'), dau = 'window.HSDH_DATA["10-3"]=', i = s.indexOf(dau) + dau.length;
 const d = JSON.parse(s.slice(i).trim().replace(/;$/, ''));
-/* bài chỉ có câu tài liệu HK I, chưa có trang bài giảng (Bài 18, 19, 21, 22): khai báo trong noi_dung_k10_chuong3.json (trường chua_bai_giang), thêm vào sau các bài đã có */
-JSON.parse(fs.readFileSync(path.join(__dirname, 'noi_dung_k10_chuong3.json'), 'utf8')).bai.filter(b => b.chua_bai_giang && !d.bai.some(x => x.ma === b.ma)).forEach(b => {
-  d.bai.push({ ma: b.ma, ten: b.ten, trang_sgk: b.trang_sgk, chua_bai_giang: true, kien_thuc: b.kien_thuc || [], cong_thuc: b.cong_thuc || [], dang_bai: b.dang_bai || [],
+/* bài chỉ có câu tài liệu HK I, không có trang tương tác gốc (Bài 18, 19, 21, 22: không khai `nguon` trong noi_dung_k10_chuong3.json), thêm vào sau các bài đã có.
+   Bài chưa có bài giảng trình chiếu ghi thêm chua_bai_giang (Bài 18 đã có bai-giang/k10-B18.html từ pptx). */
+JSON.parse(fs.readFileSync(path.join(__dirname, 'noi_dung_k10_chuong3.json'), 'utf8')).bai.filter(b => !b.nguon && !d.bai.some(x => x.ma === b.ma)).forEach(b => {
+  d.bai.push({ ma: b.ma, ten: b.ten, trang_sgk: b.trang_sgk, ...(b.chua_bai_giang && { chua_bai_giang: true }), kien_thuc: b.kien_thuc || [], cong_thuc: b.cong_thuc || [], dang_bai: b.dang_bai || [],
     loi_hay_mac: b.loi_hay_mac || [], hinh: [], the: b.the || [], cau_hoi: [] });
 });
 d.bai.forEach(b => {

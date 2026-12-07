@@ -719,10 +719,153 @@ def b17_s19(im):
     return im
 
 
+# ----------------------------------------------------------------------- Bài 18 (rà ngày 07/12/2026, đối chiếu SGK tr. 72-76)
+def _b18_hinh_182(im):
+    """Hình 18.2: slide chỉ vẽ một khối hộp, mũi tên không có kí hiệu -> vẽ lại đủ ba trạng thái a, b, c như SGK"""
+    xoa(im, (111, 161, 610, 700), TRANG)
+    for k, (dai, ten) in enumerate(((70, 'a) Vật đứng yên'), (150, 'b) Vật bắt đầu chuyển động'), (110, 'c) Vật tiếp tục chuyển động'))):
+        y = 172 + 164 * k
+        v = Ve(im, (130, y, 590, y + 122))
+        v.da_giac([(135, y + 104), (585, y + 104), (585, y + 114), (135, y + 114)], (190, 182, 170))
+        v.da_giac([(340, y + 34), (440, y + 34), (440, y + 104), (340, y + 104)], (246, 208, 101), (140, 104, 40), 2)
+        v.da_giac([(340, y + 34), (358, y + 18), (458, y + 18), (440, y + 34)], (252, 226, 148), (140, 104, 40), 2)
+        v.da_giac([(440, y + 34), (458, y + 18), (458, y + 88), (440, y + 104)], (222, 176, 70), (140, 104, 40), 2)
+        mui_ten(v, (340 - dai, y + 70), (340, y + 70), DO, 6, 22, 10)
+        if k == 2:
+            mui_ten(v, (472, y + 52), (556, y + 52), DEN, 4, 18, 8)
+        v.xong()
+        x = 340 - dai / 2
+        if k == 0:
+            vecto(im, x, y + 54, 'F', '', 28, DO, 'ms')
+        elif k == 1:
+            vecto(im, x, y + 54, 'F', '0', 28, DO, 'ms')
+        else:
+            x -= 40
+            x += vecto(im, x, y + 54, 'F', '', 28, DO)
+            x += chu(im, (x + 6, y + 54), '<', 28, 'dam', DO) + 14
+            vecto(im, x, y + 54, 'F', '0', 28, DO)
+            vecto(im, 510, y + 36, 'v', '', 26, DEN, 'ms')
+        chu(im, (360, y + 142), ten, 24, 'thuong', DEN, 'ms')
+    chu(im, (360, 690), 'Hình 18.2', 24, 'nghieng', DEN, 'ms')
+    return im
+
+
+def _b18_ma_sat(im, hinh):
+    """lực ma sát vẽ đen trùng với đường mặt sàn, nhìn chỉ dài bằng 2/3 lực F -> vẽ lại màu đỏ, đặt ở mặt đáy, dài bằng F"""
+    im.paste(im.crop((1180, 440, 1236, 486)), (744, 440))
+    v = Ve(im, (750, 430, 1050, 478))
+    mui_ten(v, (1022, 453), (774, 453), DO, 8, 32, 15)
+    cham(v, (1022, 453), 7, DO)
+    v.xong()
+    a = np.array(im)
+    vung = a[372:444, 745:916]
+    vung[vung.astype(int).sum(axis=2) < 300] = DO
+    im.paste(Image.fromarray(a))
+    chu(im, (1015, 525), hinh, 30, 'nghieng', DEN, 'ms')
+    return im
+
+
+def b18_s5(im):
+    return _b18_ma_sat(im, 'Hình 18.1')
+
+
+def b18_s7(im):
+    return _b18_ma_sat(im, 'Hình 18.3')
+
+
+def _b18_tieu_de(im, cu, moi):
+    """ghi thêm số bảng SGK vào tiêu đề thí nghiệm"""
+    co = co_vua('dam', cu, 878 if cu.startswith('Thí nghiệm 1') else 725)
+    xoa(im, (84, 66, 1180, 112), TRANG)
+    chu(im, (87, 96), moi, co, 'dam', (28, 63, 120))
+    return im
+
+
+def b18_s8(im):
+    return _b18_tieu_de(im, 'Thí nghiệm 1: Dự đoán rồi kiểm chứng (Hình 18.4)',
+                        'Thí nghiệm 1: Dự đoán rồi kiểm chứng (Hình 18.4, Bảng 18.1)')
+
+
+def b18_s9(im):
+    return _b18_tieu_de(im, 'Thí nghiệm 2: Lực ma sát trượt và áp lực',
+                        'Thí nghiệm 2: Lực ma sát trượt và áp lực (Bảng 18.2)')
+
+
+def b18_s11(im):
+    """đề bài thiếu chữ "đạp" ("Người ngừng, hãm phanh")"""
+    co = co_vua('thuong', 'Người và xe đạp có tổng', 378)
+    xoa(im, (90, 230, 549, 668), im.getpixel((95, 300)))
+    for y, s in zip((275, 321, 366, 412, 457, 503, 548, 603, 646),
+                    ('Người và xe đạp có tổng', 'khối lượng 86 kg đang', 'chạy 4 m/s trên đường', 'ngang. Người ngừng đạp,',
+                     'hãm phanh giữ bánh', 'không quay, xe trượt 2 m', 'thì dừng. Lấy g = 10 m/s².', 'Tính lực gây ra gia tốc và', 'hệ số ma sát trượt.')):
+        chu(im, (106, y), s, co, 'thuong', DEN, rong_toi_da=440)
+    return im
+
+
+def b18_s12(im):
+    """hình máy tính vẽ lực sai (lực ma sát cùng chiều chuyển động, chữ vô nghĩa) -> bỏ; câu 2 bỏ ý thêm "đo lường thực tế" """
+    a = np.array(im)
+    a[62:200, 1112:1322] = a[62:200, 1100:1101]
+    im.paste(Image.fromarray(a))
+    co = 35
+    a = np.array(im).astype(int)
+    m = np.zeros((im.height, im.width), bool)
+    m[420:522, 196:1190] = a[420:522, 196:1190].sum(axis=2) < 560
+    lap(im, mat_na=m, no=5, bk=5)
+    chu(im, (204, 482), 'Kiểm chứng bằng mô phỏng, ghi lại kết quả.', co, 'thuong', DEN)
+    return im
+
+
+def b18_s15(im):
+    """đơn vị gia tốc bị viết "m/s^2": giữ nguyên kiểu chữ của slide, thu số 2 thành số mũ rồi kéo phần sau sang trái"""
+    nen = im.getpixel((1270, 505))
+    hai = im.crop((750, 490, 768, 516)).resize((12, 17), Image.LANCZOS)
+    sau = im.crop((771, 488, 1172, 523))
+    xoa(im, (737, 488, 1172, 523), nen)
+    im.paste(hai, (737, 489))
+    im.paste(sau, (752, 488))
+    return im
+
+
+def b18_s16(im):
+    """ý b), c) đáp án SAI nhưng đánh dấu tích xanh -> đổi thành dấu gạch chéo đỏ"""
+    a = np.array(im).astype(int)
+    m = np.zeros((im.height, im.width), bool)
+    r = a[415:503, 105:185]
+    m[415:503, 105:185] = (r[..., 1] - r[..., 0] > 25)
+    lap(im, mat_na=m, no=5, bk=5)
+    for y in (437, 482):
+        v = Ve(im, (120, y - 22, 176, y + 22))
+        v.duong([(134, y - 14), (162, y + 14)], DO, 8)
+        v.duong([(162, y - 14), (134, y + 14)], DO, 8)
+        v.xong()
+    return im
+
+
+def _b18_che_s13(im):
+    """bản chỉ có câu hỏi thảo luận: che bảng "Có lợi / Có hại" (là đáp án), nối lại lưới nền"""
+    a = np.array(im)
+    x0, y0, x1, y1 = 84, 346, 1292, 718
+    sang = a.astype(int).sum(axis=2)
+    # lấy một hàng và một cột chỉ có nền lưới (không dính nét vẽ trang trí) làm mẫu
+    hang = max(range(716, 746), key=lambda y: np.percentile(sang[y, x0:x1], 1))
+    cot = max(range(52, 84), key=lambda x: np.percentile(sang[y0:y1, x], 1))
+    nen = np.minimum(a[hang, x0:x1].astype(int)[None, :, :], a[y0:y1, cot].astype(int)[:, None, :])
+    a[y0:y1, x0:x1] = np.maximum(nen, 226).astype(np.uint8)      # bỏ nét đậm lọt vào mẫu, giữ lưới mờ
+    im.paste(Image.fromarray(a))
+    return im
+
+
+# ảnh "chỉ có câu hỏi" (loại 'h' trong BAI[ma]['day']), hiện trước ảnh đầy đủ
+CHE = {('B18', 13): _b18_che_s13}
+
+
 SUA_THEM = {('B16', 4): b16_s4, ('B16', 5): b16_s5, ('B16', 6): b16_s6, ('B16', 8): b16_s8, ('B16', 12): b16_s12, ('B16', 13): b16_s13,
             ('B16', 14): b16_s14, ('B16', 15): b16_s15, ('B16', 16): b16_s16, ('B16', 17): b16_s17, ('B16', 18): b16_s18, ('B16', 19): b16_s19,
             ('B17', 6): b17_s6, ('B17', 7): b17_s7, ('B17', 8): b17_s8, ('B17', 9): b17_s9, ('B17', 10): b17_s10, ('B17', 11): b17_s11,
-            ('B17', 13): b17_s13, ('B17', 14): b17_s14, ('B17', 15): b17_s15, ('B17', 17): b17_s17, ('B17', 18): b17_s18, ('B17', 19): b17_s19}
+            ('B17', 13): b17_s13, ('B17', 14): b17_s14, ('B17', 15): b17_s15, ('B17', 17): b17_s17, ('B17', 18): b17_s18, ('B17', 19): b17_s19,
+            ('B18', 4): _b18_hinh_182, ('B18', 5): b18_s5, ('B18', 7): b18_s7, ('B18', 8): b18_s8, ('B18', 9): b18_s9,
+            ('B18', 11): b18_s11, ('B18', 12): b18_s12, ('B18', 15): b18_s15, ('B18', 16): b18_s16}
 
 
 def main():
@@ -738,7 +881,7 @@ def main():
         if ds and ma not in ds and '%s:%d' % (ma, i) not in ds: continue
         if ma not in nho: nho[ma] = dung.d11.anh_slide(os.path.join(dung.NGUON, dung.BAI[ma]['file']))
         # số ảnh trên trang (s##.jpg) tính theo thứ tự các slide ẢNH trong BAI[ma]['day']
-        so_anh = [c[1] for c in dung.BAI[ma]['day'] if c[0] == 'a'].index(i - 1) + 1
+        so_anh = next(n for n, c in enumerate([c for c in dung.BAI[ma]['day'] if c[0] in ('a', 'h')], 1) if c[0] == 'a' and c[1] == i - 1)
         im = Image.open(io.BytesIO(nho[ma][i - 1])).convert('RGB')
         if (ma, i) in dung.SUA_ANH: im = dung.d11.sua_anh(im, dung.SUA_ANH[(ma, i)])
         im = SUA_THEM[(ma, i)](im)

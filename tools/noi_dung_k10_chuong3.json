@@ -212,7 +212,7 @@
         {"mat_truoc": "Ròng rọc và dây rất nhẹ thì lực căng ở các điểm trên dây thế nào?", "mat_sau": "Có độ lớn bằng nhau: $T_1 = T_1' = T_2 = T_2'$."}
       ]
     },
-    {"ma": "B18", "ten": "Bài 18. Lực ma sát", "trang_sgk": "72–76", "chua_bai_giang": true, "kien_thuc": [], "cong_thuc": [], "dang_bai": [], "loi_hay_mac": [], "the": []},
+    {"ma": "B18", "ten": "Bài 18. Lực ma sát", "trang_sgk": "72–76", "kien_thuc": [], "cong_thuc": [], "dang_bai": [], "loi_hay_mac": [], "the": []},
     {"ma": "B19", "ten": "Bài 19. Lực cản và lực nâng", "trang_sgk": "77–79", "chua_bai_giang": true, "kien_thuc": [], "cong_thuc": [], "dang_bai": [], "loi_hay_mac": [], "the": []},
     {"ma": "B21", "ten": "Bài 21. Moment lực. Cân bằng của vật rắn", "trang_sgk": "83–85", "chua_bai_giang": true, "kien_thuc": [], "cong_thuc": [], "dang_bai": [], "loi_hay_mac": [], "the": []},
     {"ma": "B22", "ten": "Bài 22. Thực hành: Tổng hợp lực", "trang_sgk": "86–89", "chua_bai_giang": true, "kien_thuc": [], "cong_thuc": [], "dang_bai": [], "loi_hay_mac": [], "the": []}

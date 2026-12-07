@@ -134,6 +134,29 @@ BAI = {
         ('t', 17, 'Luyện tập: Bài tập tổng hợp'),
         ('t', 19, 'Em có thể'),
         ('t', 20, 'Vận dụng: Bài tập vận dụng')]),
+    # Bài 18 (07/12/2026): pptx NotebookLM (18 slide ảnh, sổ "PPT K10", theo NotebookLM_Goi/VL10_Bai18). Chưa có trang tương tác.
+    # Slide 13 hiện hai lần: bản chỉ có câu hỏi ('h', che bảng đáp án bằng ve_lai.CHE) rồi bản đầy đủ.
+    'B18': dict(file='VL10_Bai18_Luc_ma_sat_NotebookLM.pptx', ten='Bài 18. Lực ma sát',
+                tuong_tac='', day=[
+        ('a', 0, 'Bài 18: Lực ma sát'),
+        ('a', 1, 'Mục tiêu bài học'),
+        ('a', 2, 'Khởi động: đẩy thùng hàng'),
+        ('a', 3, 'Nhiệm vụ cặp đôi: đẩy một vật nặng (Hình 18.2)'),
+        ('a', 4, 'I. Lực ma sát nghỉ'),
+        ('a', 5, 'Kiểm tra nhanh: tủ có dịch chuyển không?'),
+        ('a', 6, 'II. Lực ma sát trượt'),
+        ('a', 7, 'Thí nghiệm 1: dự đoán rồi kiểm chứng'),
+        ('a', 8, 'Thí nghiệm 2: lực ma sát trượt và áp lực'),
+        ('a', 9, 'Công thức của lực ma sát trượt (Bảng 18.3)'),
+        ('a', 10, 'III. Bài tập ví dụ'),
+        ('a', 11, 'Năng lực số: mô phỏng PhET'),
+        ('h', 12, 'IV. Lực ma sát trong đời sống: thảo luận nhóm'),
+        ('a', 12, 'IV. Lực ma sát trong đời sống: có lợi, có hại'),
+        ('a', 13, 'Em có biết: con lăn, ổ bi'),
+        ('a', 14, 'Luyện tập'),
+        ('a', 15, 'Đáp án luyện tập'),
+        ('a', 16, 'Vận dụng'),
+        ('a', 17, 'Tổng kết bài học')]),
 }
 
 # Chỉnh trên ảnh slide (cách ghi như tools/k11_bai_giang/dung.py). Tọa độ theo ảnh gốc 1376x768.
@@ -151,12 +174,13 @@ SUA_ANH = {
     ('B13', 17): [('xoa', (1308, 708, 1348, 738))],
 }
 
-def anh_da_sua(ma, i, im):
+def anh_da_sua(ma, i, im, che=False):
     """ảnh slide i (số slide pptx) sau mọi chỉnh sửa: SUA_ANH rồi tới các sửa lỗi kiến thức trong ve_lai.py"""
     spec_v = importlib.util.spec_from_file_location('ve_lai_k10', os.path.join(DIR, 've_lai.py'))
     ve_lai = importlib.util.module_from_spec(spec_v); spec_v.loader.exec_module(ve_lai)
     if (ma, i) in SUA_ANH: im = d11.sua_anh(im, SUA_ANH[(ma, i)])
     if (ma, i) in ve_lai.SUA_THEM: im = ve_lai.SUA_THEM[(ma, i)](im)
+    if che: im = ve_lai.CHE[(ma, i)](im)
     return im
 
 
@@ -229,12 +253,12 @@ def main():
         thu = os.path.join(REPO, 'bai-giang', 'k10-' + ma); os.makedirs(thu, exist_ok=True)
         day, tong, n = [], 0, 0
         for loai, i, ten in B['day']:
-            if loai == 'a':
+            if loai in ('a', 'h'):      # 'h': ảnh đã che đáp án
                 n += 1
                 im = Image.open(io.BytesIO(anh[i])).convert('RGB')
-                im = anh_da_sua(ma, i + 1, im)
+                im = anh_da_sua(ma, i + 1, im, che=loai == 'h')
                 g = os.path.join(thu, 's%02d.jpg' % n); im.save(g, quality=88, optimize=True); tong += os.path.getsize(g)
-                day.append(dict(t=ten, a=n, tt=-1, mp=i))
+                day.append(dict(t=ten, a=n, tt=-1, mp=i if loai == 'a' else -1))
             else:
                 day.append(dict(t=ten, a=0, tt=i, mp=-1))
         for k in range(n + 1, 40):      # xóa ảnh thừa của lần dựng trước
