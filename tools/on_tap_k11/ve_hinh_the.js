@@ -7,7 +7,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const PI = Math.PI;
 function f2(v) { return Math.abs(v) < 1e-9 ? '0' : String(Math.round(v * 1000) / 1000).replace('.', ',').replace('-', '−'); }
 
-/* o: {x0,x1,dx,y0,y1,dy,xl,yl, xt(v)→nhãn, yt(v)→nhãn, s:[{f|pts,col,dash,lab:[x,y,txt]}], ex(sx,sy)→svg, W,H} */
+/* o: {x0,x1,dx,y0,y1,dy,xl,yl, xt(v)→nhãn, yt(v)→nhãn, s:[{f|pts,col,dash,lab:[x,y,txt]}], ex(sx,sy)→svg, W,H, giua: trục tung đặt tại x = 0, số ghi sát hai trục} */
 function plot(o) {
   const W = o.W || 520, H = o.H || 300, L = o.L || 62, R = 58, T = 34, B = 40;
   const sx = v => L + (v - o.x0) / (o.x1 - o.x0) * (W - L - R);
@@ -16,28 +16,30 @@ function plot(o) {
   let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="Arial, Helvetica, sans-serif" font-size="13">`;
   s += `<rect width="${W}" height="${H}" fill="#fff"/>`;
   const y0ax = (o.y0 < 0 && o.y1 > 0) ? 0 : o.y0;
+  const X = o.giua ? sx(0) : L;                       // vị trí trục tung
+  const yX = (o.giua ? sy(y0ax) : H - B) + 17;        // hàng số của trục hoành
   let n = Math.round((o.x1 - o.x0) / o.dx);
   for (let i = 0; i <= n; i++) {
     const v = o.x0 + i * o.dx;
     s += `<line x1="${sx(v)}" y1="${T}" x2="${sx(v)}" y2="${H - B}" stroke="#d5dae3"/>`;
     if (!(o.skipX0 && Math.abs(v) < 1e-9) && (!o.xEvery || i % o.xEvery === 0))
-      s += `<text x="${sx(v)}" y="${H - B + 17}" text-anchor="middle" fill="#333">${xt(v)}</text>`;
+      s += `<text x="${sx(v)}" y="${yX}" text-anchor="middle" fill="#333">${xt(v)}</text>`;
   }
   n = Math.round((o.y1 - o.y0) / o.dy);
   for (let i = 0; i <= n; i++) {
     const v = o.y0 + i * o.dy;
     s += `<line x1="${L}" y1="${sy(v)}" x2="${W - R}" y2="${sy(v)}" stroke="#d5dae3"/>`;
     if (!(Math.abs(v) < 1e-9 && y0ax === 0) && (!o.yEvery || i % o.yEvery === 0))
-      s += `<text x="${L - 6}" y="${sy(v) + 4}" text-anchor="end" fill="#333">${yt(v)}</text>`;
+      s += `<text x="${X - 6}" y="${sy(v) + 4}" text-anchor="end" fill="#333">${yt(v)}</text>`;
   }
   // trục
   s += `<line x1="${L}" y1="${sy(y0ax)}" x2="${W - R + 10}" y2="${sy(y0ax)}" stroke="#111" stroke-width="1.6"/>`;
   s += `<path d="M${W - R + 10} ${sy(y0ax)} l-8 -4 v8 z" fill="#111"/>`;
-  s += `<line x1="${L}" y1="${H - B}" x2="${L}" y2="${T - 12}" stroke="#111" stroke-width="1.6"/>`;
-  s += `<path d="M${L} ${T - 12} l-4 8 h8 z" fill="#111"/>`;
+  s += `<line x1="${X}" y1="${H - B}" x2="${X}" y2="${T - 12}" stroke="#111" stroke-width="1.6"/>`;
+  s += `<path d="M${X} ${T - 12} l-4 8 h8 z" fill="#111"/>`;
   s += `<text x="${W - R + 14}" y="${sy(y0ax) + 5}" font-weight="700">${o.xl}</text>`;
-  s += `<text x="${L + 8}" y="${T - 14}" font-weight="700">${o.yl}</text>`;
-  if (y0ax === 0) s += `<text x="${L - 6}" y="${sy(0) + 4}" text-anchor="end" fill="#333">O</text>`;
+  s += `<text x="${X + 8}" y="${T - 14}" font-weight="700">${o.yl}</text>`;
+  if (y0ax === 0) s += `<text x="${o.giua ? X + 6 : X - 6}" y="${sy(0) + (o.giua ? -6 : 4)}" text-anchor="${o.giua ? 'start' : 'end'}" fill="#333">O</text>`;
   if (o.ex0) s += o.ex0(sx, sy);
   (o.s || []).forEach(c => {
     let pts = c.pts;
@@ -70,7 +72,7 @@ HINH['xt-hai-dd'] = plot({ x0: 0, x1: 1.6, dx: 0.1, xEvery: 2, y0: -5, y1: 5, dy
 HINH['vt'] = plot({ x0: 0, x1: 0.8, dx: 0.1, y0: -15 * PI, y1: 15 * PI, dy: 5 * PI, yt: piLab(PI), xl: 't (s)', yl: 'v (cm/s)',
   s: [{ f: t => 10 * PI * Math.cos(5 * PI * t), col: '#15803d' }] });
 /* 5. a–x: a = −100x (ω = 10 rad/s), x từ −4 đến 4 cm */
-HINH['ax'] = plot({ x0: -5, x1: 5, dx: 1, y0: -500, y1: 500, dy: 100, xl: 'x (cm)', yl: 'a (cm/s²)', L: 70, skipX0: true,
+HINH['ax'] = plot({ x0: -5, x1: 5, dx: 1, y0: -500, y1: 500, dy: 100, xl: 'x (cm)', yl: 'a (cm/s²)', skipX0: true, giua: true,
   s: [{ pts: [[-4, 400], [4, -400]], col: '#7c3aed' }],
   ex: (sx, sy) => dot(sx, sy, 4, -400, '', '#7c3aed') + dot(sx, sy, -4, 400, '', '#7c3aed') });
 /* 6. năng lượng theo li độ: W = 0,08 J, A = 4 cm, Wt = 0,005x² (J) */
