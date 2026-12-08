@@ -4,6 +4,7 @@
    (#banKhong, #banCo trong #inbody) sang Word: bảng giữ nguyên, công thức KaTeX thành Equation (annotation LaTeX → MathML → OMML),
    đồ thị SVG thành ảnh PNG, ảnh trong thư mục hinh-k*-the tải kèm (trên mạng tải lại tệp ảnh; mở thẳng từ ổ đĩa
    thì lấy ảnh nhúng sẵn ở hinh-k*-the/anh.js, tạo bằng tools/tao_anh_the.js: chạy lại khi đổi ảnh). Phần công thức (omml) và gói zip chép từ nguon/lib/tao_de.js; sửa ở một nơi thì xem nơi kia.
+   Bốn nút In và Tải Word CHỈ hiện trên máy của cô (máy thấy nút ✎ Sửa: localStorage hsdh_sua, bật bằng ?sua); học sinh không thấy.
    Kiểm thử: tools/kiem_tai_word.js (cần Chrome/Edge trên máy). */
 (function () {
   "use strict";
@@ -368,9 +369,15 @@
     }).catch(function (e) { tin("Chưa tạo được tệp Word: " + e.message); })
       .then(function () { nut.disabled = false; nut.textContent = chu; });
   }
+  function mayCo() {
+    var m = /[?&]sua(=([^&#]*))?/.exec(location.search); /* tệp này chạy trước nut_sua.js nên tự đọc ?sua */
+    if (m) return m[2] !== "0";
+    try { return localStorage.getItem("hsdh_sua") === "1"; } catch (e) { return false; }
+  }
   function gan() {
     var kh = document.getElementById("inKhongNut"), co = document.getElementById("inCoNut");
     if (!kh || !co || !document.getElementById("banKhong") || document.getElementById("twKhongNut")) return;
+    if (!mayCo()) { kh.style.display = co.style.display = "none"; return; }
     function nut(id, nhan, laCo) { var b = document.createElement("button"); b.id = id; b.type = "button"; b.className = co.className; b.textContent = nhan; b.onclick = function () { tai(laCo, b); }; return b; }
     var b1 = nut("twKhongNut", "⬇ Tải Word không đáp án", false), b2 = nut("twCoNut", "⬇ Tải Word có đáp án", true);
     var g = document.createElement("span"); g.id = "twNhom"; /* hai nút đi cùng nhau; hết chỗ thì xuống dòng và dồn phải, thẳng hàng với nút In */

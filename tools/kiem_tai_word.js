@@ -36,6 +36,14 @@ const ngu = ms => new Promise(r => setTimeout(r, ms));
   const goi = (method, params) => new Promise(r => { const i = ++id; cho[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
   const chay = async (ex) => { const r = await goi('Runtime.evaluate', { expression: ex, awaitPromise: true, returnByValue: true }); if (r.result.exceptionDetails) throw new Error(JSON.stringify(r.result.exceptionDetails).slice(0, 400)); return r.result.result.value; };
   await goi('Page.enable');
+  /* máy học sinh (chưa bật ?sua): không thấy nút In và Tải Word */
+  for (const t of TRANG) {
+    await goi('Page.navigate', { url: 'http://127.0.0.1:' + cong + '/on-tap/' + t + '.html' });
+    for (let i = 0; i < 40; i++) { await ngu(300); if (await chay('!!(window.TaiWord&&document.getElementById("inCoNut"))')) break; }
+    dung(await chay('["inKhongNut","inCoNut"].every(function(i){var e=document.getElementById(i);return e&&!e.offsetParent})&&!document.getElementById("twCoNut")'), t + ': học sinh vẫn thấy nút In / Tải Word');
+  }
+  /* máy của cô: bật cờ như khi mở ?sua */
+  await goi('Page.addScriptToEvaluateOnNewDocument', { source: 'try{localStorage.setItem("hsdh_sua","1")}catch(e){}' });
 
   for (const t of TRANG) {
     console.log('== ' + t);

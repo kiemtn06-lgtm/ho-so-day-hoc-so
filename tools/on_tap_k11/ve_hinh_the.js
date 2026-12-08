@@ -25,12 +25,15 @@ function plot(o) {
     if (!(o.skipX0 && Math.abs(v) < 1e-9) && (!o.xEvery || i % o.xEvery === 0))
       s += `<text x="${sx(v)}" y="${yX}" text-anchor="middle" fill="#333">${xt(v)}</text>`;
   }
+  let soY = '';
   n = Math.round((o.y1 - o.y0) / o.dy);
   for (let i = 0; i <= n; i++) {
     const v = o.y0 + i * o.dy;
     s += `<line x1="${L}" y1="${sy(v)}" x2="${W - R}" y2="${sy(v)}" stroke="#d5dae3"/>`;
-    if (!(Math.abs(v) < 1e-9 && y0ax === 0) && (!o.yEvery || i % o.yEvery === 0))
-      s += `<text x="${X - 6}" y="${sy(v) + 4}" text-anchor="end" fill="#333">${yt(v)}</text>`;
+    if (!(Math.abs(v) < 1e-9 && y0ax === 0) && (!o.yEvery || i % o.yEvery === 0)) {
+      const chu = `<text x="${X - 6}" y="${sy(v) + 4}" text-anchor="end" fill="#333"${o.giua ? ' stroke="#fff" stroke-width="4" paint-order="stroke"' : ''}>${yt(v)}</text>`;
+    if (o.giua) soY += chu; else s += chu;
+    }
   }
   // trục
   s += `<line x1="${L}" y1="${sy(y0ax)}" x2="${W - R + 10}" y2="${sy(y0ax)}" stroke="#111" stroke-width="1.6"/>`;
@@ -39,7 +42,8 @@ function plot(o) {
   s += `<path d="M${X} ${T - 12} l-4 8 h8 z" fill="#111"/>`;
   s += `<text x="${W - R + 14}" y="${sy(y0ax) + 5}" font-weight="700">${o.xl}</text>`;
   s += `<text x="${X + 8}" y="${T - 14}" font-weight="700">${o.yl}</text>`;
-  if (y0ax === 0) s += `<text x="${o.giua ? X + 6 : X - 6}" y="${sy(0) + (o.giua ? -6 : 4)}" text-anchor="${o.giua ? 'start' : 'end'}" fill="#333">O</text>`;
+  const oDuoi = o.giua && y0ax === o.y0;              // gốc nằm ở đáy hình: ghi O ngay dưới gốc
+  if (y0ax === 0) s += `<text x="${oDuoi ? X : o.giua ? X + 6 : X - 6}" y="${sy(0) + (oDuoi ? 17 : o.giua ? -6 : 4)}" text-anchor="${oDuoi ? 'middle' : o.giua ? 'start' : 'end'}" fill="#333">O</text>`;
   if (o.ex0) s += o.ex0(sx, sy);
   (o.s || []).forEach(c => {
     let pts = c.pts;
@@ -48,6 +52,7 @@ function plot(o) {
     s += `<path d="${d}" fill="none" stroke="${c.col || '#c2410c'}" stroke-width="${c.w || 2.6}" stroke-linejoin="round"${c.dash ? ' stroke-dasharray="7 5"' : ''}/>`;
     if (c.lab) s += `<text x="${sx(c.lab[0])}" y="${sy(c.lab[1])}" fill="${c.col || '#c2410c'}" font-weight="700" font-size="15">${c.lab[2]}</text>`;
   });
+  if (o.giua) s += soY;
   if (o.ex) s += o.ex(sx, sy);
   return s + '</svg>';
 }
@@ -58,6 +63,7 @@ function dot(sx, sy, x, y, txt, col, dx, dy) {
 const piLab = k => v => { const m = Math.round(v / k); return m === 0 ? '0' : (m < 0 ? '−' : '') + (Math.abs(m) === 1 ? '' : Math.abs(m)) + 'π'; };
 
 const HINH = {};
+const cs = c => 'W<tspan dy="4" font-size="11">' + c + '</tspan>', W_T = cs('t'), W_D = cs('đ');
 /* 1. x–t: x = 4cos(5πt) cm, T = 0,4 s */
 HINH['xt-co-ban'] = plot({ x0: 0, x1: 0.8, dx: 0.1, y0: -6, y1: 6, dy: 2, xl: 't (s)', yl: 'x (cm)',
   s: [{ f: t => 4 * Math.cos(5 * PI * t), col: '#1d4ed8' }] });
@@ -76,14 +82,13 @@ HINH['ax'] = plot({ x0: -5, x1: 5, dx: 1, y0: -500, y1: 500, dy: 100, xl: 'x (cm
   s: [{ pts: [[-4, 400], [4, -400]], col: '#7c3aed' }],
   ex: (sx, sy) => dot(sx, sy, 4, -400, '', '#7c3aed') + dot(sx, sy, -4, 400, '', '#7c3aed') });
 /* 6. năng lượng theo li độ: W = 0,08 J, A = 4 cm, Wt = 0,005x² (J) */
-HINH['w-x'] = plot({ x0: -5, x1: 5, dx: 1, y0: 0, y1: 0.1, dy: 0.02, L: 66, xl: 'x (cm)', yl: 'W (J)',
-  s: [{ f: x => 0.005 * x * x, a: -4, b: 4, col: '#c2410c', lab: [-3.7, 0.088, 'Wt'] },
-      { pts: [[-4, 0.08], [4, 0.08]], col: '#1d4ed8', dash: 1, lab: [3.0, 0.088, 'W'] }],
-  ex: (sx, sy) => `<line x1="${sx(0)}" y1="${sy(0)}" x2="${sx(0)}" y2="${sy(0.1)}" stroke="#111" stroke-width="1"/>` });
+HINH['w-x'] = plot({ x0: -5, x1: 5, dx: 1, y0: 0, y1: 0.1, dy: 0.02, xl: 'x (cm)', yl: 'W (J)', skipX0: true, giua: true,
+  s: [{ f: x => 0.005 * x * x, a: -4, b: 4, col: '#c2410c', lab: [-3.7, 0.088, W_T] },
+      { pts: [[-4, 0.08], [4, 0.08]], col: '#1d4ed8', dash: 1, lab: [3.0, 0.088, 'W'] }] });
 /* 7. động năng, thế năng theo thời gian: x = Acos(5πt), T = 0,4 s; Wt = 0,08cos²(5πt), Wđ = 0,08sin²(5πt) */
 HINH['w-t'] = plot({ x0: 0, x1: 0.6, dx: 0.05, xEvery: 2, y0: 0, y1: 0.1, dy: 0.02, L: 66, xl: 't (s)', yl: 'W (J)',
-  s: [{ f: t => 0.08 * Math.cos(5 * PI * t) ** 2, col: '#c2410c', lab: [0.005, 0.092, 'Wt'] },
-      { f: t => 0.08 * Math.sin(5 * PI * t) ** 2, col: '#15803d', lab: [0.085, 0.092, 'Wđ'] }] });
+  s: [{ f: t => 0.08 * Math.cos(5 * PI * t) ** 2, col: '#c2410c', lab: [0.005, 0.092, W_T] },
+      { f: t => 0.08 * Math.sin(5 * PI * t) ** 2, col: '#15803d', lab: [0.085, 0.092, W_D] }] });
 /* 8. tắt dần: chu kì 1 s, biên độ giảm dần */
 HINH['tat-dan'] = plot({ x0: 0, x1: 6, dx: 0.5, xEvery: 2, y0: -10, y1: 10, dy: 2, xl: 't (s)', yl: 'x (cm)',
   s: [{ f: t => 8 * Math.exp(-0.28 * t) * Math.cos(2 * PI * t), col: '#1d4ed8' },
