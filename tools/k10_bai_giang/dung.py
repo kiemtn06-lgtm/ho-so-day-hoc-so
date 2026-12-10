@@ -157,6 +157,27 @@ BAI = {
         ('a', 15, 'Đáp án luyện tập'),
         ('a', 16, 'Vận dụng'),
         ('a', 17, 'Tổng kết bài học')]),
+    # Bài 19 (08/12/2026): pptx NotebookLM (18 slide ảnh, sổ "PPT K10", theo NotebookLM_Goi/VL10_Bai19). Chưa có trang tương tác.
+    'B19': dict(file='VL10_Bai19_Luc_can_va_luc_nang_NotebookLM.pptx', ten='Bài 19. Lực cản và lực nâng',
+                tuong_tac='', day=[
+        ('a', 0, 'Bài 19: Lực cản và lực nâng'),
+        ('a', 1, 'Khởi động: vì sao ô tô A tốn ít nhiên liệu hơn?'),
+        ('a', 2, 'I. Lực cản của chất lưu (Hình 19.1)'),
+        ('a', 3, 'Dự đoán: lực cản phụ thuộc yếu tố nào?'),
+        ('a', 4, 'Thí nghiệm: hai tờ giấy giống nhau'),
+        ('a', 5, 'Lực cản của nước và hình dạng của vật (Hình 19.2)'),
+        ('a', 6, 'Kết luận về lực cản'),
+        ('a', 7, 'Vật rơi trong chất lưu'),
+        ('a', 8, 'II. Lực nâng của chất lưu (Hình 19.3)'),
+        ('a', 9, 'Tàu nổi. Lực đẩy Archimedes (Hình 19.4)'),
+        ('a', 10, 'Khinh khí cầu và chuồn chuồn (Hình 19.5)'),
+        ('a', 11, 'So sánh lực cản và lực nâng'),
+        ('a', 12, 'Luyện tập: máy bay 500 tấn (Hình 19.6)'),
+        ('a', 13, 'Ví dụ 1 và Ví dụ 2'),
+        ('a', 14, 'Ví dụ 3: khối gỗ nổi'),
+        ('a', 15, 'Củng cố nhanh'),
+        ('a', 16, 'Vận dụng (Hình 19.7)'),
+        ('a', 17, 'Tổng kết và nhiệm vụ về nhà')]),
 }
 
 # Chỉnh trên ảnh slide (cách ghi như tools/k11_bai_giang/dung.py). Tọa độ theo ảnh gốc 1376x768.

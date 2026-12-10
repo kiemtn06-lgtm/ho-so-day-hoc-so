@@ -11,6 +11,12 @@ Cập nhật: 12/11/2026. Ghi chú này để lần sau làm tiếp không phả
 - **Công cụ lớp ngay trong bài giảng (14/11/2026)**, Bài 12–15: nút "👥 Lớp" ở mép phải giữa màn hình. Có Gọi tên ngẫu nhiên (phím G, hiệu ứng quay tên, không lặp đến khi gọi hết lớp trong cùng bài, cùng ngày) kèm chấm +1 / +0,5 / 0; chấm em xung phong; Bấm giờ 30 giây–10 phút (đồng hồ lớn trên đầu, chuông khi hết); Chia nhóm ngẫu nhiên 2–8 nhóm; Ghi chú nhanh kèm slide. Danh sách lớp đọc từ hồ sơ (mục Lớp học) hoặc nhập ngay trong bài giảng. Điểm, ghi chú, lớp mới nằm ở hàng chờ localStorage `hsdh_bg`; hồ sơ tự nhận khi mở hoặc quay lại tab (`nhanTuBaiGiang` trong `nguon/app.js`). Tự ẩn khi chạy trong khung "Dạy ngay" của hồ sơ. Mã: `tools/cong_cu_lop.js`, gắn qua `tools/va_bai_giang_roi.js`. Ghi chú của Bài 12 lưu với khóa `10-2.B12` nhưng hồ sơ chưa hiện vì Chương II chưa có dữ liệu bài.
 - Nguồn: `OneDrive\Fujitsu\Tài liệu 10\04_Chương III - Động lực học\*.html`. File nguồn không bị sửa.
 
+## Bài 19 Lực cản và lực nâng đã vào hồ sơ (08/12/2026, đẩy 10/12/2026)
+- Trang `bai-giang/k10-B19.html` (18 slide ảnh) từ `K10/VL10_Bai19_Luc_can_va_luc_nang_NotebookLM.pptx` (sổ "PPT K10", nguồn và prompt ở `NotebookLM_Goi/VL10_Bai19/`). Dựng lại: `python -I -X utf8 tools/k10_bai_giang/dung.py B19`.
+- Đã sửa trên ảnh (`ve_lai.py`): slide 2 vẽ lại hai ô tô (bản NotebookLM vẽ mũi tên lực bậy), bỏ "(dáng thuôn)"; 3 tên lửa và nhãn "Lực cản động"; 13 bỏ kí hiệu (L)(T)(D)(W); 15 thừa dấu "="; 16 chỗ trống câu 4.
+- Cần giáo viên duyệt: slide 6 dùng ảnh chụp lấy từ SGK (Hình 19.2).
+- Chưa có: trang tương tác, mô phỏng, kiến thức / công thức / dạng bài / thẻ của Bài 19.
+
 ## Bài 18 Lực ma sát đã vào hồ sơ (07/12/2026)
 - Trang `bai-giang/k10-B18.html` (19 slide ảnh) từ `K10/VL10_Bai18_Luc_ma_sat_NotebookLM.pptx` (18 slide, NotebookLM sổ "PPT K10", "Bản trình bày chi tiết", nguồn và prompt ở `NotebookLM_Goi/VL10_Bai18/`). Slide 13 hiện hai lần: chỉ câu hỏi, rồi kèm bảng Có lợi / Có hại. Dựng lại: `python -I -X utf8 tools/k10_bai_giang/dung.py B18`.
 - Đã sửa trên ảnh (`tools/k10_bai_giang/ve_lai.py`): slide 4 vẽ lại Hình 18.2 (ba trạng thái); 5, 7 mũi tên lực ma sát; 8, 9 ghi số bảng; 11 thiếu chữ "đạp"; 12 bỏ hình máy tính vẽ lực sai; 15 "m/s^2"; 16 dấu tích ở ý Sai.
