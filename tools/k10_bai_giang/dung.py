@@ -190,6 +190,25 @@ BAI = {
         ('a', 26, 'Vận dụng (Hình 19.7)'),
         ('a', 27, 'Trả lời: Vận dụng'),
         ('a', 28, 'Tổng kết và nhiệm vụ về nhà')]),
+    # Bài 20 (10/12/2026): pptx NotebookLM (16 slide ảnh, sổ "PPT K10", theo NotebookLM_Goi/VL10_Bai20). Chưa có trang tương tác.
+    'B20': dict(file='VL10_Bai20_Giai_bai_toan_dong_luc_hoc_NotebookLM.pptx', ten='Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học',
+                tuong_tac='', day=[
+        ('a', 0, 'Bài 20: Một số ví dụ về cách giải các bài toán động lực học'),
+        ('a', 1, 'Khởi động: tính gia tốc của thùng hàng'),
+        ('a', 2, 'Mục tiêu bài học'),
+        ('a', 3, 'I. Các bước giải chính'),
+        ('a', 4, 'Hệ phương trình theo hai trục'),
+        ('a', 5, '1. Tìm gia tốc khi biết lực: ví dụ'),
+        ('a', 6, 'Biểu diễn lực và chọn trục (Hình 20.1)'),
+        ('a', 7, 'Lời giải'),
+        ('a', 8, '2. Tìm lực khi biết gia tốc: ví dụ 1 (Hình 20.2)'),
+        ('a', 9, 'Phân tích lực và lập công thức (Hình 20.3)'),
+        ('a', 10, 'Kết quả ví dụ 1'),
+        ('a', 11, 'Ví dụ 2: vật trượt trên mặt phẳng nghiêng (Hình 20.4)'),
+        ('a', 12, 'Lời giải ví dụ 2'),
+        ('a', 13, 'Luyện tập: bài 1, 2'),
+        ('a', 14, 'Vận dụng: bài 3, 4'),
+        ('a', 15, 'Tổng kết')]),
 }
 
 # Chỉnh trên ảnh slide (cách ghi như tools/k11_bai_giang/dung.py). Tọa độ theo ảnh gốc 1376x768.

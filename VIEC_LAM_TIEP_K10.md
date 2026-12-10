@@ -11,6 +11,14 @@ Cập nhật: 12/11/2026. Ghi chú này để lần sau làm tiếp không phả
 - **Công cụ lớp ngay trong bài giảng (14/11/2026)**, Bài 12–15: nút "👥 Lớp" ở mép phải giữa màn hình. Có Gọi tên ngẫu nhiên (phím G, hiệu ứng quay tên, không lặp đến khi gọi hết lớp trong cùng bài, cùng ngày) kèm chấm +1 / +0,5 / 0; chấm em xung phong; Bấm giờ 30 giây–10 phút (đồng hồ lớn trên đầu, chuông khi hết); Chia nhóm ngẫu nhiên 2–8 nhóm; Ghi chú nhanh kèm slide. Danh sách lớp đọc từ hồ sơ (mục Lớp học) hoặc nhập ngay trong bài giảng. Điểm, ghi chú, lớp mới nằm ở hàng chờ localStorage `hsdh_bg`; hồ sơ tự nhận khi mở hoặc quay lại tab (`nhanTuBaiGiang` trong `nguon/app.js`). Tự ẩn khi chạy trong khung "Dạy ngay" của hồ sơ. Mã: `tools/cong_cu_lop.js`, gắn qua `tools/va_bai_giang_roi.js`. Ghi chú của Bài 12 lưu với khóa `10-2.B12` nhưng hồ sơ chưa hiện vì Chương II chưa có dữ liệu bài.
 - Nguồn: `OneDrive\Fujitsu\Tài liệu 10\04_Chương III - Động lực học\*.html`. File nguồn không bị sửa.
 
+## Bài 20 Giải bài toán động lực học đã vào hồ sơ (10/12/2026, đã đẩy)
+- Trang `bai-giang/k10-B20.html` (16 slide ảnh) từ `K10/VL10_Bai20_Giai_bai_toan_dong_luc_hoc_NotebookLM.pptx` (sổ "PPT K10", "Bản trình bày chi tiết", nguồn và prompt ở `NotebookLM_Goi/VL10_Bai20/`). Dựng lại: `python -I -X utf8 tools/k10_bai_giang/dung.py B20`.
+- Thêm mục B20 vào `tools/noi_dung_k10_chuong3.json`, `nguon/data/k10-3.js`, `Ho-so-day-hoc-so.html` (trước đó chương III không có Bài 20; sửa đúng chỗ, không chạy `dong_goi.js`).
+- Đã sửa trên ảnh (`ve_lai.py`, hàm `b20_*`): slide 2–16 đổi dải tiếng Anh "PHYSICS BLUEPRINT..." thành tên bài; 2–4 bỏ hình phác ghi tiếng Anh; 3 vẽ lại biểu tượng mặt nghiêng, "F = m.a"; 7 vẽ lại Hình 20.1 (N = P, Fms ngắn hơn F), "Thực tế/Mô hình", bỏ câu in hai lần; 10 vẽ lại Hình 20.3 (N = P); 12 vẽ lại Hình 20.4 (một trục Ox xuống dốc, Px, Py đúng chỗ); 14 thêm chữ "trượt"; 16 bỏ chữ "Sơ đồ:".
+- SGK tr. 82 in nhầm "a = 0,64"; slide dùng 3,2 m/s² (đúng). Đáp số bài tự giải (không đưa lên slide): bài 1 là 0,57 m/s²; bài 2 là 2,35 m/s² và 4,71 m; bài 3 là 20,3 N; bài 4 là 1,04 m/s² và 30 N.
+- Cần giáo viên duyệt: ba hình vẽ lại (slide 7, 10, 12); slide 2, 4 còn vệt mờ nhỏ ở góc dưới phải chỗ xóa hình phác.
+- Chưa có: trang tương tác, mô phỏng, kiến thức / công thức / dạng bài / thẻ của Bài 20.
+
 ## Bài 19 Lực cản và lực nâng đã vào hồ sơ (08/12/2026, đẩy 10/12/2026)
 - Trang `bai-giang/k10-B19.html` (18 slide ảnh) từ `K10/VL10_Bai19_Luc_can_va_luc_nang_NotebookLM.pptx` (sổ "PPT K10", nguồn và prompt ở `NotebookLM_Goi/VL10_Bai19/`). Dựng lại: `python -I -X utf8 tools/k10_bai_giang/dung.py B19`.
 - Đã sửa trên ảnh (`ve_lai.py`): slide 2 vẽ lại hai ô tô (bản NotebookLM vẽ mũi tên lực bậy), bỏ "(dáng thuôn)"; 3 tên lửa và nhãn "Lực cản động"; 13 bỏ kí hiệu (L)(T)(D)(W); 15 thừa dấu "="; 16 chỗ trống câu 4.

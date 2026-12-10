@@ -927,6 +927,289 @@ def b19_s16(im):
     return im
 
 
+from PIL import ImageFont
+
+
+# ----------------------------------------------------------------------- Bài 20 (rà ngày 10/12/2026, đối chiếu SGK tr. 80-82)
+def _b20_xoa_chu(im, hop):
+    """xóa chữ trong hộp: các điểm ảnh khác màu nền (trung vị của hộp) được lấp từ xung quanh"""
+    a = np.array(im).astype(int)
+    x0, y0, x1, y1 = hop
+    nen = np.median(a[y0:y1, x0:x1].reshape(-1, 3), axis=0)
+    m = np.zeros(a.shape[:2], bool)
+    m[y0:y1, x0:x1] = np.abs(a[y0:y1, x0:x1] - nen).sum(axis=2) > 24
+    return lap(im, mat_na=m, no=5, bk=4)
+
+
+def _b20_dau(im, hop, mau):
+    """dải đầu trang tiếng Anh 'PHYSICS BLUEPRINT | MODULE 1: FORCES & MOTION' -> tên bài"""
+    _b20_xoa_chu(im, hop)
+    x0, y0, x1, y1 = hop
+    chu(im, ((x0 + x1) / 2, (y0 + y1) / 2), 'VẬT LÍ 10  |  BÀI 20: ĐỘNG LỰC HỌC', 21, 'dam', mau, 'mm', rong_toi_da=x1 - x0 - 12)
+
+
+_B20_SANG, _B20_GIUA, _B20_TOI, _B20_PHAI = (378, 38, 1002, 66), (418, 7, 958, 34), (70, 45, 660, 71), (824, 13, 1338, 38)
+
+
+def _b20_phu(im, hop):
+    """xóa nét hình phác trong hộp: chỉ lấp các điểm khác nền mịn xung quanh"""
+    a = np.array(im.convert('L'))
+    nen = cv2.medianBlur(a, 41)
+    x0, y0, x1, y1 = hop
+    m = np.zeros(a.shape, bool)
+    m[y0:y1, x0:x1] = np.abs(a[y0:y1, x0:x1].astype(int) - nen[y0:y1, x0:x1].astype(int)) > 5
+    return lap(im, mat_na=m, no=5, bk=6)
+
+
+def _b20_s234(im):
+    _b20_dau(im, _B20_SANG, (28, 90, 150))
+
+
+def b20_s2(im):
+    """hình phác góc phải ghi tiếng Anh (F friction, F push, W)"""
+    _b20_s234(im)
+    for h in ((1182, 556, 1342, 732), (1105, 632, 1182, 732)):
+        _b20_phu(im, h)
+    return im
+
+
+def b20_s3(im):
+    """biểu tượng mặt nghiêng vẽ sai (mũi tên N chỉ xuống, F_g, θ); 'F = mā'; hình phác tiếng Anh"""
+    _b20_s234(im)
+    for h in ((1178, 556, 1342, 732), (1105, 691, 1178, 732)):
+        _b20_phu(im, h)
+    xoa(im, (277, 385, 340, 405), im.getpixel((279, 387)))
+    chu(im, (308, 395), 'F = m.a', 17, 'dam', NAVY, 'mm')
+    xoa(im, (209, 520, 409, 682), im.getpixel((396, 530)))
+    xanh = (36, 110, 170)
+    v = Ve(im, (209, 520, 409, 682))
+    u, n = (0.866, 0.5), (0.5, -0.866)
+    diem = lambda g, a, b: (g[0] + u[0] * a + n[0] * b, g[1] + u[1] * a + n[1] * b)
+    dinh, day = (226, 570), 655
+    chan = (dinh[0] + (day - dinh[1]) / 0.577, day)
+    v.da_giac([dinh, chan, (dinh[0], day)], (205, 232, 246), NAVY, 1.5)
+    c = diem(dinh, 70, 15)
+    v.da_giac([diem(c, -22, -15), diem(c, 22, -15), diem(c, 22, 15), diem(c, -22, 15)], (60, 140, 200), NAVY, 1.5)
+    mui_ten(v, c, diem(c, 0, 50), xanh, 2.5, 10, 5)
+    mui_ten(v, c, (c[0], c[1] + 58), xanh, 2.5, 10, 5)
+    mui_ten(v, c, diem(c, -52, 0), xanh, 2.5, 10, 5)
+    cham(v, c, 3, NAVY)
+    v.xong()
+    vecto(im, 318, 543, 'N', '', 16, NAVY)
+    vecto(im, c[0] + 8, c[1] + 62, 'P', '', 16, NAVY)
+    vecto(im, 214, 548, 'F', 'ms', 16, NAVY)
+    return im
+
+
+def b20_s4(im):
+    _b20_s234(im)
+    for h in ((1257, 556, 1342, 732), (1105, 647, 1257, 732)):
+        _b20_phu(im, h)
+    return im
+
+
+def b20_s5(im):
+    _b20_dau(im, _B20_GIUA, NAVY)
+    return im
+
+
+def _b20_truc(v, o, x1, y1):
+    xanh = (0, 150, 215)
+    mui_ten(v, o, (x1, o[1]), xanh, 1.8, 11, 5)
+    mui_ten(v, o, (o[0], y1), xanh, 1.8, 11, 5)
+
+
+def _b20_bon_luc(v, o, f, fms, n, p, day=0):
+    """bốn lực của vật trên mặt ngang; day: Fms đặt ở mặt đáy"""
+    mui_ten(v, o, (o[0], o[1] - n), DEN, 3.2, 14, 6)
+    mui_ten(v, o, (o[0], o[1] + p), DEN, 3.2, 14, 6)
+    mui_ten(v, o, (o[0] + f, o[1]), DEN, 3.2, 14, 6)
+    mui_ten(v, (o[0], o[1] + day), (o[0] - fms, o[1] + day), DEN, 3.2, 14, 6)
+    cham(v, o, 5, DEN)
+
+
+def b20_s7(im):
+    """hình 20.1: N và P không bằng nhau, ở hình b lực ma sát DÀI hơn F; chữ 'Real World', 'Model'; câu ở khung dưới in hai lần"""
+    _b20_dau(im, (836, 7, 1372, 34), NAVY)
+    # tiêu đề bị vạch chia hai nửa cắt ngang
+    _b20_xoa_chu(im, (362, 48, 685, 118))
+    _b20_xoa_chu(im, (685, 48, 1012, 118))
+    chu(im, (688, 89), 'Biểu diễn lực và chọn trục', 46, 'dam', DEN, 'mm')
+    for x, s in ((345, 'Thực tế'), (1031, 'Mô hình')):
+        _b20_xoa_chu(im, (x - 100, 144, x + 100, 188))
+        chu(im, (x, 165), s, 34, 'thuong', DEN, 'mm')
+    # hình a
+    xoa(im, (147, 203, 544, 506), TRANG)
+    v = Ve(im, (147, 203, 544, 474))
+    o = (342, 340)
+    for x in range(178, 520, 14):
+        v.duong([(x, 389), (x - 10, 401)], (110, 114, 122), 1.2)
+    v.duong([(165, 389), (525, 389)], (90, 94, 102), 2)
+    v.da_giac([(292, 292), (392, 292), (392, 388), (292, 388)], (240, 214, 160), (140, 104, 40), 2)
+    _b20_bon_luc(v, o, 132, 90, 108, 108, day=44)
+    v.xong()
+    vecto(im, 354, 252, 'N', '', 26, DEN)
+    vecto(im, 354, 450, 'P', '', 26, DEN)
+    vecto(im, 450, 326, 'F', '', 26, DEN)
+    vecto(im, 215, 372, 'F', 'ms', 26, DEN)
+    chu(im, (345, 492), 'Hình 20.1a', 23, 'thuong', DEN, 'mm')
+    # hình b
+    xoa(im, (863, 203, 1200, 506), TRANG)
+    v = Ve(im, (863, 203, 1200, 474))
+    o = (1020, 345)
+    _b20_truc(v, o, 1190, 213)
+    _b20_bon_luc(v, o, 126, 86, 100, 100)
+    v.xong()
+    vecto(im, 1032, 272, 'N', '', 26, DEN)
+    vecto(im, 1032, 448, 'P', '', 26, DEN)
+    vecto(im, 1112, 330, 'F', '', 26, DEN)
+    vecto(im, 916, 330, 'F', 'ms', 26, DEN)
+    chu(im, (1000, 368), 'O', 22, 'thuong', DEN, 'mm')
+    chu(im, (1177, 368), 'x', 24, 'nghieng', DEN, 'mm')
+    chu(im, (1003, 218), 'y', 24, 'nghieng', DEN, 'mm')
+    chu(im, (1031, 492), 'Hình 20.1b', 23, 'thuong', DEN, 'mm')
+    # khung dưới: giữ một câu
+    dong = im.crop((30, 708, 1345, 744))
+    xoa(im, (24, 660, 1350, 745), im.getpixel((26, 662)))
+    im.paste(dong, (30, 685))
+    return im
+
+
+def b20_s6(im):
+    _b20_dau(im, _B20_GIUA, NAVY)
+    return im
+
+
+def b20_s8(im):
+    _b20_dau(im, _B20_GIUA, NAVY)
+    return im
+
+
+def b20_s9(im):
+    _b20_dau(im, _B20_PHAI, TRANG)
+    return im
+
+
+def b20_s10(im):
+    """hình 20.3: trọng lực P vẽ dài hơn phản lực N"""
+    _b20_dau(im, _B20_PHAI, TRANG)
+    xoa(im, (976, 76, 1308, 345), TRANG)
+    v = Ve(im, (976, 76, 1308, 345))
+    o = (1130, 216)
+    _b20_truc(v, o, 1292, 88)
+    _b20_bon_luc(v, o, 108, 94, 90, 90)
+    v.xong()
+    vecto(im, 1142, 154, 'N', '', 26, DEN)
+    vecto(im, 1142, 312, 'P', '', 26, DEN)
+    vecto(im, 1212, 202, 'F', '', 26, DEN)
+    vecto(im, 996, 202, 'F', 'ms', 26, DEN)
+    chu(im, (1112, 238), 'O', 22, 'thuong', DEN, 'mm')
+    chu(im, (1279, 238), 'x', 24, 'nghieng', DEN, 'mm')
+    chu(im, (1150, 90), 'y', 24, 'nghieng', DEN, 'mm')
+    return im
+
+
+def b20_s11(im):
+    _b20_dau(im, _B20_TOI, TRANG)
+    return im
+
+
+def b20_s12(im):
+    """hình 20.4 sai: hai trục x ngược chiều nhau, Px và Py ghi nhầm chỗ, bóng chú thích đè lên hình -> vẽ lại như SGK"""
+    _b20_dau(im, _B20_TOI, TRANG)
+    xoa(im, (664, 194, 1340, 669), TRANG)
+    xanh, xam = (0, 140, 205), (60, 64, 74)
+    u, n = (0.866, 0.5), (0.5, -0.866)
+    diem = lambda g, a, b: (g[0] + u[0] * a + n[0] * b, g[1] + u[1] * a + n[1] * b)
+    v = Ve(im, (668, 196, 1336, 640))
+    dinh, day = (690, 330), 600
+    chan = (dinh[0] + (day - dinh[1]) / 0.57735, day)
+    v.duong([(690, day), chan], xam, 2.5)
+    v.duong([dinh, chan], xam, 2.5)
+    v.d.arc([*v.p(chan[0] - 70, day - 70), *v.p(chan[0] + 70, day + 70)], 180, 210, fill=xam, width=2 * v.Z)
+    c = diem(dinh, 170, 30)
+    v.da_giac([diem(c, -55, -30), diem(c, 55, -30), diem(c, 55, 30), diem(c, -55, 30)], (232, 196, 140), (130, 90, 40), 2)
+    px, py, p = diem(c, 95, 0), diem(c, 0, -164.5), (c[0], c[1] + 190)
+    mui_ten(v, c, diem(c, 330, 0), xanh, 1.8, 13, 6)          # trục Ox xuống dốc
+    mui_ten(v, c, diem(c, 0, 220), xanh, 1.8, 13, 6)          # trục Oy
+    v.dut(px, p, xanh, 1.6)
+    v.dut(py, p, xanh, 1.6)
+    mui_ten(v, c, px, (10, 36, 200), 4, 16, 7)
+    mui_ten(v, c, py, (10, 36, 200), 4, 16, 7)
+    mui_ten(v, c, diem(c, 0, 164.5), DEN, 4, 16, 7)           # N
+    mui_ten(v, c, p, DEN, 4, 16, 7)                           # P
+    f0 = diem(c, 0, -24)
+    mui_ten(v, f0, diem(f0, -105, 0), DO, 4, 16, 7)           # Fms ngược chiều chuyển động
+    v.d.arc([*v.p(c[0] - 62, c[1] - 62), *v.p(c[0] + 62, c[1] + 62)], 90, 120, fill=DEN, width=2 * v.Z)
+    cham(v, c, 5, DEN)
+    v.xong()
+    chu(im, (chan[0] - 90, day - 17), 'α = 30°', 24, 'thuong', DEN, 'rm')
+    chu(im, (c[0] - 15, c[1] + 82), 'α', 24, 'thuong', DEN, 'mm')
+    chu(im, (c[0] + 22, c[1] - 6), 'O', 21, 'thuong', DEN, 'mm')
+    x, y = diem(c, 0, 164.5)
+    vecto(im, x + 12, y + 16, 'N', '', 28, DEN)
+    vecto(im, p[0] + 14, p[1] + 2, 'P', '', 28, DEN)
+    x, y = diem(f0, -105, 0)
+    vecto(im, x - 18, y - 16, 'F', 'ms', 28, DEN)
+    x, y = diem(c, 0, 220)
+    chu(im, (x + 20, y + 6), 'y', 26, 'nghieng', DEN, 'mm')
+    x, y = diem(c, 330, 0)
+    chu(im, (x + 12, y + 14), 'x', 26, 'nghieng', DEN, 'mm')
+    vecto(im, px[0] + 2, px[1] - 18, 'P', 'x', 27, (10, 36, 200))
+    vecto(im, py[0] - 40, py[1] + 4, 'P', 'y', 27, (10, 36, 200))
+    # chú thích của slide
+    x = 1040
+    x += chu(im, (x, 240), 'Ba lực: ', 24, 'thuong', DEN)
+    for ten, so in (('P', ''), ('N', ''), ('F', 'ms')):
+        x += vecto(im, x, 240, ten, so, 24, DEN)
+        x += chu(im, (x + 2, 240), '' if so else ',', 24, 'thuong', DEN) + 14
+    for k, (so, ham) in enumerate((('x', 'sinα'), ('y', 'cosα'))):
+        y = 286 + 40 * k
+        x = 1100
+        x += chu(im, (x, y), 'P', 25, 'nghieng', DEN)
+        x += chu(im, (x + 1, y + 5), so, 17, 'nghieng', DEN) + 2
+        chu(im, (x, y), ' = mg.' + ham, 25, 'thuong', DEN)
+    return im
+
+
+def b20_s13(im):
+    _b20_dau(im, _B20_TOI, TRANG)
+    return im
+
+
+def b20_s14(im):
+    """đề Bài 2 thiếu chữ 'trượt' ('thả cho xuống')"""
+    _b20_dau(im, _B20_TOI, TRANG)
+    nen = im.getpixel((1290, 355))
+    cu = np.array(im.crop((746, 337, 1296, 381))).astype(int)
+    cot = np.nonzero((cu.sum(axis=2) < 300).any(axis=0))[0]
+    rong = int(cot.max()) + 1                       # bề rộng phần chữ có sẵn
+    f = ImageFont.truetype(r'C:/Windows/Fonts/calibri.ttf', 100)
+    co = 100 * (rong - cot.min()) / f.getlength('bàn nghiêng được thả cho')
+    f = ImageFont.truetype(r'C:/Windows/Fonts/calibri.ttf', round(co))
+    them = int(f.getlength(' trượt')) + 2
+    dong = Image.new('RGB', (rong + them, 44), nen)
+    dong.paste(im.crop((746, 337, 746 + rong, 381)), (0, 0))
+    ImageDraw.Draw(dong).text((rong, 368 - 337), ' trượt', font=f, fill=(0, 0, 0), anchor='ls')
+    xoa(im, (746, 335, 1302, 381), nen)
+    im.paste(dong.resize((min(dong.width, 552), 44), Image.LANCZOS), (746, 337))
+    return im
+
+
+def b20_s15(im):
+    _b20_dau(im, _B20_TOI, TRANG)
+    return im
+
+
+def b20_s16(im):
+    """in thừa nhãn 'Sơ đồ:' trong ô đầu của sơ đồ"""
+    _b20_dau(im, _B20_TOI, TRANG)
+    nen = im.getpixel((90, 215))
+    xoa(im, (80, 235, 312, 345), nen)
+    ImageDraw.Draw(im).text((196, 290), 'Biểu diễn lực', font=ImageFont.truetype(r'C:/Windows/Fonts/calibri.ttf', 42), fill=TRANG, anchor='mm')
+    return im
+
+
 CHE = {('B18', 13): _b18_che_s13}
 
 
@@ -937,6 +1220,9 @@ SUA_THEM = {('B16', 4): b16_s4, ('B16', 5): b16_s5, ('B16', 6): b16_s6, ('B16', 
             ('B18', 4): _b18_hinh_182, ('B18', 5): b18_s5, ('B18', 7): b18_s7, ('B18', 8): b18_s8, ('B18', 9): b18_s9,
             ('B18', 11): b18_s11, ('B18', 12): b18_s12, ('B18', 15): b18_s15, ('B18', 16): b18_s16,
             ('B19', 2): b19_s2, ('B19', 4): b19_s3, ('B19', 19): b19_s13, ('B19', 23): b19_s15, ('B19', 25): b19_s16}   # B19: số slide trong pptx 29 slide (đã chèn slide trả lời)
+
+
+SUA_THEM.update({('B20', 2): b20_s2, ('B20', 3): b20_s3, ('B20', 4): b20_s4, ('B20', 5): b20_s5, ('B20', 6): b20_s6, ('B20', 7): b20_s7, ('B20', 8): b20_s8, ('B20', 9): b20_s9, ('B20', 10): b20_s10, ('B20', 11): b20_s11, ('B20', 12): b20_s12, ('B20', 13): b20_s13, ('B20', 14): b20_s14, ('B20', 15): b20_s15, ('B20', 16): b20_s16})
 
 
 def main():
