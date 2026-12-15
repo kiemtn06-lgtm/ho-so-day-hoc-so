@@ -25,7 +25,8 @@ window.HO_SO = {
   tuongTac: "https://phong-tuong-tac.onrender.com",
   /* Phòng làm bài có máy chủ bổ sung theo chương (ngoài phòng chính của khối ở mục "ph" phía trên) */
   phongPhu: { 10: [{ ten: "Chương II · Động học · Mở rộng cuối bài + Chương III (Bài 13-17)", moTa: "308 câu: Chương II Bài 8-12 (7 nhóm), Bài 9-12 từ tài liệu GV (4 nhóm), Chương III. Động lực học Bài 13-17 (5 nhóm cuối)", url: "https://phong-k10-chuong2-mo-rong.onrender.com" },
-          { ten: "ÔN thi HK I", moTa: "197 câu từ 5 phần tổng hợp HK I: 110 trắc nghiệm, 22 đúng sai, 25 trả lời ngắn, 40 tự luận (chỉ xem)", url: "https://phong-on-thi-hk1-li10.onrender.com" }],
+          { ten: "ÔN thi HK I", moTa: "197 câu từ 5 phần tổng hợp HK I: 110 trắc nghiệm, 22 đúng sai, 25 trả lời ngắn, 40 tự luận (chỉ xem)", url: "https://phong-on-thi-hk1-li10.onrender.com" },
+          { ten: "Ôn tập tổng hợp", moTa: "398 câu: K10 - Ôn HK I (Mở đầu, Động học, Động lực học) và K12 - Ôn HK I (Khí lí tưởng); có mục Ôn luyện tự chấm, 1 điểm/câu, bảng điểm ở trang giáo viên", url: "https://phong-on-tap-tong-hop.onrender.com" }],
     11: [{ ten: "Chương II · Sóng", moTa: "273 câu: 6 nhóm theo bài (Bài 8, 9, 11, 12, 13, 15, 92 câu) và 7 nhóm Mở rộng ôn tập HK I (Dao động, Sóng; 181 câu); kèm thí nghiệm ảo Bài 10. Đo tần số của sóng âm", url: "https://phong-tuong-tac-k11-chuong-2.onrender.com" }],
     12: [{ ten: "Chương 2 · Chất khí", moTa: "706 câu: 26 buổi luyện tập (519 câu), Mở rộng ôn tập Bài 8-12, Đề tổng hợp Bài 8-13", url: "https://phong-chuong-2-chat-khi.onrender.com" },
           { ten: "ÔN TẬP CHƯƠNG I, II", moTa: "93 câu trắc nghiệm: 61 thẻ ôn lí thuyết (12 câu đọc đồ thị) và 32 câu từ 8 bảng so sánh khái niệm, chia 15 nhóm", url: "https://phong-on-tap-chuong-1-2.onrender.com" },
