@@ -179,7 +179,7 @@ LG: a) Đúng: hơi nước gặp thành ly lạnh thì ngưng tụ. b) Đúng: 
 nguon: K12 giữa kì I, đề ôn tập số 16, Phần II câu 2
 Một nhóm học sinh dùng phần mềm mô phỏng “Tính chất chất khí”: các hạt khí chuyển động trong một hộp kín có pit-tông, kèm nhiệt kế và áp kế. Ban đầu hộp chứa 100 hạt ở 300 K.
 a) Trong mô phỏng, các hạt chuyển động hỗn loạn theo mọi hướng và va chạm với thành hộp.
-b) Phần mềm coi các hạt là chất điểm, chỉ tương tác với nhau khi va chạm, đúng như mô hình khí lí tưởng.
+b) Trong mô hình khí lí tưởng, các phân tử khí được coi là chất điểm, chỉ tương tác với nhau khi va chạm.
 c) Bơm thêm 100 hạt (giữ nguyên thể tích và nhiệt độ) thì số va chạm lên thành hộp trong mỗi giây tăng nên áp kế chỉ giá trị lớn hơn.
 d) Tăng nhiệt độ lên 600 K (giữ nguyên thể tích) thì các hạt chuyển động chậm lại nên áp suất giảm.
 LG: a) Đúng: đó là chuyển động nhiệt. b) Đúng: đúng với mô hình khí lí tưởng. c) Đúng: mật độ hạt tăng gấp đôi. d) Sai: nhiệt độ tăng, hạt chuyển động nhanh hơn, áp suất tăng.

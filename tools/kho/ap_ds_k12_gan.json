@@ -1,0 +1,528 @@
+{
+ "ghi_chu": "Tạo bởi tools/kho/ap_ds_k12.js ngày 09/12/2026 (không chứa đáp án). thay = tên câu kho được thay tại chỗ (nếu câu kho nằm ở phòng, mã hóa) hoặc câu CÔNG KHAI bị chặn rồi thêm câu mới; moi = mã câu mới.",
+ "cau": {
+  "016-2": {
+   "thay": "chamdiem:CD-tf-cap-2-1",
+   "ma_kho": "L12-f6fcb0b6a9",
+   "doi_sanh": 1.05,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B3-DS-016-2",
+   "giu": "cong_khai"
+  },
+  "017-2": {
+   "thay": "chamdiem:CD-k12-gk1-1-tf-102-3",
+   "ma_kho": "L12-6288bb9a5f",
+   "doi_sanh": 1.05,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B3-DS-017-2",
+   "giu": "cong_khai"
+  },
+  "019-2": {
+   "thay": "chamdiem:CD-tf-cap-1-4",
+   "ma_kho": "L12-e47afea338",
+   "doi_sanh": 1.04,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B2-DS-019-2",
+   "giu": "cong_khai"
+  },
+  "015-1": {
+   "thay": "p-nhiet:ds6_1",
+   "ma_kho": "L12-5c7d986409",
+   "doi_sanh": 1.02,
+   "kieu": "thay_tai_cho",
+   "giu": "khop"
+  },
+  "020-8": {
+   "thay": "p-chatkhi:B10-TH-II-10",
+   "ma_kho": "L12-3c43775f3e",
+   "doi_sanh": 0.97,
+   "kieu": "thay_tai_cho"
+  },
+  "018-4": {
+   "thay": "p-nhiet:ds4_4",
+   "ma_kho": "L12-b8132fe334",
+   "doi_sanh": 0.97,
+   "kieu": "thay_tai_cho"
+  },
+  "020-2": {
+   "thay": "chamdiem:CD-tf-cap-2-4",
+   "ma_kho": "L12-8cb1bca93a",
+   "doi_sanh": 0.96,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B1-DS-020-2"
+  },
+  "020-10": {
+   "thay": "p-chatkhi:B11-TH-II-03",
+   "ma_kho": "L12-7ea6dad799",
+   "doi_sanh": 0.95,
+   "kieu": "thay_tai_cho"
+  },
+  "018-9": {
+   "thay": "p-chatkhi:B11-TH-II-12",
+   "ma_kho": "L12-e0de074c56",
+   "doi_sanh": 0.94,
+   "kieu": "thay_tai_cho"
+  },
+  "019-4": {
+   "thay": "p-nhiet:ds2_4",
+   "ma_kho": "L12-50d3808b87",
+   "doi_sanh": 0.93,
+   "kieu": "thay_tai_cho"
+  },
+  "017-8": {
+   "thay": "p-chatkhi:B10-TH-II-05",
+   "ma_kho": "L12-77a883fe87",
+   "doi_sanh": 0.92,
+   "kieu": "thay_tai_cho"
+  },
+  "016-7": {
+   "thay": "p-chatkhi:B10-TH-II-06",
+   "ma_kho": "L12-f7163c5e79",
+   "doi_sanh": 0.92,
+   "kieu": "thay_tai_cho"
+  },
+  "017-9": {
+   "thay": "p-chatkhi:B11-TH-II-04",
+   "ma_kho": "L12-61b8cd45d1",
+   "doi_sanh": 0.92,
+   "kieu": "thay_tai_cho"
+  },
+  "020-6": {
+   "thay": "p-chatkhi:B9-TH-II-13",
+   "ma_kho": "L12-8028395d96",
+   "doi_sanh": 0.91,
+   "kieu": "thay_tai_cho"
+  },
+  "020-4": {
+   "thay": "chamdiem:CD-k12-gk1-1-tf-4",
+   "ma_kho": "L12-f4cb4cb990",
+   "doi_sanh": 0.9,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B6-DS-020-4"
+  },
+  "020-9": {
+   "thay": "p-chatkhi:B11-TH-II-09",
+   "ma_kho": "L12-3b676d9cd4",
+   "doi_sanh": 0.88,
+   "kieu": "thay_tai_cho"
+  },
+  "016-9": {
+   "thay": "p-chatkhi:B11-VD-II-08",
+   "ma_kho": "L12-7eada61d5e",
+   "doi_sanh": 0.88,
+   "kieu": "thay_tai_cho"
+  },
+  "018-10": {
+   "thay": "p-chatkhi:B11-VD-II-07",
+   "ma_kho": "L12-697885846b",
+   "doi_sanh": 0.86,
+   "kieu": "thay_tai_cho"
+  },
+  "015-9": {
+   "thay": "p-chatkhi:B11-VD-II-06",
+   "ma_kho": "L12-bf60d48c63",
+   "doi_sanh": 0.86,
+   "kieu": "thay_tai_cho"
+  },
+  "015-10": {
+   "thay": "p-chatkhi:B12-DS-TT-moi1",
+   "ma_kho": "L12-d222957136",
+   "doi_sanh": 0.85,
+   "kieu": "thay_tai_cho"
+  },
+  "019-10": {
+   "thay": "p-chatkhi:B11-TH-II-06",
+   "ma_kho": "L12-90518359e9",
+   "doi_sanh": 0.85,
+   "kieu": "thay_tai_cho"
+  },
+  "017-5": {
+   "thay": "p-chatkhi:B8-TH-II-02",
+   "ma_kho": "L12-efa749f4dd",
+   "doi_sanh": 0.84,
+   "kieu": "thay_tai_cho"
+  },
+  "019-6": {
+   "thay": "p-chatkhi:B9-TH-II-07",
+   "ma_kho": "L12-9775fc0500",
+   "doi_sanh": 0.83,
+   "kieu": "thay_tai_cho"
+  },
+  "019-1": {
+   "thay": "p-nhiet:ds8_1",
+   "ma_kho": "L12-6b82188fc6",
+   "doi_sanh": 0.79,
+   "kieu": "thay_tai_cho"
+  },
+  "020-7": {
+   "thay": "hoso:B9-B10-DS2",
+   "ma_kho": "L12-6abc1f3eec",
+   "doi_sanh": 0.78,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B9-DS-020-7"
+  },
+  "020-5": {
+   "thay": "p-chatkhi:B8-TH-II-03",
+   "ma_kho": "L12-0c2d9bc167",
+   "doi_sanh": 0.78,
+   "kieu": "thay_tai_cho"
+  },
+  "018-2": {
+   "thay": "chamdiem:CD-gki13-tf1",
+   "ma_kho": "L12-8982329543",
+   "doi_sanh": 0.77,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B2-DS-018-2"
+  },
+  "017-7": {
+   "thay": "p-chatkhi:B9-TH-II-12",
+   "ma_kho": "L12-bc80578d2b",
+   "doi_sanh": 0.76,
+   "kieu": "thay_tai_cho"
+  },
+  "019-9": {
+   "thay": "p-chatkhi:B11-TH-II-08",
+   "ma_kho": "L12-90f8d57d1c",
+   "doi_sanh": 0.74,
+   "kieu": "thay_tai_cho"
+  },
+  "015-7": {
+   "thay": "p-chatkhi:B9-TH-II-03",
+   "ma_kho": "L12-a08ccf4135",
+   "doi_sanh": 0.73,
+   "kieu": "thay_tai_cho"
+  },
+  "016-10": {
+   "thay": "p-chatkhi:B12-TH-II-04",
+   "ma_kho": "L12-aaaffd05ef",
+   "doi_sanh": 0.72,
+   "kieu": "thay_tai_cho"
+  },
+  "016-3": {
+   "thay": "chamdiem:CD-k12-gk1-1-tf-104-4",
+   "ma_kho": "L12-60f9453261",
+   "doi_sanh": 0.71,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B4-DS-016-3"
+  },
+  "017-3": {
+   "thay": "chamdiem:CD-gki18-tf4",
+   "ma_kho": "L12-2f372eb173",
+   "doi_sanh": 0.71,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B5-DS-017-3"
+  },
+  "018-6": {
+   "thay": "p-chatkhi:B9-TH-II-02",
+   "ma_kho": "L12-aa02bfb672",
+   "doi_sanh": 0.68,
+   "kieu": "thay_tai_cho"
+  },
+  "019-3": {
+   "thay": "p-nhiet:ds8_2",
+   "ma_kho": "L12-df5a642b9c",
+   "doi_sanh": 0.68,
+   "kieu": "thay_tai_cho"
+  },
+  "016-8": {
+   "thay": "p-chatkhi:B11-VD-II-10",
+   "ma_kho": "L12-3fa4fddc67",
+   "doi_sanh": 0.67,
+   "kieu": "thay_tai_cho"
+  },
+  "017-4": {
+   "thay": "p-nhiet:ds9_4",
+   "ma_kho": "L12-04a09a0d27",
+   "doi_sanh": 0.65,
+   "kieu": "thay_tai_cho"
+  },
+  "017-6": {
+   "thay": "chamdiem:CD-gki17-tf3",
+   "ma_kho": "L12-0198a0879a",
+   "doi_sanh": 0.63,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B9-DS-017-6"
+  },
+  "020-1": {
+   "thay": "p-nhiet:ds6_3",
+   "ma_kho": "L12-60381e9764",
+   "doi_sanh": 0.62,
+   "kieu": "thay_tai_cho"
+  },
+  "018-3": {
+   "thay": "p-nhiet:ds8_3",
+   "ma_kho": "L12-a34bce58d3",
+   "doi_sanh": 0.61,
+   "kieu": "thay_tai_cho"
+  },
+  "020-3": {
+   "thay": "p-nhiet:ds10_1",
+   "ma_kho": "L12-34a0b65b12",
+   "doi_sanh": 0.6,
+   "kieu": "thay_tai_cho"
+  },
+  "016-6": {
+   "thay": "chamdiem:CD-gki19-tf3",
+   "ma_kho": "L12-058d3fcc48",
+   "doi_sanh": 0.58,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B9-DS-016-6"
+  },
+  "015-6": {
+   "thay": "chamdiem:CD-gki14-tf3",
+   "ma_kho": "L12-70dcedd301",
+   "doi_sanh": 0.58,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B9-DS-015-6"
+  },
+  "018-1": {
+   "thay": "chamdiem:CD-k12-gk1-1-tf-103-2",
+   "ma_kho": "L12-0c54a84719",
+   "doi_sanh": 0.58,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B1-DS-018-1"
+  },
+  "019-7": {
+   "thay": "chamdiem:CD-gki20-tf3",
+   "ma_kho": "L12-7bca4b64d9",
+   "doi_sanh": 0.57,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B9-DS-019-7"
+  },
+  "016-1": {
+   "thay": "p-nhiet:ds9_2",
+   "ma_kho": "L12-5fe1221beb",
+   "doi_sanh": 0.57,
+   "kieu": "thay_tai_cho"
+  },
+  "015-2": {
+   "thay": "p-nhiet:ds5_2",
+   "ma_kho": "L12-409d24908d",
+   "doi_sanh": 0.53,
+   "kieu": "thay_tai_cho"
+  },
+  "018-7": {
+   "thay": "chamdiem:CD-gki16-tf3",
+   "ma_kho": "L12-29237eaa63",
+   "doi_sanh": 0.52,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B9-DS-018-7"
+  },
+  "016-5": {
+   "thay": "p-chatkhi:B8-TH-II-04",
+   "ma_kho": "L12-5f0e564dee",
+   "doi_sanh": 0.5,
+   "kieu": "thay_tai_cho"
+  },
+  "016-4": {
+   "thay": "chamdiem:CD-k12-gk1-1-tf-102-4",
+   "ma_kho": "L12-4a48ee7239",
+   "doi_sanh": 0.5,
+   "kieu": "cong_khai_chan_va_them",
+   "moi": "B5-DS-016-4"
+  },
+  "015-3": {
+   "kieu": "moi",
+   "moi": "B4-DS-015-3"
+  },
+  "015-4": {
+   "kieu": "moi",
+   "moi": "B5-DS-015-4"
+  },
+  "015-5": {
+   "kieu": "moi",
+   "moi": "B8-DS-015-5"
+  },
+  "015-8": {
+   "thay": "p-chatkhi:B10-TH-II-04",
+   "ma_kho": "L12-47fe49cf1b",
+   "doi_sanh": 0.34,
+   "kieu": "thay_tai_cho",
+   "ghi": "chọn tay: mã nguồn ghi ở RA_SOAT (bỏ đồ thị V-T, thay hình có chữ viết tắt tên trường bằng ảnh SGK Hình 10.3)"
+  },
+  "017-1": {
+   "kieu": "moi",
+   "moi": "B1-DS-017-1"
+  },
+  "017-10": {
+   "kieu": "moi",
+   "moi": "B12-DS-017-10"
+  },
+  "018-5": {
+   "kieu": "moi",
+   "moi": "B8-DS-018-5"
+  },
+  "018-8": {
+   "kieu": "moi",
+   "moi": "B10-DS-018-8"
+  },
+  "019-5": {
+   "kieu": "moi",
+   "moi": "B8-DS-019-5"
+  },
+  "019-8": {
+   "kieu": "moi",
+   "moi": "B10-DS-019-8"
+  },
+  "021-1": {
+   "kieu": "moi",
+   "moi": "B8-DS-021-1"
+  },
+  "021-2": {
+   "kieu": "moi",
+   "moi": "B8-DS-021-2"
+  },
+  "021-3": {
+   "kieu": "moi",
+   "moi": "B9-DS-021-3"
+  },
+  "021-4": {
+   "kieu": "moi",
+   "moi": "B9-DS-021-4"
+  },
+  "021-5": {
+   "kieu": "moi",
+   "moi": "B10-DS-021-5"
+  },
+  "021-6": {
+   "kieu": "moi",
+   "moi": "B10-DS-021-6"
+  },
+  "021-7": {
+   "kieu": "moi",
+   "moi": "B11-DS-021-7"
+  },
+  "021-8": {
+   "kieu": "moi",
+   "moi": "B11-DS-021-8"
+  },
+  "021-9": {
+   "kieu": "moi",
+   "moi": "B12-DS-021-9"
+  },
+  "021-10": {
+   "kieu": "moi",
+   "moi": "B12-DS-021-10"
+  },
+  "022-1": {
+   "kieu": "moi",
+   "moi": "B8-DS-022-1"
+  },
+  "022-2": {
+   "kieu": "moi",
+   "moi": "B8-DS-022-2"
+  },
+  "022-3": {
+   "kieu": "moi",
+   "moi": "B9-DS-022-3"
+  },
+  "022-4": {
+   "kieu": "moi",
+   "moi": "B9-DS-022-4"
+  },
+  "022-5": {
+   "kieu": "moi",
+   "moi": "B10-DS-022-5"
+  },
+  "022-6": {
+   "kieu": "moi",
+   "moi": "B10-DS-022-6"
+  },
+  "022-7": {
+   "kieu": "moi",
+   "moi": "B11-DS-022-7"
+  },
+  "022-8": {
+   "kieu": "moi",
+   "moi": "B11-DS-022-8"
+  },
+  "022-9": {
+   "kieu": "moi",
+   "moi": "B12-DS-022-9"
+  },
+  "022-10": {
+   "kieu": "moi",
+   "moi": "B12-DS-022-10"
+  },
+  "023-1": {
+   "kieu": "moi",
+   "moi": "B8-DS-023-1"
+  },
+  "023-2": {
+   "kieu": "moi",
+   "moi": "B8-DS-023-2"
+  },
+  "023-3": {
+   "kieu": "moi",
+   "moi": "B9-DS-023-3"
+  },
+  "023-4": {
+   "kieu": "moi",
+   "moi": "B9-DS-023-4"
+  },
+  "023-5": {
+   "kieu": "moi",
+   "moi": "B10-DS-023-5"
+  },
+  "023-6": {
+   "kieu": "moi",
+   "moi": "B10-DS-023-6"
+  },
+  "023-7": {
+   "kieu": "moi",
+   "moi": "B11-DS-023-7"
+  },
+  "023-8": {
+   "kieu": "moi",
+   "moi": "B11-DS-023-8"
+  },
+  "023-9": {
+   "kieu": "moi",
+   "moi": "B12-DS-023-9"
+  },
+  "023-10": {
+   "kieu": "moi",
+   "moi": "B12-DS-023-10"
+  },
+  "024-1": {
+   "kieu": "moi",
+   "moi": "B8-DS-024-1"
+  },
+  "024-2": {
+   "kieu": "moi",
+   "moi": "B8-DS-024-2"
+  },
+  "024-3": {
+   "kieu": "moi",
+   "moi": "B9-DS-024-3"
+  },
+  "024-4": {
+   "kieu": "moi",
+   "moi": "B9-DS-024-4"
+  },
+  "024-5": {
+   "kieu": "moi",
+   "moi": "B10-DS-024-5"
+  },
+  "024-6": {
+   "kieu": "moi",
+   "moi": "B11-DS-024-6"
+  },
+  "024-7": {
+   "kieu": "moi",
+   "moi": "B11-DS-024-7"
+  },
+  "024-8": {
+   "kieu": "moi",
+   "moi": "B12-DS-024-8"
+  },
+  "024-9": {
+   "kieu": "moi",
+   "moi": "B12-DS-024-9"
+  },
+  "024-10": {
+   "kieu": "moi",
+   "moi": "B12-DS-024-10"
+  }
+ }
+}

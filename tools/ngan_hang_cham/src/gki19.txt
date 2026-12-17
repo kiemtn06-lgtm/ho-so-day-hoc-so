@@ -186,10 +186,10 @@ LG: a) Đúng: chuyển động nhiệt. b) Sai: phân tử va chạm liên tụ
 
 ### gki19-tf3 | 12-2:B9 | ds | DDDS
 nguon: K12 giữa kì I, đề ôn tập số 19, Phần II câu 3
-Xi lanh khí nén của một ghế văn phòng có pit-tông tiết diện 4 cm². Khi không có người ngồi, khí trong xi lanh có áp suất $5\cdot10^5$ Pa và cột khí cao 20 cm. Một người ngồi lên ghế tác dụng thêm lên pit-tông một lực 600 N. Bỏ qua khối lượng pit-tông và ma sát, coi nhiệt độ không đổi.
-a) Khi có người ngồi, khí trong xi lanh bị nén nên áp suất tăng.
+Xilanh khí nén của một ghế văn phòng có pit-tông tiết diện 4 cm². Khi không có người ngồi, khí trong xilanh có áp suất $5\cdot10^5$ Pa và cột khí cao 20 cm. Một người ngồi lên ghế tác dụng thêm lên pit-tông một lực 600 N. Bỏ qua khối lượng pit-tông và ma sát, coi nhiệt độ không đổi.
+a) Khi có người ngồi, khí trong xilanh bị nén nên áp suất tăng.
 b) Lực do người tác dụng làm áp suất khí tăng thêm $1{,}5\cdot10^6$ Pa.
-c) Khi cân bằng, cột khí trong xi lanh cao 5 cm.
+c) Khi cân bằng, cột khí trong xilanh cao 5 cm.
 d) Nếu một người khác tác dụng lực gấp đôi (1 200 N) thì cột khí còn cao 2,5 cm.
 LG: a) Đúng: thể tích giảm, áp suất tăng. b) Đúng: $\Delta p = \dfrac{600}{4\cdot10^{-4}} = 1{,}5\cdot10^6$ Pa. c) Đúng: $h = \dfrac{5\cdot10^5\cdot20}{2\cdot10^6} = 5$ cm. d) Sai: $p = 3{,}5\cdot10^6$ Pa nên $h \approx 2{,}86$ cm.
 

@@ -188,7 +188,7 @@ nguon: K12 giữa kì I, đề ôn tập số 14, Phần II câu 3
 a) Khi bơm thêm khí vào chai, áp suất khí trong chai tăng.
 b) Sau 15 lần bơm, lượng khí trong chai nếu ở áp suất $10^5$ Pa thì chiếm thể tích 2,5 L.
 c) Sau 15 lần bơm, áp suất khí trong chai là $2{,}5\cdot10^5$ Pa.
-d) Khi toàn bộ nước bị đẩy ra ngoài (khí chiếm cả 1,5 L), áp suất khí trong chai là $1{,}5\cdot10^5$ Pa.
+d) Sau 15 lần bơm, nếu toàn bộ nước bị đẩy ra ngoài (khí chiếm cả 1,5 L) thì áp suất khí trong chai là $1{,}5\cdot10^5$ Pa.
 LG: a) Đúng: thêm phân tử khí vào cùng thể tích. b) Đúng: $1{,}0 + 15\cdot0{,}1 = 2{,}5$ L. c) Đúng: $p = \dfrac{10^5\cdot2{,}5}{1{,}0} = 2{,}5\cdot10^5$ Pa. d) Sai: $p' = \dfrac{2{,}5\cdot10^5\cdot1{,}0}{1{,}5} \approx 1{,}67\cdot10^5$ Pa.
 
 ### gki14-tf4 | 12-1:B4 | ds | DSDD

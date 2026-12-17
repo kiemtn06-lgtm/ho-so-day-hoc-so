@@ -195,7 +195,7 @@ LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai.
 
 ### k12-gk1-1-tf-4 | 12-1:B6 | ds | DSDS
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4
-Một nhóm học sinh thiết kế phương án đo nhiệt hoá hơi riêng của nước bằng các dụng cụ sau: bình đun cách nhiệt có dây điện trở (dùng nguồn điện có hiệu điện thế U và cường độ dòng điện I không đổi), cân điện tử, nhiệt kế, đồng hồ bấm giây. Các bước tiến hành: (1) Cho nước vào bình rồi đun cho đến khi nước sôi ổn định, nhiệt kế chỉ nhiệt độ không đổi. (2) Đặt cả bình lên cân, đọc khối lượng bình và nước tại thời điểm $t_{1}$ là $m_{1}$. (3) Tiếp tục đun, đến thời điểm $t_{2}$ đọc khối lượng $m_{2}$. (4) Tính nhiệt lượng do dây điện trở toả ra trong khoảng thời gian Δt = $t_{2} - t_{1}$ bằng $Q = U\cdot I\cdot \Delta t$, rồi tính nhiệt hoá hơi riêng theo $L = \frac{Q}{\Delta m}$, với Δm = $m_{1} - m_{2}$. Kết quả nhóm thu được lớn hơn giá trị tham khảo của nước ở nhiệt độ sôi là $2{,}26\times 10^6$ J/kg.
+Một nhóm học sinh thiết kế phương án đo nhiệt hoá hơi riêng của nước bằng các dụng cụ sau: bình đun có dây điện trở (dùng nguồn điện có hiệu điện thế U và cường độ dòng điện I không đổi), cân điện tử, nhiệt kế, đồng hồ bấm giây. Các bước tiến hành: (1) Cho nước vào bình rồi đun cho đến khi nước sôi ổn định, nhiệt kế chỉ nhiệt độ không đổi. (2) Đặt cả bình lên cân, đọc khối lượng bình và nước tại thời điểm $t_{1}$ là $m_{1}$. (3) Tiếp tục đun, đến thời điểm $t_{2}$ đọc khối lượng $m_{2}$. (4) Tính nhiệt lượng do dây điện trở toả ra trong khoảng thời gian Δt = $t_{2} - t_{1}$ bằng $Q = U\cdot I\cdot \Delta t$, rồi tính nhiệt hoá hơi riêng theo $L = \frac{Q}{\Delta m}$, với Δm = $m_{1} - m_{2}$. Kết quả nhóm thu được lớn hơn giá trị tham khảo của nước ở nhiệt độ sôi là $2{,}26\times 10^6$ J/kg.
 a) Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần cung cấp để 1 kg chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ sôi.
 b) Giá trị nhiệt hoá hơi riêng của nước khoảng $2{,}26\times 10^6$ J/kg có nghĩa là cần cung cấp nhiệt lượng $2{,}26\times 10^6$ J để 1 kg nước tăng thêm 1 K ở nhiệt độ sôi.
 c) Vì nước đang sôi có nhiệt độ không đổi nên phương án trên xác định nhiệt hoá hơi riêng thông qua khối lượng nước đã hoá hơi trong khoảng thời gian đun và nhiệt lượng do dây điện trở toả ra trong khoảng thời gian đó.
@@ -403,8 +403,8 @@ LG: Đáp án: a) Đúng · b) Đúng · c) Sai · d) Đúng. a) Đúng: lỏng 
 
 ### k12-gk1-1-tf-102-3 | 12-1:B3 | ds | DSDS
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 3 (mã 102)
-anh: de/k12gk102-tf3.png
-Hai vật X và Y được đặt tiếp xúc với nhau như hình 7. Nhiệt năng truyền từ vật X sang vật Y cho đến khi hai vật đạt trạng thái cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với môi trường.
+anh: sua05-12_k12gk102-tf3.png
+Hai vật X và Y được đặt tiếp xúc với nhau như hình bên. Năng lượng nhiệt truyền từ vật X sang vật Y cho đến khi hai vật đạt trạng thái cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với môi trường.
 a) Nhiệt độ ban đầu của vật X cao hơn nhiệt độ ban đầu của vật Y.
 b) Nội năng của vật X luôn lớn hơn nội năng của vật Y.
 c) Khi hai vật đạt cân bằng nhiệt thì chúng có cùng nhiệt độ.
@@ -413,11 +413,11 @@ LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai. a) Đúng: nhiệt tr
 
 ### k12-gk1-1-tf-102-4 | 12-1:B6 | ds | DDDS
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4 (mã 102)
-anh: de/k12gk102-tf4.png
+anh: sua05-12_k12gk102-tf4.png
 Đun 0,5 kg chất rắn kết tinh X bằng nguồn nhiệt công suất không đổi 200 W, bỏ qua hao phí, cho đến khi X hoá hơi hoàn toàn. Đồ thị nhiệt độ – thời gian như hình bên.
 a) Nhiệt độ nóng chảy của X là 60 °C và nhiệt độ sôi của X là 140 °C.
 b) Trong 4 phút đầu, nhiệt lượng X nhận vào làm tăng động năng trung bình của các phân tử X ở thể rắn.
-c) Nhiệt dung riêng của X ở thể lỏng là 4800 J/(kg.K).
+c) Nhiệt dung riêng của X ở thể lỏng là 4800 J/(kg·K).
 d) Nhiệt hoá hơi riêng của X gấp 1,5 lần nhiệt nóng chảy riêng của X.
 LG: Đáp án: a) Đúng · b) Đúng · c) Đúng · d) Sai. a) Đúng: hai đoạn nằm ngang ở 60 °C (nóng chảy) và 140 °C (sôi). b) Đúng: trong 4 phút đầu nhiệt độ của chất rắn tăng nên động năng trung bình của các phân tử tăng. c) Đúng: thể lỏng từ phút 12 đến 28 (960 s), nhiệt độ tăng 60 → 140 °C: $c = \dfrac{200\cdot 960}{0{,}5\cdot 80} = 4800$ J/(kg·K). d) Sai: $\lambda = \dfrac{200\cdot 480}{0{,}5} = 1{,}92\cdot 10^5$ J/kg (8 phút); $L = \dfrac{200\cdot 960}{0{,}5} = 3{,}84\cdot 10^5$ J/kg (16 phút). Vậy L gấp 2 lần λ.
 
@@ -582,7 +582,7 @@ LG: Đáp án: a) Sai · b) Đúng · c) Đúng · d) Sai. a) Sai: chuyển đ�
 ### k12-gk1-1-tf-103-2 | 12-1:B1 | ds | DSDS
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 2 (mã 103)
 anh: de/k12gk103-tf2.png
-Đặt 2,0 g tinh thể iodine (màu tím đen) vào đáy một cốc thủy tinh, đậy miệng cốc bằng một đĩa thủy tinh đựng nước đá rồi đun nhẹ đáy cốc. Trong cốc xuất hiện khí màu tím, sau đó các tinh thể iodine bám vào mặt dưới của đĩa. Đồ thị khối lượng iodine rắn ở đáy cốc – đường (1) và bám trên đĩa – đường (2) theo thời gian τ được cho như Hình 1. Coi toàn bộ iodine không nằm ở đáy cốc hay trên đĩa đã thoát ra ngoài qua khe hở.
+Đặt 2,0 g tinh thể iodine (màu tím đen) vào đáy một cốc thủy tinh, đậy miệng cốc bằng một đĩa thủy tinh đựng nước đá rồi đun nhẹ đáy cốc. Trong cốc xuất hiện khí màu tím, sau đó các tinh thể iodine bám vào mặt dưới của đĩa. Đồ thị khối lượng iodine rắn ở đáy cốc – đường (1) và bám trên đĩa – đường (2) theo thời gian τ được cho như hình bên. Coi toàn bộ iodine không nằm ở đáy cốc hay trên đĩa đã thoát ra ngoài qua khe hở.
 a) Ở đáy cốc, iodine chuyển trực tiếp từ thể rắn sang thể khí; đó là sự thăng hoa.
 b) Khi hơi iodine gặp mặt đĩa lạnh và chuyển thành tinh thể, iodine thu nhiệt lượng từ đĩa.
 c) Sau 10 phút, khối lượng iodine đã thoát ra ngoài qua khe hở là 0,2 g.
@@ -776,7 +776,7 @@ LG: Đáp án: a) Đúng · b) Sai · c) Đúng · d) Sai. a) Đúng: động c�
 ### k12-gk1-1-tf-104-4 | 12-1:B4 | ds | DSSD
 nguon: K12 - ĐỀ ÔN GIỮA KÌ I, Phần II câu 4 (mã 104)
 anh: de/k12gk104-tf4.png
-Ba khối kim loại bằng nhôm, sắt và đồng có cùng khối lượng 0,5 kg. Đồ thị nhiệt lượng Q cần cung cấp cho mỗi khối theo độ tăng nhiệt độ Δt của nó được cho như Hình 1; các đường (1), (2), (3) ứng với ba khối kim loại (chưa theo thứ tự). Biết nhiệt dung riêng của nhôm, sắt, đồng lần lượt là 880 J/kg.K, 440 J/kg.K và 380 J/kg.K (Bảng 4.1 SGK).
+Ba khối kim loại bằng nhôm, sắt và đồng có cùng khối lượng 0,5 kg. Đồ thị nhiệt lượng Q cần cung cấp cho mỗi khối theo độ tăng nhiệt độ Δt của nó được cho như hình bên; các đường (1), (2), (3) ứng với ba khối kim loại (chưa theo thứ tự). Biết nhiệt dung riêng của nhôm, sắt, đồng lần lượt là 880 J/(kg·K), 440 J/(kg·K) và 380 J/(kg·K) (Bảng 4.1 SGK).
 a) Hệ số góc của mỗi đường trên đồ thị bằng tích mc của khối kim loại tương ứng.
 b) Đường (1) ứng với khối đồng.
 c) Nhiệt lượng cần cung cấp để khối nhôm tăng nhiệt độ từ 20 °C lên 60 °C là 1,76 kJ.

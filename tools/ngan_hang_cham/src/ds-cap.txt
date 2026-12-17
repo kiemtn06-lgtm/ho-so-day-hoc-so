@@ -13,7 +13,7 @@ LG: a) Đúng: khí nhận nhiệt lượng (Q > 0), thể tích gần như khô
 
 ### tf-cap-1-4 | 12-1:B2 | ds | SDDS
 nguon: K12- Đúng/Sai — Cấp 1, câu 4
-anh: de/tf1-n4.png@140,228,900,645
+anh: sua05-12_tf1-n4.png
 Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pit-tông cách nhiệt, có thể dịch chuyển không ma sát. Trong mỗi ngăn có một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Người ta tác dụng lực làm pit-tông dịch chuyển sang trái để nén khí ở ngăn 1 như hình bên. Bỏ qua mọi sự trao đổi nhiệt giữa hệ với môi trường bên ngoài.
 a) Nội năng của khối khí ở ngăn 1 không đổi do ngăn này được cách nhiệt.
 b) Khối khí ở ngăn 1 nhận công từ pit-tông.
@@ -33,7 +33,7 @@ LG: a) Đúng: độ lớn công $|A| = p\Delta V$ bằng diện tích hình ch�
 
 ### tf-cap-2-1 | 12-1:B3 | ds | DDSS
 nguon: K12- Đúng/Sai — Cấp 2, câu 1
-anh: de/tf2-n1.png@245,58,850,552
+anh: sua05-12_tf2-n1.png
 Hình bên biểu diễn một số nhiệt độ mốc trên thang Celsius và thang Kelvin.
 a) Độ chia trong thang Kelvin có độ lớn bằng độ chia trong thang Celsius, nên khi nhiệt độ của một vật tăng thêm thì độ tăng nhiệt độ theo hai thang là như nhau.
 b) Ở độ không tuyệt đối, động năng chuyển động nhiệt của các phân tử bằng không và thế năng của chúng là tối thiểu.
@@ -63,7 +63,7 @@ LG: a) Đúng. b) Sai: nhiệt độ tăng đều theo thời gian chứng tỏ 
 
 ### tf-cap-2-4 | 12-1:B4 | ds | DSDS
 nguon: K12- Đúng/Sai — Cấp 2, câu 4
-anh: de/tf2-n4.png@170,140,915,595
+anh: sua05-12_tf2-n4.png
 Người ta đun nóng liên tục một khối nước đá ban đầu ở nhiệt độ âm bằng một nguồn nhiệt có công suất không đổi, ở áp suất tiêu chuẩn. Hình bên là đồ thị nhiệt độ t theo nhiệt lượng Q mà nguồn cung cấp (vẽ đúng tỉ lệ); điểm E ứng với lúc một phần nước đã hóa hơi.
 a) Trên đoạn AB, chất ở thể rắn và nhiệt lượng nhận vào làm tăng nhiệt độ của nước đá.
 b) Trên đoạn BC, nhiệt độ không đổi nên chất không nhận nhiệt lượng từ nguồn nhiệt.

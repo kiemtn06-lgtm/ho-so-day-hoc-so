@@ -47,3 +47,14 @@ AGENT_NIU/
 # Bài tập K12 tách từ OneDrive (có đáp án, chỉ trên máy)
 K12/To-chuyen-mon/
 K12/Bo-de/
+
+# Gói nguồn đưa NotebookLM (có bản chép SGK), chỉ để trên máy
+NotebookLM_Goi/
+
+# Phiếu ôn B12-B13 (có bản đáp án): chỉ để trên máy, không đưa lên kho công khai
+K11/On_tap_B12_B13/
+
+# Bộ câu ôn tập HK I (có đáp án): chỉ để trên máy
+K10/On_tap_HK1/
+K11/On_tap_HK1/
+K12/On_tap_HK1/

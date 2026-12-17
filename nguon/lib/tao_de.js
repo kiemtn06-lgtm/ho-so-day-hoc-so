@@ -27,7 +27,21 @@
   var LOAI = { /* không rút tự động */
     "10-3:B14-TN10": "chỉ có 2 phương án A, B: không hợp phiếu 4 phương án",
     "10-3:B15-W-DS2": "ý a) và ý d) dễ gây tranh luận (tiến trình thực nghiệm có đúng không khi số liệu chưa đủ kết luận): không dùng ra đề",
-    "10-3:B17-TLN5": "Hình 17.6 ghi sẵn T₁ = T₁' = T₂ = T₂' nên gần như lộ đáp án: không dùng ra đề"
+    "10-3:B17-TLN5": "Hình 17.6 ghi sẵn T₁ = T₁' = T₂ = T₂' nên gần như lộ đáp án: không dùng ra đề",
+    "12-1:CD-tf-cap-2-4": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B1-DS-020-2; dùng bản đó (09/12/2026)",
+    "12-1:CD-k12-gk1-1-tf-4": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B6-DS-020-4; dùng bản đó (09/12/2026)",
+    "12-2:B9-B10-DS2": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B9-DS-020-7; dùng bản đó (09/12/2026)",
+    "12-1:CD-gki13-tf1": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B2-DS-018-2; dùng bản đó (09/12/2026)",
+    "12-1:CD-k12-gk1-1-tf-104-4": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B4-DS-016-3; dùng bản đó (09/12/2026)",
+    "12-1:CD-gki18-tf4": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B5-DS-017-3; dùng bản đó (09/12/2026)",
+    "12-2:CD-gki17-tf3": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B9-DS-017-6; dùng bản đó (09/12/2026)",
+    "12-2:CD-gki19-tf3": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B9-DS-016-6; dùng bản đó (09/12/2026)",
+    "12-2:CD-gki14-tf3": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B9-DS-015-6; dùng bản đó (09/12/2026)",
+    "12-1:CD-k12-gk1-1-tf-103-2": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B1-DS-018-1; dùng bản đó (09/12/2026)",
+    "12-2:CD-gki20-tf3": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B9-DS-019-7; dùng bản đó (09/12/2026)",
+    "12-2:CD-gki16-tf3": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B9-DS-018-7; dùng bản đó (09/12/2026)",
+    "12-1:CD-k12-gk1-1-tf-102-4": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B5-DS-016-4; dùng bản đó (09/12/2026)",
+    "12-1:CD-gki11-tf3": "đã có bản làm lại (định tính, hình có sẵn) trong kho khóa: CK-B4-DS-015-3; dùng bản đó (09/12/2026)"
   };
   var PHAN_VAN = {};
   var DI_KEM = {}; /* câu con → câu mẹ phải in ngay trước: { "10-3:B1-TLN2": "B1-TLN1" } */

@@ -12,6 +12,8 @@
     bản chép thẻ trong phòng làm bài (mã TL-) không gom lại) */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.join(__dirname, '..', '..'), RA = path.join(R, 'kho-cau-hoi');
+/* GOM_RA=<thư mục>: ghi kho-<khối>.json, nghi-trung, tcm-chua-dua-vao ra thư mục nháp để so trước (hình vẫn chép vào kho-cau-hoi/hinh) */
+const RA_JSON = process.env.GOM_RA || RA;
 const NL = require(path.join(R, 'nguon/lib/nhap_loi.js'));
 const KHOI = process.argv[2];
 if (!['10', '11', '12'].includes(KHOI)) { console.error('Cách dùng: node tools/kho/gom.js 10|11|12'); process.exit(1); }
@@ -50,7 +52,8 @@ function thuan(s) {
 
 /* ---------- đọc các nguồn về một mẫu ---------- */
 const tat = [], daCat = [];
-const chuong = b => b == null ? null : KHOI === '10' ? '10-' + (b <= 3 ? 1 : b <= 12 ? 2 : 3) : KHOI + (b <= 7 ? '-1' : '-2');
+/* khối 12: Chương I B1-7, II B8-13, III B14-20, IV B21-25 */
+const chuong = b => b == null ? null : KHOI === '10' ? '10-' + (b <= 3 ? 1 : b <= 12 ? 2 : 3) : KHOI + (b <= 7 ? '-1' : b <= 13 ? '-2' : b <= 20 ? '-3' : '-4');
 const so = v => v == null || v === '' ? '' : String(v).trim().replace(/[−–]/g, '-');
 const dsDung = a => a.map(x => x === true ? 'D' : x === false ? 'S' : '?').join('');
 /* sửa tay: công thức ảnh đã gõ lại thành LaTeX, xếp bài, đề dẫn nằm trong bảng; đáp án bổ sung chỉ để trên máy */
@@ -159,6 +162,20 @@ for (const [nguon, thu] of PHONG) {
   });
 }
 
+/* 4. khối 12: câu tổ chuyên môn đã tách theo bài (K12/To-chuyen-mon, chỉ trên máy): đọc SAU mọi nguồn cũ để câu cũ giữ nguyên mã */
+const TCM = KHOI === '12' ? require('./doc_to_chuyen_mon.js')(R, them, tuTep, SUA, DA_BS) : { doc: 0, bo: [] };
+
+/* 5. câu soạn MỚI cho đề (kho-cau-hoi/cau-moi-k<khối>.json, chỉ trên máy vì có đáp án): [{ id, bai, dang, de, muc, dap, giai, rieng: { muc } }].
+   Xếp vào nguồn "p-chatkhi" (khối 12) để Tạo đề / xuat_ho_so.js / tao_phong.js tra như câu phòng: mã Tạo đề = CK-<id>, mã hóa như câu phòng */
+/* 6. (09/12/2026, Niu đưa bài tập lên hồ sơ) câu Đúng/Sai Chương I-II làm lại có hình có sẵn: kho-cau-hoi/ap-ds-k12.json (chỉ trên máy, có đáp án;
+   tạo bằng tools/kho/ap_ds_k12.js). kieu "moi" và "cong_khai_chan_va_them" = câu MỚI (nguồn p-chatkhi, mã Tạo đề CK-<id>, mã hóa), kèm hình tuTep(hinh);
+   kieu "thay_tai_cho" = thay cả đề, bốn ý, đáp án, lời giải, hình của câu phòng đã có (mã câu giữ nguyên, làm ở mục "sửa sau" bên dưới). */
+const fApDS = path.join(RA, 'ap-ds-k' + KHOI + '.json');
+const APDS = KHOI === '12' && fs.existsSync(fApDS) ? docJson(fApDS) : [];
+APDS.filter(q => q.kieu !== 'thay_tai_cho').forEach(q => them({ nguon: 'p-chatkhi', id: q.id, bai: q.bai, dang: 'ds', de: q.de, muc: q.muc4, dap: q.dap, giai: q.giai, hinh: q.hinh ? [tuTep(q.hinh)] : [], thieuHinh: '', rieng: { muc: q.muc } }));
+const fMoi = path.join(RA, 'cau-moi-k' + KHOI + '.json');
+if (fs.existsSync(fMoi)) docJson(fMoi).forEach(q => them({ nguon: 'p-chatkhi', id: q.id, bai: q.bai, dang: q.dang, de: q.de, muc: q.muc || null, dap: q.dap, giai: q.giai || '', hinh: [], thieuHinh: '', rieng: Object.assign({ muc: '' }, q.rieng) }));
+
 /* đáp án trong cùng một câu đã gộp có khác nhau không (kiểm lại độc lập với locTrung) */
 function dapNoiDung(c) {
   if (c.dang === 'tn') return /^[ABCD]$/.test(c.dap) ? NL.chuanHoa(c.pa['ABCD'.indexOf(c.dap)] || '') : '';
@@ -221,10 +238,43 @@ tat.forEach((c, i) => {
 tat.forEach((c, i) => {
   const t = kq[i].trung; if (!t) return;
   const r = cua.get(t); r.noi.push(c.ten);
+  if (c.nguon === 'tcm' && r.noi[0].split(':')[0] !== 'tcm') return;   // câu tổ chuyên môn gộp vào câu cũ: không đổi nội dung câu cũ
   if (!r.bai && c.bai) { r.bai = c.bai; r.chuong = chuong(c.bai); }
   if (!r.giai && c.giai) r.giai = c.giai;
 });
 const theoTen = new Map(); kho.forEach(r => r.noi.forEach(n => theoTen.set(n, r)));
+/* sửa SAU khi đã đặt mã (mã câu không đổi): sua_kho_k<khối>.json mục "sau" = { "<nguồn:mã>": { cat_y_tu: "e)" (cắt phần dính sau ý cuối),
+   thay_de: [[cũ, mới]], thay_giai: [[cũ, mới]] (lời giải), bo_hinh: true (bỏ hình gắn nhầm, giữ bảng) } }. Mỗi lần sửa ghi lí do ở "ly". */
+const daSuaSau = [];
+for (const [ten, s] of Object.entries(SUA.sau || {})) {
+  const r = theoTen.get(ten); if (!r) { console.log('Sửa sau: không thấy', ten); continue; }
+  r.de = String(r.de).normalize('NFC'); r.giai = String(r.giai || '').normalize('NFC'); if (r.muc) r.muc = r.muc.map(m => String(m).normalize('NFC'));   // chữ nhập từ Word đôi khi ở dạng tổ hợp: đưa về NFC cho khớp chuỗi sửa
+  if (s.cat_y_tu && r.muc) r.muc = r.muc.map(m => { const i = m.indexOf(' ' + s.cat_y_tu); return i >= 0 ? m.slice(0, i).trim() : m; });
+  for (const [cu, moi] of s.thay_de || []) { if (r.de.split(cu).length !== 2) console.log('Sửa sau: chuỗi không khớp đúng 1 lần', ten, cu); r.de = r.de.split(cu).join(moi); }
+  for (const [cu, moi] of s.thay_giai || []) { if (String(r.giai || '').split(cu).length !== 2) console.log('Sửa sau: lời giải không khớp đúng 1 lần', ten, cu); r.giai = String(r.giai || '').split(cu).join(moi); }
+  if (s.bo_hinh) r.hinh = r.hinh.filter(h => String(h).startsWith('bang-'));   // hình gắn nhầm, đề không cần hình
+  /* thêm 05/12/2026 (cô bảo áp các chỗ đã sửa trong đề Đ/S 007-010, 015-020 vào kho): thay_y = [[cũ, mới]] sửa trong ý a–d (mỗi cặp phải khớp đúng 1 ý),
+     thay_bang = [[cũ, mới]] sửa trong bảng số liệu, thay_hinh = [[mã hình cũ (tên tệp không đuôi), tệp mới tính từ gốc kho]] (đổi bài: ghi ở mục "bai"),
+     chuan_chu: true = thống nhất xi lanh/xi-lanh → xilanh, pít-tông/piston → pit-tông trong đề, ý, lời giải (làm SAU các thay_*) */
+  if (r.muc) r.muc = r.muc.slice();
+  for (const [cu, moi] of s.thay_y || []) { const k = (r.muc || []).map((m, j) => m.includes(cu) ? j : -1).filter(j => j >= 0); if (k.length !== 1) console.log('Sửa sau: ý không khớp đúng 1 ý', ten, cu); else r.muc[k[0]] = r.muc[k[0]].split(cu).join(moi); }
+  for (const [cu, moi] of s.thay_bang || []) { const b = r.rieng.bang || ''; if (b.split(cu).length !== 2) console.log('Sửa sau: bảng không khớp đúng 1 lần', ten, cu); r.rieng = Object.assign({}, r.rieng, { bang: b.split(cu).join(moi) }); }
+  for (const [cu, tep] of s.thay_hinh || []) { const k = r.hinh.indexOf(cu); if (k < 0) console.log('Sửa sau: không thấy hình', ten, cu); else r.hinh[k] = tuTep(path.join(R, tep)); }
+  if (s.chuan_chu) {
+    const cc = t => t == null ? t : String(t).replace(/([Xx])i[ -]lanh/g, '$1ilanh').replace(/([Pp])(?:í|i)t-tông/g, '$1it-tông').replace(/([Pp])iston/g, '$1it-tông');
+    r.de = cc(r.de); if (r.muc) r.muc = r.muc.map(cc); r.giai = cc(r.giai);
+  }
+  daSuaSau.push(ten);
+}
+/* mục 6 (xem trên): thay tại chỗ câu phòng bằng bản làm lại, GIỮ MÃ CÂU (thay mọi thứ trừ mã, nguồn, nhóm câu giống nhau) */
+let daThayDS = 0;
+for (const q of APDS.filter(q => q.kieu === 'thay_tai_cho')) {
+  const r = theoTen.get(q.thay); if (!r || !/^p-/.test(r.noi[0])) { console.log('Áp Đ/S: không thấy câu phòng', q.tu, q.thay); continue; }
+  r.de = q.de; r.muc = q.muc4.slice(); r.dap = q.dap; r.giai = q.giai; r.hinh = q.hinh ? [tuTep(q.hinh)] : []; r.loi = [];
+  r.rieng = Object.assign({}, r.rieng, { bang: '', muc: q.muc, dap_do_niu_giai: undefined });
+  daThayDS++;
+}
+if (APDS.length) console.log('Áp Đ/S 09/12: thay tại chỗ', daThayDS, 'câu, thêm', APDS.filter(q => q.kieu !== 'thay_tai_cho').length, 'câu mới');
 /* soát sau khi gộp: bản giữ lại có đủ hình, đủ đề dẫn chưa */
 const NOI_HINH = /(hình (bên|vẽ|dưới|sau)|như hình|đồ thị (bên|sau|dưới)|ở hình|trong hình)/i;
 kho.forEach(r => {
@@ -245,16 +295,19 @@ kho.forEach(r => (r.nghi || []).forEach(n => {
   const k = /ĐÁP ÁN KHÁC/.test(n.ly) ? 'dapKhac' : /HÌNH khác/.test(n.ly) ? 'hinhKhac' : /khác số liệu/.test(n.ly) ? 'khacSo' : /gần giống/.test(n.ly) ? 'ganGiong' : 'khac';
   nhom[k].push({ a: o, b: r, tenA: n.ten, tenB: r.noi[0], ly: n.ly });
 }));
+/* cặp cô bảo xếp chung nhóm câu giống nhau (để một đề không rút cả hai): sua_kho mục "giong" = [[tenA, tenB]] */
+(SUA.giong || []).forEach(([x, y]) => { const a = theoTen.get(x), b = theoTen.get(y); if (!a || !b) { console.log('Nhóm giống: không thấy', x, y); return; } nhom.ganGiong.push({ a, b, tenA: a.noi[0], tenB: b.noi[0], ly: 'gần giống: cô xếp chung nhóm' }); });
 nhom.soatDap = nhom.ganGiong.filter(p => coVeKhacDap(nguonCua.get(p.tenA), nguonCua.get(p.tenB)));
 
 const tenHinh = ds => ds.map(h => TEP[h] || h);
-fs.writeFileSync(path.join(RA, 'kho-' + KHOI + '.json'), JSON.stringify({ tao: new Date().toISOString(), cau: kho.map(r => Object.assign({}, r, { hinh: tenHinh(r.hinh), nghi: (r.nghi || []).length ? r.nghi : undefined })) }, null, 1));
+fs.writeFileSync(path.join(RA_JSON, 'kho-' + KHOI + '.json'), JSON.stringify({ tao: new Date().toISOString(), cau: kho.map(r => Object.assign({}, r, { hinh: tenHinh(r.hinh), nghi: (r.nghi || []).length ? r.nghi : undefined })) }, null, 1));
 const mot = (r, ten) => { const c = nguonCua.get(ten); return { ten, ma: r.ma, de: c.goc_de, muc: c.goc_muc, dap: c.dap, hinh: tenHinh(c.hinh), bang: c.rieng.bang || undefined }; };
-fs.writeFileSync(path.join(RA, 'nghi-trung-' + KHOI + '.json'), JSON.stringify(Object.fromEntries(Object.entries(nhom).map(([k, v]) => [k, v.map(p => ({ ly: p.ly, A: mot(p.a, p.tenA), B: mot(p.b, p.tenB) }))])), null, 1));
+fs.writeFileSync(path.join(RA_JSON, 'nghi-trung-' + KHOI + '.json'), JSON.stringify(Object.fromEntries(Object.entries(nhom).map(([k, v]) => [k, v.map(p => ({ ly: p.ly, A: mot(p.a, p.tenA), B: mot(p.b, p.tenB) }))])), null, 1));
 
 /* ---------- tóm tắt ---------- */
 const bang = (ds, f) => ds.reduce((m, x) => { const k = f(x); m[k] = (m[k] || 0) + 1; return m; }, {});
-console.log('Đã cắt (chưa hoàn chỉnh):', daCat.length, 'bản');
+console.log('Đã cắt (chưa hoàn chỉnh):', daCat.length, 'bản', '| sửa sau khi đặt mã:', daSuaSau.length);
+if (KHOI === '12') { console.log('Tổ chuyên môn: đọc', TCM.doc, 'câu, chưa đưa vào', TCM.bo.length, JSON.stringify(bang(TCM.bo, b => b.ly.replace(/:.*/, '')))); fs.writeFileSync(path.join(RA_JSON, 'tcm-chua-dua-vao.json'), JSON.stringify(TCM.bo, null, 1)); }
 console.log('Câu đọc được (kể cả trùng):', tat.length, JSON.stringify(bang(tat, c => c.nguon)));
 console.log('Câu sau khi gộp:', kho.length, JSON.stringify(bang(kho, r => r.dang)), '| mã bị đụng:', trungMa);
 console.log('Số bản đã gộp theo lí do:', JSON.stringify(demGop));

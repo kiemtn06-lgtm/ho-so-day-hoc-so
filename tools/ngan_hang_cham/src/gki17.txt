@@ -186,7 +186,7 @@ LG: a) Đúng: đó là chuyển động nhiệt. b) Sai: phần mềm chỉ the
 
 ### gki17-tf3 | 12-2:B9 | ds | DDDS
 nguon: K12 giữa kì I, đề ôn tập số 17, Phần II câu 3
-Một bơm hút chân không bằng tay được nối với một bình thể tích 2 L chứa không khí ở áp suất $10^5$ Pa. Xi lanh của bơm có thể tích 0,5 L. Mỗi lần kéo pit-tông, khí trong bình dãn ra chiếm cả bình và xi lanh; sau đó van đóng, khí trong xi lanh được đẩy ra ngoài. Coi nhiệt độ không đổi.
+Một bơm hút chân không bằng tay được nối với một bình thể tích 2 L chứa không khí ở áp suất $10^5$ Pa. Xilanh của bơm có thể tích 0,5 L. Mỗi lần kéo pit-tông, khí trong bình dãn ra chiếm cả bình và xilanh; sau đó van đóng, khí trong xilanh được đẩy ra ngoài. Coi nhiệt độ không đổi.
 a) Mỗi lần kéo pit-tông, khí trong bình dãn ra nên áp suất giảm.
 b) Sau lần hút thứ nhất, áp suất khí trong bình là $0{,}8\cdot10^5$ Pa.
 c) Sau 3 lần hút, áp suất khí trong bình là $0{,}512\cdot10^5$ Pa.
