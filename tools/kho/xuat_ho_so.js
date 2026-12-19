@@ -25,7 +25,7 @@ const TEN_BAI = {};
 const DL_BAI_HOC = { 10: '10-3', 12: '12-2' }[KHOI];
 if (DL_BAI_HOC) window.HSDH_DATA[DL_BAI_HOC].bai.forEach(b => { TEN_BAI[b.ma] = b.ten; });
 for (const k of CAC_CHUONG) NH.chuong[k].bai.forEach(b => { if (!TEN_BAI[b.ma]) TEN_BAI[b.ma] = b.ten; });
-const TIEN = { 'p-chatkhi': 'CK', 'p-khilituong': 'KLT', 'p-ontap': 'OT', 'p-nhiet': 'VLN', 'p-song': 'S11', 'p-gk1': 'G11', 'p-mr10': 'MR10', 'p-gk10': 'G10' };
+const TIEN = { 'p-chatkhi': 'CK', 'p-khilituong': 'KLT', 'p-ontap': 'OT', 'p-nhiet': 'VLN', 'p-song': 'S11', 'p-gk1': 'G11', 'p-mr10': 'MR10', 'p-gk10': 'G10', 'p-de-on-hk1-k10': 'ON10' };
 const laRieng = r => /^p-/.test(r.noi[0]);
 const idMoi = r => { const [n, id] = r.noi[0].split(':'); return TIEN[n] + '-' + id; };
 

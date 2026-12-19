@@ -104,8 +104,8 @@ if (Buffer.from(X.docxDe(de2)).toString('utf8').indexOf('(SGK tr') >= 0) sai('đ
 if (/<w:br\/>/.test(Buffer.from(X.docxDe(deNH['12-1'])).toString('utf8'))) sai('đề in còn xuống dòng mềm (chữ bị giãn)');
 /* 4. kho khóa (câu của phòng làm bài, mỗi khối một tệp): chỉ kiểm được trên máy có tệp mật khẩu kho-cau-hoi/MAT_KHAU_KHO.txt */
 function thuIm(ten, chon, n, soMa, im) { const cu = console.log; if (im) console.log = () => {}; try { return thu(ten, chon, n, soMa); } finally { console.log = cu; } }
-const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1', MR10: 'p-mr10', G10: 'p-gk10' };
-const MA_PHONG = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10)-/;
+const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1', MR10: 'p-mr10', G10: 'p-gk10', ON10: 'p-de-on-hk1-k10' };
+const MA_PHONG = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10|ON10)-/;
 async function khoKhoa() {
   const fMK = path.join(R, 'kho-cau-hoi/MAT_KHAU_KHO.txt');
   const thieu = X.KHO_KHOA.filter(t => !fs.existsSync(path.join(R, t.tep)));
@@ -171,7 +171,7 @@ async function khoKhoa() {
     const KHO = JSON.parse(fs.readFileSync(path.join(R, 'kho-cau-hoi/kho-' + khoi + '.json'), 'utf8')).cau, ten = new Set(KHO.flatMap(r => r.noi));
     for (const c of X.nguon().filter(c => c.dl.startsWith(khoi + '-'))) for (const b of c.bai) for (const q of b.cau_hoi) {
       if (/^N/.test(q.id)) continue;
-      const m = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10)-(.+)$/.exec(q.id), k = m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(q.id) ? 'chamdiem:' : 'hoso:') + q.id;
+      const m = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10|ON10)-(.+)$/.exec(q.id), k = m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(q.id) ? 'chamdiem:' : 'hoso:') + q.id;
       if (!ten.has(k)) sai('mã câu Tạo đề không tra được trong kho (tạo phòng sẽ thiếu): ' + c.dl + ':' + q.id);
     }
   }

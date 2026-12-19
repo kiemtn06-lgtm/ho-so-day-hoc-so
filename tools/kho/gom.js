@@ -174,7 +174,7 @@ const fApDS = path.join(RA, 'ap-ds-k' + KHOI + '.json');
 const APDS = KHOI === '12' && fs.existsSync(fApDS) ? docJson(fApDS) : [];
 APDS.filter(q => q.kieu !== 'thay_tai_cho').forEach(q => them({ nguon: 'p-chatkhi', id: q.id, bai: q.bai, dang: 'ds', de: q.de, muc: q.muc4, dap: q.dap, giai: q.giai, hinh: q.hinh ? [tuTep(q.hinh)] : [], thieuHinh: '', rieng: { muc: q.muc } }));
 const fMoi = path.join(RA, 'cau-moi-k' + KHOI + '.json');
-if (fs.existsSync(fMoi)) docJson(fMoi).forEach(q => them({ nguon: 'p-chatkhi', id: q.id, bai: q.bai, dang: q.dang, de: q.de, muc: q.muc || null, dap: q.dap, giai: q.giai || '', hinh: [], thieuHinh: '', rieng: Object.assign({ muc: '' }, q.rieng) }));
+if (fs.existsSync(fMoi)) docJson(fMoi).forEach(q => them({ nguon: q.nguon || 'p-chatkhi', id: q.id, bai: q.bai, dang: q.dang, de: q.de, muc: q.muc || null, dap: q.dap, giai: q.giai || '', hinh: (q.hinh || []).map(tuTep), thieuHinh: '', rieng: Object.assign({ muc: '' }, q.rieng) }));
 
 /* đáp án trong cùng một câu đã gộp có khác nhau không (kiểm lại độc lập với locTrung) */
 function dapNoiDung(c) {

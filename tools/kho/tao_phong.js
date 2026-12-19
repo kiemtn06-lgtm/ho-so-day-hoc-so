@@ -22,9 +22,9 @@ if (fs.existsSync(RAP) && fs.readdirSync(RAP).length && !fs.existsSync(path.join
 
 const KHO = JSON.parse(fs.readFileSync(path.join(RA, 'kho-' + KHOI + '.json'), 'utf8')).cau;
 const theoTen = new Map(); KHO.forEach(r => r.noi.forEach(n => theoTen.set(n, r)));
-const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1', MR10: 'p-mr10', G10: 'p-gk10' };
+const TIEN = { CK: 'p-chatkhi', KLT: 'p-khilituong', OT: 'p-ontap', VLN: 'p-nhiet', S11: 'p-song', G11: 'p-gk1', MR10: 'p-mr10', G10: 'p-gk10', ON10: 'p-de-on-hk1-k10' };
 function timMa(k) { /* mã trong Tạo đề "12-2:CK-B9-TH-I-04" -> câu trong kho */
-  const id = k.slice(k.indexOf(':') + 1), m = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10)-(.+)$/.exec(id);
+  const id = k.slice(k.indexOf(':') + 1), m = /^(CK|KLT|OT|VLN|S11|G11|MR10|G10|ON10)-(.+)$/.exec(id);
   return theoTen.get(m ? TIEN[m[1]] + ':' + m[2] : (/^CD-/.test(id) ? 'chamdiem:' : 'hoso:') + id);
 }
 let chon = [], ten = co('--ten');
