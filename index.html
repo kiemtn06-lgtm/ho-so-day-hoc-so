@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Đang chuyển sang trang mới…</title>
+<style>body{font:17px/1.6 system-ui,"Segoe UI",sans-serif;max-width:520px;margin:12vh auto;padding:0 20px;color:#1f1f1d;background:#fafaf8}h1{font-size:22px}a.n,button{display:block;box-sizing:border-box;width:100%;text-align:center;font-family:inherit;font-size:17px;font-weight:600;line-height:1.4;padding:13px;margin:12px 0;border-radius:9px;border:1px solid #185fa5;background:#185fa5;color:#fff;text-decoration:none;cursor:pointer}button{background:#fff;color:#185fa5}[hidden]{display:none}</style>
+</head><body>
+<main id="ch"><h1>Đang chuyển sang trang mới…</h1><p>Trang đã dời địa chỉ. Nếu chờ vài giây mà chưa chuyển, bấm nút dưới đây.</p><a class="n" id="di" href="https://ho-so-day-hoc-so.pages.dev/">Mở trang mới</a></main>
+<main id="co" hidden><h1>Hồ sơ đã dời sang trang mới</h1><p>Máy này còn ghi chú và đánh dấu bài đã dạy lưu ở trang cũ. Muốn mang sang trang mới thì tải bản sao lưu trước, rồi ở trang mới vào <b>Sao lưu dữ liệu</b>, <b>Khôi phục từ file</b>.</p><button type="button" id="luu">1. Tải bản sao lưu</button><a class="n" id="di2" href="https://ho-so-day-hoc-so.pages.dev/">2. Sang trang mới</a><p>Tệp có tên và điểm học sinh, đừng gửi cho người khác.</p></main>
+<script>
+/* Giữ nguyên phần sau tên trang: …github.io/ho-so-day-hoc-so/<đường dẫn>?…#… → …pages.dev/<đường dẫn>?…#… */
+(function () {
+  var GOC = '/ho-so-day-hoc-so', p = location.pathname;
+  p = (p.indexOf(GOC) === 0 ? p.slice(GOC.length) : p).replace(/^\/+/, '');
+  var den = 'https://ho-so-day-hoc-so.pages.dev/' + p + location.search + location.hash;
+  document.getElementById('di').href = document.getElementById('di2').href = den;
+  /* máy của cô (có Sổ điểm lưu ở trang cũ): dừng lại một lần để tải bản sao lưu */
+  var S = null;
+  if (/^(index\.html|Ho-so-day-hoc-so(\.html)?)?$/.test(p)) try {
+    var s = JSON.parse(localStorage.getItem('hsdh_v2') || 'null');
+    if (s && s.sd && s.sd.lops && s.sd.lops.some(function (l) { return l.hs && l.hs.length; }) && !localStorage.getItem('hsdh_da_doi')) S = s;
+  } catch (e) {}
+  var don = [];
+  try { if (navigator.serviceWorker) don.push(navigator.serviceWorker.getRegistrations().then(function (ds) { return Promise.all(ds.filter(function (r) { return r.scope === location.origin + GOC + '/'; }).map(function (r) { return r.unregister(); })); })); } catch (e) {}
+  if (S) {
+    document.getElementById('ch').hidden = true; document.getElementById('co').hidden = false;
+    document.getElementById('luu').onclick = function () {
+      var a = document.createElement('a'), u = URL.createObjectURL(new Blob([JSON.stringify(S, null, 2)], {type: 'application/json'}));
+      a.href = u; a.download = 'ho-so-day-hoc-trang-cu-' + new Date().toISOString().slice(0, 10) + '.json'; a.click(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000);
+    };
+    document.getElementById('di2').onclick = function () { try { localStorage.setItem('hsdh_da_doi', '1'); } catch (e) {} };
+    return;
+  }
+  var xong = false, di = function () { if (!xong) { xong = true; location.replace(den); } };
+  Promise.all(don).then(di, di); setTimeout(di, 1200);
+})();
+</script>
+</body></html>

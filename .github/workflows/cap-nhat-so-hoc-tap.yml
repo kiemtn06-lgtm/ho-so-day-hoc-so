@@ -1,0 +1,35 @@
+name: Cập nhật Sổ học tập
+# Trang nhiem-vu/ ở đây là bản chép của https://ho-so-day-hoc-so.pages.dev/nhiem-vu/ để link, mã QR và app học sinh đã cài vẫn dùng như cũ.
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency: cap-nhat
+jobs:
+  chep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chép từ trang mới, có đổi mới lưu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          N=https://ho-so-day-hoc-so.pages.dev/nhiem-vu; mkdir moi
+          tai() { curl -fsSL --retry 3 --max-time 30 -o "moi/$1" "$N/$1?t=$GITHUB_RUN_ID"; }
+          tai sw.js
+          for f in index.html manifest.webmanifest icon-192.png icon-512.png $(grep -oE '\./[a-z0-9-]+\.js' moi/sw.js | sed 's#^\./##' | sort -u); do tai "$f"; done
+          grep -q 'Sổ học tập' moi/index.html
+          grep -q 'script.google.com' moi/dia-chi.js
+          rsync -r --delete moi/ nhiem-vu/ && rm -rf moi
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/cap-nhat-so-hoc-tap.yml/enable"
+          git add -A nhiem-vu
+          if git diff --cached --quiet; then echo 'Không có gì mới'; exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm 'Cập nhật Sổ học tập theo trang mới'
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
