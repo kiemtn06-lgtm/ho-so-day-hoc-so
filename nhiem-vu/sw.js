@@ -1,7 +1,7 @@
 /* Lưu khung trang để mở nhanh (nhiệm vụ luôn lấy từ mạng) và hiện thông báo. Đổi tệp thì tăng VER ở đây VÀ số ?v= ở index.html (kiem_thu.js bắt lỗi nếu lệch):
    địa chỉ có số phiên bản nên máy không thể chạy khung trang mới với tệp cũ còn lưu trong máy. */
-importScripts('./dia-chi.js?v=19', './chung.js?v=19');
-var VER = 'nv-v19', KHUNG = ['./', './dia-chi.js?v=19', './chung.js?v=19', './tkb.js?v=19', './ne-nep.js?v=19', './to.js?v=19', './thong-bao.js?v=19', './manifest.webmanifest', './icon-192.png'];
+importScripts('./dia-chi.js?v=20', './chung.js?v=20');
+var VER = 'nv-v20', KHUNG = ['./', './dia-chi.js?v=20', './chung.js?v=20', './tkb.js?v=20', './ne-nep.js?v=20', './to.js?v=20', './thong-bao.js?v=20', './manifest.webmanifest', './icon-192.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(VER).then(function (c) { return c.addAll(KHUNG.map(function (u) { return new Request(u, {cache: 'reload'}); })); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) { e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.filter(function (x) { return x.indexOf('nv-') === 0 && x !== VER; }).map(function (x) { return caches.delete(x); })); }).then(function () { return self.clients.claim(); })); });
 self.addEventListener('fetch', function (e) {
