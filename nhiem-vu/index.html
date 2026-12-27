@@ -23,15 +23,23 @@ header button{background:none;border:1px solid #ffffff66;color:#fff;border-radiu
 .tien p{font-size:14px;margin-top:6px}
 main{max-width:620px;margin:0 auto;padding:16px 16px 48px}
 h2{font-size:17px;color:var(--do);margin:22px 0 10px}h2:first-child{margin-top:4px}
-.viec{background:#fff;border:1px solid var(--ke);border-radius:12px;padding:14px;margin-bottom:12px}
-.viec h3{font-size:17px;line-height:1.3}.viec .nd{margin-top:4px;white-space:pre-line;overflow-wrap:anywhere}
-.han{font-size:14px;color:var(--nhat);margin-top:4px}.han.qua{color:var(--loi);font-weight:600}
-.chon{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
-.chon.hai{grid-template-columns:1fr 1fr}.chon button{border:1.5px solid var(--ke);background:#fff;border-radius:10px;min-height:52px;padding:6px 4px;font-size:14px;line-height:1.2;font-weight:600}
+/* Thẻ công việc theo đúng kiểu tab Nội dung tuần của sổ; hai nút nhỏ nằm bên phải (cô chốt 27/12/2026). */
+#ds h2.ng{display:flex;align-items:baseline;gap:8px;font-size:15px;border-bottom:2px solid #EFE9DC;padding-bottom:4px;margin:16px 0 8px}#ds h2.ng:first-child{margin-top:0}
+#ds h2 span{font-weight:400;font-size:12.5px;color:var(--nhat)}#ds h2 em{font-style:normal;font-size:11.5px;background:#DDF3E4;color:var(--xanh);border-radius:99px;padding:1px 9px}#ds h2.nay{border-bottom-color:var(--vang)}
+.viec{background:#fff;border:1px solid var(--ke);border-left:4px solid var(--do);border-radius:10px;padding:10px;margin-bottom:8px}
+.hangV{display:flex;align-items:flex-start;gap:9px}.than{flex:1;min-width:0}
+.ck{position:relative;flex:none;width:24px;height:24px;margin-top:1px;padding:0;border-radius:50%;border:2px solid #CFC5B2;background:#fff;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}.ck::after{content:"";position:absolute;inset:-8px}.ck:disabled{cursor:default}
+.viec h3{font-size:15px;line-height:1.35;overflow-wrap:anywhere}.viec .nd{margin-top:2px;font-size:13.5px;line-height:1.4;color:#4A463D;white-space:pre-line;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.meta span{font-size:11.5px;border-radius:99px;padding:1px 8px;background:#E3ECF7;color:var(--lam)}.meta span.qua{background:#FBE3E0;color:var(--loi);font-weight:600}
+.chon{flex:none;width:88px;display:flex;flex-direction:column;gap:6px}
+.chon button{border:1.5px solid var(--ke);background:#fff;border-radius:8px;min-height:34px;padding:3px 2px;font-size:12px;line-height:1.2;font-weight:600}
 .chon .xong{color:var(--xanh);border-color:#9CCDB0}.chon .chua{color:var(--loi);border-color:#E3B0AA}.chon .tre{color:var(--tre);border-color:#EBBE97}
-.chon button[aria-pressed=true]{color:#fff}.viec.s-xong{border-left:5px solid var(--xanh)}.viec.s-chua{border-left:5px solid var(--loi)}.viec.s-tre{border-left:5px solid var(--tre)}
-.chon .xong[aria-pressed=true]{background:var(--xanh);border-color:var(--xanh)}.chon .chua[aria-pressed=true]{background:var(--loi);border-color:var(--loi)}.chon .tre[aria-pressed=true]{background:var(--tre);border-color:var(--tre)}
+.chon button[aria-pressed=true]{color:#fff}.chon .xong[aria-pressed=true]{background:var(--xanh);border-color:var(--xanh)}.chon .chua[aria-pressed=true]{background:var(--loi);border-color:var(--loi)}.chon .tre[aria-pressed=true]{background:var(--tre);border-color:var(--tre)}
 .chon button:disabled{cursor:default}.chon button:disabled:not([aria-pressed=true]){opacity:.45}
+.viec.s-xong{border-left-color:var(--xanh);background:#FAFDFB}.viec.s-xong h3{text-decoration:line-through;color:var(--nhat)}.viec.s-xong .ck{background:var(--xanh);border-color:var(--xanh)}
+.viec.s-chua{border-left-color:var(--loi)}.viec.s-chua .ck{background:var(--loi);border-color:var(--loi)}.viec.s-tre{border-left-color:var(--tre)}.viec.s-tre .ck{background:var(--tre);border-color:var(--tre)}
+.viec .gc{font-size:12.5px;margin-top:5px}
+.nhac{display:block;width:100%;text-align:left;background:#FBF0D9;border:1px solid var(--vang);border-radius:10px;padding:8px 12px;margin-bottom:10px;font-size:13.5px;font-weight:600;color:#6B4A00}
 .ly{margin-top:10px}.ly label,.o label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
 .hang{display:flex;gap:8px}input{width:100%;min-width:0;border:1px solid #b9b2a2;border-radius:10px;padding:10px 12px;background:#fff;min-height:46px}
 .nut{background:var(--do);color:#fff;border:0;border-radius:10px;padding:10px 18px;min-height:46px;font-weight:600}.nut:disabled{opacity:.6}
@@ -111,7 +119,7 @@ main.rong{max-width:1100px}
 </div>
 <div id="oSoNn" role="dialog" aria-modal="true" aria-label="Sổ nề nếp" hidden><div class="soD"><b>Sổ nề nếp</b><a id="aSoNgoai" target="_blank" rel="noopener noreferrer">Mở ngoài trình duyệt</a><button type="button" id="bSoDong">Đóng</button></div><p id="soCho">Đang mở sổ…</p></div>
 <div id="tb" role="status" hidden></div>
-<script src="dia-chi.js?v=18"></script><script src="chung.js?v=18"></script><script src="tkb.js?v=18"></script><script src="ne-nep.js?v=18"></script><script src="to.js?v=18"></script><script src="thong-bao.js?v=18"></script>
+<script src="dia-chi.js?v=19"></script><script src="chung.js?v=19"></script><script src="tkb.js?v=19"></script><script src="ne-nep.js?v=19"></script><script src="to.js?v=19"></script><script src="thong-bao.js?v=19"></script>
 <script>
 datLop();
 var muc = 'viec';
@@ -157,34 +165,44 @@ function tai() {
 }
 var chot = function (v) { return v.gv ? v.gv.tt : v.tt; };
 function the(v) {
-  var xong = chot(v) === 'xong', qua = !xong && D.bay > v.han, ma = esc(v.id), khoa = !!v.gv;
+  var tt = chot(v), xong = tt === 'xong', qua = !xong && D.bay > v.han, ma = esc(v.id), khoa = !!v.gv;
   // Quá hạn: có thêm ô Trễ, ô Hoàn thành khóa lại; Chưa hoàn thành và Trễ đều phải ghi lí do.
-  var het = D.bay > v.han, dangGhi = moLy === v.id && !khoa, dau = dangGhi ? moTt : chot(v);
-  var nut = [['xong', '✓ Hoàn thành'], ['chua', 'Chưa hoàn thành']].concat(het || chot(v) === 'tre' ? [['tre', 'Trễ']] : []).map(function (n) {
+  var het = D.bay > v.han, dangGhi = moLy === v.id && !khoa, dau = dangGhi ? moTt : tt;
+  var nut = [['xong', '✓ Hoàn thành'], ['chua', 'Chưa<br>hoàn thành']].concat(het || tt === 'tre' ? [['tre', 'Trễ']] : []).map(function (n) {
     return '<button type="button" class="' + n[0] + '" data-tt="' + n[0] + '" aria-pressed="' + (dau === n[0]) + '"' + (khoa || (het && n[0] === 'xong') ? ' disabled' : '') + '>' + n[1] + '</button>'; }).join('');
-  var h = '<article class="viec' + (chot(v) ? ' s-' + chot(v) : '') + '" data-id="' + ma + '"><h3>' + esc(v.tieuDe) + '</h3>' + (v.noiDung ? '<div class="nd">' + esc(v.noiDung) + '</div>' : '') +
-    (v.han.slice(0, 10) < v.ngay ? '<div class="han">Ngày thực hiện: ' + thuCua(v.ngay) + ', ' + ngayVN(v.ngay) + '</div>' : '') +
-    '<div class="han' + (qua ? ' qua' : '') + '">' + (qua ? 'Đã quá hạn: ' : v.han.slice(0, 10) < v.ngay ? 'Hạn báo xong: ' : 'Hạn: ') + hanVN(v.han) + '</div>' + (het && !khoa && !chot(v) && !dangGhi ? '<p class="gc">Em chọn Chưa hoàn thành hoặc Trễ, rồi ghi lí do.</p>' : '') + '<div class="chon' + (het || chot(v) === 'tre' ? '' : ' hai') + '" role="group" aria-label="Trạng thái">' + nut + '</div>';
+  var tron = '<button type="button" class="ck" data-tt="xong" aria-label="Hoàn thành" aria-pressed="' + xong + '"' + (khoa || het ? ' disabled' : '') + '>' + ({xong: '✓', chua: '✗', tre: '!'}[tt] || '') + '</button>';
+  // Hạn mặc định là hết ngày thực hiện thì không cần ghi, vì ngày đã nằm ở đầu mục.
+  var nhan = (qua || v.han !== v.ngay + 'T23:59' ? '<span' + (qua ? ' class="qua"' : '') + '>' + (qua ? 'Quá hạn: ' : 'Hạn: ') + hanVN(v.han) + '</span>' : '') +
+    (v.ho ? '<span>Được ghi hộ</span>' : '') + (v.tre && tt !== 'tre' ? '<span>Báo sau hạn</span>' : '');
+  var h = '<article class="viec' + (tt ? ' s-' + tt : '') + '" data-id="' + ma + '"><div class="hangV">' + tron + '<div class="than"><h3>' + esc(v.tieuDe) + '</h3>' +
+    (v.noiDung ? '<div class="nd">' + esc(v.noiDung) + '</div>' : '') + (nhan ? '<div class="meta">' + nhan + '</div>' : '') +
+    (v.lyDo && !dangGhi ? '<p class="gc lyd">Lí do: ' + esc(v.lyDo) + '</p>' : '') +
+    (v.gv ? '<p class="gc gv' + (xong ? '' : ' k') + '">Cô đã xác nhận: <b>' + TT_TEN[v.gv.tt] + '</b>' + (v.gv.ghiChu ? '. ' + esc(v.gv.ghiChu) : '') + '</p>' : '') +
+    '</div><div class="chon" role="group" aria-label="Trạng thái">' + nut + '</div></div>';
   if (dangGhi) h += '<form class="ly"><label for="ly">Lí do ' + (moTt === 'tre' ? 'trễ' : 'chưa hoàn thành') + ' (bắt buộc)</label><div class="hang"><input id="ly" maxlength="200" value="' + esc(v.lyDo) + '" placeholder="Ví dụ: em nghỉ ốm"><button class="nut">Gửi</button></div></form>';
-  else if (v.lyDo) h += '<p class="gc lyd">Lí do: ' + esc(v.lyDo) + '</p>';
-  if (v.gv) h += '<p class="gc gv' + (xong ? '' : ' k') + '">Cô đã xác nhận: <b>' + TT_TEN[v.gv.tt] + '</b>' + (v.gv.ghiChu ? '. ' + esc(v.gv.ghiChu) : '') + '</p>';
-  else if (v.tt) h += '<p class="gc">' + (v.ho ? 'Được ghi hộ' : 'Em báo') + (v.tt === 'khac' ? ' Khác' : '') + ' lúc ' + v.luc.slice(11) + ' ngày ' + ngayVN(v.luc) + (v.tre ? ', trễ hạn' : '') + '</p>';
   return h + '</article>';
 }
 function ve() {
-  // Hạn có thể sớm hơn ngày thực hiện: việc hiện ở Hôm nay vào cả ngày hạn lẫn ngày thực hiện; qua hạn mà chưa xong thì nằm ở phần còn lại.
+  // Xếp giống hệt tab Nội dung tuần của sổ: theo ngày thực hiện, mỗi ngày một mục, mỗi việc chỉ hiện MỘT lần (cô chốt 27/12/2026).
   var hd = function (v) { return v.han.slice(0, 10); };
-  var nay = D.ds.filter(function (v) { return v.ngay === D.nay || hd(v) === D.nay || (v.ngay < D.nay && hd(v) >= D.nay); });
-  var no = D.ds.filter(function (v) { return (v.ngay < D.nay || hd(v) < D.nay) && nay.indexOf(v) < 0 && chot(v) !== 'xong' && !(v.gv && v.gv.tt === 'tre'); });
   var dau = D.dau || congNgay(D.nay, -((new Date(D.nay + 'T00:00:00Z').getUTCDay() + 6) % 7)), cuoi = congNgay(dau, 6);
-  var toi = D.ds.filter(function (v) { return v.ngay > D.nay && nay.indexOf(v) < 0 && no.indexOf(v) < 0 && (v.ngay <= cuoi || hd(v) <= cuoi); }), sau = D.ds.filter(function (v) { return v.ngay > cuoi; }), truoc = '', x = nay.filter(function (v) { return chot(v) === 'xong'; }).length;
+  var nay = D.ds.filter(function (v) { return v.ngay >= dau && v.ngay <= cuoi; }), sau = D.ds.filter(function (v) { return v.ngay > cuoi && v.ngay <= congNgay(cuoi, 7); });
+  var no = D.ds.filter(function (v) { return v.ngay < dau && chot(v) !== 'xong' && !(v.gv && v.gv.tt === 'tre'); });
+  var som = sau.filter(function (v) { return hd(v) <= cuoi && !chot(v); });   // chỉ nhắc bằng một dòng chữ, không vẽ thẻ lần nữa
+  var x = nay.filter(function (v) { return chot(v) === 'xong'; }).length;
+  var thuTu = function (v) { return v.ngay + (v.chuaNgay ? '~' : ''); };
+  var tenNgay = function (v) { return v.chuaNgay ? '<h2 class="ng">Trong tuần — chưa định ngày</h2>' :
+    '<h2 class="ng' + (v.ngay === D.nay ? ' nay' : '') + '">' + thuCua(v.ngay) + ' <span>' + ngayVN(v.ngay) + '/' + v.ngay.slice(0, 4) + '</span>' + (v.ngay === D.nay ? ' <em>Hôm nay</em>' : '') + '</h2>'; };
+  var theoNgay = function (ds) { var truoc = ''; return ds.slice().sort(function (a, b) { return thuTu(a) < thuTu(b) ? -1 : thuTu(a) > thuTu(b) ? 1 : 0; }).map(function (v) {
+    var h = thuTu(v) !== truoc ? tenNgay(v) : ''; truoc = thuTu(v); return h + the(v); }).join(''); };
   $('hNgay').textContent = thuCua(D.nay) + ', ' + ngayVN(D.nay); $('hTen').textContent = D.ten;
   $('hThanh').style.width = (nay.length ? x / nay.length * 100 : 0) + '%';
-  $('hDem').textContent = nay.length ? 'Hôm nay xong ' + x + ' trên ' + nay.length + ' việc' : 'Hôm nay không có việc nào';
+  $('hDem').textContent = nay.length ? 'Tuần này xong ' + x + ' trên ' + nay.length + ' việc' : 'Tuần này không có việc nào';
   if (D.tuan) veTuan(D.tuan, dau, sau.length);
-  $('ds').innerHTML = (tuanXem ? (sau.length ? sau.slice().sort(function (a, b) { return a.ngay < b.ngay ? -1 : a.ngay > b.ngay ? 1 : 0; }).map(function (v) { var h = v.ngay !== truoc ? '<h2>' + thuCua(v.ngay) + ', ' + ngayVN(v.ngay) + '</h2>' : ''; truoc = v.ngay; return h + the(v); }).join('') : '<div class="trong">Cô chưa giao việc nào cho tuần sau.</div>') : '<h2>Hôm nay</h2>' + (nay.length ? nay.map(the).join('') : '<div class="trong">Cô chưa giao việc nào cho hôm nay.</div>') +
-    (no.length ? '<h2>Còn lại từ những ngày trước</h2>' + no.map(the).join('') : '') +
-    (toi.length ? '<h2>Sắp tới</h2>' + toi.map(the).join('') : ''));
+  $('ds').innerHTML = tuanXem ? (sau.length ? theoNgay(sau) : '<div class="trong">Cô chưa giao việc nào cho tuần sau.</div>') :
+    (som.length ? '<button type="button" class="nhac" data-sang>Tuần sau có ' + som.length + ' việc phải báo xong ' + (som.every(function (v) { return hd(v) === D.nay; }) ? 'ngay hôm nay' : 'trong tuần này') + '. Em bấm vào đây ›</button>' : '') +
+    (nay.length ? theoNgay(nay) : '<div class="trong">Cô chưa giao việc nào cho tuần này.</div>') +
+    (no.length ? '<h2 class="ng">Còn lại từ những tuần trước</h2>' + theoNgay(no) : '');
 }
 function gui(id, tt, ly) {
   if (dangGui) return; dangGui = true;
@@ -196,6 +214,7 @@ function gui(id, tt, ly) {
   });
 }
 $('ds').onclick = function (e) {
+  if (e.target.closest('[data-sang]')) { tuanXem = 1; veTuan(); ve(); moMuc(muc); scrollTo(0, 0); return; }
   var b = e.target.closest('[data-tt]'); if (!b) return;
   var id = b.closest('.viec').dataset.id, tt = b.dataset.tt, v = D.ds.find(function (x) { return x.id === id; });
   if (D.bay > v.han) { var dong = moLy === id && moTt === tt, cu = moLy === id && $('ly') ? $('ly').value : ''; moLy = dong ? '' : id; moTt = tt; ve(); if (moLy) { if (cu) $('ly').value = cu; $('ly').focus(); } return; }
