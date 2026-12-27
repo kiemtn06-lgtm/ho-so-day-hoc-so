@@ -47,10 +47,11 @@ var To = (function () {
   }
   /* to = số tổ nếu em là tổ trưởng, rỗng nếu không */
   function hien(to) { var b = document.querySelector('[data-muc="to"]'); b.hidden = !to; b.textContent = to ? 'Tổ ' + to : ''; document.querySelector('nav').classList.toggle('bon', !!to); if (!to) { D = null; $('to').innerHTML = ''; if (muc === 'to') moMuc('viec'); } }
+  /* Lớp trưởng, lớp phó học tập sửa công việc trong sổ được như cô nên có thêm nút vào thẳng Nội dung tuần. */
   /* Lối tắt mở sổ ở mục Nhiệm vụ cho lớp trưởng, hai lớp phó, ĐTN; vai = tên các vai của em, rỗng thì ẩn. Vào sổ vẫn phải có mã cô cấp. */
   function lopTat(vai) {
     var o = $('oCs'); o.hidden = !(vai && vai.length); if (o.hidden) { o.innerHTML = ''; return; }
-    o.innerHTML = '<h3>' + esc(vai.join(', ')) + '</h3><div class="toLk"><button type="button" class="nut" data-so="ghi">Ghi vi phạm</button><button type="button" class="phu" data-so="vipham">Xem vi phạm</button></div><p>Mở sổ chủ nhiệm. Em vào bằng mã ' + esc(vai.map(function (v) { return v === 'Đoàn thanh niên' ? 'ĐTN' : v.toLowerCase(); }).join(' hoặc ')) + ' cô đã cấp.</p>';
+    o.innerHTML = '<h3>' + esc(vai.join(', ')) + '</h3><div class="toLk"><button type="button" class="nut" data-so="ghi">Ghi vi phạm</button><button type="button" class="phu" data-so="vipham">Xem vi phạm</button>' + (vai.some(function (v) { return v === 'Lớp trưởng' || v === 'Lớp phó học tập'; }) ? '</div><div class="toLk"><button type="button" class="phu" data-so="noidung">Nội dung tuần: thêm, sửa công việc</button>' : '') + '</div><p>Mở sổ chủ nhiệm. Em vào bằng mã ' + esc(vai.map(function (v) { return v === 'Đoàn thanh niên' ? 'ĐTN' : v.toLowerCase(); }).join(' hoặc ')) + ' cô đã cấp.</p>';
     o.onclick = function (e) { var b = e.target.closest('[data-so]'); if (b) moSo(b.dataset.so); };
   }
   return {mo: mo, hien: hien, lopTat: lopTat, dangMo: function () { return !$('oSoNn').hidden; }, quen: function () { boSo(); D = null; lui = 0; $('to').innerHTML = ''; hien(''); lopTat(null); }};
