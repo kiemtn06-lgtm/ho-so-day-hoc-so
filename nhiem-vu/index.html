@@ -128,14 +128,14 @@ main.rong{max-width:1100px}
 <div id="oSoNn" role="dialog" aria-modal="true" aria-label="Sổ nề nếp" hidden><div class="soD"><b>Sổ nề nếp</b><a id="aSoNgoai" target="_blank" rel="noopener noreferrer">Mở ngoài trình duyệt</a><button type="button" id="bSoDong">Đóng</button></div><p id="soCho">Đang mở sổ…</p></div>
 <dialog id="hAnh" aria-labelledby="hAnhTen"><div class="soD"><b id="hAnhTen"></b><button type="button" id="hAnhDong">Đóng</button></div><div id="hAnhDs"></div></dialog>
 <div id="tb" role="status" hidden></div>
-<script src="dia-chi.js?v=24"></script><script src="chung.js?v=24"></script><script src="tkb.js?v=24"></script><script src="ne-nep.js?v=24"></script><script src="to.js?v=24"></script><script src="thong-bao.js?v=24"></script>
+<script src="dia-chi.js?v=25"></script><script src="chung.js?v=25"></script><script src="tkb.js?v=25"></script><script src="ne-nep.js?v=25"></script><script src="to.js?v=25"></script><script src="thong-bao.js?v=25"></script>
 <script>
 datLop();
 var muc = 'viec';
 function moMuc(m) { muc = m; $('mTkb').hidden = m !== 'tkb'; var cho = tuanXem && (m === 'nn' || m === 'to'); $('mNn').hidden = m !== 'nn' || !!cho; $('mTo').hidden = m !== 'to' || !!cho; $('mSau').hidden = !cho; if (cho) $('sauChu').textContent = (tuanSo ? 'Tuần ' + (tuanSo.w + 1) : 'Tuần sau') + ' chưa bắt đầu nên sổ chưa ghi gì. Em chọn Tuần này để xem.'; $('mViec').hidden = m !== 'viec'; document.querySelectorAll('[data-muc]').forEach(function (b) { if (b.dataset.muc === m) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); if (m === 'tkb') TKB.mo(); if (m === 'nn' && !cho && !NeNep.dangMo()) NeNep.mo(); if (m === 'to' && !cho) To.mo(); }
 $('oTuan').onclick = function (e) { var b = e.target.closest('[data-tuan]'); if (!b) return; tuanXem = Number(b.dataset.tuan); veTuan(); if (D) ve(); moMuc(muc); document.querySelector('[data-tuan="' + tuanXem + '"]').focus(); };
 document.querySelector('nav').onclick = function (e) { var b = e.target.closest('[data-muc]'); if (b) moMuc(b.dataset.muc); };
-var P = 'nv_hs_phien', phien = localStorage.getItem(P) || '', D = null, moLy = '', moTt = '', buoc = 'ma', canSo = false, tbT, dangGui = false;
+var P = 'nv_hs_phien', phien = localStorage.getItem(P) || '', D = null, moLy = '', moTt = '', buoc = 'ma', canSo = false, tbT, dangGui = false, lanGui = 0;
 function bao(t) { $('tb').textContent = t; $('tb').hidden = false; clearTimeout(tbT); tbT = setTimeout(function () { $('tb').hidden = true; }, 2600); }
 function hien(m) { $('mVao').hidden = m !== 'vao'; $('mChinh').hidden = m !== 'chinh'; }
 function datBuoc(b, so) {
@@ -164,12 +164,17 @@ $('fVao').onsubmit = function (e) {
   });
 };
 function tai() {
-  var luc = phien;
+  var luc = phien, lan = lanGui;
   return goiMayChu({viec: 'nvTai', phien: phien}).then(function (r) {
     if (luc !== phien) return;                        // em đã đăng xuất trong lúc chờ
     if (r.hetPhien) return raNgoai(r.loi);
     $('cBao').hidden = r.ok; $('cBao').textContent = r.ok ? '' : r.loi;
-    hien('chinh'); if (r.ok) { D = r; datLop(r.lop, r.nam); ve(); To.hien(r.toTruong); To.lopTat(r.canSu); ThongBao.capNhat(); }
+    hien('chinh');
+    if (r.ok && D && (dangGui || lan !== lanGui)) { D.moc = null; return; }      // em vừa bấm trong lúc chờ: bản này đã cũ, lượt hỏi sau tải lại
+    var o = moLy ? $('ly') : null, chu = o && o.value, tro = o && document.activeElement === o;
+    if (r.ok) { D = r; datLop(r.lop, r.nam); ve();
+      if (moLy) { if (!$('ly')) moLy = ''; else if (o) { $('ly').value = chu; if (tro) $('ly').focus({preventScroll: true}); } }      // giữ lí do em đang gõ dở
+      To.hien(r.toTruong); To.lopTat(r.canSu); ThongBao.capNhat(); }
   });
 }
 var chot = function (v) { return v.gv ? v.gv.tt : v.tt; };
@@ -236,7 +241,7 @@ function xemAnh(v) {
 }
 $('hAnhDong').onclick = function () { $('hAnh').close(); };
 function gui(id, tt, ly) {
-  if (dangGui) return; dangGui = true;
+  if (dangGui) return; dangGui = true; lanGui++;
   goiMayChu({viec: 'nvTick', phien: phien, id: id, tt: tt, lyDo: ly || ''}).then(function (r) {
     dangGui = false;
     if (r.hetPhien) return raNgoai(r.loi);
@@ -266,6 +271,14 @@ document.addEventListener('visibilitychange', function () {
   khiCoDoi();
 });
 setInterval(function () { if (!document.hidden) khiCoDoi(); }, 300000);   // 5 phút một lần, để máy chủ của sổ không bị gọi quá nhiều
+/* Việc mới tự hiện: 15 giây một lần hỏi sổ MỘT con số, số đổi (có người vừa thêm, sửa, xóa việc) mới tải lại nhiệm vụ. */
+var hoiLuc = 0;
+function hoiMoi() {
+  if (document.hidden || !phien || moLy || dangGui || Date.now() - hoiLuc < 60000) return;      // lượt trước chưa trả lời thì chờ, tối đa một phút
+  hoiLuc = Date.now();
+  (D ? goiMayChu({viec: 'nvMoi'}).then(function (r) { if (r.ok && D && r.moc !== D.moc && !moLy && !dangGui) return tai(); }) : tai()).then(function () { hoiLuc = 0; }, function () { hoiLuc = 0; });
+}
+setInterval(hoiMoi, 15000); addEventListener('online', hoiMoi);
 var moiCai; addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); moiCai = e; $('bCai').hidden = false; });
 $('bCai').onclick = function () { if (moiCai) { moiCai.prompt(); moiCai = null; $('bCai').hidden = true; } };
 if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) $('cai').hidden = true;
