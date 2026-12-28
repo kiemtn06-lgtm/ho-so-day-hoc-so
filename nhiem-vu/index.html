@@ -76,6 +76,9 @@ main.rong{max-width:1100px}
 .nnC{display:grid;grid-template-columns:1fr 1fr;gap:8px}.nnC button{border:1.5px solid var(--ke);background:#fff;border-radius:10px;min-height:52px;padding:6px 8px;font-size:14px;line-height:1.25;font-weight:600}.nnC button[aria-pressed=true]{background:var(--xanh);border-color:var(--xanh);color:#fff}
 .fNn select{font:inherit;width:100%;border:1px solid #b9b2a2;border-radius:10px;padding:10px 12px;background:#fff;min-height:46px}.nnS{display:flex;align-items:center;gap:12px;margin-top:12px}.nnS span{font-size:14px;font-weight:600;flex:1}.nnS b{min-width:28px;text-align:center;font-size:20px}.nnS button{width:46px;height:46px;border:1px solid #b9b2a2;border-radius:10px;background:#fff;font-size:20px}.fNn .hang{margin-top:10px;gap:16px}.fNn .nut{background:var(--xanh)}
 #tb{z-index:9;position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:var(--muc);color:#fff;border-radius:10px;padding:12px 16px}
+.nutAnh{margin-top:6px;border:1px solid #B9CBE0;background:#EDF3FA;color:#1F4E79;border-radius:8px;padding:6px 12px;min-height:40px;font-size:13.5px;font-weight:600}
+#hAnh{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#fff;color:var(--muc)}#hAnh::backdrop{background:#000a}#hAnh .soD{position:sticky;top:0}#hAnh .soD b{min-width:0;overflow-wrap:anywhere}
+#hAnhDs{max-width:900px;margin:0 auto;padding:12px;display:grid;gap:12px}#hAnhDs img{display:block;width:100%;height:auto;border-radius:8px}#hAnhDs p{padding:24px 0;text-align:center;color:var(--nhat)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -118,8 +121,9 @@ main.rong{max-width:1100px}
   </main>
 </div>
 <div id="oSoNn" role="dialog" aria-modal="true" aria-label="Sổ nề nếp" hidden><div class="soD"><b>Sổ nề nếp</b><a id="aSoNgoai" target="_blank" rel="noopener noreferrer">Mở ngoài trình duyệt</a><button type="button" id="bSoDong">Đóng</button></div><p id="soCho">Đang mở sổ…</p></div>
+<dialog id="hAnh" aria-labelledby="hAnhTen"><div class="soD"><b id="hAnhTen"></b><button type="button" id="hAnhDong">Đóng</button></div><div id="hAnhDs"></div></dialog>
 <div id="tb" role="status" hidden></div>
-<script src="dia-chi.js?v=20"></script><script src="chung.js?v=20"></script><script src="tkb.js?v=20"></script><script src="ne-nep.js?v=20"></script><script src="to.js?v=20"></script><script src="thong-bao.js?v=20"></script>
+<script src="dia-chi.js?v=21"></script><script src="chung.js?v=21"></script><script src="tkb.js?v=21"></script><script src="ne-nep.js?v=21"></script><script src="to.js?v=21"></script><script src="thong-bao.js?v=21"></script>
 <script>
 datLop();
 var muc = 'viec';
@@ -138,7 +142,7 @@ function datBuoc(b, so) {
   $('vNut').textContent = ma ? 'Tiếp tục' : b === 'moi' ? 'Đặt mật khẩu và vào' : 'Vào';
   $('vBao').textContent = ''; (ma ? $('vMa') : so ? $('vSo') : $('vMk')).focus();
 }
-function raNgoai(t) { tuanXem = 0; tuanSo = null; veTuan(); TKB.quen(); NeNep.quen(); To.quen(); ThongBao.quen(); moMuc('viec'); phien = ''; localStorage.removeItem(P); D = null; hien('vao'); datBuoc('ma'); if (t) $('vBao').textContent = t; }
+function raNgoai(t) { if ($('hAnh').open) $('hAnh').close(); anhNho = {}; tuanXem = 0; tuanSo = null; veTuan(); TKB.quen(); NeNep.quen(); To.quen(); ThongBao.quen(); moMuc('viec'); phien = ''; localStorage.removeItem(P); D = null; hien('vao'); datBuoc('ma'); if (t) $('vBao').textContent = t; }
 $('vLai').onclick = function () { $('vMa').value = ''; datBuoc('ma'); };
 $('fVao').onsubmit = function (e) {
   e.preventDefault(); var x = {viec: 'nvVao', ma: $('vMa').value};
@@ -175,7 +179,7 @@ function the(v) {
   var nhan = (qua || v.han !== v.ngay + 'T23:59' ? '<span' + (qua ? ' class="qua"' : '') + '>' + (qua ? 'Quá hạn: ' : 'Hạn: ') + hanVN(v.han) + '</span>' : '') +
     (v.ho ? '<span>Được ghi hộ</span>' : '') + (v.tre && tt !== 'tre' ? '<span>Báo sau hạn</span>' : '');
   var h = '<article class="viec' + (tt ? ' s-' + tt : '') + '" data-id="' + ma + '"><div class="hangV">' + tron + '<div class="than"><h3>' + esc(v.tieuDe) + '</h3>' +
-    (v.noiDung ? '<div class="nd">' + esc(v.noiDung) + '</div>' : '') + (nhan ? '<div class="meta">' + nhan + '</div>' : '') +
+    (v.noiDung ? '<div class="nd">' + esc(v.noiDung) + '</div>' : '') + (v.anh && v.anh.length ? '<button type="button" class="nutAnh" data-anh>Xem ảnh' + (v.anh.length > 1 ? ' (' + v.anh.length + ')' : '') + '</button>' : '') + (nhan ? '<div class="meta">' + nhan + '</div>' : '') +
     (v.lyDo && !dangGhi ? '<p class="gc lyd">Lí do: ' + esc(v.lyDo) + '</p>' : '') +
     (v.gv ? '<p class="gc gv' + (xong ? '' : ' k') + '">Cô đã xác nhận: <b>' + TT_TEN[v.gv.tt] + '</b>' + (v.gv.ghiChu ? '. ' + esc(v.gv.ghiChu) : '') + '</p>' : '') +
     '</div><div class="chon" role="group" aria-label="Trạng thái">' + nut + '</div></div>';
@@ -204,6 +208,26 @@ function ve() {
     (nay.length ? theoNgay(nay) : '<div class="trong">Cô chưa giao việc nào cho tuần này.</div>') +
     (no.length ? '<h2 class="ng">Còn lại từ những tuần trước</h2>' + theoNgay(no) : '');
 }
+/* Ảnh kèm theo việc: bấm mới tải; ảnh đã tải giữ đến khi đóng trang, đăng xuất thì bỏ. */
+var anhNho = {};
+function taiAnh(k) {
+  if (anhNho[k]) return Promise.resolve({ok: true, url: anhNho[k]});
+  var luc = phien;
+  return goiMayChu({viec: 'nvAnhXem', phien: phien, anh: k}).then(function (r) { if (luc !== phien) return {ok: false, loi: ''}; if (r.ok) r.url = anhNho[k] = 'data:image/jpeg;base64,' + r.b64; return r; });
+}
+function xemAnh(v) {
+  var o = $('hAnhDs'); $('hAnhTen').textContent = v.tieuDe || 'Ảnh kèm theo'; o.innerHTML = '';
+  v.anh.forEach(function (k, i) {
+    var p = document.createElement('p'); p.textContent = 'Đang tải ảnh…'; o.appendChild(p);
+    taiAnh(k).then(function (r) {
+      if (r.hetPhien) return raNgoai(r.loi);
+      if (!r.ok) { p.textContent = r.loi; return; }
+      var m = new Image(); m.alt = 'Ảnh ' + (i + 1); m.src = r.url; p.replaceWith(m);
+    });
+  });
+  $('hAnh').showModal(); $('hAnh').scrollTop = 0;
+}
+$('hAnhDong').onclick = function () { $('hAnh').close(); };
 function gui(id, tt, ly) {
   if (dangGui) return; dangGui = true;
   goiMayChu({viec: 'nvTick', phien: phien, id: id, tt: tt, lyDo: ly || ''}).then(function (r) {
@@ -215,6 +239,7 @@ function gui(id, tt, ly) {
 }
 $('ds').onclick = function (e) {
   if (e.target.closest('[data-sang]')) { tuanXem = 1; veTuan(); ve(); moMuc(muc); scrollTo(0, 0); return; }
+  var a = e.target.closest('[data-anh]'); if (a) { xemAnh(D.ds.find(function (x) { return x.id === a.closest('.viec').dataset.id; })); return; }
   var b = e.target.closest('[data-tt]'); if (!b) return;
   var id = b.closest('.viec').dataset.id, tt = b.dataset.tt, v = D.ds.find(function (x) { return x.id === id; });
   if (D.bay > v.han) { var dong = moLy === id && moTt === tt, cu = moLy === id && $('ly') ? $('ly').value : ''; moLy = dong ? '' : id; moTt = tt; ve(); if (moLy) { if (cu) $('ly').value = cu; $('ly').focus(); } return; }
@@ -238,7 +263,7 @@ $('bCai').onclick = function () { if (moiCai) { moiCai.prompt(); moiCai = null; 
 if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) $('cai').hidden = true;
 if (window.NV_DIA_CHI && 'serviceWorker' in navigator) {
   // Có bản mới thì tự nạp lại, nhưng không cắt ngang lúc em đang nhập.
-  var coCu = !!navigator.serviceWorker.controller, coMoi = false, napMoi = function () { var a = document.activeElement; if (coMoi && !moLy && !dangGui && !NeNep.dangMo() && !(a && /^(INPUT|SELECT)$/.test(a.tagName))) location.reload(); };
+  var coCu = !!navigator.serviceWorker.controller, coMoi = false, napMoi = function () { var a = document.activeElement; if (coMoi && !moLy && !dangGui && !$('hAnh').open && !NeNep.dangMo() && !(a && /^(INPUT|SELECT)$/.test(a.tagName))) location.reload(); };
   navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'});
   navigator.serviceWorker.addEventListener('controllerchange', function () { if (coCu) { coMoi = true; napMoi(); } coCu = true; });
   document.addEventListener('visibilitychange', function () { if (document.hidden) return; if (coMoi) napMoi(); else navigator.serviceWorker.getRegistration().then(function (r) { if (r) return r.update(); }).catch(function () {}); });
