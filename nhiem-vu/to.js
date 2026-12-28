@@ -37,6 +37,7 @@ var To = (function () {
   }
   function ve() {
     $('to').innerHTML = '<h2>Tổ ' + esc(D.to) + '</h2><div class="toLk"><button type="button" class="nut" data-so="ghi">Ghi vi phạm</button><button type="button" class="phu" data-so="vipham">Xem vi phạm</button></div>' +
+      (String(D.to) === '5' ? '<div class="toLk"><button type="button" class="phu" data-so="noidung">Nội dung tuần: thêm, sửa công việc</button></div>' : '') +   // cô dặn 28/12/2026
       '<p class="gc">Mở sổ nề nếp. Em vào bằng mã tổ trưởng cô đã cấp.</p>' +
       '<div class="toT toTu"><button type="button" class="phu" data-lui="1" aria-label="Tuần trước">‹</button><h3>' + (D.lui ? 'Tuần ' + D.tuan : 'Tuần này') + '<small>' + ngayVN(D.tu) + ' – ' + ngayVN(D.den) + '</small></h3><button type="button" class="phu" data-lui="-1" aria-label="Tuần sau"' + (D.lui ? '' : ' disabled') + '>›</button></div>' + veNv() +
       '<section class="nnO"><h3>Điểm thi đua của tổ</h3><table class="toB"><thead><tr><th>STT</th><th>Thành viên</th><th>Điểm cộng</th><th>Điểm trừ</th></tr></thead><tbody>' + D.ds.map(function (x, i) { return '<tr><td>' + (i + 1) + '</td><td>' + esc(x.ten) + '</td><td class="c">' + (x.cong ? '+' + so(x.cong) : '0') + '</td><td class="t">' + (x.tru ? '−' + so(x.tru) : '0') + '</td></tr>'; }).join('') +
